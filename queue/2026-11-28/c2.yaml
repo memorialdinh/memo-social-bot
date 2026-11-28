@@ -41,7 +41,19 @@ captions:
 
 
     #RealEstate #HomeBuying #WireFraud'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18648770050039460'
+    at: '2026-11-28T12:16:03-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1190194490674649'
+    at: '2026-11-28T12:16:12-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7532537864551702528
+    at: '2026-11-28T12:16:15-08:00'
 media:
   instagram: &id001
   - queue/2026-11-28/media/c2-1.jpg
