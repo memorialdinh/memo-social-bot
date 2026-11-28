@@ -16,7 +16,11 @@ design:
   example: Thin reserves next to flat dues is a gap that gets funded somehow.
   cta: DM 'BUYER' for my condo list
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17948160966531450'
+    at: '2026-11-28T08:15:21-08:00'
 media:
   instagram: queue/2026-11-28/media/s2-instagram.jpg
   facebook: queue/2026-11-28/media/s2-facebook.jpg
