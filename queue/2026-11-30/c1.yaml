@@ -1,0 +1,73 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: investment
+topic: 'Adding a rental unit (ADU) in Lakewood step by step: know the size limits, start with a pre-approved plan, budget the permit fees'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Add a Rental Unit in Lakewood.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/zYwW4pgOGX_w2gR
+sources:
+- https://www.lakewoodca.gov/Development-Services/Planning/ADUs-FAQ
+- https://www.lakewoodca.gov/Development-Services/Building/Pre-Approved-ADU-Program
+- https://www.lakewoodca.gov/Development-Services/Building/Building-Permits
+captions:
+  default: 'Thinking about rental income from your backyard? In Lakewood, start with the city''s own rules.
+
+
+    Size: per the city''s ADU FAQ, a detached backyard ADU may be 150 to 1,200 sq ft.
+
+    SB 9 lot split: each split lot must be at least 40% of the original lot.
+
+    Plans: the city offers 2 pre-approved ADU plans, a 363 sq ft garage conversion studio and a 500 sq ft 1-bed, 1-bath new build.
+
+    Permits: fees are the County''s fee schedule plus an 18% city overhead charge.
+
+
+    Source: City of Lakewood, lakewoodca.gov (Nov 2026)
+
+
+    DM me ''INVEST'' and we''ll walk through the numbers. Run the rent math by your CPA too.
+
+
+    #Lakewood #LakewoodCA #LakewoodRealEstate #ADU #LongBeachRealEstate #LACountyRealEstate #RealEstateInvesting'
+  linkedin: 'Adding an ADU is one of the most practical ways a single-family owner can create a rental unit, but the rules are local.
+
+
+    In Lakewood, the city''s ADU FAQ says a detached backyard ADU may be 150 to 1,200 sq ft, and SB 9 lot splits must leave each lot at least 40% of the original lot size. The city offers two pre-approved plans (a 363 sq ft garage conversion studio and a 500 sq ft 1-bed, 1-bath new build), and permit fees are the County''s fee schedule plus an 18% city overhead charge.
+
+
+    Takeaway: check the city''s own size limits and fee math before you pencil in rent.
+
+
+    Which local rule surprises your clients most when they plan an ADU?
+
+
+    Source: City of Lakewood, lakewoodca.gov (Nov 2026)
+
+
+    #RealEstate #ADU #HousingMarket'
+media_src:
+- https://export-download.canva.com/oD8-4/DAHcOUoD8-4/-1/0/0001-4295831759770900789.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261127%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261127T231219Z&X-Amz-Expires=71489&X-Amz-Signature=579b8eaac11e725a533ba223d7d7fc9b2371f93fd6c32bed88c83b85eb3c9e9a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2019%3A03%3A48%20GMT
+- https://export-download.canva.com/oD8-4/DAHcOUoD8-4/-1/0/0002-4295831759770900789.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261127%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261127T204254Z&X-Amz-Expires=82517&X-Amz-Signature=5d41c852f56a197ce48a7a609458952d4c295ee2942f2a2c7c96aec5b662a889&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2019%3A38%3A11%20GMT
+- https://export-download.canva.com/oD8-4/DAHcOUoD8-4/-1/0/0003-4295831759770900789.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261127%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261127T213353Z&X-Amz-Expires=78170&X-Amz-Signature=b9b603b316c38724083ca868513549f0f1865eb8c8b27903f0761ca13d6d829a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2019%3A16%3A43%20GMT
+- https://export-download.canva.com/oD8-4/DAHcOUoD8-4/-1/0/0004-4295831759770900789.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T035532Z&X-Amz-Expires=54410&X-Amz-Signature=0e79f596244cd1fc40db769f97b7714c8baba3638ca8280511cf149bb365fc02&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2019%3A02%3A22%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

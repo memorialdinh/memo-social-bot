@@ -1,0 +1,74 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Living in Lakewood, the city rules (city-by-city kind C): short-term rental ban Ordinance 2023-2, state AB 1482 for rent caps, $35,000 interest-free home rehab loan, trash service set up through City Hall'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Living in Lakewood: The Rules.'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/07ma7bOilwSlvQi
+sources:
+- https://www.lakewoodca.gov/Business/Short-term-rentals
+- https://www.lakewoodca.gov/Development-Services/Housing-and-tenant-protection/California-Tenant-Protection-Act
+- https://www.lakewoodca.gov/Residents/Home-and-property-improvements/Loan-and-grant-program-for-low-income-residents
+- https://www.lakewoodca.gov/Residents/New-Resident-Guide/Lakewood-utility-services
+captions:
+  default: 'Buying in Lakewood or moving there? Here''s what the city''s own site says.
+
+
+    Short-term rentals: stays under 31 days are banned from operating citywide, effective May 25, 2023 (Ordinance 2023-2).
+
+    Rent caps: the city''s tenant page points to the state Tenant Protection Act, AB 1482.
+
+    Fix-up help: eligible low-income owner-occupants of single-family homes can apply for an interest-free, deferred loan up to $35,000, repaid when you sell or refinance. Funding is limited, first-come, first-served.
+
+    Moving in: all Lakewood residents set up trash service through City Hall staff.
+
+
+    Source: City of Lakewood, lakewoodca.gov (Nov 2026)
+
+
+    Comment BUYER and I''ll DM you.
+
+
+    #Lakewood #LakewoodCA #LakewoodRealEstate #LongBeachRealEstate #LACountyRealEstate #FirstTimeHomeBuyer #SoCalHomes'
+  linkedin: 'City rules shape a purchase as much as state law does. Here''s Lakewood, from the city''s own site:
+
+
+    Short-term rentals under 31 days have been banned from operating citywide since May 25, 2023 (Ordinance 2023-2). For rent caps, the city''s tenant page points to the state Tenant Protection Act (AB 1482). Eligible low-income owner-occupants can apply for an interest-free, deferred rehab loan of up to $35,000, repaid on sale or refinance (funding is limited, first-come, first-served). And new residents set up trash service through City Hall.
+
+
+    Takeaway: before you write an offer with a rental plan in mind, read the city''s page, not just state law.
+
+
+    What local rule do your buyers most often miss?
+
+
+    Source: City of Lakewood, lakewoodca.gov (Nov 2026)
+
+
+    #RealEstate #Lakewood #HousingPolicy'
+media_src:
+- https://export-download.canva.com/27nmA/DAHcOR27nmA/-1/0/0001-1718646871491938678.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T111333Z&X-Amz-Expires=28921&X-Amz-Signature=fd87a858b36ab3617fa549ba3630a60069cb9dafb64fd3d1af3d9175527c48ce&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2019%3A15%3A34%20GMT
+- https://export-download.canva.com/27nmA/DAHcOR27nmA/-1/0/0002-1718646871491938678.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T010952Z&X-Amz-Expires=65944&X-Amz-Signature=3390d9a28847ce7887b53a765333cf68c166defc6f8922e2b3861f1b11fe236a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2019%3A28%3A56%20GMT
+- https://export-download.canva.com/27nmA/DAHcOR27nmA/-1/0/0003-1718646871491938678.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261127%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261127T221810Z&X-Amz-Expires=74668&X-Amz-Signature=f79c18c4f2377f02806e108a7c15dd62b9623551a77f2984046bab6687b3d826&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2019%3A02%3A38%20GMT
+- https://export-download.canva.com/27nmA/DAHcOR27nmA/-1/0/0004-1718646871491938678.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261127%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261127T214316Z&X-Amz-Expires=76437&X-Amz-Signature=d6c4a264c202e023c7858086175ed6e422c7a4762b6fb841cfef84759264351e&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2018%3A57%3A13%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

@@ -1,0 +1,70 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Coming soon to Lakewood: Lakewood Town Square (Civic Center Corner Lot), an approx. 4.3-acre civic plaza and park at Del Amo Blvd and Clark Ave, contract award anticipated Dec 8 2026, construction estimated Jan to Sept 2027'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Coming Soon to Lakewood.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/ycwWHqtGFTxlWWD
+sources:
+- https://www.lakewoodca.gov/Government/Capital-Improvement-Projects
+- https://ceqanet.lci.ca.gov/2026010293
+captions:
+  default: 'Coming soon to Lakewood: a new civic plaza and park at Del Amo and Clark.
+
+
+    What''s planned: about 4.3 acres with a playground, stage area, landscaping, parking and public restrooms (state CEQA filing SCH 2026010293).
+
+    Where it stands: the city lists design/approvals as 100% complete. The construction contract award is anticipated at the Dec 8, 2026 council meeting, pending bid results.
+
+    Timeline: the city estimates construction starting January 2027 for about 9 months (completion September 2027). Plans and dates can change.
+
+
+    Source: City of Lakewood Capital Improvement Projects page
+
+
+    Curious what your Lakewood home is worth today? DM me ''VALUE''.
+
+
+    #Lakewood #LakewoodCA #LakewoodRealEstate #LACounty #LongBeachRealEstate #SoCalHomes'
+  linkedin: 'Lakewood is moving forward on Lakewood Town Square, the Civic Center Corner Lot at Del Amo Boulevard and Clark Avenue.
+
+
+    Per the state CEQA filing (SCH 2026010293), the project is an approximately 4.3-acre civic plaza and park with a playground, stage/performance area, landscaping, parking and public restrooms. The city''s Capital Improvement Projects page lists design/approvals as 100% complete, a construction contract award anticipated at the Dec 8, 2026 council meeting pending bid results, and construction estimated to begin January 2027 for 9 months.
+
+
+    Takeaway: the city''s project pages are the best place to track timelines, and they can change.
+
+
+    Which civic projects are your clients asking about?
+
+
+    Source: City of Lakewood Capital Improvement Projects page
+
+
+    #RealEstate #Lakewood #CommunityDevelopment'
+media_src:
+- https://export-download.canva.com/YW8tc/DAHcOYYW8tc/-1/0/0001-2175762235800863036.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T031418Z&X-Amz-Expires=59372&X-Amz-Signature=08318d433aa5528afb48e9664425898278749de6c59a6ae3ba4feb9e7b33f21b&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2019%3A43%3A50%20GMT
+- https://export-download.canva.com/YW8tc/DAHcOYYW8tc/-1/0/0002-2175762235800863036.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T134722Z&X-Amz-Expires=21805&X-Amz-Signature=a950ed4f3b5966bf72477ef6b5497328ddf06212d26018139f6f56d926700411&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2019%3A50%3A47%20GMT
+- https://export-download.canva.com/YW8tc/DAHcOYYW8tc/-1/0/0003-2175762235800863036.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T022833Z&X-Amz-Expires=61465&X-Amz-Signature=887d9ca57838c628ab30f541b2ebce5b146b171d4f5271866e60a26193021749&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2019%3A32%3A58%20GMT
+- https://export-download.canva.com/YW8tc/DAHcOYYW8tc/-1/0/0004-2175762235800863036.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T042821Z&X-Amz-Expires=54727&X-Amz-Signature=c17f4a8da58ae9c80446a2ec072d7e2eb2fbaac2b631607ef028cdc98a9f3340&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2028%20Nov%202026%2019%3A40%3A28%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
