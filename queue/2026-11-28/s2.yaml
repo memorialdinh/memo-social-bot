@@ -21,6 +21,10 @@ status:
     state: posted
     id: '17948160966531450'
     at: '2026-11-28T08:15:21-08:00'
+  facebook:
+    state: posted
+    id: '998501212845732'
+    at: '2026-11-28T10:15:50-08:00'
 media:
   instagram: queue/2026-11-28/media/s2-instagram.jpg
   facebook: queue/2026-11-28/media/s2-facebook.jpg
