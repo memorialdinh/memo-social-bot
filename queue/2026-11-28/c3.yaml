@@ -41,7 +41,19 @@ captions:
 
 
     #RealEstate #HomeSelling #RealEstateTips'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17994015003084870'
+    at: '2026-11-28T18:15:57-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1190456127315152'
+    at: '2026-11-28T18:16:04-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7532628430958264320
+    at: '2026-11-28T18:16:07-08:00'
 media:
   instagram: &id001
   - queue/2026-11-28/media/c3-1.jpg
