@@ -66,7 +66,19 @@ captions:
     #RealEstate #RealEstateAgents #Leadership'
   tiktok: four questions to ask any brokerage before you sign. the fourth one is the one nobody wants to answer.
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18178879306411536'
+    at: '2026-11-29T09:16:29-08:00'
+  facebook:
+    state: posted
+    id: '1859395381727629'
+    at: '2026-11-29T09:16:38-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7532855082757996544
+    at: '2026-11-29T09:16:45-08:00'
 media:
   instagram: queue/2026-11-29/media/r1-instagram.mp4
   facebook: queue/2026-11-29/media/r1-facebook.mp4
