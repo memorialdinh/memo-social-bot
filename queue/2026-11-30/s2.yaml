@@ -16,3 +16,23 @@ design:
   example: First buyer's loan falls apart? Your back-up becomes the deal.
   cta: DM 'BUYER' for my offer playbook
 sources: []
+status: {}
+media:
+  instagram: queue/2026-11-30/media/s2-instagram.jpg
+  facebook: queue/2026-11-30/media/s2-facebook.jpg
+schedule:
+  facebook: 2026-11-30T10:10-08:00
+  instagram: 2026-11-30T08:10-08:00
+rendered:
+  instagram:
+    theme: porcelain
+    deco: glow
+    side: right
+    center: false
+    template: explainer
+  facebook:
+    theme: noir
+    deco: beam
+    side: right
+    center: false
+    template: explainer

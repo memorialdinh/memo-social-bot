@@ -20,3 +20,23 @@ design:
 sources:
 - https://data.census.gov/
 - https://www.zillow.com/research/data/
+status: {}
+media:
+  instagram: queue/2026-11-30/media/s1-instagram.jpg
+  facebook: queue/2026-11-30/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-11-30T07:02-08:00
+  instagram: 2026-11-30T07:08-08:00
+rendered:
+  instagram:
+    theme: noir
+    deco: monogram
+    side: left
+    center: false
+    template: quiz
+  facebook:
+    theme: slate
+    deco: frame
+    side: left
+    center: false
+    template: quiz
