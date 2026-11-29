@@ -16,7 +16,11 @@ design:
   example: A converted garage with no final sign-off is a question, not a bedroom.
   cta: DM 'BUYER' for my buyer roadmap
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17935478118161280'
+    at: '2026-11-29T08:16:07-08:00'
 media:
   instagram: queue/2026-11-29/media/s2-instagram.jpg
   facebook: queue/2026-11-29/media/s2-facebook.jpg
