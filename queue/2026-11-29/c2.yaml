@@ -41,7 +41,19 @@ captions:
 
 
     #RealEstate #HomeSelling #HousingMarket'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18343984291257251'
+    at: '2026-11-29T12:16:36-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1191370387223726'
+    at: '2026-11-29T12:16:45-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7532900394419585024
+    at: '2026-11-29T12:16:49-08:00'
 media:
   instagram: &id001
   - queue/2026-11-29/media/c2-1.jpg
