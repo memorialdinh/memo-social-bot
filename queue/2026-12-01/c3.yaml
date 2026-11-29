@@ -1,0 +1,72 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Canva carousel coming soon Torrance: LA Metro K Line Extension to Torrance, 4.7 miles, 2 new stations South Bay Galleria and Torrance Transit Center, Final EIR certified and project approved Jan 22 2026, now in design, opening late 2036 pending funding (metro.net)'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Coming Soon to Torrance: K Line Extension.'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/gjcxhwv7xm6kupn
+sources:
+- https://www.metro.net/projects/k-line-extension-to-torrance/
+- https://www.metro.net/documents/2026/10/klet-english-fact-sheet.pdf/
+captions:
+  default: 'Light rail is coming to Torrance. Here''s where it actually stands.
+
+
+    LA Metro''s K Line Extension to Torrance: 4.7 miles of new light rail from Redondo Beach (Marine) Station to the Torrance Transit Center, through Lawndale, Redondo Beach and Torrance.
+
+    2 new stations: South Bay Galleria and Torrance Transit Center.
+
+    Status: the Metro Board certified the Final EIR and approved the project on Jan 22, 2026. It''s now in design. Metro lists opening as late 2036, pending funding availability.
+
+    Follow it at metro.net/KLET, or ask Metro at KLET@metro.net.
+
+
+    Source: LA Metro, metro.net
+
+
+    Comment VALUE if you want to talk about your home in the South Bay.
+
+
+    #Torrance #TorranceCA #RedondoBeach #SouthBayHomes #TorranceRealEstate #LAMetro #SoCalHomes'
+  linkedin: 'A long-horizon South Bay project worth knowing the facts on.
+
+
+    LA Metro''s K Line Extension to Torrance adds 4.7 miles of light rail from Redondo Beach (Marine) Station to the Torrance Transit Center, with new stations at South Bay Galleria and Torrance Transit Center. The Metro Board certified the Final EIR and approved the project (Hawthorne Option alignment) on Jan 22, 2026. Current phase: design. Metro lists revenue service in late 2036, pending funding availability, and will return to its Board after 30% design.
+
+
+    Takeaway: share the official timeline with clients, not the rumor version.
+
+
+    How do you talk about long-range transit projects with buyers?
+
+
+    Source: LA Metro, metro.net/KLET
+
+
+    #RealEstate #Transit #Torrance'
+media_src:
+- https://export-download.canva.com/G5M9Y/DAHcUVG5M9Y/-1/0/0001-8224096639041791418.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T222207Z&X-Amz-Expires=75921&X-Amz-Signature=8e12c4a2beebd2278bfaf6c9405eab2c663b2d15673382fe771497ff5df689a4&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2019%3A27%3A28%20GMT
+- https://export-download.canva.com/G5M9Y/DAHcUVG5M9Y/-1/0/0002-8224096639041791418.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261128%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261128T212123Z&X-Amz-Expires=77596&X-Amz-Signature=429993dd02bcb7833e0e681c599358dd504a8a5f90c8b0b86a611369da1aa28b&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2018%3A54%3A39%20GMT
+- https://export-download.canva.com/G5M9Y/DAHcUVG5M9Y/-1/0/0003-8224096639041791418.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T073234Z&X-Amz-Expires=40883&X-Amz-Signature=d49997f334fbba9baf6f6bc05307711ebefd11c1037079a8154c6d7701c9c726&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2018%3A53%3A57%20GMT
+- https://export-download.canva.com/G5M9Y/DAHcUVG5M9Y/-1/0/0004-8224096639041791418.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T040655Z&X-Amz-Expires=53519&X-Amz-Signature=078192c3bb9a3e7d5d01279f873155f45fd002f54ea45fff2ff0fb6720e03d9c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2018%3A58%3A54%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

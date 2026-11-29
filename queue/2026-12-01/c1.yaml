@@ -1,0 +1,71 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: buyer_education
+topic: 'Canva carousel VA home loan funding fee: first-use rates 2.15/1.5/1.25 percent, 3.3 percent after first use under 5 percent down, who is exempt, only the funding fee can be financed on a purchase loan (VA.gov)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: VA Loan Fees, Decoded.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/g5e8s1oyqjg393j
+sources:
+- https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/
+captions:
+  default: 'Using a VA loan? Know the funding fee before you write the offer.
+
+
+    First use, under 5% down: 2.15% of the loan amount. 5% down: 1.5%. 10% down: 1.25%.
+
+    After first use, under 5% down: 3.3%.
+
+    No funding fee if you get VA compensation for a service-connected disability, or DIC as a Veteran''s surviving spouse (VA lists every exemption).
+
+    On a purchase loan, only the funding fee can be rolled into the loan. Every other closing cost is paid at closing.
+
+
+    Source: VA.gov, funding fee and closing costs (updated Oct 2026)
+
+
+    Comment BUYER and I''ll DM you my buyer roadmap.
+
+
+    #VALoan #VeteranHomeBuyer #LongBeachRealEstate #SouthBayHomes #LakewoodCA #FirstTimeHomeBuyer #SoCalHomes'
+  linkedin: 'The VA funding fee is a line item many first-time VA buyers don''t plan for.
+
+
+    Per VA.gov (updated Oct 2026), on a purchase loan: first use with under 5% down is 2.15% of the loan amount; 5% down is 1.5%; 10% down is 1.25%. After first use with under 5% down it''s 3.3%. Veterans receiving VA compensation for a service-connected disability, and surviving spouses receiving DIC, are among those exempt. Only the funding fee can be financed into a purchase loan; all other closing costs are paid at closing.
+
+
+    Takeaway: get the exemption question answered before you budget for closing.
+
+
+    Which VA loan detail surprises your buyers most?
+
+
+    Source: VA.gov, funding fee and closing costs
+
+
+    #VALoans #RealEstate #Veterans'
+media_src:
+- https://export-download.canva.com/wWOuU/DAHcUXwWOuU/-1/0/0001-4032371285634536565.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T002635Z&X-Amz-Expires=67631&X-Amz-Signature=4ad3e79334e0a1e1279724fedc5c44df0e53fbf4e0db7a020c3e0203693ea868&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2019%3A13%3A46%20GMT
+- https://export-download.canva.com/wWOuU/DAHcUXwWOuU/-1/0/0002-4032371285634536565.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T120625Z&X-Amz-Expires=26141&X-Amz-Signature=c6d68490cf8281ecd504d74ce6be726f6e26380c0ba892845b32ec2b321bc5d3&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2019%3A22%3A06%20GMT
+- https://export-download.canva.com/wWOuU/DAHcUXwWOuU/-1/0/0003-4032371285634536565.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T145241Z&X-Amz-Expires=14499&X-Amz-Signature=136e8fbab06cf74a8f3b1138b4ef6b4900387520fdd302a3ce8734f829d50335&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2018%3A54%3A20%20GMT
+- https://export-download.canva.com/wWOuU/DAHcUXwWOuU/-1/0/0004-4032371285634536565.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T065730Z&X-Amz-Expires=43748&X-Amz-Signature=37dfd79d100597c9bb7c32460a27b7c382569532f89247dafbe86c3aa42a89fd&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2019%3A06%3A38%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

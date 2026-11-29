@@ -1,0 +1,69 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: seller_education
+topic: 'Canva carousel Prop 19 base year value transfer for homeowners 55 and older: qualify on sale date, replacement anywhere in California any value within 2 years, higher value adjustment, file BOE-19-B with county assessor within 3 years, up to 3 times (CA BOE). Law item fallback: no 2027 bill verifiable on leginfo today'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 55+ and Moving? Keep Your Tax Base.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/tfu1bj4py4jzkxw
+sources:
+- https://www.boe.ca.gov/prop19
+captions:
+  default: '55 or older and thinking about moving? Your property tax base can come with you.
+
+
+    Prop 19 (since April 1, 2021): if you''re 55+, severely disabled, or a wildfire/disaster victim on the date you sell, you can move your base year value to a replacement home anywhere in California, any price.
+
+    Buy or build the replacement within 2 years of the sale. If it costs more than your old home''s value, the difference is added to your taxable value.
+
+    File form BOE-19-B with the county assessor where the new home is, within 3 years of buying it. It''s not done through escrow. You can use it up to 3 times.
+
+
+    Source: CA Board of Equalization, boe.ca.gov/prop19
+
+
+    Talk to your CPA before you list. DM me ''PROP 19'' and I''ll send the steps.
+
+
+    #Prop19 #CaliforniaPropertyTax #LongBeachRealEstate #LakewoodCA #TorranceRealEstate #CerritosHomes #SoCalHomes'
+  linkedin: 'For homeowners 55+, Prop 19 changes the math on moving.
+
+
+    Per the CA Board of Equalization: since April 1, 2021, an owner who is 55+, severely disabled, or a wildfire/disaster victim on the date of sale can transfer their base year value to a replacement primary residence anywhere in California, of any value. The replacement must be bought or built within 2 years of the sale; value above the "equal or lesser" threshold is added to the transferred base. The claim (BOE-19-B for age 55+) is filed with the county assessor within 3 years of the purchase, outside escrow, and the transfer can be used up to three times.
+
+
+    Takeaway: the timing of the sale and the purchase matters as much as the price. Loop in a CPA early.
+
+
+    How often do you see long-time owners stay put because of property taxes?
+
+
+    Source: CA Board of Equalization, boe.ca.gov/prop19
+
+
+    #Prop19 #RealEstate #PropertyTax'
+media_src:
+- https://export-download.canva.com/G7_Zk/DAHcUVG7_Zk/-1/0/0001-5566972858168241991.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T091210Z&X-Amz-Expires=38040&X-Amz-Signature=10ebc7d93d08fc30f60cb224bdb4f5a17640b2044f95ee61893503021be0423f&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2019%3A46%3A10%20GMT
+- https://export-download.canva.com/G7_Zk/DAHcUVG7_Zk/-1/0/0002-5566972858168241991.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T044825Z&X-Amz-Expires=53797&X-Amz-Signature=a456093003b1412a14662f175c28c3151f1983e6c9f5a57ca1b064ced56d0313&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2019%3A45%3A02%20GMT
+- https://export-download.canva.com/G7_Zk/DAHcUVG7_Zk/-1/0/0003-5566972858168241991.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T041322Z&X-Amz-Expires=55679&X-Amz-Signature=fe5a198cf1d6b7ee906eefbd77d23815cb7ff354a63a3e1b2818437d19bc83b2&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2019%3A41%3A21%20GMT
+- https://export-download.canva.com/G7_Zk/DAHcUVG7_Zk/-1/0/0004-5566972858168241991.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T074202Z&X-Amz-Expires=43257&X-Amz-Signature=f2a18862ff8aaba372b33908384d742719a7daf1eb9c2fcd1fed43907db8db58&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2029%20Nov%202026%2019%3A42%3A59%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
