@@ -1,0 +1,22 @@
+id: s1
+kind: story
+track: market_update
+topic: Long Beach typical home value Census ACS 806600 against Zillow ZHVI 854209 two different measures and neither one is an appraisal
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: QUICK QUIZ
+  headline: What is a Long Beach home *worth*?
+  subhead: Census ACS 2020-2024 vs Zillow ZHVI, Oct 31, 2026.
+  options:
+  - $806,600, the Census estimate
+  - $854,209, the Zillow index
+  - Both, measuring different things
+  answer: C
+  explain: Neither one is an appraisal of your house.
+  reveal: false
+  cta: Reply 'VALUE' with your answer
+sources:
+- https://data.census.gov/
+- https://www.zillow.com/research/data/

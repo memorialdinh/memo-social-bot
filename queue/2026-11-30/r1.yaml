@@ -1,0 +1,59 @@
+id: r1
+kind: reel
+track: seller_education
+topic: The capital gains exclusion when you sell your main home 250000 single and 500000 married filing jointly and the 24 of 60 months ownership and use test
+time: auto
+approved: true
+design:
+  template: stat
+  kicker: SELLER TIP
+  headline: "Home sale gain: up to *$500,000* excluded."
+  subhead: General information, not tax advice. Talk to your own CPA.
+  stat_value: $250K / $500K
+  stat_label: Max gain excluded, single / joint. IRS Topic 701, as of Nov 9, 2026
+  points:
+  - Owned it 24 of the last 60 months. Lived in it 24 too.
+  - The 24 months do not have to be consecutive.
+  - You can claim it once in a two-year period.
+  - Gain above the limit gets reported on Schedule D.
+  cta: Comment 'SELLER' for the rundown
+captions:
+  default: |-
+    A lot of sellers don't learn this number until they're already in escrow.
+
+    Straight from the IRS: you may exclude up to $250,000 of gain on the sale of your main home if you file single, or up to $500,000 if you file a joint return with your spouse.
+
+    Two tests, both inside the five years ending on your sale date:
+
+    Ownership. You owned the home at least 24 months.
+    Use. You lived in it as your residence at least 24 months.
+
+    The 24 months don't have to be one stretch. A total of 730 days inside that five-year window counts.
+
+    And it's once per two years. If you excluded gain on another home in the two years before this sale, you generally don't qualify again.
+
+    Gain above your exclusion gets reported, on Schedule D and Form 8949. You may also have to report the sale if you receive a Form 1099-S, even when the gain is excludable.
+
+    Source: IRS Topic no. 701, irs.gov, page last reviewed or updated Nov 9, 2026.
+
+    I'm not a CPA and this isn't tax advice. Run your own numbers with one. But know the number before you decide anything.
+
+    Comment 'SELLER' and I'll send you the rundown.
+
+    #LongBeachRealEstate #LakewoodCA #CerritosHomes #TorranceHomes #SouthBayHomes #HomeSelling #RealEstateTips
+  linkedin: |-
+    The most expensive thing a homeowner can misunderstand about selling is the tax treatment of the gain.
+
+    Per IRS Topic no. 701: a seller may exclude up to $250,000 of gain on the sale of a main home filing single, or up to $500,000 filing a joint return with a spouse. Both the ownership test and the use test must be met within the five-year period ending on the date of sale, 24 months each, and the months of residence need not be consecutive. The exclusion is generally available once in a two-year period, and gain above the exclusion is reported on Schedule D and Form 8949.
+
+    Takeaway: the exclusion is a rule with tests attached, not an automatic outcome. Confirm both tests and the two-year history before anyone builds a net-proceeds number around it.
+
+    Source: irs.gov, Topic no. 701, page last reviewed or updated Nov 9, 2026. General information, not tax advice.
+
+    How early do you bring a CPA into a seller conversation?
+
+    #RealEstate #HomeSelling #TaxPlanning
+  tiktok: up to $500,000 of gain on your main home, excluded. there are two tests. #realestatetips #homeselling #capitalgains #irs #sellersmarket
+sources:
+- https://www.irs.gov/taxtopics/tc701
+- https://www.irs.gov/publications/p523

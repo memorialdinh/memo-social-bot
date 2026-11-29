@@ -1,0 +1,18 @@
+id: s2
+kind: story
+track: buyer_education
+topic: Back-up offers and what second position actually means for a buyer
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: REAL ESTATE 101
+  headline: What *second position* really means.
+  subhead: General information, not legal advice. Terms go in writing.
+  term: Back-up offer
+  pos: noun - purchase contract
+  definition: A signed offer that moves into first position only if the accepted contract cancels.
+  why: It holds your place without chasing a home that is already in escrow.
+  example: First buyer's loan falls apart? Your back-up becomes the deal.
+  cta: DM 'BUYER' for my offer playbook
+sources: []

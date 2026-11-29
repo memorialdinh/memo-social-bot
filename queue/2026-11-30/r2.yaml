@@ -1,0 +1,56 @@
+id: r2
+kind: reel
+track: buyer_education
+topic: The Closing Disclosure arrives at least three business days before closing and what a buyer should compare it against
+time: auto
+approved: true
+design:
+  template: process
+  kicker: BUYER TIP
+  headline: The *three days* before you close.
+  subhead: Source - CFPB, consumerfinance.gov, reviewed Nov 20, 2026.
+  steps:
+  - {when: "Day 3", title: "Closing Disclosure arrives", detail: "By law, at least three business days before closing."}
+  - {when: "Day 2", title: "Compare it", detail: "Line it up against your Loan Estimate, fee by fee."}
+  - {when: "Day 1", title: "Ask the questions", detail: "Anything that moved, ask your lender to explain why."}
+  - {when: "Closing", title: "Sign and fund", detail: "Then the deed records and the keys change hands."}
+  cta: DM 'BUYER' for my closing checklist
+captions:
+  default: |-
+    The three quietest days of your purchase are the three most important.
+
+    Here's what the CFPB says has to happen:
+
+    Your lender is required to give you the Closing Disclosure at least three business days before you close. It's a five-page form with the final details of your loan.
+
+    That window exists for one reason. In the CFPB's words, it "allows you time to compare your final terms and costs to those estimated in the Loan Estimate that you previously received from the lender," and to ask your lender any questions before you go to the closing table.
+
+    So use it. Put the two forms side by side. Interest rate, monthly payment, closing costs, cash to close. If a number moved, ask why. If your cash to close doesn't match, ask why.
+
+    Then you sign, the loan funds, the deed records, and the keys change hands.
+
+    Three days is not a formality. It's the last easy moment to catch something.
+
+    Source: Consumer Financial Protection Bureau, consumerfinance.gov, page last reviewed Nov 20, 2026.
+
+    DM me 'BUYER' and I'll send you the checklist I walk buyers through in that window.
+
+    #LongBeachRealEstate #LakewoodCA #CerritosHomes #SouthBayHomes #FirstTimeHomeBuyer #HomeBuyingTips #SoCalHomes
+  linkedin: |-
+    The three business days before closing are a consumer protection, and most buyers spend them doing nothing with it.
+
+    Per the CFPB, a lender must provide the Closing Disclosure at least three business days before closing. The stated purpose is to give the borrower time to compare the final terms and costs against the Loan Estimate received earlier, and to ask the lender questions before the closing table.
+
+    A practical use of that window: rate, monthly payment, total closing costs and cash to close, each read against the Loan Estimate. Where a figure has moved, the question is why, asked before signing rather than after.
+
+    Takeaway: the protection is the time, not the paperwork. Build the comparison into your client's calendar so the days get used.
+
+    Source: consumerfinance.gov, page last reviewed Nov 20, 2026. General information, not lending advice.
+
+    What's your routine for walking a buyer through that comparison?
+
+    #RealEstate #HomeBuying #MortgageLending
+  tiktok: your lender has to hand you the closing disclosure three business days before closing. use them. #firsttimehomebuyer #homebuyingtips #realestatetips #closingday
+sources:
+- https://www.consumerfinance.gov/ask-cfpb/what-is-a-closing-disclosure-en-1983/
+- https://www.consumerfinance.gov/owning-a-home/closing-disclosure/
