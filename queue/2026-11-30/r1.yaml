@@ -71,7 +71,19 @@ captions:
 sources:
 - https://www.irs.gov/taxtopics/tc701
 - https://www.irs.gov/publications/p523
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18116972042069835'
+    at: '2026-11-30T09:16:02-08:00'
+  facebook:
+    state: posted
+    id: '1597568425421616'
+    at: '2026-11-30T09:16:07-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7533217339278786561
+    at: '2026-11-30T09:16:14-08:00'
 media:
   instagram: queue/2026-11-30/media/r1-instagram.mp4
   facebook: queue/2026-11-30/media/r1-facebook.mp4
