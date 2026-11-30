@@ -64,7 +64,19 @@ captions:
     #RealEstate #EstatePlanning #HomeSelling'
   tiktok: three siblings inherit a house. everyone starts with the price. price is the third conversation.
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18349304647273780'
+    at: '2026-11-29T21:16:25-08:00'
+  facebook:
+    state: posted
+    id: '1704363251080152'
+    at: '2026-11-29T21:16:30-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7533036243329220608
+    at: '2026-11-29T21:16:38-08:00'
 media:
   instagram: queue/2026-11-29/media/r2-instagram.mp4
   facebook: queue/2026-11-29/media/r2-facebook.mp4
