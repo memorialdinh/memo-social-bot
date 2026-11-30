@@ -1,0 +1,74 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: local_spotlight
+topic: 'Canva carousel Gardena local spotlight: city of 5.9 square miles incorporated Sept 11 1930; GTrans founded January 1940 as Gardena Municipal Bus Lines, $1.00 local fare, $0.35 senior 62+/disabled; Ken Nakaoka Community Center 1670 W 162nd St senior lunch site weekdays at noon; Mas Fukai Park 4.53 acres dedicated 1960'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Living in Gardena: 3 local spots.'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/gNQiDMiZK21GGDl
+sources:
+- https://cityofgardena.org/gardena-history/
+- https://cityofgardena.org/about-gardena/
+- https://ridegtrans.com/about-us/
+- https://ridegtrans.com/fares/
+- https://cityofgardena.org/programs-and-meals/
+- https://cityofgardena.org/wp-content/uploads/2026/04/Mas-Fukai-Park-Improvements-FInal-Design-Development.pdf
+captions:
+  default: 'Gardena packs a lot into 5.9 square miles. Three local spots worth knowing:
+
+
+    GTrans: founded in January 1940 as Gardena Municipal Bus Lines. Local fare is $1.00, $0.35 for seniors 62+ and riders with disabilities.
+
+    Ken Nakaoka Community Center, 1670 W. 162nd Street: a city senior lunch site, Monday through Friday at noon.
+
+    Mas Fukai Park: a 4.53-acre city park dedicated in 1960, between Brighton and Normandie Aves, south of 158th St.
+
+
+    Source: City of Gardena (cityofgardena.org) and GTrans (ridegtrans.com)
+
+
+    DM me ''BUYER'' to see homes in Gardena.
+
+
+    #Gardena #GardenaCA #SouthBayHomes #SouthBayLiving #LosAngelesCounty #SoCalHomes #GardenaRealEstate'
+  linkedin: 'Gardena is one of the South Bay''s quieter stories: 5.9 square miles, incorporated September 11, 1930, per the City of Gardena.
+
+
+    A few details from official city sources: GTrans was founded in January 1940 as Gardena Municipal Bus Lines and charges a $1.00 local fare ($0.35 for seniors 62+ and riders with disabilities). The Ken Nakaoka Community Center at 1670 W. 162nd Street runs a weekday senior lunch at noon. Mas Fukai Park, dedicated in 1960, covers 4.53 acres between Brighton and Normandie.
+
+
+    Takeaway: when buyers compare South Bay cities, the city-run services are worth a look alongside the homes.
+
+
+    What local detail do your clients ask about first when they look at a new city?
+
+
+    Source: City of Gardena (cityofgardena.org) and GTrans (ridegtrans.com)
+
+
+    #RealEstate #SouthBay #LosAngeles'
+media_src:
+- https://export-download.canva.com/tFLu8/DAHcaUtFLu8/-1/0/0001-3128273760574643760.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T175355Z&X-Amz-Expires=91213&X-Amz-Signature=39e84f0d54da232ff1dfe5750b847f9cc93c823ca4ac33c1f68d3a5c274810b5&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2019%3A14%3A08%20GMT
+- https://export-download.canva.com/tFLu8/DAHcaUtFLu8/-1/0/0002-3128273760574643760.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T112157Z&X-Amz-Expires=30346&X-Amz-Signature=20dcde04e7ccc4fd9e0a8450fdc4f94bf82651a821f3324205db3f549d30511d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2019%3A47%3A43%20GMT
+- https://export-download.canva.com/tFLu8/DAHcaUtFLu8/-1/0/0003-3128273760574643760.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T070227Z&X-Amz-Expires=42681&X-Amz-Signature=49bcbeba7bcb72433395298e9f51bdc7d9c322444853f53017d95d6e3528c0be&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2018%3A53%3A48%20GMT
+- https://export-download.canva.com/tFLu8/DAHcaUtFLu8/-1/0/0004-3128273760574643760.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T001741Z&X-Amz-Expires=67502&X-Amz-Signature=420cad9e6ab3e2e7db966b08990596466b0c8ffa04a22b939c1f454d6fc3b40d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2019%3A02%3A43%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

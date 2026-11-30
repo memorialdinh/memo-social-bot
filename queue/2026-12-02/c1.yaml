@@ -1,0 +1,69 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: seller_education
+topic: 'Canva carousel California real estate withholding when you sell: escrow may withhold 3 1/3% of the sales price for the FTB, Form 593, remitted by the 20th of the month after close; exemptions for $100,000 or less, property last used as main home (IRC 121), loss or zero gain; certify before closing, attach copy to CA return (FTB 2026 Form 593 instructions)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Selling in California? Watch the 3 1/3%.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/ramvHY3dBtau6Os
+sources:
+- https://www.ftb.ca.gov/forms/2026/2026-593-instructions.html
+captions:
+  default: 'Selling a home in California? Know the 3 1/3% rule before you get to closing.
+
+
+    At closing, escrow may withhold 3 1/3% of the sales price for the Franchise Tax Board. It''s reported on Form 593 and sent in by the 20th of the month after escrow closes.
+
+    No withholding when the sales price is $100,000 or less, the property was last used as your main home (IRC Sec. 121), or the sale is a loss or zero gain. Rentals and second homes don''t get the main-home exemption.
+
+    Exempt? Certify it on Form 593 and sign before escrow closes. Withheld? Attach your copy to your California return. Talk to your CPA about your situation.
+
+
+    Source: FTB 2026 Form 593 Instructions, ftb.ca.gov
+
+
+    Comment SELLER and I''ll send you my seller plan.
+
+
+    #CaliforniaRealEstate #SellingAHome #LongBeachRealEstate #TorranceRealEstate #LakewoodCA #CerritosHomes #SouthBayHomes'
+  linkedin: 'A California detail that surprises sellers of rentals and second homes: state real estate withholding.
+
+
+    Per the FTB''s 2026 Form 593 instructions, escrow generally withholds 3 1/3% of the sales price and remits it by the 20th of the month after close. Withholding isn''t required when the sales price is $100,000 or less, the property was last used as the seller''s principal residence under IRC Sec. 121, or the sale produces a loss or zero gain. The seller certifies any exemption on Form 593 before closing, and attaches the form to their California return when tax was withheld.
+
+
+    Takeaway: for investors and second-home owners, this belongs in the net-proceeds conversation early, with a CPA in the loop.
+
+
+    Do your sellers usually hear about Form 593 before escrow opens, or at the closing table?
+
+
+    Source: FTB 2026 Form 593 Instructions, ftb.ca.gov
+
+
+    #RealEstate #CaliforniaRealEstate #TaxPlanning'
+media_src:
+- https://export-download.canva.com/BJmaA/DAHcaYBJmaA/-1/0/0001-3849975600485640338.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T133420Z&X-Amz-Expires=20402&X-Amz-Signature=0d7cbc0020dc186eb29212cd5a3346d22bc0fe9bccf460aabc69dbef2bcbaa55&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2019%3A14%3A22%20GMT
+- https://export-download.canva.com/BJmaA/DAHcaYBJmaA/-1/0/0002-3849975600485640338.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T220121Z&X-Amz-Expires=75243&X-Amz-Signature=853c572764a814d8090243ef2f3db83e84221518a5ed6a225dffdf8815e06e81&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2018%3A55%3A24%20GMT
+- https://export-download.canva.com/BJmaA/DAHcaYBJmaA/-1/0/0003-3849975600485640338.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T221802Z&X-Amz-Expires=76649&X-Amz-Signature=1b7ebebb23628a5493214339ee9c7cc143a5f375bfbcb1dd41fc80b12708358e&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2019%3A35%3A31%20GMT
+- https://export-download.canva.com/BJmaA/DAHcaYBJmaA/-1/0/0004-3849975600485640338.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T225027Z&X-Amz-Expires=74742&X-Amz-Signature=88a43d8db9b3e0edf26852d2373b058d5ea01a975f8ba8e96f1186519fde2839&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2019%3A36%3A09%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
