@@ -1,0 +1,60 @@
+id: r1
+kind: reel
+track: market_update
+topic: Share of active listings carrying a price cut across the service cities Redondo Beach 44.4 Cypress 44.4 Lakewood 39.3 Torrance 33.1 Long Beach 31.4 Cerritos 28.6 Realtor.com October 2026
+time: auto
+approved: true
+design:
+  template: stat
+  kicker: MARKET UPDATE
+  headline: A price cut is *ordinary* right now.
+  subhead: Share of active listings showing a reduced asking price.
+  stat_value: 28-44%
+  stat_label: Active listings with a price cut, six service cities. Realtor.com, Oct 2026
+  points:
+  - Redondo Beach 44.4% and Cypress 44.4% were the highest.
+  - Lakewood 39.3%, Torrance 33.1%, Long Beach 31.4%, Cerritos 28.6%.
+  - A cut means the first asking price missed. That is all.
+  - Six neighboring cities, six different numbers.
+  cta: DM 'VALUE' for your home's number
+captions:
+  default: |-
+    If the house you're watching dropped its price, you're not watching a market event. You're watching one listing correct itself.
+
+    Realtor.com's October 2026 inventory data, by city:
+
+    Redondo Beach 44.4% of active listings with a reduced price
+    Cypress 44.4%
+    Lakewood 39.3%
+    Torrance 33.1%
+    Long Beach 31.4%
+    Cerritos 28.6%
+
+    So in some of these cities, close to half the homes sitting on the market have already come down once.
+
+    Here's what that actually tells you. A price cut is information about where a listing started, not about what a house is worth. Six cities that border each other produced six different numbers, which is exactly why a county headline can't price your street.
+
+    What it doesn't tell you: where anything goes from here. I'm not going to pretend to know that.
+
+    Source: Realtor.com Residential Data, monthly inventory by ZIP, October 2026.
+
+    DM me 'VALUE' and I'll walk your specific numbers with you.
+
+    #LongBeachRealEstate #LakewoodCA #TorranceHomes #RedondoBeach #CerritosHomes #SouthBayHomes #CypressCA
+  linkedin: |-
+    Six cities that share borders, six different price-cut rates.
+
+    From Realtor.com's October 2026 monthly inventory data, share of active listings carrying a reduced asking price: Redondo Beach 44.4%, Cypress 44.4%, Lakewood 39.3%, Torrance 33.1%, Long Beach 31.4%, Cerritos 28.6%.
+
+    Takeaway: a reduction is a statement about an initial asking price, not a measurement of value, and the spread across adjacent submarkets is the part worth noticing. A single county-level figure would have flattened all six into one number that fits none of them.
+
+    This describes what happened in October. It says nothing about what follows.
+
+    Source: Realtor.com Residential Data, monthly inventory by ZIP code, October 2026. General information, not advice on any specific property.
+
+    How granular do you go before you'll quote a client a number?
+
+    #RealEstate #HousingMarket #MarketData
+  tiktok: close to half the listings in some of these cities already cut their price once. october 2026 numbers.
+sources:
+- https://www.realtor.com/research/data/

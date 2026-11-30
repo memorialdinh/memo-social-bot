@@ -1,0 +1,53 @@
+id: r2
+kind: reel
+track: buyer_education
+topic: The final walkthrough before closing what it is actually for what to check in the last days and what to do if something is wrong
+time: auto
+approved: true
+design:
+  template: process
+  kicker: BUYER TIP
+  headline: The *final walkthrough* is not an inspection.
+  subhead: What it is for, and how to use the half hour.
+  steps:
+  - {when: "Before", title: "Get it scheduled", detail: "Your agent sets it as close to closing as the seller allows."}
+  - {when: "Walk in", title: "Check what was agreed", detail: "Negotiated repairs, and anything the seller agreed to leave."}
+  - {when: "Room by room", title: "Run the house", detail: "Faucets, outlets, heat, air, garage door, every window and door."}
+  - {when: "Look again", title: "Empty rooms talk", detail: "Moving damage, and whatever the furniture was standing in front of."}
+  - {when: "If wrong", title: "Call your agent", detail: "Photograph it first, then let your agent handle it."}
+  cta: DM 'BUYER' for my walkthrough list
+captions:
+  default: |-
+    The final walkthrough is the most rushed 30 minutes of the whole purchase, and the most misunderstood.
+
+    It is not a second inspection. Nobody is pulling panels or getting on the roof. It answers one question: is the house in the condition you agreed to buy it in?
+
+    How to use it:
+
+    Timing. Have your agent book it as close to closing as the seller allows. The point is to see the house in the state you're actually receiving it.
+
+    What was promised. Walk in with the list. Repairs that were negotiated, and anything the seller agreed to leave behind.
+
+    The boring sweep. Faucets, outlets, heat, air, the garage door, every window and door. Turn things on. Open things.
+
+    The empty rooms. This is the only time you see the house with nothing in it. Moving damage shows up here, and so does whatever the furniture was standing in front of.
+
+    And if something's wrong: photograph it, then call your agent before you sign anything. Don't negotiate it yourself in the driveway, and don't assume it's too late. What your options are depends on your contract, and that conversation is your agent's job.
+
+    DM me 'BUYER' and I'll send you the walkthrough list I give my clients.
+  linkedin: |-
+    The final walkthrough gets treated as a formality, which is how problems get discovered after the deed records instead of before.
+
+    It is not an inspection. It verifies one thing: that the property is in the condition the contract describes. In practice that means three passes in one visit. The negotiated-repairs list. The mechanical sweep, meaning every fixture, outlet and opening. And the empty rooms, which are the only look a buyer ever gets at the house with nothing in it.
+
+    Takeaway: timing is the part most people get wrong. Booked days early, the walkthrough inspects a house the buyer is not actually receiving. Booked as close to closing as the seller allows, it inspects the one they are.
+
+    If something is off, it is documented and routed through the agent, not resolved on the spot. What a buyer can do about it is a contract question.
+
+    General information, not legal advice.
+
+    What do you have your buyers bring to theirs?
+
+    #RealEstate #HomeBuying #RealEstateTips
+  tiktok: the final walkthrough is not an inspection. here is what those 30 minutes are actually for.
+sources: []

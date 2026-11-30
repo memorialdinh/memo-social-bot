@@ -1,0 +1,18 @@
+id: s2
+kind: story
+track: community
+topic: The year-end house file the closing statement the property tax bills and receipts for work done on the house and why a homeowner keeps all three in one place
+time: auto
+approved: true
+design:
+  template: tip
+  kicker: HOMEOWNER TIP
+  headline: Three papers *every* homeowner keeps.
+  subhead: General information, not tax advice. Ask your own CPA.
+  points:
+  - The closing statement from the year you bought.
+  - Property tax bills, and proof that you paid them.
+  - Invoices for work you had done on the house.
+  - One folder, paper or digital. Start it before January.
+  cta: DM 'SELLER' for my file list
+sources: []
