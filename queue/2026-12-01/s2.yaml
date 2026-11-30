@@ -16,3 +16,23 @@ design:
   - One folder, paper or digital. Start it before January.
   cta: DM 'SELLER' for my file list
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-01/media/s2-instagram.jpg
+  facebook: queue/2026-12-01/media/s2-facebook.jpg
+schedule:
+  facebook: 2026-12-01T10:05-08:00
+  instagram: 2026-12-01T08:08-08:00
+rendered:
+  instagram:
+    theme: noir
+    deco: corners
+    side: right
+    center: false
+    template: tip
+  facebook:
+    theme: silver
+    deco: grid
+    side: left
+    center: false
+    template: tip

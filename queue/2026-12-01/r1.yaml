@@ -18,43 +18,88 @@ design:
   - Six neighboring cities, six different numbers.
   cta: DM 'VALUE' for your home's number
 captions:
-  default: |-
-    If the house you're watching dropped its price, you're not watching a market event. You're watching one listing correct itself.
+  default: 'If the house you''re watching dropped its price, you''re not watching a market event. You''re watching one listing correct itself.
 
-    Realtor.com's October 2026 inventory data, by city:
+
+    Realtor.com''s October 2026 inventory data, by city:
+
 
     Redondo Beach 44.4% of active listings with a reduced price
+
     Cypress 44.4%
+
     Lakewood 39.3%
+
     Torrance 33.1%
+
     Long Beach 31.4%
+
     Cerritos 28.6%
+
 
     So in some of these cities, close to half the homes sitting on the market have already come down once.
 
-    Here's what that actually tells you. A price cut is information about where a listing started, not about what a house is worth. Six cities that border each other produced six different numbers, which is exactly why a county headline can't price your street.
 
-    What it doesn't tell you: where anything goes from here. I'm not going to pretend to know that.
+    Here''s what that actually tells you. A price cut is information about where a listing started, not about what a house is worth. Six cities that border each other produced six different numbers, which is exactly why a county headline can''t price your street.
+
+
+    What it doesn''t tell you: where anything goes from here. I''m not going to pretend to know that.
+
 
     Source: Realtor.com Residential Data, monthly inventory by ZIP, October 2026.
 
-    DM me 'VALUE' and I'll walk your specific numbers with you.
 
-    #LongBeachRealEstate #LakewoodCA #TorranceHomes #RedondoBeach #CerritosHomes #SouthBayHomes #CypressCA
-  linkedin: |-
-    Six cities that share borders, six different price-cut rates.
+    DM me ''VALUE'' and I''ll walk your specific numbers with you.
 
-    From Realtor.com's October 2026 monthly inventory data, share of active listings carrying a reduced asking price: Redondo Beach 44.4%, Cypress 44.4%, Lakewood 39.3%, Torrance 33.1%, Long Beach 31.4%, Cerritos 28.6%.
+
+    #LongBeachRealEstate #LakewoodCA #TorranceHomes #RedondoBeach #CerritosHomes #SouthBayHomes #CypressCA'
+  linkedin: 'Six cities that share borders, six different price-cut rates.
+
+
+    From Realtor.com''s October 2026 monthly inventory data, share of active listings carrying a reduced asking price: Redondo Beach 44.4%, Cypress 44.4%, Lakewood 39.3%, Torrance 33.1%, Long Beach 31.4%, Cerritos 28.6%.
+
 
     Takeaway: a reduction is a statement about an initial asking price, not a measurement of value, and the spread across adjacent submarkets is the part worth noticing. A single county-level figure would have flattened all six into one number that fits none of them.
 
+
     This describes what happened in October. It says nothing about what follows.
+
 
     Source: Realtor.com Residential Data, monthly inventory by ZIP code, October 2026. General information, not advice on any specific property.
 
-    How granular do you go before you'll quote a client a number?
 
-    #RealEstate #HousingMarket #MarketData
+    How granular do you go before you''ll quote a client a number?
+
+
+    #RealEstate #HousingMarket #MarketData'
   tiktok: close to half the listings in some of these cities already cut their price once. october 2026 numbers.
 sources:
 - https://www.realtor.com/research/data/
+status: {}
+media:
+  instagram: queue/2026-12-01/media/r1-instagram.mp4
+  facebook: queue/2026-12-01/media/r1-facebook.mp4
+  linkedin: queue/2026-12-01/media/r1-linkedin.mp4
+schedule:
+  facebook: 2026-12-01T09:06-08:00
+  instagram: 2026-12-01T09:07-08:00
+  linkedin: 2026-12-01T09:09-08:00
+rendered:
+  instagram:
+    theme: ivory
+    deco: arcs
+    side: left
+    center: true
+    template: stat
+  facebook:
+    theme: noir
+    deco: beam
+    side: left
+    center: true
+    template: stat
+  linkedin:
+    theme: silver
+    deco: arcs
+    side: left
+    center: false
+    template: stat
