@@ -25,7 +25,7 @@ is all one note stops working.
 The test: could a reader act on this today? "Here's what a lender actually verifies" beats
 "understanding the mortgage process."
 
-**Funny** (one feed slot a week plus stories — see §7 rule 3). The joke is about the *process*, never
+**Funny** (one reel slot a week, Saturday — see §7 rule 5). The joke is about the *process*, never
 about people; see the meme rules in CONTENT_BRIEF. Memo is usually the one being roasted. Humour buys
 attention that education spends.
 
@@ -70,145 +70,173 @@ These are not optional and they are not footnotes. A post that breaks one doesn'
 - **Fair Housing.** Describe homes and places, never who should live in them. No "perfect for
   families", "safe neighborhood", "exclusive community", nothing touching race, religion, national
   origin, sex, disability or familial status. Applies to jokes exactly as to listings.
+  **⚠ Steering is the same rule and it is the one that has actually slipped.** Matching a *person*
+  to a *neighbourhood* breaks it even when every word sounds warm: "a neighborhood for every
+  lifestyle", "let's talk about where you'd fit", "Belmont Shore and Bixby Knolls each attract a
+  different buyer" — all three ran live on `queue/2026-11-24/c1`. **Banned phrasings: lifestyle,
+  fit, right for you, attracts a different buyer, where you belong.** Name the places and what is
+  there; never the people or who the place suits. The Nov 29 Redondo Beach carousel is the clean
+  shape — the Pier, King Harbor, the Esplanade, the Strand, and nothing about anyone.
 - **No guarantees, no predictions as fact.** Not "prices will", not "rates will", not "you'll make".
 - **No superiority claims.** No "best agent", "#1", "top producer".
 - **Every number needs a dated source** in `sources:`. If it can't be verified, it doesn't appear.
-  **The as-of date belongs on the graphic too, not only in the caption.** Stories carry no caption at
-  all, so a bare figure on a story has no date anywhere. Write the period into the `stat_label`, the
-  `subhead`, the `fact:` line or the story `headline` — "Oct 2026", "as of Nov 19" — every time. Found
-  dateless Oct 25, 2026 (an inventory graphic and a list-price story); **four clean weeks since.**
-  When a row pairs two sources with different vintages (Realtor.com October against ACS 2020–2024),
-  **both periods go on the graphic.**
+  **The as-of date belongs on the graphic too, not only in the caption.** Stories carry no caption
+  at all, so a bare figure on a story has no date anywhere. Write the period into the `stat_label`,
+  the `subhead`, the `fact:` line or the story `headline` — "Oct 2026", "as of Nov 19" — every time.
+  **Five clean weeks since the Oct 25, 2026 dateless pair.** When a row pairs two sources of
+  different vintage (Realtor.com October against ACS 2020–2024), **both periods go on the graphic.**
 - **Identification** on every graphic and caption: Memo Dinh, DRE #02066757, Epique Realty, Equal
-  Housing Opportunity. The renderer does this; never remove it.
+  Housing Opportunity. The renderer does this; never remove it. Carousels carry it on the last
+  slide — spot-check one a week, since nothing automated checks a JPG.
 - **Agent recruiting**: no income, earnings or revenue-share promises. Revenue share and equity are
   "subject to plan terms". Never disparage another brokerage.
 - **Legal / tax / lending**: general information only, then "Not legal, tax or lending advice" and
   an invitation to talk. Never advise on a specific person's situation in a post.
   **That disclaimer lives in the caption footer, and stories have no caption** — and `fine_print`
-  renders on `spotlight` only. So on any legal, tax or lending **story**, the disclaimer goes in the
-  **`subhead`**. ⚠ **Corrected Nov 22, 2026 — it used to say `explain`, and `explain` does not
-  render.** `render.py:1144` gates it behind `reveal = ans is not None and (c.video or (c.story and
-  d.get("reveal")))`, so on a `quiz` story with `reveal: false` the line sits in the file, passes any
-  sweep that greps the file, and **is not on the graphic.** That is how `queue/2026-11-17/s1` (rate
-  vs APR) went out bare. `subhead` renders on every template. **Sweep the rendered field, not the
-  file.** Two live instances found this way: Nov 6 `s1` (Prop 19, BOE cite, bare) and Nov 17 `s1`.
+  renders on `spotlight` only. So on any legal, tax or lending **story, the disclaimer goes in the
+  `subhead`**, which renders on every template. Not `explain`: `render.py:1144` gates it behind
+  `reveal`, so on a `quiz` story with `reveal: false` the line sits in the file, passes any sweep
+  that greps the file, and **is not on the graphic** — that is how `queue/2026-11-17/s1` went out
+  bare. **Sweep the rendered field, not the file.**
 - **Never claim**: deal counts, "100+", sales volume, that Memo speaks Vietnamese, or his schools
   and degree.
+- **Every CTA keyword must be one the engagement bot answers** — RATES, BUYER, SELLER, VALUE,
+  PROP 19, AGREEMENT, MATH, INVEST, BDAY, PLAN. One per piece, never two. An invented keyword
+  ("DM me 'LONG BEACH'", Nov 24) means the DMs it earns go unanswered.
 - Values are "estimates, not an appraisal". Payment examples state their assumptions and are "not a
   loan offer".
 
 ## 6. What actually works, from Memo's own numbers
 
-Updated by Mentor from `data/insights.json` and `data/posts.csv` each week. **As of Nov 22, 2026.**
+Updated by Mentor from `data/insights.json` and `data/posts.csv` each week. **As of Nov 29, 2026.**
 
 - **Still reach-starved, so read almost every 0.0% in `insights.json` as a reach reading, not a
-  content one.** Nov 16–22: 76 rows, **2,625 reach, 157 engagements, 1 save, 1 share** — up from
-  2,288 and 59, essentially all of it Memo's.
-- **His own camera content is out-earning the bot about ten to one — fourth week running.** On
-  Instagram his **22 untagged rows took 148 of the 157 engagements** on 1,598 reach (**9.26%**); the
-  bot's **34 tagged rows took 9** on 1,023 reach (**0.88%**). A gym post Nov 21 did 40 engagements on
-  238 reach, a birthday post Nov 17 did 36 on 211. The fitness journey, showing days, escrow wins,
-  family. **The bot cannot make this — it needs his camera.** Say it when a week looks flat.
-- **⚠ NEW, the week's real finding: the 7–10pm post slot is the one the publisher misses.**
-  `queue/2026-11-19/p1` — the C.A.R. October report, five runs of waiting, two carriers verified —
-  was scheduled 19:02 PT and marked **`missed`, "more than 6:00:00 late"** on all four platforms; the
-  publisher's last run that day was 11:17am and nothing ran again until 01:55am. **It also carried
-  Thursday's 15-minute-call offer, so the weekly offer never went out.** Reels (9–11am, 3pm) have not
-  been missed. `post_hours` is Memo's `config.yaml`, so **the plan adapts: load-bearing rows ride
-  reels, `p1` takes what costs least if it slips.** Tell Memo — only he can change the hour.
-- **⚠ NEW: Memo's Canva carousels are the best thing the bot publishes.** Both `c1` rows landed 36
-  reach with **3 and 1 engagements** — the top two bot items of the week — and `template:carousel`
-  reads **2.78% on 1.0 avg engagements (n=4)** against every rendered template near 0.0%. **Thin, not
-  yet a finding**, but nothing else the bot ships earns anything, so **a `c1` takes the post slot
-  without argument.** His own design beats the renderer, same as his footage.
-- **The "static posts earn nothing" line did NOT reproduce.** Bot engagements per item Nov 16–22:
-  **posts 1.00** (6 on 6), stories 0.14, **reels 0.07** — the inverse of Nov 9–15 (reels 2.61, posts
-  0.00), both single-digit samples. **Format is unmeasured; don't re-weight the feed on either week.**
-  Reel weighting now rests on publisher reliability, not engagement.
-- **Facebook: 20 rows, 4 reach, 0 engagements**, and `best_times.json` ranks Instagram only. Keep
-  posting, never optimise, never spend a caption pass on it. **Followers are not the signal** — IG
-  817 → 820, FB 217 → 294 over 60 days on 4 reach for the week. Never cited as growth.
-- **Both §5 defects are clean on the graphics that shipped** — fourth clean week on dated figures,
-  and every legal/tax/lending story Nov 16–22 carried its qualifier in `subhead`. **But §5's own
-  instruction was wrong until Nov 22** (the fix above) and had already cost one bare story. **Keep
-  both sweeps every run, and sweep the rendered field, not the file.** Two standing false positives,
-  so they stop being re-reported: the "REAL ESTATE 101" kicker trips a bare-number grep, and
-  `posts.csv` truncates captions at 140 chars, so "no DRE footer" is an artifact
-  (`common.py:120` appends it, `render.py:886` draws it).
-- **The newswire workaround is a rule now.** When the issuer's host returns `PROVENANCE_REQUIRED`,
-  the newswire carrying its own release does not: **C.A.R. → `prnewswire.com`** (or the Yahoo mirror),
-  **Freddie Mac → `globenewswire.com`**. Read verbatim, never as a model summary, and confirm a key
-  figure on a second carrier.
-- **`ca_cities.json`, regenerated Nov 22, now carries the C.A.R. October 2026 county table** (LA,
-  Orange, Riverside, San Bernardino medians, sales, UII, DOM) plus Realtor.com through Oct 2026 and
-  ZHVI/ZORI through Oct 31. **Six no-fetch `stat` rows a week come out of it.** **Never build a row on
-  the owner/renter split** — tenure edges toward who lives where, §5 wins. `redfin` is `null` for
-  every service city, so **it holds no sale-to-list figure** — a ⚠ fetch, not a fallback, wrongly
-  banked as one for two weeks.
-- **Still no track, template or theme finding, and Mentor must not invent one.** 177 rows sit in
-  `track:untagged` and the tagged tracks read near 0.0%. Until a track has 4+ posts *and* the account
-  has reach worth measuring, "this track works" is not a finding — say the data is thin. The recurring
-  "write an extra Untagged piece" directive is an artifact of that bucket.
+  content one.** Nov 23–29 on Instagram: 56 rows, **2,629 reach, 105 engagements, 2 saves, 3
+  shares.** Facebook: 25 rows, **12 reach, 0 engagements** — keep posting, never optimise, never
+  spend a caption pass on it. **Followers are not the signal** (IG 817 → 820 in 60 days); never
+  cite them as growth.
+- **His own camera content is still the ceiling — fifth week running — but the gap halved.** IG
+  Nov 23–29: his **18 untagged rows took 89 engagements on 1,375 reach (6.47%)**; the bot's **38
+  tagged rows took 16 on 1,254 reach (1.28%)**. **5:1, against 10:1 the week before**, and all of
+  the bot's gain came from carousels. The fitness journey, showing days, escrow wins, family.
+  **The bot cannot make this — it needs his camera.** Say it when a week looks flat.
+- **✅ PROMOTED FROM THIN TO A FINDING: the Canva carousels are the only thing the bot publishes
+  that earns.** Lifetime `template:carousel` is **n=24 at 1.24% and 0.7 engagements per item** —
+  more than double the next template (`compare`, 0.3), against every rendered template at or near
+  0.0. This week **10 carousel rows took 10 of the bot's 16 engagements on 393 reach.** Called thin
+  at n=4 on Nov 22; at n=24 over five weeks it is not. **The feed belongs to the carousels — plan
+  the reels and stories around them, never against them.**
+- **⚠ NEW: local is the best subject the bot touches, and also where the compliance risk sits.**
+  The Nov 24 `local_spotlight` carousel on Long Beach did **133 reach and 6 engagements** against a
+  25-reach median for the week's other feed items, and `track:local_spotlight` has the highest
+  engagements-per-item of any track (**0.9, n=7**). **n=7 is thin — a direction, not a finding.**
+  The same post is the week's one compliance defect (below): **places, not people** is what
+  separates the version that works from the version that cannot run.
+- **⚠ NEW: stories earned exactly nothing.** 14 rows, **438 reach, 0 engagements, 0 saves, 0
+  shares** — the whole week. The Nov 27 stop list had already cut five story templates; this week
+  says the four it left are not converting either. **A story is where a requirement goes to survive
+  a slot collision, not where it goes to work.**
+- **Agent attraction is the weakest thing the bot makes, and the sample is now real.**
+  `template:spotlight` **n=20 at 0.1%**, `track:agent_attraction` **n=33 at 0.2%** — below the 1.6%
+  Instagram average and below every other template and track with n≥20. Two a week is Memo's own
+  Oct 28 instruction and Mentor does not overrule it, but **it is his call with the number in
+  front of him.**
+- **🟢 A clean publishing week — nothing missed, and the 7–10pm slot is gone.** The carousels carry
+  explicit times and the only auto-timed feed items left are reels. **`post_hours` still starts at
+  19**, so a fallback `p1` written for a missing `c3` is the one way back into that window.
+- **⚠ NEW: `c3` publishes about 70 minutes late, every day.** Nov 27 and Nov 28 both: scheduled
+  **17:05**, posted **18:15–18:16**, while `c1` (07:05 → 07:15) and `c2` (12:05 → 12:16) land on
+  time — the publisher has no run in the 17:00 hour. `best_times.json` reads IG hour 17 at
+  **1.10–1.12×** and hour 18 at **0.78–0.86×**, so the slip costs that carousel its strong hour.
+  **Cron is Memo's — only he can fix it. Tell him.**
+- **🔴 The week's one compliance defect came in through a carousel, and no sweep can see them.**
+  The rendered-field sweep found nothing wrong in any of Scribe's items (**fifth clean week** on
+  dated figures; every legal/tax/lending story carried its qualifier in `subhead`) — because it
+  only reads `design:` fields. **Carousel graphic text is a Canva JPG and carousel captions come
+  from another task: three of five feed items a day sit outside every automated check.** That is
+  how the Nov 24 steering caption (§5) shipped. New standing sweep: §7 rule 12.
+- **🟢 The fetch wall is per-site, not global.** Nov 28: `irs.gov`, `consumerfinance.gov` and
+  `www.freddiemac.com/pmms` returned 200; `fhfa.gov`, `dre.ca.gov` and the leginfo code TOC did
+  not, and leginfo's bill search is a form the fetch tool cannot submit. **Try the ⚠ fetch.** For
+  PMMS, `freddiemac.com/pmms` now goes first, then `gcs-web`, then `globenewswire.com`.
+- **⚠⚠ FHFA 2027 conforming loan limits: announced, blocked fourteen runs, published zero times** —
+  the highest-value blocked number in the repo. **Needs Memo to approve a fetch of `fhfa.gov`, or
+  to paste FHFA's release text into the repo.**
+- **`ca_cities.json`, regenerated Nov 22, carries Realtor.com through Oct 2026, ZHVI/ZORI through
+  Oct 31, ACS 2020–2024 and the C.A.R. October county table** — five no-fetch `stat` rows a week.
+  **Never build a row on the owner/renter split** (tenure edges toward who lives where, §5 wins),
+  and `redfin` is `null` for every service city, so no sale-to-list figure exists.
+- **Format stays unmeasured** — posts 0.91, reels 0.46, stories 0.00 per item this week, a third
+  different ordering in three weeks on single-digit samples. The feed shape follows the carousel
+  cadence and the stop list, not an engagement reading. **And no track, template or theme finding
+  beyond the carousels — Mentor must not invent one.** 194 rows sit in `track:untagged` (Memo's own
+  camera posts), which is why the recurring "write an extra Untagged piece" directive is an
+  artifact.
+- **Standing false positives, so they stop being re-reported:** the "REAL ESTATE 101" / "INVESTOR
+  101" kicker trips a bare-number grep, and `posts.csv` truncates captions at 140 chars so "no DRE
+  footer" is an artifact (`common.py:120` appends it, `render.py:886` draws it).
 
 
 ## 7. Standing rules for Mentor
 
-1. Never plan a topic without running `python -m bot.seen` — fallbacks included. His real history is
-   ~200 posts back to May 2026 in `data/posts.csv`, which predates this bot. Run `--plan` clean before
-   pushing. **Feed it a full topic sentence:** a bare headline under-matches, a long one over-matches
-   on place names (the four-county phrasing flagged 53% on an unrelated Nov 7 quiz).
-2. Balance the week across the audiences in section 3 — not five buyer posts in a row. Inheritors,
-   investors and the sphere keep getting one slot; give them two or more.
-3. **Ratified Nov 16, 2026; amended Nov 22.** At 3 feed items a day: **humor gets one feed slot a
-   week, Saturday, and from Nov 28 it goes in a REEL slot, not `p1`** — it was dropped three
-   Saturdays running out of `p1`, because `p1` is where Memo's Canva carousel lands and the brief's
-   precedence list puts humor 5th. A carousel cannot take a reel slot. **`quote` is one a week and
-   rides a story.** Both registers stay in the mix per §2 — they stop outbidding the educational
-   floor. The three feed slots belong to Memo's Oct 28 ask (tips, education, process, questionnaire,
-   CTA). Humor keeps a feed slot on its save rate; `quote` lost its because it earns reach and no
-   engagements. Rewrite this when the data changes — it is Mentor's judgment, not Scribe's.
-4. **The fresh-rate piece goes on SATURDAY** — PMMS normally prints Thursday and Scribe writes two
-   days ahead, so Saturday's queue is written after it. **Never state the release day on a holiday
-   week; use the as-of date the release carries.** If the print hasn't advanced, don't rerun the
-   number — the brief only permits repeating a rate update that "carries a new weekly number." Swap
-   in a banked topic. **`globenewswire.com` first** (§6), then `freddiemac.gcs-web.com`, then
-   `www.freddiemac.com`.
-5. When the data contradicts this playbook, the data wins — and update this file to say so.
-6. **Memo's format ask (Oct 28, 2026): "more tips, education, process, questionnaire and CTA", in a
-   more luxury design.** Every day: at least one `process`, one questionnaire (`checklist`/`quiz`),
-   one education piece (`tip`/`explainer`/`compare`), a clear next step on everything, and the weekly
-   15-minute-call offer as `cta_sub` on a client-facing feed piece — **Thursday, unless Thursday is a
-   holiday, then name the day it moves to.** Name the template in the angle column. **`process` and
-   the education piece may ride a story** — only the questionnaire must be in the feed — but mark
-   which story or it gets dropped. **When a directive bans a template, meet the ask another way**
-   (`quiz` for `checklist`, `cta_sub` for `cta`); never drop the requirement. Judge templates on
-   saves and DMs, not likes.
-7. **Agent attraction = a Spotlight series (Memo, Oct 28, 2026),** `template: spotlight`, one
-   subject per post — a perk, tool, training, support line, cost line, event, or (only with written
-   OK, a photo file and a consent date) an agent. **Two a week, Wednesday and Sunday, in a reel
-   slot.** Rotate CONTENT_BRIEF's list, no repeat within 30 days (`spotlight-log.csv`), every fact
-   from an official Epique source read the same day. **A Spotlight describing only Memo's own
-   cadence needs no Epique fetch — keep one of those on the bench so the series never stalls.**
-8. **One source-dependent item a day, maximum.** Give that slot to whatever has a hard same-day rule
-   (the Spotlight, or the rate piece), mark it ⚠, and **name the no-fetch fallback in the row — and
-   check the fallback with `bot.seen` too**, because a burned fallback is no fallback. Everything else
-   must be writable with the wall up; `ca_cities.json` sources a `stat` with no fetch.
-9. **Name the yielding row yourself, in the day heading.** The directive `stat` plus the five daily
-   requirements don't fit five pieces on a Spotlight day. If Mentor doesn't choose, Scribe applies the
-   brief's precedence list, which cuts humor (5th) and the Spotlight (4th) — that lost the Nov 15
-   Spotlight and the Nov 14 meme. **Plan the `stat` in the table, say which requirement yields, and
-   say the Wed/Sun Spotlight and Saturday's humor reel never do.** When a piece exists only because an
-   audience needs it, say in the row that it must not be cut.
+1. **Never plan a topic without `python -m bot.seen`** — fallbacks included. His real history is
+   ~200 posts back to May 2026 in `data/posts.csv`, which predates this bot. **Run `--plan` clean
+   before pushing**; it only reads `p`/`r` rows, so story topics need a hand-run. Feed it a full
+   topic sentence: a bare headline under-matches, a long one over-matches on place names (the
+   four-county phrasing flags 53–57% against unrelated rows).
+2. **Balance the week across the audiences in §3** — not five buyer posts in a row. Inheritors,
+   investors and the sphere keep getting one slot; give them two or more, say in the row when a
+   piece exists only because an audience needs it, and put the audience ledger in the plan.
+3. **The day's shape is the carousel cadence (Memo, Nov 25–26, 2026):** `c1` 07:05, `c2` 12:05,
+   `c3` 17:05 from the Canva task, then **`r1`, `r2`, `s1`, `s2` from Scribe and nothing else.**
+   Mentor plans the four Scribe rows and **reads the day's carousels first so the reels don't
+   repeat them.** If carousels are missing, the brief's fallback applies (`p2`→`c1`, `r3`→`c2`,
+   `p1`→`c3`) — say so in the report.
+4. **CONTENT_BRIEF's Nov 27 stop list overrides the template rotation.** Stories: only `quiz`,
+   `tip`, `quote`, `explainer` (and `explainer` only with a DM keyword CTA). Reels: no `checklist`,
+   `explainer` or `compare`; prefer `meme`, `myth`, `spotlight`, `stat`, `process`, `tip`. **Say
+   "Stop list applied" in the report.** A directive asking for a banned template is skipped and
+   noted, not obeyed.
+5. **Humor is one slot a week, Saturday, in a reel slot; `quote` is one a week, on a story.** Both
+   registers stay in the mix per §2 but stop outbidding the educational floor. **Saturday's humor
+   reel never yields.**
+6. **The fresh-rate piece goes on SATURDAY.** PMMS normally prints Thursday and Scribe writes two
+   days ahead, so Saturday's queue is written after it. **Never state the release day**; use the
+   as-of date the release carries. If the print has not advanced, **do not rerun the number** —
+   swap in a banked topic. `freddiemac.com/pmms` first, then `gcs-web`, then `globenewswire.com`.
+7. **Memo's format ask (Oct 28, 2026): "more tips, education, process, questionnaire and CTA", in
+   a more luxury design.** Every day: one `process`, one questionnaire, one education piece, a
+   clear next step on everything, and the weekly 15-minute-call offer as `cta_sub` on a
+   client-facing piece — **Thursday, unless Thursday is a holiday, then name the day it moves to.**
+   Name the template in the angle column. Under the stop list `process` and `stat` can only ride a
+   reel and the questionnaire can only ride a story, so **plan the questionnaire on `s1` as a
+   `quiz` and the education piece on `s2`.** When a directive bans a template, meet the ask another
+   way (`quiz` for `checklist`, `cta_sub` for `cta`); never drop the requirement.
+8. **Agent attraction = a Spotlight series (Memo, Oct 28, 2026):** `template: spotlight`, one
+   subject per post, **two a week, Wednesday and Sunday, in a reel slot.** Rotate CONTENT_BRIEF's
+   list, no repeat within 30 days (`spotlight-log.csv`), every Epique fact from an official source
+   read the same day. **Keep at least one Memo-own-cadence subject planned, not just benched** —
+   the series stalled Nov 18 when no page loaded. A subject touching a protected class (the Epique
+   Asian Network) stays benched until Memo says otherwise.
+9. **One source-dependent item a day, maximum.** Give that slot to whatever has a hard same-day
+   rule, mark it ⚠, and **name the no-fetch fallback in the row — and check the fallback with
+   `bot.seen` too**, because a burned fallback is no fallback. Everything else must be writable
+   with the wall up. **Then name the yielding row yourself, in the day heading:** four daily
+   requirements do not fit two reels and two stories, and if Mentor doesn't choose, Scribe applies
+   the brief's precedence list, which cuts humor and the Spotlight.
 10. **Plan Tue–Sun, not Mon–Sat.** Scribe's 7:47pm PT run writes the queue for **two days later**,
    so a Mon–Sat plan starves it two nights a week and Monday is already written by Sunday's run.
-11. **Put the week's most valuable row in a reel slot, never in `p1`.** The 7–10pm post slot is the
-   one the publisher misses (§6), reels publish 9–11am and 3pm and have not been missed, and a `c1`
-   carousel can take `p1` on any day with no notice. So the ⚠ fetch, the weekly 15-minute-call offer
-   and the humor slot all ride reels; `p1` gets the row that costs least if it slips. **Say in each
-   day heading what happens to that day's requirements if a `c1` lands.**
-12. **Check that Scribe actually ran, every run.** Compare the newest `knowledge/market-notes/` file
-   and the latest queue commit against today's date, and check `status:` in the last seven days'
-   queue YAML for anything that is not `posted`. Nov 17–18 produced **no commit for 44 hours** and
-   Nov 18's run caught up by writing two days at once; Nov 19's `p1` was marked `missed`. A missing
-   night or a missed item belongs in the first line of the report.
+11. **Check that Scribe actually ran, every run.** Compare the newest `knowledge/market-notes/`
+   file and the latest queue commit against today's date, and check `status:` in the last seven
+   days' queue YAML for anything not `posted`. A missing night or a missed item belongs in the
+   first line of the report. **Check scheduled-vs-posted times too, not just the state** — that is
+   how the `c3` 70-minute slip was found; a late post still reads `posted`.
+12. **⚠ NEW Nov 29, 2026 — sweep the carousels by hand, every run.** Three of five feed items a day
+   come from the Canva task: the graphic text is a JPG no grep can read and the captions live
+   outside Scribe's `design:` fields, so **the rendered-field sweep does not cover them.** Read
+   every carousel caption of the last seven days against §5 and grep them for Fair Housing proxies
+   — *lifestyle, fit, right for you, attracts a different buyer, character, safe, quiet, family,
+   school, exclusive, up-and-coming.* **That sweep caught the Nov 24 Long Beach post; nothing
+   automated did.** Check the CTA keyword is one the engagement bot answers, and spot-read one
+   carousel's last slide for the DRE and Equal Housing identification.
+13. **When the data contradicts this playbook, the data wins** — and update this file to say so.
