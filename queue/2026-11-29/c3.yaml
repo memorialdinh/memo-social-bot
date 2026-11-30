@@ -41,7 +41,19 @@ captions:
 
 
     #RealEstate #RedondoBeach #HousingMarket'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18216912160364534'
+    at: '2026-11-29T18:09:24-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1191612870532811'
+    at: '2026-11-29T18:09:36-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7532989189806809088
+    at: '2026-11-29T18:09:39-08:00'
 media:
   instagram: &id001
   - queue/2026-11-29/media/c3-1.jpg
