@@ -1,0 +1,19 @@
+id: s1
+kind: story
+track: seller_education
+topic: Teaser quiz for r2 on the order of getting a home ready for a January listing and what comes last, answered by DM
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: QUICK QUIZ
+  headline: Getting ready to sell. What comes *last*?
+  options:
+  - Repairs and paint
+  - The photos
+  - Setting the price
+  answer: C
+  explain: Price last, on the freshest comps. Photos after the work is done.
+  reveal: false
+  cta: Reply 'SELLER' with your answer
+sources: []

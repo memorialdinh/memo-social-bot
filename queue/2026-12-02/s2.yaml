@@ -1,0 +1,18 @@
+id: s2
+kind: story
+track: investment
+topic: What a DSCR loan is, the lender underwrites the property's own rental income instead of the borrower's personal income, no figure stated
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: INVESTOR MATH
+  headline: The loan that looks at the *house*.
+  subhead: General information, not lending advice. Not a loan offer.
+  term: DSCR loan
+  pos: noun · investment property financing
+  definition: A loan underwritten on the property's own rental income instead of your personal income.
+  why: It is how some investors qualify without tax returns or pay stubs.
+  example: The lender looks at what the unit rents for, not what you earn.
+  cta: DM 'INVEST' for the worksheet
+sources: []
