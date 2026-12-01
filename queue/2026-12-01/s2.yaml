@@ -16,7 +16,11 @@ design:
   - One folder, paper or digital. Start it before January.
   cta: DM 'SELLER' for my file list
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17977863894179414'
+    at: '2026-12-01T08:15:38-08:00'
 media:
   instagram: queue/2026-12-01/media/s2-instagram.jpg
   facebook: queue/2026-12-01/media/s2-facebook.jpg
