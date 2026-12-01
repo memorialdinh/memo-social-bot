@@ -2,7 +2,7 @@ id: r3
 kind: reel
 track: market_update
 topic: Median days on market October 2026 across the four counties Memo serves Los Angeles 31 Orange 33 Riverside 41 San Bernardino 37 all lower than a year earlier, C.A.R. October 2026 Home Sales and Price Report
-time: "12:05"
+time: '12:05'
 approved: true
 design:
   template: stat
@@ -18,39 +18,81 @@ design:
   - Four counties, four numbers. All of them lower.
   cta: DM 'VALUE' for your home's number
 captions:
-  default: |-
-    Everyone assumes homes are sitting. In the four counties I work, they took less time in October than they did a year earlier.
+  default: 'Everyone assumes homes are sitting. In the four counties I work, they took less time in October than they did a year earlier.
+
 
     Median days on market, existing single-family homes, October 2026:
 
+
     Los Angeles County — 31 days, down from 33
+
     Orange County — 33, down from 34
+
     Riverside County — 41, down from 43
+
     San Bernardino County — 37, down from 46
+
 
     San Bernardino is the one that moved. Nine days faster than last October.
 
+
     Here is the part worth holding both of at once: closed sales were well below last October in all four counties, down 17.5% in LA and 20.7% in Orange County. So fewer homes sold, and the ones that did sell did not take longer. Those two facts live together comfortably, and they describe a market that is thinner, not slower.
 
-    I'm not going to tell you what December or January does. Nobody knows that. This is what October was.
+
+    I''m not going to tell you what December or January does. Nobody knows that. This is what October was.
+
 
     Source: C.A.R. October 2026 Home Sales and Price Report, car.org
 
-    DM me 'VALUE' and I'll pull the number for your specific street, not your county.
-  linkedin: |-
-    A measurement worth separating from the narrative: in October 2026, median time on market fell year over year in all four Southern California counties I work.
 
-    Existing single-family homes, C.A.R.'s October 2026 report: Los Angeles County 31 days against 33 a year earlier, Orange County 33 against 34, Riverside 41 against 43, San Bernardino 37 against 46.
+    DM me ''VALUE'' and I''ll pull the number for your specific street, not your county.'
+  linkedin: 'A measurement worth separating from the narrative: in October 2026, median time on market fell year over year in all four Southern California counties I work.
 
-    Set that beside closed sales in the same report, down 17.5% in Los Angeles County and 20.7% in Orange County year over year, and the picture resolves. Fewer transactions closed, but the homes that did transact did not linger longer than last year's. Thin volume and slow absorption are not the same condition, and they call for different advice.
+
+    Existing single-family homes, C.A.R.''s October 2026 report: Los Angeles County 31 days against 33 a year earlier, Orange County 33 against 34, Riverside 41 against 43, San Bernardino 37 against 46.
+
+
+    Set that beside closed sales in the same report, down 17.5% in Los Angeles County and 20.7% in Orange County year over year, and the picture resolves. Fewer transactions closed, but the homes that did transact did not linger longer than last year''s. Thin volume and slow absorption are not the same condition, and they call for different advice.
+
 
     Takeaway: a seller deciding on price needs the local time-on-market figure, not the sales-volume headline. They are measuring different things.
 
+
     Source: C.A.R. October 2026 Home Sales and Price Report, car.org
+
 
     Which of the two numbers do your clients bring up first?
 
-    #RealEstate #HousingMarket #SouthernCalifornia
+
+    #RealEstate #HousingMarket #SouthernCalifornia'
   tiktok: homes took less time to sell in october than a year ago in all four counties i work. here are the numbers.
 sources:
 - https://www.car.org/aboutus/mediacenter/newsreleases/2026releases/October2026sales
+status: {}
+media:
+  instagram: queue/2026-12-02/media/r3-instagram.mp4
+  facebook: queue/2026-12-02/media/r3-facebook.mp4
+  linkedin: queue/2026-12-02/media/r3-linkedin.mp4
+schedule:
+  facebook: 2026-12-02T12:05-08:00
+  instagram: 2026-12-02T12:05-08:00
+  linkedin: 2026-12-02T12:05-08:00
+rendered:
+  instagram:
+    theme: carbon
+    deco: rules
+    side: left
+    center: false
+    template: stat
+  facebook:
+    theme: silver
+    deco: halo
+    side: left
+    center: false
+    template: stat
+  linkedin:
+    theme: graphite
+    deco: corners
+    side: left
+    center: true
+    template: stat

@@ -17,33 +17,71 @@ design:
   - Flat week? We work the top of the list.
   cta: DM 'MATH' for my check-in sheet
 captions:
-  default: |-
-    Agents ask me what "accountability" actually means on a team. Fair question. Most of the time it means nothing.
+  default: 'Agents ask me what "accountability" actually means on a team. Fair question. Most of the time it means nothing.
+
 
     Here is mine, in full. Thirty minutes, same slot every week, on both calendars so neither of us can quietly let it slide.
 
+
     We look at three numbers. Conversations you had. Appointments you set. Contracts you have out. Not your goals, not your mindset. Three numbers.
+
 
     Then one blocker. The single thing most in your way that week, and who is doing what about it before we talk again.
 
+
     And when the numbers are flat, which they will be some weeks, we work the top of the list, not the bottom. Flat almost always traces back to conversations, and conversations are the one thing fully inside your control.
+
 
     That is it. No script, no leaderboard, nobody getting called out in a group chat.
 
-    If you are licensed anywhere and that sounds like something you have been missing, DM me 'MATH' and I'll send you the sheet we actually use.
-  linkedin: |-
-    "Accountability" is the most overused word in brokerage recruiting, so here is what it concretely means on my team.
+
+    If you are licensed anywhere and that sounds like something you have been missing, DM me ''MATH'' and I''ll send you the sheet we actually use.'
+  linkedin: '"Accountability" is the most overused word in brokerage recruiting, so here is what it concretely means on my team.
+
 
     A standing thirty-minute weekly check-in, same slot, on both calendars. Three leading indicators: conversations had, appointments set, contracts out. One blocker, with an owner and a date. That is the entire agenda.
 
+
     Two deliberate design choices. First, leading indicators rather than closed volume, because closed volume is a report on work done sixty days ago and cannot be coached in the present tense. Second, a fixed slot rather than an as-needed call, because the weeks an agent most needs the conversation are exactly the weeks they will not book it.
+
 
     When the numbers go flat, the review starts at the top of the funnel. It is nearly always conversation volume, and it is the one input an agent fully controls.
 
+
     This is my own cadence, not a program, and it travels wherever an agent is licensed.
+
 
     If you run a team: what is on your weekly agenda, and what did you cut to keep it to thirty minutes?
 
-    #RealEstate #Leadership #RealEstateAgents
+
+    #RealEstate #Leadership #RealEstateAgents'
   tiktok: what a weekly accountability check-in on my team actually looks like. three numbers and one blocker.
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-02/media/r1-instagram.mp4
+  facebook: queue/2026-12-02/media/r1-facebook.mp4
+  linkedin: queue/2026-12-02/media/r1-linkedin.mp4
+schedule:
+  facebook: 2026-12-02T09:06-08:00
+  instagram: 2026-12-02T09:07-08:00
+  linkedin: 2026-12-02T09:11-08:00
+rendered:
+  instagram:
+    theme: noir
+    deco: arcs
+    side: left
+    center: false
+    template: spotlight
+  facebook:
+    theme: aurum
+    deco: dots
+    side: left
+    center: false
+    template: spotlight
+  linkedin:
+    theme: goldrush
+    deco: dots
+    side: left
+    center: false
+    template: spotlight

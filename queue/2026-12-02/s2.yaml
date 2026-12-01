@@ -16,3 +16,23 @@ design:
   example: The lender looks at what the unit rents for, not what you earn.
   cta: DM 'INVEST' for the worksheet
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-02/media/s2-instagram.jpg
+  facebook: queue/2026-12-02/media/s2-facebook.jpg
+schedule:
+  facebook: 2026-12-02T10:05-08:00
+  instagram: 2026-12-02T08:03-08:00
+rendered:
+  instagram:
+    theme: carbon
+    deco: split
+    side: right
+    center: false
+    template: explainer
+  facebook:
+    theme: porcelain
+    deco: frame
+    side: left
+    center: false
+    template: explainer

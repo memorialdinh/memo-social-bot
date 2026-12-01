@@ -27,35 +27,74 @@ design:
     detail: Set the number on the freshest comps you have.
   cta: Comment 'SELLER' for my January plan
 captions:
-  default: |-
-    If you want to be live in January, December is the month that decides how it goes.
+  default: 'If you want to be live in January, December is the month that decides how it goes.
+
 
     Not because of timing. Because of order. Sellers lose weeks doing the right things in the wrong sequence.
 
+
     The order I use:
+
 
     Walk the house with your agent first. Before a single contractor. You decide together what gets fixed, what gets skipped, and what simply gets priced in. Plenty of things belong in that third bucket.
 
+
     Pre-inspect if you want to. Optional, but finding something yourself is a very different conversation than finding it in escrow with a buyer waiting.
+
 
     Then do the work. Repairs and paint before anything cosmetic, and start calling now, because trades book out over the holidays and January is not quieter for them.
 
+
     Clear out, then shoot. Declutter and stage before the photographer comes, never after. Photos are the showing most buyers actually see.
+
 
     Price it last. The number should be set on the freshest comps you have, not on what the market looked like when you started getting ready.
 
-    Comment 'SELLER' and I'll send you the January prep plan I give my clients.
-  linkedin: |-
-    Sellers planning a January listing usually ask about timing. The more useful question is sequence.
+
+    Comment ''SELLER'' and I''ll send you the January prep plan I give my clients.'
+  linkedin: 'Sellers planning a January listing usually ask about timing. The more useful question is sequence.
+
 
     The order that works: walk the property with your agent before engaging any trade, and sort every item into fix, skip, or price in. Pre-inspect if the seller wants the information early. Complete repairs and paint next, booking trades now rather than in January. Declutter and stage, and only then photograph. Set the price last.
 
+
     The two steps most often inverted are photography and preparation, and pricing and preparation. Photographing a house mid-prep produces the images buyers judge it by. Pricing it at the start of a four-week process prices a house that no longer exists by the time it goes live.
+
 
     Takeaway: the calendar is the easy part. The sequence is what determines whether the listing is actually ready on day one.
 
+
     Sellers: what would you add to the list, and what would you drop?
 
-    #RealEstate #HomeSelling #RealEstateTips
+
+    #RealEstate #HomeSelling #RealEstateTips'
   tiktok: want to be live in january? the order you do this in matters more than the date.
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-02/media/r2-instagram.mp4
+  facebook: queue/2026-12-02/media/r2-facebook.mp4
+  linkedin: queue/2026-12-02/media/r2-linkedin.mp4
+schedule:
+  facebook: 2026-12-02T21:11-08:00
+  instagram: 2026-12-02T21:08-08:00
+  linkedin: 2026-12-02T21:04-08:00
+rendered:
+  instagram:
+    theme: ivory
+    deco: beam
+    side: left
+    center: false
+    template: process
+  facebook:
+    theme: porcelain
+    deco: rules
+    side: left
+    center: false
+    template: process
+  linkedin:
+    theme: slate
+    deco: grid
+    side: left
+    center: false
+    template: process
