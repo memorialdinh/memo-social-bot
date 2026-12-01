@@ -75,7 +75,19 @@ captions:
   tiktok: close to half the listings in some of these cities already cut their price once. october 2026 numbers.
 sources:
 - https://www.realtor.com/research/data/
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18372341326246358'
+    at: '2026-12-01T09:16:19-08:00'
+  facebook:
+    state: posted
+    id: '1716814590049829'
+    at: '2026-12-01T09:16:26-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7533579804583886849
+    at: '2026-12-01T09:16:32-08:00'
 media:
   instagram: queue/2026-12-01/media/r1-instagram.mp4
   facebook: queue/2026-12-01/media/r1-facebook.mp4
