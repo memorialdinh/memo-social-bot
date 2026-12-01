@@ -1,0 +1,71 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Canva carousel coming soon Long Beach Studebaker Road Transformation Project: just over five miles 2nd St to Carson St, nearly $65 million, protected bikeways and paths, 16 new shaded bus shelters, landscaped medians, 100+ trees; under construction in phases, city schedule Phase 4 Spring to Late 2027, Phase 5 Summer to Fall 2027 (City of Long Beach Public Works)'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Coming soon to Long Beach: Studebaker Rd.'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/P0xFuk9bMweWRbl
+sources:
+- https://longbeach.gov/pw/projects/studebaker-road/
+captions:
+  default: 'Live near Studebaker Road in Long Beach? Here''s what''s being built.
+
+
+    The City''s Studebaker Road Transformation Project covers just over five miles, from 2nd Street to Carson Street, at nearly $65 million.
+
+    It includes a resurfaced road, protected bikeways and paths, 16 new shaded bus shelters, landscaped medians and 100+ new trees.
+
+    Status: under construction in phases. The City''s posted schedule runs Phase 4 (south of SR-22 to I-405) Spring to Late 2027 and Phase 5 (Los Coyotes Diagonal) Summer to Fall 2027.
+
+    Expect phased lane work. The City''s project page has a sign-up for schedule updates.
+
+
+    Source: City of Long Beach Public Works, longbeach.gov/pw/projects/studebaker-road
+
+
+    DM me ''VALUE'' for your home''s number.
+
+
+    #LongBeach #LongBeachCA #LongBeachRealEstate #EastLongBeach #LBC #SouthBayHomes'
+  linkedin: 'A big infrastructure project is reshaping one of east Long Beach''s main corridors.
+
+
+    Per City of Long Beach Public Works, the Studebaker Road Transformation Project covers just over five miles from 2nd Street to Carson Street, with nearly $65 million in funding. The scope includes resurfacing, protected bikeways and paths, 16 new shaded bus shelters, landscaped medians and more than 100 trees. It is under construction in phases; the city''s posted schedule lists Phase 4 from Spring to Late 2027 and Phase 5 from Summer to Fall 2027.
+
+
+    Takeaway: for anyone listing or buying near the corridor, the city''s phase schedule is worth knowing before showings and move dates.
+
+
+    How do you factor public works schedules into timing with clients?
+
+
+    Source: City of Long Beach Public Works, longbeach.gov
+
+
+    #RealEstate #LongBeach #Infrastructure'
+media_src:
+- https://export-download.canva.com/LQMHE/DAHcgVLQMHE/-1/0/0001-1785075277759918721.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T151108Z&X-Amz-Expires=13698&X-Amz-Signature=236321e978589da4e86a6494c177c5d4a1819cd01f488c643a4e814c7c9be10d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2018%3A59%3A26%20GMT
+- https://export-download.canva.com/LQMHE/DAHcgVLQMHE/-1/0/0002-1785075277759918721.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T093927Z&X-Amz-Expires=33183&X-Amz-Signature=894faeb05e681e52d1469fd673bd8a4832ce79efd8db4a3f441b3d72dba73b91&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2018%3A52%3A30%20GMT
+- https://export-download.canva.com/LQMHE/DAHcgVLQMHE/-1/0/0003-1785075277759918721.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T005627Z&X-Amz-Expires=67534&X-Amz-Signature=602046c16b492498d450099035cd8590450b726985d471d3e6aacf5bb61cd7eb&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2019%3A42%3A01%20GMT
+- https://export-download.canva.com/LQMHE/DAHcgVLQMHE/-1/0/0004-1785075277759918721.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T035756Z&X-Amz-Expires=55165&X-Amz-Signature=b76a8b847a3b7ec83048246976c58f97c35805d9d6415d5d113a7fa03dc5e842&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2019%3A17%3A21%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

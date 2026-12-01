@@ -1,0 +1,70 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva carousel LIVING IN LONG BEACH: THE RULES (law track kind C, city rotation): just cause ordinance LBMC 8.99 no-fault relocation one month''s rent, demolition or substantial remodel $4,500 or two months'' rent whichever is greater, due within 15 calendar days of notice; STR registration, primary-residence un-hosted max 90 days per period, non-primary cap 800 citywide with waitlist, 13% TOT; City says STR ordinance under review for possible updates (City of Long Beach)'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Living in Long Beach: The Rules.'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/4ZFKn_5T2-n0h5T
+sources:
+- https://longbeach.gov/lbcd/hn/tenant-landlord-resources/
+- https://longbeach.gov/lbcd/enforcement/strs/
+captions:
+  default: 'Own or rent out a place in Long Beach? Two city rules go beyond state law.
+
+
+    Rule 1: Long Beach''s just cause ordinance (LBMC Chapter 8.99). A no-fault move-out comes with relocation pay of one month''s rent. For a demolition or substantial remodel it''s $4,500 or two months'' rent, whichever is greater, paid within 15 calendar days of the notice.
+
+    Rule 2: short-term rentals need a city registration. Renting your primary home un-hosted is capped at 90 days per registration period. Non-primary homes are capped at 800 citywide, then a waitlist. 13% TOT applies.
+
+    What''s changing: the City says it is currently reviewing its short-term rental ordinance for possible updates. Nothing new has been adopted yet.
+
+
+    Source: City of Long Beach, longbeach.gov
+
+
+    DM me ''BUYER'' and I''ll walk you through it before you buy.
+
+
+    #LongBeach #LongBeachRealEstate #LongBeachCA #LBC #SouthBayHomes #CaliforniaLandlord #ShortTermRental'
+  linkedin: 'City rules can change the math on a Long Beach purchase as much as state law does.
+
+
+    Per the City of Long Beach: under the just cause ordinance (LBMC Chapter 8.99), no-fault terminations require relocation assistance of one month''s rent, or $4,500 or two months'' rent (whichever is greater) for demolition or substantial remodel, paid within 15 calendar days of the notice. Short-term rentals require city registration: un-hosted stays at a primary residence are capped at 90 days per registration period, non-primary STRs are capped at 800 citywide with a waitlist, and 13% TOT applies. The City also notes it is currently reviewing its STR ordinance for possible updates.
+
+
+    Takeaway: anyone buying in Long Beach to rent, short or long term, should check the city''s current rules before writing the offer.
+
+
+    Which local rule surprises your clients most?
+
+
+    Source: City of Long Beach, longbeach.gov
+
+
+    #RealEstate #LongBeach #PropertyManagement'
+media_src:
+- https://export-download.canva.com/Ng5_4/DAHcgcNg5_4/-1/0/0001-5578232061892971384.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T192749Z&X-Amz-Expires=84282&X-Amz-Signature=64cbc90350e808a25bc2fbe94e4004acb68204b4ed559eedf491ef10e42870bc&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2018%3A52%3A31%20GMT
+- https://export-download.canva.com/Ng5_4/DAHcgcNg5_4/-1/0/0002-5578232061892971384.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T041012Z&X-Amz-Expires=55517&X-Amz-Signature=c03a633b7c6c506306423b305e0d06bfd6a34420cd1b9ec3a5be3ae866307081&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2019%3A35%3A29%20GMT
+- https://export-download.canva.com/Ng5_4/DAHcgcNg5_4/-1/0/0003-5578232061892971384.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T154227Z&X-Amz-Expires=14361&X-Amz-Signature=76c55e70b284587217c804669801ef5e15f3c2a24679b800ca843e84a41ab2bb&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2019%3A41%3A48%20GMT
+- https://export-download.canva.com/Ng5_4/DAHcgcNg5_4/-1/0/0004-5578232061892971384.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T093814Z&X-Amz-Expires=34100&X-Amz-Signature=edcc571385b060a05938777b67b01ae67c139ce0039ffcc810c80c29656c4f45&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2019%3A06%3A34%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

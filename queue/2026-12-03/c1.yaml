@@ -1,0 +1,70 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: investment
+topic: 'Canva carousel California security deposit rules for landlords: max one month''s rent since July 1, 2024 (small landlords up to two months), return deposit or itemized statement within 21 days of move-out, receipts for deductions over $125, bad-faith retention up to twice the deposit (CA Attorney General, CA Courts)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Renting out your place? Know the Rules.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/jJqwnGo029QwpnE
+sources:
+- https://www.oag.ca.gov/system/files/media/Know-Your-Rights-Security-Deposits-English.pdf
+- https://selfhelp.courts.ca.gov/fa/node/1268
+captions:
+  default: 'Renting out your place? The deposit rules changed, and a lot of owners still go by the old ones.
+
+
+    Since July 1, 2024, the max security deposit in California is one month''s rent. Small landlords (2 or fewer rental properties, 4 units total) can take up to two months.
+
+    After move-out you have 21 days to return the deposit or send an itemized statement. Deductions over $125 need the receipts or invoices attached.
+
+    Keep it in bad faith and a court can award up to twice the deposit in damages. Talk to your attorney about your situation.
+
+
+    Source: CA Attorney General (oag.ca.gov) and California Courts (selfhelp.courts.ca.gov)
+
+
+    DM me ''INVEST'' for my landlord checklist.
+
+
+    #LongBeachRealEstate #LakewoodCA #TorranceRealEstate #SouthBayHomes #CaliforniaLandlord #RentalProperty #InvestmentProperty'
+  linkedin: 'For owners turning a home into a rental, the security deposit is where small mistakes get expensive.
+
+
+    Per the California Attorney General, the deposit limit has been one month''s rent since July 1, 2024, with a two-month exception for small landlords (natural persons or LLCs of natural persons owning no more than two rental properties with four units total). California Courts guidance: the landlord has 21 days after move-out to return the deposit or send an itemized statement, with receipts or invoices attached when deductions exceed $125. Bad-faith retention can lead to damages of up to twice the deposit.
+
+
+    Takeaway: build the 21-day process before the first tenant moves in, not after they move out.
+
+
+    Do your investor clients have a written move-out process?
+
+
+    Source: CA Attorney General (oag.ca.gov); California Courts (selfhelp.courts.ca.gov)
+
+
+    #RealEstate #RealEstateInvesting #California'
+media_src:
+- https://export-download.canva.com/FDO2s/DAHcgSFDO2s/-1/0/0001-2367165529000632290.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T181244Z&X-Amz-Expires=89827&X-Amz-Signature=15401b75072fbabd31ec364ecb1dc9ab7d7e77db325057dbd25cdc2a52b613d6&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2019%3A09%3A51%20GMT
+- https://export-download.canva.com/FDO2s/DAHcgSFDO2s/-1/0/0002-2367165529000632290.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T032441Z&X-Amz-Expires=58569&X-Amz-Signature=5c0266f5adb0dfd47a30ea070e77fa877bc193b9bd2a60bf11209ee98c0053ac&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2019%3A40%3A50%20GMT
+- https://export-download.canva.com/FDO2s/DAHcgSFDO2s/-1/0/0003-2367165529000632290.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T130556Z&X-Amz-Expires=21231&X-Amz-Signature=f7485bc82e9a3964878a8ca54620f1036dfdc009e81c02ca812d4012b33e0e6c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2018%3A59%3A47%20GMT
+- https://export-download.canva.com/FDO2s/DAHcgSFDO2s/-1/0/0004-2367165529000632290.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T051610Z&X-Amz-Expires=51642&X-Amz-Signature=b4619c7ec25b1b20ea06461de5e37e6a82f85ed357f814500f872ac6662d5b52&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2001%20Dec%202026%2019%3A36%3A52%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
