@@ -57,7 +57,19 @@ captions:
     #RealEstate #Leadership #RealEstateAgents'
   tiktok: what a weekly accountability check-in on my team actually looks like. three numbers and one blocker.
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17982372312141300'
+    at: '2026-12-02T09:16:11-08:00'
+  facebook:
+    state: posted
+    id: '1627089475828411'
+    at: '2026-12-02T09:16:17-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7533942157989199874
+    at: '2026-12-02T09:16:24-08:00'
 media:
   instagram: queue/2026-12-02/media/r1-instagram.mp4
   facebook: queue/2026-12-02/media/r1-facebook.mp4
