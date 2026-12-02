@@ -68,7 +68,19 @@ captions:
   tiktok: homes took less time to sell in october than a year ago in all four counties i work. here are the numbers.
 sources:
 - https://www.car.org/aboutus/mediacenter/newsreleases/2026releases/October2026sales
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18038823506665623'
+    at: '2026-12-02T12:16:32-08:00'
+  facebook:
+    state: posted
+    id: '1192142016503225'
+    at: '2026-12-02T12:16:39-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7533987549925773313
+    at: '2026-12-02T12:16:47-08:00'
 media:
   instagram: queue/2026-12-02/media/r3-instagram.mp4
   facebook: queue/2026-12-02/media/r3-facebook.mp4
