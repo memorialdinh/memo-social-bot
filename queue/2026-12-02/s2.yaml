@@ -16,7 +16,11 @@ design:
   example: The lender looks at what the unit rents for, not what you earn.
   cta: DM 'INVEST' for the worksheet
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17918218584512485'
+    at: '2026-12-02T08:16:10-08:00'
 media:
   instagram: queue/2026-12-02/media/s2-instagram.jpg
   facebook: queue/2026-12-02/media/s2-facebook.jpg
