@@ -52,7 +52,19 @@ captions:
 
 
     #RealEstate #Transit #Torrance'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18654637642039937'
+    at: '2026-12-01T18:16:23-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1193869430307155'
+    at: '2026-12-01T18:16:36-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7533715728772857856
+    at: '2026-12-01T18:16:39-08:00'
 media:
   instagram: &id001
   - queue/2026-12-01/media/c3-1.jpg
