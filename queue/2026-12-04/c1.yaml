@@ -1,0 +1,72 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: buyer_education
+topic: 'Canva carousel Homeowners'' Exemption after you buy: up to $7,000 off assessed value (about $70 a year per LA County Assessor), main home on Jan 1, form BOE-266 / ASSR-515 filed once, deadline Feb 15 or 30 days after a supplemental assessment notice whichever comes first (CA BOE, LA County Assessor)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Just bought a home? Claim your $7,000.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/NDVjNMULVcBsMNp
+sources:
+- https://boe.ca.gov/proptaxes/homeowners_exemption.htm
+- https://res.cloudinary.com/los-angeles-county-assessor/image/upload/v1622578758/Factsheet/Home_Owners_Exemption_Factsheet_EN.pdf
+captions:
+  default: 'Just bought a home in California? There''s a $7,000 line on your property tax a lot of new owners miss.
+
+
+    The Homeowners'' Exemption takes up to $7,000 off your home''s assessed value. The LA County Assessor puts the savings at about $70 a year.
+
+    It''s for your main home, and you can only claim it on one California property.
+
+    The form is BOE-266 (ASSR-515 in LA County), filed with your county assessor. File once and it stays on until the home stops qualifying.
+
+    Deadline: Feb 15, or 30 days after a supplemental assessment notice, whichever comes first.
+
+
+    Source: CA Board of Equalization and LA County Assessor
+
+
+    Comment BUYER and I''ll send you the steps.
+
+
+    #LARealEstate #LosAngelesCounty #FirstTimeHomeBuyer #PropertyTax #SouthBayHomes #LongBeach #Torrance'
+  linkedin: 'A small item new buyers often miss after closing: the California Homeowners'' Exemption.
+
+
+    Per the CA Board of Equalization, a home that is the owner''s main residence on the January 1 lien date qualifies for a $7,000 reduction in taxable value, claimed on form BOE-266. The LA County Assessor''s fact sheet estimates the savings at about $70 a year and sets the deadline at February 15, or 30 days after a supplemental assessment notice, whichever comes first. Once approved, it does not need to be refiled each year.
+
+
+    Takeaway: it''s a five-minute form worth adding to every buyer''s post-closing checklist.
+
+
+    Do you include it in your closing handoff?
+
+
+    Source: CA Board of Equalization and LA County Assessor
+
+
+    #RealEstate #PropertyTax #HomeBuying'
+media_src:
+- https://export-download.canva.com/Z68z0/DAHcmTZ68z0/-1/0/0001-5649163859219131084.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T234700Z&X-Amz-Expires=72288&X-Amz-Signature=72c21dfdb3f60df5a54fb590b69be94e3c0bf3b214d8ac7653b31a335c349980&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2002%20Dec%202026%2019%3A51%3A48%20GMT
+- https://export-download.canva.com/Z68z0/DAHcmTZ68z0/-1/0/0002-5649163859219131084.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T182203Z&X-Amz-Expires=91734&X-Amz-Signature=6981897ee3168e6a918beb9ce35cfc08c18b74058341f13402a516cf9c3f0071&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2002%20Dec%202026%2019%3A50%3A57%20GMT
+- https://export-download.canva.com/Z68z0/DAHcmTZ68z0/-1/0/0003-5649163859219131084.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T233449Z&X-Amz-Expires=70817&X-Amz-Signature=960ef3a72f70d16531dd78101faf91394053c2c93ca72644f8981ce85819a08d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2002%20Dec%202026%2019%3A15%3A06%20GMT
+- https://export-download.canva.com/Z68z0/DAHcmTZ68z0/-1/0/0004-5649163859219131084.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T224558Z&X-Amz-Expires=73190&X-Amz-Signature=b564a24261d018f4db8502c751721811baf680e3448d037ac6167bd91d0ae11a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2002%20Dec%202026%2019%3A05%3A48%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

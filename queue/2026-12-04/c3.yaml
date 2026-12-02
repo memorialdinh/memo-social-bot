@@ -1,0 +1,71 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Canva carousel coming soon Cerritos: Dick''s House of Sport approved for the 4.65-acre former Sears site at Los Cerritos Center, two-story 141,630 sq ft store with outdoor turf field and running track; approved by Cerritos City Council (city news Jul 28 2026); construction expected to start later in 2026, opening anticipated spring 2028; Carmenita Plaza North facade upgrades also approved (City of Cerritos)'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: The former Sears site has a new plan.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/gbq3ZbA6ngWAdzv
+sources:
+- https://www.cerritos.gov/news/posts/city-council-approves-plans-for-dick-s-house-of-sport-and-carmenita-plaza-north/
+captions:
+  default: 'Cerritos: the former Sears site at Los Cerritos Center has an approved plan.
+
+
+    The Cerritos City Council approved Dick''s House of Sport for the 4.65-acre former Sears site: a two-story, 141,630 sq ft store with an outdoor synthetic turf field and running track.
+
+    The city''s July 28, 2026 news post said construction was expected to start later in 2026, with opening anticipated in spring 2028.
+
+    Also approved: facade upgrades to the three northern buildings at Carmenita Plaza North.
+
+    Questions or want to see plans? The city''s Community Development Department is the place to ask.
+
+
+    Source: City of Cerritos, cerritos.gov
+
+
+    DM me ''SELLER'' if you live nearby and want to talk through your plans.
+
+
+    #Cerritos #CerritosCA #CerritosRealEstate #LACounty #SouthBayHomes #ComingSoon'
+  linkedin: 'A notable retail project is moving forward in Cerritos.
+
+
+    Per the City of Cerritos (news post, July 28, 2026), the City Council approved plans for Dick''s House of Sport on the 4.65-acre former Sears site at Los Cerritos Center: a two-story, 141,630-square-foot store with an outdoor synthetic turf field and running track. The city said construction was expected to begin later in 2026, with opening anticipated in spring 2028. Council also approved facade upgrades at Carmenita Plaza North.
+
+
+    Takeaway: approved projects and their posted timelines are worth knowing when clients ask what''s changing nearby.
+
+
+    How do you track approved projects in your farm areas?
+
+
+    Source: City of Cerritos, cerritos.gov
+
+
+    #RealEstate #Cerritos #CommercialDevelopment'
+media_src:
+- https://export-download.canva.com/H_Ew4/DAHcmTH_Ew4/-1/0/0001-5948653233229546686.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T234119Z&X-Amz-Expires=69472&X-Amz-Signature=74dc813d22626b4681b60782b76b5f44427edacbc41afc9d2b792e7615617b7c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2002%20Dec%202026%2018%3A59%3A11%20GMT
+- https://export-download.canva.com/H_Ew4/DAHcmTH_Ew4/-1/0/0002-5948653233229546686.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T142017Z&X-Amz-Expires=19477&X-Amz-Signature=7de9761f5375e3d301bf287aa2ea438de5941f8350b31f2599beef52f0bc28e5&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2002%20Dec%202026%2019%3A44%3A54%20GMT
+- https://export-download.canva.com/H_Ew4/DAHcmTH_Ew4/-1/0/0003-5948653233229546686.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T042539Z&X-Amz-Expires=54289&X-Amz-Signature=0eb73277028372f02a7743655cf2197c498889fdaa1dbc41364b47f0529f85fe&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2002%20Dec%202026%2019%3A30%3A28%20GMT
+- https://export-download.canva.com/H_Ew4/DAHcmTH_Ew4/-1/0/0004-5948653233229546686.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T121112Z&X-Amz-Expires=24851&X-Amz-Signature=05e3cf9505034c70333cfd6030a6aaba93538917b7e3214c9866789700943715&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2002%20Dec%202026%2019%3A05%3A23%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
