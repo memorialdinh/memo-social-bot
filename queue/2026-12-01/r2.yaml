@@ -73,7 +73,19 @@ captions:
     #RealEstate #HomeBuying #RealEstateTips'
   tiktok: the final walkthrough is not an inspection. here is what those 30 minutes are actually for.
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17919943806540132'
+    at: '2026-12-01T21:16:45-08:00'
+  facebook:
+    state: posted
+    id: '1877855073392316'
+    at: '2026-12-01T21:16:52-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7533761107224817664
+    at: '2026-12-01T21:16:59-08:00'
 media:
   instagram: queue/2026-12-01/media/r2-instagram.mp4
   facebook: queue/2026-12-01/media/r2-facebook.mp4
