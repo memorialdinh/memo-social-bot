@@ -1,0 +1,19 @@
+id: s1
+kind: story
+track: buyer_education
+topic: Teaser quiz for r1 on how many credit inquiries show up when you shop several lenders in one stretch, answered by DM
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: QUICK QUIZ
+  headline: You shop four lenders. How many *inquiries*?
+  options:
+  - Four
+  - Two
+  - Usually one
+  answer: C
+  explain: Same-type loan inquiries, gathered close together, generally count as one. CFPB.
+  reveal: false
+  cta: Reply 'RATES' with your answer
+sources: []

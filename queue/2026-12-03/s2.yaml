@@ -1,0 +1,13 @@
+id: s2
+kind: story
+track: motivation
+topic: December clarity, you do not need to feel ready you need to know your number and finding it out is a conversation not a commitment
+time: auto
+approved: true
+design:
+  template: quote
+  kicker: CLARITY
+  quote: You don't need to feel ready. You need your number.
+  subhead: Finding it out is a conversation, not a commitment.
+  cta: DM 'BUYER' to map your numbers
+sources: []
