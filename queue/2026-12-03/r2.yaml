@@ -18,39 +18,79 @@ design:
   - FHFA's county list carries your county's exact number.
   cta: DM 'BUYER' for your county's limit
 captions:
-  default: |-
-    The number that decides whether your loan is "conforming" or "jumbo" just changed for 2027.
+  default: 'The number that decides whether your loan is "conforming" or "jumbo" just changed for 2027.
+
 
     FHFA announced it on Nov 24, 2026:
 
+
     Baseline conforming loan limit, one-unit property — $855,400
 
-    That's up $22,650 from 2026, a 2.72% increase. FHFA bases it on its own House Price Index from the third quarter of 2025 to the third quarter of 2026.
+
+    That''s up $22,650 from 2026, a 2.72% increase. FHFA bases it on its own House Price Index from the third quarter of 2025 to the third quarter of 2026.
+
 
     In high-cost areas the limit runs higher, up to a ceiling of $1,283,100 for a one-unit home. An area qualifies when 115% of its local median home value is above the baseline. FHFA publishes a county-by-county list, so your county has one specific number.
 
-    Why it matters: under the limit, you're in conventional loan territory. Over it, you're shopping jumbo, which is a different underwriting conversation and often a different down payment.
+
+    Why it matters: under the limit, you''re in conventional loan territory. Over it, you''re shopping jumbo, which is a different underwriting conversation and often a different down payment.
+
 
     Not a loan offer, and not a read on your file. Your lender will tell you what you qualify for.
 
+
     Source: Federal Housing Finance Agency, fhfa.gov, Nov 24, 2026
 
-    DM me 'BUYER' and I'll tell you the limit for the county you're shopping in.
 
-    #FirstTimeHomeBuyer #LongBeachRealEstate #LakewoodCA #TorranceRealEstate #SouthBayHomes #ConformingLoanLimit
-  linkedin: |-
-    FHFA set the 2027 conforming loan limit values on Nov 24, 2026, and it is the one annual number that changes what a buyer can borrow before the loan becomes jumbo.
+    DM me ''BUYER'' and I''ll tell you the limit for the county you''re shopping in.
+
+
+    #FirstTimeHomeBuyer #LongBeachRealEstate #LakewoodCA #TorranceRealEstate #SouthBayHomes #ConformingLoanLimit'
+  linkedin: 'FHFA set the 2027 conforming loan limit values on Nov 24, 2026, and it is the one annual number that changes what a buyer can borrow before the loan becomes jumbo.
+
 
     The 2027 baseline limit for a one-unit property is $855,400, an increase of $22,650 from 2026, or 2.72%. FHFA derives the adjustment from the nominal, seasonally adjusted, expanded-data FHFA House Price Index between Q3 2025 and Q3 2026. For high-cost areas, where 115% of the local median home value exceeds the baseline, the one-unit ceiling is $1,283,100. FHFA publishes the limits by county.
 
-    Takeaway: for anyone working with buyers near the line, the county's specific limit is worth confirming before the search is set, because it changes the loan product, not just the price.
+
+    Takeaway: for anyone working with buyers near the line, the county''s specific limit is worth confirming before the search is set, because it changes the loan product, not just the price.
+
 
     Source: FHFA, fhfa.gov, Nov 24, 2026
 
+
     Where does the conforming line sit in your market?
 
-    #RealEstate #Mortgage #HousingMarket
+
+    #RealEstate #Mortgage #HousingMarket'
   tiktok: the 2027 conforming loan limit is $855,400. up $22,650 from 2026. fhfa announced it nov 24.
 sources:
 - https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027
 - https://www.fhfa.gov/data/conforming-loan-limit
+status: {}
+media:
+  instagram: queue/2026-12-03/media/r2-instagram.mp4
+  facebook: queue/2026-12-03/media/r2-facebook.mp4
+  linkedin: queue/2026-12-03/media/r2-linkedin.mp4
+schedule:
+  facebook: 2026-12-03T21:11-08:00
+  instagram: 2026-12-03T21:03-08:00
+  linkedin: 2026-12-03T21:02-08:00
+rendered:
+  instagram:
+    theme: noir
+    deco: glow
+    side: left
+    center: true
+    template: stat
+  facebook:
+    theme: goldrush
+    deco: arcs
+    side: left
+    center: false
+    template: stat
+  linkedin:
+    theme: silver
+    deco: arcs
+    side: left
+    center: true
+    template: stat

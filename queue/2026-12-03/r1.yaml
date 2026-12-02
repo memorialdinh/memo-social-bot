@@ -17,38 +17,78 @@ design:
   cta: DM 'RATES' for my lender questions
   cta_sub: tidycal.com/memorialdinh/15-minute-call
 captions:
-  default: |-
-    "I only talked to one lender because I didn't want to hurt my credit."
+  default: '"I only talked to one lender because I didn''t want to hurt my credit."
+
 
     I hear this every month, and it costs people real money. Here is what the CFPB actually says.
 
-    Credit scoring models know people shop for a loan. They don't treat it like opening a pile of new accounts.
 
-    For the same type of loan, inquiries that land within 14 to 45 days of each other generally count as no more than one inquiry. Mortgage-related inquiries that happen in the 30 days before your score is pulled have no effect at all. Stretch your shopping past 45 days and that's when they start counting separately.
+    Credit scoring models know people shop for a loan. They don''t treat it like opening a pile of new accounts.
 
-    So the move isn't "ask one lender." It's ask several, close together, and get the quotes in writing so you can compare the same loan.
+
+    For the same type of loan, inquiries that land within 14 to 45 days of each other generally count as no more than one inquiry. Mortgage-related inquiries that happen in the 30 days before your score is pulled have no effect at all. Stretch your shopping past 45 days and that''s when they start counting separately.
+
+
+    So the move isn''t "ask one lender." It''s ask several, close together, and get the quotes in writing so you can compare the same loan.
+
 
     Your own scoring model and your own file are yours to check with your lender. This is the general rule, not a read on your credit.
 
+
     Source: Consumer Financial Protection Bureau, consumerfinance.gov, as of Dec 1, 2026
 
-    DM me 'RATES' and I'll send you the questions I'd ask a lender.
 
-    #FirstTimeHomeBuyer #LongBeachRealEstate #LakewoodCA #TorranceRealEstate #SouthBayHomes #MortgageTips
-  linkedin: |-
-    One of the most expensive pieces of misinformation in this business: that talking to more than one lender damages your credit.
+    DM me ''RATES'' and I''ll send you the questions I''d ask a lender.
+
+
+    #FirstTimeHomeBuyer #LongBeachRealEstate #LakewoodCA #TorranceRealEstate #SouthBayHomes #MortgageTips'
+  linkedin: 'One of the most expensive pieces of misinformation in this business: that talking to more than one lender damages your credit.
+
 
     Per the Consumer Financial Protection Bureau, credit scoring models account for comparison shopping. For the same type of loan, inquiries within 14 to 45 days of each other generally count as no more than a single inquiry. Mortgage-related inquiries occurring in the 30 days prior to scoring have no effect at all. Shopping that extends beyond 45 days is where multiple inquiries begin to register separately.
 
+
     The practical takeaway for anyone advising buyers: the instruction is not "limit yourself to one lender." It is "do your shopping inside one window, and compare quotes on the same loan terms." The borrower should confirm specifics with their own lender.
+
 
     Takeaway: a buyer who talks to one lender out of fear is usually paying for that fear over 360 payments.
 
+
     Source: CFPB, consumerfinance.gov, as of Dec 1, 2026
+
 
     How do you coach buyers through the lender conversation?
 
-    #RealEstate #Mortgage #HomeBuying
+
+    #RealEstate #Mortgage #HomeBuying'
   tiktok: talking to 5 lenders does not wreck your credit. the cfpb says same-loan inquiries 14 to 45 days apart generally count as one.
 sources:
 - https://www.consumerfinance.gov/ask-cfpb/will-a-lender-getting-a-copy-of-my-credit-report-affect-my-score-en-321/
+status: {}
+media:
+  instagram: queue/2026-12-03/media/r1-instagram.mp4
+  facebook: queue/2026-12-03/media/r1-facebook.mp4
+  linkedin: queue/2026-12-03/media/r1-linkedin.mp4
+schedule:
+  facebook: 2026-12-03T09:05-08:00
+  instagram: 2026-12-03T09:02-08:00
+  linkedin: 2026-12-03T09:04-08:00
+rendered:
+  instagram:
+    theme: graphite
+    deco: arcs
+    side: left
+    center: false
+    template: tip
+  facebook:
+    theme: porcelain
+    deco: beam
+    side: left
+    center: false
+    template: tip
+  linkedin:
+    theme: carbon
+    deco: rules
+    side: left
+    center: false
+    template: tip
