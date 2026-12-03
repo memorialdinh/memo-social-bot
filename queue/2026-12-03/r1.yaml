@@ -64,7 +64,19 @@ captions:
   tiktok: talking to 5 lenders does not wreck your credit. the cfpb says same-loan inquiries 14 to 45 days apart generally count as one.
 sources:
 - https://www.consumerfinance.gov/ask-cfpb/will-a-lender-getting-a-copy-of-my-credit-report-affect-my-score-en-321/
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18135889705889435'
+    at: '2026-12-03T09:15:52-08:00'
+  facebook:
+    state: posted
+    id: '4563688143910362'
+    at: '2026-12-03T09:16:00-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7534304473989619712
+    at: '2026-12-03T09:16:08-08:00'
 media:
   instagram: queue/2026-12-03/media/r1-instagram.mp4
   facebook: queue/2026-12-03/media/r1-facebook.mp4
