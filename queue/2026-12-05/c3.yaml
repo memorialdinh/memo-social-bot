@@ -1,0 +1,72 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: local_spotlight
+topic: 'Canva carousel Cypress local spotlight: 70 years in 2026, incorporated July 24 1956 as Dairy City, renamed Cypress by 208-41 straw ballot Aug 6 1957; Oak Knoll Park 22 acres 9600 Graham St; Arnold Cypress Park built 1949, 14.55 acres, 8611 Watson St (City of Cypress)'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Cypress turns 70. Meet the city.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/gpcpjh5-zYm4go6
+sources:
+- https://www.cypressca.org/resident/cypress-70
+- https://www.cypressca.org/Home/Components/FacilityDirectory/FacilityDirectory/26/240
+- https://www.cypressca.org/activities/arnold-cypress-park
+- https://cypressca.org/departments/community-development/reimagine-arnold-park
+captions:
+  default: 'Cypress turns 70 this year. Here''s a little of the city''s story.
+
+
+    It was incorporated July 24, 1956 as Dairy City. On Aug. 6, 1957, residents voted 208 to 41 in a straw ballot to rename it Cypress.
+
+    Oak Knoll Park: 22 acres at 9600 Graham St, with a jogging trail, two playground areas and a lighted sand volleyball court.
+
+    Arnold Cypress Park: built in 1949, 14.55 acres at 8611 Watson St, with a half-mile walking path and three synthetic turf softball fields.
+
+
+    Source: City of Cypress (cypressca.org)
+
+
+    Comment VALUE and I''ll send you a value range for your home.
+
+
+    #Cypress #CypressCA #OrangeCounty #OCRealEstate #OCHomes #CypressRealEstate'
+  linkedin: 'Local context is part of every buyer and seller conversation.
+
+
+    The City of Cypress marks 70 years in 2026. Per the city, it was incorporated on July 24, 1956 as Dairy City, and residents voted 208 to 41 in an Aug. 6, 1957 straw ballot to rename it Cypress. City parks include Oak Knoll Park (22 acres, 9600 Graham St) and Arnold Cypress Park (built 1949, 14.55 acres, 8611 Watson St).
+
+
+    Takeaway: a city''s own pages are the best source for the neighborhood facts clients ask about.
+
+
+    What local detail do your clients ask about most?
+
+
+    Source: City of Cypress (cypressca.org)
+
+
+    #RealEstate #OrangeCounty #LocalMarket'
+media_src:
+- https://export-download.canva.com/SpV-Y/DAHcsVSpV-Y/-1/0/0001-2668906909987812278.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T205717Z&X-Amz-Expires=79746&X-Amz-Signature=e0d01dd794f7a612ba23b85b5326b70e0e55652a698181039f3a6db94c4010da&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2019%3A06%3A23%20GMT
+- https://export-download.canva.com/SpV-Y/DAHcsVSpV-Y/-1/0/0002-2668906909987812278.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T180323Z&X-Amz-Expires=89227&X-Amz-Signature=ac39ea843515d89c39b69c6b5f4bafc732f54ddb33c99d41e38c04cab4c777e6&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2018%3A50%3A30%20GMT
+- https://export-download.canva.com/SpV-Y/DAHcsVSpV-Y/-1/0/0003-2668906909987812278.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T175713Z&X-Amz-Expires=93155&X-Amz-Signature=c2b62d5b50c943e27a159c2aaddbf20e632cf0150355cc0b3aecf69524f3ce54&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2019%3A49%3A48%20GMT
+- https://export-download.canva.com/SpV-Y/DAHcsVSpV-Y/-1/0/0004-2668906909987812278.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T020241Z&X-Amz-Expires=60724&X-Amz-Signature=604bf10457a31875b82c113a56723df827f0e1c7aa07b5a0cc715a27d3753397&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2018%3A54%3A45%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

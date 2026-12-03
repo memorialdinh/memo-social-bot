@@ -1,0 +1,71 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva carousel living in Torrance the rules: short-term rentals (30 days or less) in residential zones only as a home share with host on site, STR permit plus business license (TMC 92.43); ADUs and JADUs no rentals under 30 days (Ord. O-3954, Oct 2025), JADU max 500 sq ft; city pre-approved ADU plans 798 and 751 sq ft at the Permit Center'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Living in Torrance: The rules.'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/7PAEvSYrS_Oixxs
+sources:
+- https://torranceca.gov/our-city/community-development/planning-division/permits-applications/short-term-rentals
+- https://www.torranceca.gov/our-city/community-development/planning-division/accessory-dwelling-units
+- https://www.torranceca.gov/our-city/community-development/building-safety-division/pre-approved-accessory-dwelling-units
+captions:
+  default: 'Thinking about renting out space in Torrance? Know the city rules first.
+
+
+    Short-term rentals (30 days or less): in residential zones, only as a home share with the host living on site. You need a city STR permit and a business license (TMC 92.43).
+
+    ADUs and JADUs can''t be rented for less than 30 days (Ordinance O-3954, adopted Oct 2025). A JADU is capped at 500 sq ft.
+
+    Building one? The city lists pre-approved ADU plans (798 and 751 sq ft, 2 bedrooms). Ask at the Permit Center, 3031 Torrance Blvd.
+
+
+    Source: City of Torrance Planning Division (as of Dec 3, 2026)
+
+
+    DM me ''INVEST'' and I''ll send you my ADU checklist.
+
+
+    #Torrance #TorranceRealEstate #SouthBayHomes #ADU #RealEstateInvesting #LACounty'
+  linkedin: 'City rules matter as much as state law for owners planning to rent out space.
+
+
+    In Torrance, per the city''s Planning Division: short-term rentals (30 days or less) in residential zones are allowed only as a home share with a host living on site, and need a city STR permit and a business license (TMC 92.43). Under Ordinance O-3954 (October 2025), ADUs and JADUs may not be rented for less than 30 days, and a JADU is capped at 500 sq ft. The city also lists two pre-approved ADU plans, 798 and 751 sq ft.
+
+
+    Takeaway: in Torrance, an ADU plan should assume 30-day-plus rentals, not nightly stays. Confirm specifics with the city and an attorney.
+
+
+    Are your investor clients running ADU numbers on monthly rents?
+
+
+    Source: City of Torrance (torranceca.gov)
+
+
+    #RealEstate #ADU #RealEstateInvesting'
+media_src:
+- https://export-download.canva.com/0q6mM/DAHcsc0q6mM/-1/0/0001-6390006103365941290.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T175603Z&X-Amz-Expires=92662&X-Amz-Signature=52e27999ddc3d943b2d00db0f09ebce6f4533d641f50c6f4d26fcc3be113becd&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2019%3A40%3A25%20GMT
+- https://export-download.canva.com/0q6mM/DAHcsc0q6mM/-1/0/0002-6390006103365941290.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T231844Z&X-Amz-Expires=70810&X-Amz-Signature=280437b92897f77d541919c53091b82aa1ad9cf5e1e243fca9ca522cf27de7f4&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2018%3A58%3A54%20GMT
+- https://export-download.canva.com/0q6mM/DAHcsc0q6mM/-1/0/0003-6390006103365941290.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T215340Z&X-Amz-Expires=76435&X-Amz-Signature=2d852ba47c4923595146e89e99fc754329819777ee3ea9f3e0861b14c6dc4305&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2019%3A07%3A35%20GMT
+- https://export-download.canva.com/0q6mM/DAHcsc0q6mM/-1/0/0004-6390006103365941290.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T123229Z&X-Amz-Expires=25835&X-Amz-Signature=5a37b2e8987439036cd821f0258018a5d7b1861968108d07e9811788ef1a1344&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2019%3A43%3A04%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

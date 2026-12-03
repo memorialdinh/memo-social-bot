@@ -1,0 +1,71 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: seller_education
+topic: 'Canva carousel LA County documentary transfer tax when you sell: county $0.55 per $500 ($1.10 per $1,000, $880 on $800,000), city taxes on top (Redondo Beach $2.20 per $1,000, City of LA $2.25 per $500 with higher tiers above $5.3M since 7/1/25), county and city tax listed separately on page 1 of the deed (LA County RR/CC)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Selling in LA County? Know your transfer tax.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/4z2_pnaVoaZQxxz
+sources:
+- https://www.lavote.gov/home/records/property-document-recording/documentary-transfer-taxes
+captions:
+  default: 'Selling in LA County? There''s a transfer tax line on your closing statement. Here''s how it''s figured.
+
+
+    LA County charges $0.55 per $500 of value. That''s $1.10 per $1,000, so an $800,000 sale = $880.
+
+    Some cities add their own tax on top. Redondo Beach: $2.20 per $1,000. City of LA: $2.25 per $500, with higher tiers above $5.3M (since 7/1/25).
+
+    The county and city amounts have to be listed separately on page 1 of the deed.
+
+    Ask escrow to put both on your net sheet early.
+
+
+    Source: LA County Registrar-Recorder/County Clerk (lavote.gov)
+
+
+    Comment SELLER and I''ll send you a net sheet.
+
+
+    #LARealEstate #LosAngelesCounty #SellingAHome #RedondoBeach #SouthBayHomes #LongBeach #Torrance'
+  linkedin: 'One closing-statement line LA County sellers often ask about: the documentary transfer tax.
+
+
+    Per the LA County Registrar-Recorder/County Clerk, the county rate is $0.55 per $500 of value ($1.10 per $1,000), or $880 on an $800,000 sale. Some cities levy their own tax on top: Redondo Beach is listed at $2.20 per $1,000, and the City of LA at $2.25 per $500, with higher tiers above $5.3M as of 7/1/25. County and city tax must be shown separately on the deed.
+
+
+    Takeaway: confirm the city rate before you estimate a seller''s net. Who pays is set by the contract, so loop in escrow and an attorney.
+
+
+    How early do you put transfer tax on a seller''s net sheet?
+
+
+    Source: LA County Registrar-Recorder/County Clerk (lavote.gov)
+
+
+    #RealEstate #HomeSelling #LosAngeles'
+media_src:
+- https://export-download.canva.com/DAQFA/DAHcsUDAQFA/-1/0/0001-2960514986060794735.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T060550Z&X-Amz-Expires=48781&X-Amz-Signature=922db9fde9c9e6d7ccc6e4bad214376ed12bb0ea444cceb7abb54edd75b78aef&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2019%3A38%3A51%20GMT
+- https://export-download.canva.com/DAQFA/DAHcsUDAQFA/-1/0/0002-2960514986060794735.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T193603Z&X-Amz-Expires=86792&X-Amz-Signature=43a1382047ede182b0429ecfce93678c79ffff1309c470c33f677bf141be94bc&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2019%3A42%3A35%20GMT
+- https://export-download.canva.com/DAQFA/DAHcsUDAQFA/-1/0/0003-2960514986060794735.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T032751Z&X-Amz-Expires=58596&X-Amz-Signature=feecab6eac270fee2e55c4f23d1feb5deb81173b8a6b9538f341ce080207a293&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2019%3A44%3A27%20GMT
+- https://export-download.canva.com/DAQFA/DAHcsUDAQFA/-1/0/0004-2960514986060794735.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T054712Z&X-Amz-Expires=48189&X-Amz-Signature=32d68d8a001ccedc3c54e43ba1609f3ad75081efbfb21b2c4da4a1640e491bdc&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2019%3A10%3A21%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
