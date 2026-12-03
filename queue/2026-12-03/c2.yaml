@@ -50,7 +50,19 @@ captions:
 
 
     #RealEstate #LongBeach #PropertyManagement'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17930490093439017'
+    at: '2026-12-03T12:16:02-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1195803760113722'
+    at: '2026-12-03T12:16:13-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7534349808824635392
+    at: '2026-12-03T12:16:16-08:00'
 media:
   instagram: &id001
   - queue/2026-12-03/media/c2-1.jpg
