@@ -12,48 +12,92 @@ design:
   stat_value: +0.1% to +2.4%
   stat_label: Typical home value change, five service cities, Jan 31 to Oct 31 2026. Zillow ZHVI
   points:
-  - 'Cerritos +2.4%. Cypress +2.1%.'
-  - 'Lakewood +0.8%. Torrance +0.4%.'
-  - 'Gardena +0.1% — essentially flat.'
+  - Cerritos +2.4%. Cypress +2.1%.
+  - Lakewood +0.8%. Torrance +0.4%.
+  - Gardena +0.1% — essentially flat.
   - ZHVI is a smoothed index of typical values.
   cta: DM 'VALUE' for your city's numbers
 captions:
-  default: |-
-    Ten months of 2026 are on the books. Here is what typical home values did across the cities I work in.
+  default: 'Ten months of 2026 are on the books. Here is what typical home values did across the cities I work in.
+
 
     Jan 31 to Oct 31, 2026:
 
+
     Cerritos +2.4%
+
     Cypress +2.1%
+
     Lakewood +0.8%
+
     Torrance +0.4%
+
     Gardena +0.1%
 
-    That is ten months to move less than a normal month's worth of noise in a few of these cities.
 
-    What it means in practice: if you have been waiting for a number to change before you make a decision, it mostly didn't. The thing that changed this year was your own situation, not the index.
+    That is ten months to move less than a normal month''s worth of noise in a few of these cities.
+
+
+    What it means in practice: if you have been waiting for a number to change before you make a decision, it mostly didn''t. The thing that changed this year was your own situation, not the index.
+
 
     One caveat worth saying out loud. ZHVI is a smoothed index of typical values across a whole city. It is an estimate, not an appraisal, and it is not your house. Two homes on the same street can sit on opposite sides of a city average.
 
+
     Source: Zillow Home Value Index, zillow.com/research/data, values as of Oct 31, 2026
 
-    DM me 'VALUE' and I'll pull the numbers for your city.
 
-    #LongBeachRealEstate #LakewoodCA #TorranceRealEstate #CerritosCA #CypressCA #GardenaCA #SouthBayHomes
-  linkedin: |-
-    A quiet data point from the first ten months of 2026 in southeast LA County and north Orange County.
+    DM me ''VALUE'' and I''ll pull the numbers for your city.
 
-    Zillow's Home Value Index, Jan 31 to Oct 31, 2026: Cerritos +2.4%, Cypress +2.1%, Lakewood +0.8%, Torrance +0.4%, Gardena +0.1%. Ten months, and three of those five cities moved less than a percentage point.
+
+    #LongBeachRealEstate #LakewoodCA #TorranceRealEstate #CerritosCA #CypressCA #GardenaCA #SouthBayHomes'
+  linkedin: 'A quiet data point from the first ten months of 2026 in southeast LA County and north Orange County.
+
+
+    Zillow''s Home Value Index, Jan 31 to Oct 31, 2026: Cerritos +2.4%, Cypress +2.1%, Lakewood +0.8%, Torrance +0.4%, Gardena +0.1%. Ten months, and three of those five cities moved less than a percentage point.
+
 
     ZHVI is a smoothed, seasonally adjusted index of typical values for a whole city. It is an estimate, not an appraisal, and city-level movement says nothing definitive about any individual property.
 
+
     Takeaway: for anyone advising clients who have been waiting on the market to make their decision for them, flat is its own answer. The variable that actually moved this year was household circumstance, not the index.
+
 
     What are you seeing at the street level versus the city average?
 
+
     Source: Zillow Research, values as of Oct 31, 2026
 
-    #RealEstate #HousingMarket #LosAngeles
+
+    #RealEstate #HousingMarket #LosAngeles'
   tiktok: ten months of 2026 and typical values barely moved. cerritos +2.4%, cypress +2.1%, lakewood +0.8%, torrance +0.4%, gardena +0.1%. zillow zhvi, jan 31 to oct 31.
 sources:
 - https://www.zillow.com/research/data/
+status: {}
+media:
+  instagram: queue/2026-12-04/media/r2-instagram.mp4
+  facebook: queue/2026-12-04/media/r2-facebook.mp4
+  linkedin: queue/2026-12-04/media/r2-linkedin.mp4
+schedule:
+  facebook: 2026-12-04T21:05-08:00
+  instagram: 2026-12-04T21:09-08:00
+  linkedin: 2026-12-04T21:03-08:00
+rendered:
+  instagram:
+    theme: carbon
+    deco: split
+    side: left
+    center: true
+    template: stat
+  facebook:
+    theme: aurum
+    deco: glow
+    side: left
+    center: true
+    template: stat
+  linkedin:
+    theme: silver
+    deco: rules
+    side: left
+    center: false
+    template: stat
