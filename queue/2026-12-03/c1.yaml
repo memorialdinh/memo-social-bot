@@ -50,7 +50,19 @@ captions:
 
 
     #RealEstate #RealEstateInvesting #California'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18501219160128031'
+    at: '2026-12-03T07:16:38-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1195566200137478'
+    at: '2026-12-03T07:16:47-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7534274459537555457
+    at: '2026-12-03T07:16:51-08:00'
 media:
   instagram: &id001
   - queue/2026-12-03/media/c1-1.jpg

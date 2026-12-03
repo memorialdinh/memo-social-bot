@@ -17,7 +17,15 @@ design:
   reveal: false
   cta: Reply 'RATES' with your answer
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18096156959698008'
+    at: '2026-12-03T07:17:06-08:00'
+  facebook:
+    state: posted
+    id: '2377729789645476'
+    at: '2026-12-03T07:17:10-08:00'
 media:
   instagram: queue/2026-12-03/media/s1-instagram.jpg
   facebook: queue/2026-12-03/media/s1-facebook.jpg
