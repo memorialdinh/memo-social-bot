@@ -70,7 +70,19 @@ captions:
     #RealEstate #HomeSelling #RealEstateTips'
   tiktok: want to be live in january? the order you do this in matters more than the date.
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18130086347005344'
+    at: '2026-12-02T21:16:07-08:00'
+  facebook:
+    state: posted
+    id: '4530747510475801'
+    at: '2026-12-02T21:16:20-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7534123362181341184
+    at: '2026-12-02T21:16:27-08:00'
 media:
   instagram: queue/2026-12-02/media/r2-instagram.mp4
   facebook: queue/2026-12-02/media/r2-facebook.mp4
