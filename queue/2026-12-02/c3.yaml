@@ -54,7 +54,19 @@ captions:
 
 
     #RealEstate #SouthBay #LosAngeles'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18132905816486833'
+    at: '2026-12-02T18:16:38-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1194980590196039'
+    at: '2026-12-02T18:16:49-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7534078171076366336
+    at: '2026-12-02T18:16:52-08:00'
 media:
   instagram: &id001
   - queue/2026-12-02/media/c3-1.jpg
