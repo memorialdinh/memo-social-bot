@@ -1,0 +1,21 @@
+id: s1
+kind: story
+track: seller_education
+topic: Teaser quiz for r1 on when a reassessment takes effect after a home changes hands, answered by DM
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: QUICK QUIZ
+  headline: You bought. When does the *reassessment* start?
+  subhead: General information, not tax advice.
+  options:
+  - On closing day
+  - First of the next month
+  - January 1
+  answer: B
+  explain: Reassessed as of the first day of the month after the sale. LA County, CA BOE.
+  reveal: false
+  cta: Reply 'SELLER' with your answer
+sources:
+- https://www.propertytax.lacounty.gov/Home/SupplementalSecuredProperty

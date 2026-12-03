@@ -1,0 +1,69 @@
+id: r1
+kind: reel
+track: seller_education
+topic: The supplemental property tax bill after you buy, reassessment as of the first day of the month following a change in ownership, net supplemental assessment prorated to the end of the fiscal year June 30, in addition to the annual bill, can be a refund, two bills if the sale happens January through May, LA County and CA BOE
+time: auto
+approved: true
+design:
+  template: process
+  kicker: AFTER YOU BUY
+  headline: The tax bill *after* the tax bill.
+  subhead: General information, not tax advice. Ask your own CPA.
+  steps:
+  - when: Step 1
+    title: The sale records
+    detail: Ownership changes hands and the county is notified.
+  - when: Step 2
+    title: A new clock starts
+    detail: Reassessment is as of the first of the next month.
+  - when: Step 3
+    title: The Assessor does the math
+    detail: New value minus old value, prorated to June 30.
+  - when: Step 4
+    title: A separate bill arrives
+    detail: On top of the annual bill. Sometimes a refund.
+  - when: Watch out
+    title: Sometimes it is two
+    detail: Close January through May and two supplemental bills follow.
+  cta: DM 'SELLER' and I'll walk you through it
+captions:
+  default: |-
+    You bought the house. The annual property tax bill shows up. Then a second bill arrives with a word on it nobody explained: supplemental.
+
+    It is not a mistake, and it is not a second copy. Here is what it actually is.
+
+    California reassesses a property as of the first day of the month following a change in ownership. The Assessor takes the new assessed value, subtracts the old one, and prorates that difference from that date to the end of the fiscal year, which runs July 1 through June 30.
+
+    That prorated amount is the supplemental bill. It comes in addition to the annual bill, not instead of it.
+
+    Two things most people find out the hard way:
+
+    If your new value came in lower than the old one, the supplemental can be a refund instead of a bill.
+
+    And if the sale happened between January 1 and May 31, you get two supplemental bills: one for the rest of that fiscal year, one for the next full year.
+
+    Your lender's impound account was usually set up on the old bill, so this one often lands on you directly. Open it. Don't assume escrow or your lender handled it.
+
+    Source: LA County propertytax.lacounty.gov and the California Board of Equalization, read Dec 2, 2026
+
+    DM me 'SELLER' and I'll walk you through what to expect after closing.
+
+    #LongBeachRealEstate #LakewoodCA #TorranceRealEstate #CerritosCA #SouthBayHomes #PropertyTax #HomeOwnerTips
+  linkedin: |-
+    The supplemental property tax bill is the single most common "what is this?" call I get after a closing, and it is worth knowing before the client opens the envelope.
+
+    Per the California Board of Equalization and LA County: California reassesses a property as of the first day of the month following a change in ownership. The Assessor subtracts the prior assessed value from the new assessed value and prorates the difference from that date to the end of the fiscal year, July 1 through June 30. That prorated figure becomes a supplemental bill issued in addition to the annual secured bill.
+
+    Two details that change the conversation. A reassessment downward produces a supplemental refund rather than a bill. And an ownership change between January 1 and May 31 generates two supplemental assessments: one covering the remainder of the current fiscal year, one covering the next full fiscal year.
+
+    Takeaway: impound accounts are typically funded off the prior assessment, so this bill frequently reaches the owner directly. Setting the expectation at closing costs nothing and prevents a delinquency.
+
+    Do you cover this in your post-closing handoff?
+
+    Source: CA Board of Equalization and LA County, read Dec 2, 2026
+
+    #RealEstate #PropertyTax #HomeBuying
+  tiktok: the second property tax bill after you buy is called supplemental. california reassesses as of the first of the month after the sale, and it comes on top of the annual bill.
+sources:
+- https://www.propertytax.lacounty.gov/Home/SupplementalSecuredProperty
+- https://boe.ca.gov/PropTaxes/Supplemental-Assessment/

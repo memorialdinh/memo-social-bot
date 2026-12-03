@@ -1,0 +1,18 @@
+id: s2
+kind: story
+track: buyer_education
+topic: What close of escrow and recording actually mean and why the day you sign is not the day you own it, no figure stated
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: REAL ESTATE 101
+  headline: Signing day is not *closing* day.
+  subhead: General information, not legal advice.
+  term: Close of escrow
+  pos: noun · purchase transaction
+  definition: The day the deed records with the county and the funds are released.
+  why: Recording is the step that puts your name on the county's record.
+  example: Sign Monday, record Wednesday. Wednesday is the day it is yours.
+  cta: DM 'BUYER' for my closing-week list
+sources: []
