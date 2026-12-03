@@ -11,7 +11,15 @@ design:
   subhead: Finding it out is a conversation, not a commitment.
   cta: DM 'BUYER' to map your numbers
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18156865348545640'
+    at: '2026-12-03T10:15:21-08:00'
+  facebook:
+    state: posted
+    id: '1849036179695761'
+    at: '2026-12-03T10:15:26-08:00'
 media:
   instagram: queue/2026-12-03/media/s2-instagram.jpg
   facebook: queue/2026-12-03/media/s2-facebook.jpg
