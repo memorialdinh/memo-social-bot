@@ -40,3 +40,36 @@ agent's wording, layout or colors.
    theprestige.luxe, gold "Book 15 minutes", disclaimer line, "Not a commitment to lend.", "Equal Housing Opportunity."
 
 Never say renting is a waste or that buying is always better; never promise approval, rates or appreciation.
+
+## Facts: only these sources (Memo, Dec 4 2026: "make sure everything is factual and reliable source")
+Every number and rule on the slides and in the captions comes from one of these, re-opened TODAY, with the exact
+URL in `sources:`. If a source can't be opened or doesn't say it, the line is left out.
+| Fact | Source (verified Dec 4 2026) |
+|---|---|
+| 30-yr fixed rate + week | Freddie Mac PMMS — https://www.freddiemac.com/pmms |
+| Loan, prices, principal paid, rent total | `python3 tools/buyer_math.py` (standard amortization) — never by hand |
+| FHA down payment "as low as 3.5 percent" | HUD — https://www.hud.gov/sites/dfiles/Housing/documents/SF-Marketing-Outreach-Mat1.pdf |
+| FHA upfront MIP 1.75% of base loan | HUD Mortgagee Letter 2023-05 — https://archives.hud.gov/news/2024/2023-05hsgml.pdf |
+| FHA county loan limit | HUD limits lookup — https://entp.hud.gov/idapp/html/hicostlook.cfm |
+| Property tax: 1% + voter-approved bonded debt | CA BOE Publication 29 (Mar 2025) — https://www.boe.ca.gov/proptaxes/pdf/pub29.pdf |
+| City median/typical value (last 3 months only) | C.A.R. (car.org) market data, else Zillow/Redfin/Realtor.com data page, named on the slide with its month |
+Never use another agent's post, a lender's marketing page, a blog, news recap or an AI answer as a source.
+Wording: "as low as 3.5% down" (never "only 3.5%" or "you qualify"); "about"/"~" on every price; no credit-score
+claims; never say rates will fall/rise or values will go up; never call renting a waste.
+
+## Disclaimer (every Buyer Math carousel)
+Slide 4, small white text above the footer, all of it, never shortened:
+"Estimates for illustration only, principal & interest at the rate shown. Your rate, payment and approval depend on
+credit, loan program and lender. Taxes, insurance, HOA and mortgage insurance are extra. Home value changes not
+counted. General info only, not legal, tax or lending advice. Info as of <Mon YYYY>. Verify with the official source.
+Not a commitment to lend. Equal Housing Opportunity."
+Slides 2-3 each carry "Estimates." next to the numbers. Caption: add the line "Estimates only. Your numbers depend on
+your credit, loan and lender. Not a commitment to lend." before the hashtags (the bot then appends the full
+compliance footer from config.yaml).
+
+## Fact-check gate (before queuing)
+1. Re-run tools/buyer_math.py and compare every number on the slide thumbnails AND in both captions to its output.
+2. Spawn a separate fact-check agent that has NOT seen your reasoning: give it only the slide text, captions and the
+   `sources:` URLs; it re-opens each URL and returns PASS/FAIL per claim with the quote it found.
+3. Any FAIL: fix it or remove the claim, then re-check. Still failing after two tries: don't queue it; tell Memo why.
+4. Confirm the full disclaimer is readable on slide 4 in the exported JPG.
