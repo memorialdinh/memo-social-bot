@@ -80,6 +80,9 @@ On carousel days write only `s1`, `s2`. The day is then 3 feed items (the 3 caro
 The Wed/Sun Spotlight pauses with the reels (it is reels-only). The weekly 15-minute offer rides a carousel caption CTA.
 If a carousel is missing, fill its slot with a `p` post at the same time (never an `r`).
 This paragraph overrides every other instruction in this brief to write reels.
+**Memo, Dec 4 2026: Buyer Math carousels, twice a week** (first one $4,000/month). Full rules in
+knowledge/buyer-math.md: on TARGET Sundays and Wednesdays, the Canva carousel task makes c3 a Buyer Math carousel
+(numbers from tools/buyer_math.py and Freddie Mac PMMS). This overrides that task's c1/c3 rotation on those days.
 This paragraph overrides the Nov 25 paragraph above and the "Canva carousels (Nov 18)" bullet below where they conflict.
 
 **Memo cut the volume on Nov 12, 2026:** "Slow down on posting on my social media, I
