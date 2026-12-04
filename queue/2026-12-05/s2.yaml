@@ -16,3 +16,23 @@ design:
   example: Two siblings want to sell. One wants to stay. Nobody will sign.
   cta: DM 'SELLER' for my inherited-home list
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-05/media/s2-instagram.jpg
+  facebook: queue/2026-12-05/media/s2-facebook.jpg
+schedule:
+  facebook: 2026-12-05T10:05-08:00
+  instagram: 2026-12-05T10:10-08:00
+rendered:
+  instagram:
+    theme: silver
+    deco: monogram
+    side: right
+    center: false
+    template: explainer
+  facebook:
+    theme: graphite
+    deco: monogram
+    side: left
+    center: false
+    template: explainer

@@ -76,3 +76,31 @@ captions:
   tiktok: 'october new listings: long beach 236, torrance 88, el segundo 4. same county, completely different month. #realestate #longbeach #torrance #housingmarket #realestatetips'
 sources:
 - https://www.realtor.com/research/data/
+status: {}
+media:
+  instagram: queue/2026-12-05/media/r1-instagram.mp4
+  facebook: queue/2026-12-05/media/r1-facebook.mp4
+  linkedin: queue/2026-12-05/media/r1-linkedin.mp4
+schedule:
+  facebook: 2026-12-05T09:07-08:00
+  instagram: 2026-12-05T09:05-08:00
+  linkedin: 2026-12-05T09:03-08:00
+rendered:
+  instagram:
+    theme: slate
+    deco: halo
+    side: left
+    center: true
+    template: stat
+  facebook:
+    theme: aurum
+    deco: frame
+    side: left
+    center: false
+    template: stat
+  linkedin:
+    theme: silver
+    deco: monogram
+    side: left
+    center: true
+    template: stat
