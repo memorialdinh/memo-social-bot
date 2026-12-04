@@ -1,0 +1,75 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: buyer_education
+topic: 'Canva carousel Buyer Math what 4,000 a month buys you at 7.21 percent Freddie Mac PMMS week of Dec 3 2026: loan about 589,000, price about 654,000 with 10 percent down, about 736,000 with 20 percent down; property tax 1 percent plus voter-approved bonds (CA BOE Pub 29) plus insurance HOA mortgage insurance; 5 years rent 240,000 vs about 33,300 principal paid down'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: What $4,000 a month buys you
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/bdm9kbor2gu297l
+sources:
+- https://www.freddiemac.com/pmms
+- https://www.boe.ca.gov/proptaxes/pdf/pub29.pdf
+captions:
+  default: 'What does $4,000 a month actually buy? I ran it backwards.
+
+
+    At 7.21% (Freddie Mac 30-yr fixed average, week of Dec 3, 2026), $4,000 a month in principal & interest supports a loan of about $589,000.
+
+    With 10% down, that''s a price around $654,000. With 20% down, around $736,000.
+
+    Then add property tax (California''s base is 1% of taxable value plus voter-approved bonds), insurance, any HOA and mortgage insurance.
+
+    Same $4,000 as rent for 5 years: $240,000 paid, $0 principal. The mortgage: about $33,300 of principal paid down in those 5 years (home value changes not counted).
+
+
+    Source: Freddie Mac PMMS; CA BOE Publication 29
+
+
+    DM me ''RATES'' and I''ll run your real numbers.
+
+
+    Estimates only. Your numbers depend on your credit, loan and lender. Not a commitment to lend.
+
+
+    #SoCalRealEstate #LongBeachRealEstate #FirstTimeHomeBuyer #LACountyHomes #OrangeCountyHomes #MortgageRates #SouthBayHomes'
+  linkedin: 'A useful exercise with buyers: start from the payment, not the price.
+
+
+    At 7.21% (Freddie Mac PMMS 30-year fixed average, week of Dec 3, 2026), $4,000 a month in principal and interest supports a loan of about $589,000. That is a price of about $654,000 with 10% down or about $736,000 with 20% down, before property tax (in California, 1% of taxable value plus voter-approved bonded debt, per CA BOE Publication 29), insurance, HOA and mortgage insurance. Over five years, the same $4,000 as rent is $240,000 with no principal; the mortgage pays down about $33,300 of principal. Estimates only, not a commitment to lend.
+
+
+    Takeaway: a payment-first conversation sets a realistic price range before anyone falls for a listing.
+
+
+    Do your buyers start with a price or a payment?
+
+
+    Source: Freddie Mac PMMS; CA BOE Publication 29
+
+
+    #RealEstate #Mortgage #HomeBuying'
+media_src:
+- https://export-download.canva.com/CvgfQ/DAHcyVCvgfQ/-1/0/0002-2051913867634080411.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T115126Z&X-Amz-Expires=27540&X-Amz-Signature=dc6792a085f077f0722dfbfea5a648f8abd59f391e2659f926f739c648dc2f84&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2004%20Dec%202026%2019%3A30%3A26%20GMT
+- https://export-download.canva.com/CvgfQ/DAHcyVCvgfQ/-1/0/0003-2051913867634080411.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T215334Z&X-Amz-Expires=79495&X-Amz-Signature=03656f0bc525c5d19a50746765ea5f4994346ddcd5662d486df55b90a2441a13&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2004%20Dec%202026%2019%3A58%3A29%20GMT
+- https://export-download.canva.com/CvgfQ/DAHcyVCvgfQ/-1/0/0004-2051913867634080411.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T095804Z&X-Amz-Expires=33876&X-Amz-Signature=ada29bc20e7eb7551758877f6a399918ee1554c65c871b8ae4594f0a78c277af&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2004%20Dec%202026%2019%3A22%3A40%20GMT
+- https://export-download.canva.com/CvgfQ/DAHcyVCvgfQ/-1/0/0005-2051913867634080411.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T211641Z&X-Amz-Expires=80741&X-Amz-Signature=9da7cedbb09a7a2a16a34fe19f501a15723efe28ac442142dc01d376e91e55f4&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2004%20Dec%202026%2019%3A42%3A22%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

@@ -1,0 +1,74 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: investment
+topic: 'Canva carousel 1031 exchange clock for rental sellers: real property held for business or investment only, not a home used solely as a personal residence or property held primarily for sale; identify replacement within 45 days, receive within 180 days or by the tax return due date with extensions if earlier; cash or other property received is recognized gain up to the amount received; report on Form 8824 with the return; IRS Instructions for Form 8824 (2026)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Selling a rental? Know the 1031 clock.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/o507pfq9twtx708
+sources:
+- https://www.irs.gov/pub/irs-prior/i8824--2026.pdf
+captions:
+  default: 'Selling a rental and buying another? The 1031 clock starts the day you transfer the old property.
+
+
+    Section 1031 covers real property held for business or investment. Not a home used solely as your personal residence, and not property held primarily for sale.
+
+    Identify the replacement within 45 days after you transfer the old property.
+
+    Receive it within 180 days, or by your tax return due date (with extensions) if that comes first.
+
+    Cash or other property you receive can trigger taxable gain, up to the amount received. The exchange gets reported on IRS Form 8824 with your return.
+
+
+    Talk to your CPA before you list, not after.
+
+
+    Source: IRS, Instructions for Form 8824 (2026)
+
+
+    DM me ''SELLER'' and let''s map your timeline.
+
+
+    #LongBeachRealEstate #SouthBayRealEstate #1031Exchange #RealEstateInvesting #LACountyHomes #OrangeCountyRealEstate #InvestmentProperty'
+  linkedin: 'Two deadlines decide most 1031 exchanges, and both start the day the old property transfers.
+
+
+    Per the IRS Instructions for Form 8824 (2026): Section 1031 applies only to exchanges of real property held for use in a trade or business or for investment. The replacement must be identified within 45 days and received within 180 days, or by the due date of the tax return (with extensions) if that is earlier. Money or other property received is recognized as gain to that extent, and the exchange is reported on Form 8824.
+
+
+    Takeaway: the exchange plan (CPA, qualified intermediary, replacement search) belongs before the listing goes live, not after.
+
+
+    How early do your investor clients bring their CPA in?
+
+
+    Source: IRS, Instructions for Form 8824 (2026)
+
+
+    #RealEstate #1031Exchange #RealEstateInvesting'
+media_src:
+- https://export-download.canva.com/s8W7k/DAHcyQs8W7k/-1/0/0002-4057141599695953397.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T003650Z&X-Amz-Expires=68009&X-Amz-Signature=4b4aeba3cc3cc5bff7026f9f5fe23f09bd7b8b2d09da99b5c3924ad80aa9d413&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2004%20Dec%202026%2019%3A30%3A19%20GMT
+- https://export-download.canva.com/s8W7k/DAHcyQs8W7k/-1/0/0003-4057141599695953397.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T230612Z&X-Amz-Expires=74028&X-Amz-Signature=6bd0abb52edd999f964cafaefbb6e473288a07b5fb369530b3472b97558e4faa&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2004%20Dec%202026%2019%3A40%3A00%20GMT
+- https://export-download.canva.com/s8W7k/DAHcyQs8W7k/-1/0/0004-4057141599695953397.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T211426Z&X-Amz-Expires=80190&X-Amz-Signature=dbbbfaf6de06103d0199190c1bfa1d4816ea39d9665d91f13dba516c5b96af78&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2004%20Dec%202026%2019%3A30%3A56%20GMT
+- https://export-download.canva.com/s8W7k/DAHcyQs8W7k/-1/0/0005-4057141599695953397.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T013606Z&X-Amz-Expires=64128&X-Amz-Signature=b48aa9d944ec39a6785c5a6e0eadb44f9ed52357fe230fd2fcac0b69f8ebcb14&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2004%20Dec%202026%2019%3A24%3A54%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
