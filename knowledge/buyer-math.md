@@ -21,6 +21,8 @@ agent's wording, layout or colors.
 3. FHA: check the price is under that county's HUD FHA limit (https://entp.hud.gov/idapp/html/hicostlook.cfm);
    if not, drop the FHA line.
 4. Local price: the city's median sale price from Redfin/Zillow/Realtor.com data page or CAR.org, with month.
+   The figure must be from the last 3 months; if no source has one that recent, leave the median comparison
+   out of slide 3 (keep the cost add-ons) rather than use an older number.
    Say in plain words what the 10%-down price is close to there (e.g. "below Lakewood's median of $X:
    think condos and townhomes" / "near the median: a typical single-family home"). No made-up listings.
 5. Taxes: CA base property tax is 1% of assessed value (CA BOE, Prop 13) plus local voter-approved charges;
