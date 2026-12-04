@@ -47,6 +47,11 @@ routing:
 # Remove a platform here to go back to slides there.
 carousel_as_reel: [instagram, facebook]
 
+# Memo, Dec 4 2026: "pause the other reels that being post" -> the bot's own reels
+# (r1/r2/r3) don't post; carousels (kind: post) still go out as reels above.
+# Due items of a paused kind are marked "skipped". Set to [] to resume.
+paused_kinds: [reel]
+
 # Daily volume the content writer aims for.
 # Cut from 3 posts / 2 reels / 5 stories on Memo's instruction, Nov 12 2026:
 # "Slow down on posting on my social media, I think 3 a day is good."

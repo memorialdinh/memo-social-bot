@@ -132,6 +132,12 @@ def main():
             when = item.scheduled_at(plat)
             if not when or when > t:
                 continue
+            if item.kind in (CFG.get("paused_kinds") or []):
+                # Memo, Dec 4 2026: "pause the other reels". Skipped when due, so a
+                # reel still ahead of its time posts if the pause is lifted first.
+                if not a.dry_run:
+                    item.set_status(plat, state="skipped", detail=f"{item.kind}s paused (config paused_kinds)")
+                continue
             if item.needs_approval():
                 if item.state(plat) != "needs_approval":
                     item.set_status(plat, state="needs_approval")
