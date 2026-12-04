@@ -16,7 +16,15 @@ design:
   example: Sign Monday, record Wednesday. Wednesday is the day it is yours.
   cta: DM 'BUYER' for my closing-week list
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18225748504342523'
+    at: '2026-12-04T10:15:31-08:00'
+  facebook:
+    state: posted
+    id: '993440143440712'
+    at: '2026-12-04T10:15:35-08:00'
 media:
   instagram: queue/2026-12-04/media/s2-instagram.jpg
   facebook: queue/2026-12-04/media/s2-facebook.jpg
