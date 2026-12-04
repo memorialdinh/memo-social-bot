@@ -19,7 +19,15 @@ design:
   cta: Reply 'SELLER' with your answer
 sources:
 - https://www.propertytax.lacounty.gov/Home/SupplementalSecuredProperty
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18656048710048017'
+    at: '2026-12-04T07:16:22-08:00'
+  facebook:
+    state: posted
+    id: '1146233464972679'
+    at: '2026-12-04T07:16:28-08:00'
 media:
   instagram: queue/2026-12-04/media/s1-instagram.jpg
   facebook: queue/2026-12-04/media/s1-facebook.jpg
