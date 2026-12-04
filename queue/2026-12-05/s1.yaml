@@ -1,0 +1,21 @@
+id: s1
+kind: story
+track: market_update
+topic: Teaser quiz for r1 on how many homes came newly on the market in El Segundo in October 2026, answered by DM
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: QUICK QUIZ
+  headline: October in El Segundo. How many *new listings*?
+  subhead: Realtor.com residential data, October 2026.
+  options:
+  - 4 homes
+  - 24 homes
+  - 60 homes
+  answer: A
+  explain: Four. Realtor.com counted 4 newly listed homes in October 2026.
+  reveal: false
+  cta: Reply 'SELLER' with your answer
+sources:
+- https://www.realtor.com/research/data/

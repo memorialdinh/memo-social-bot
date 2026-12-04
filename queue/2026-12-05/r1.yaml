@@ -1,0 +1,78 @@
+id: r1
+kind: reel
+track: market_update
+topic: How many homes came newly on the market in October 2026 across the eight service cities, Long Beach 236 Torrance 88 Redondo Beach 60 Lakewood 40 Cerritos 36 Gardena 32 Cypress 24 El Segundo 4, Realtor.com October 2026
+time: auto
+approved: true
+design:
+  template: stat
+  kicker: MARKET UPDATE
+  headline: October's new listings, *city by city*.
+  subhead: Realtor.com residential data, October 2026. Counts, not a forecast.
+  stat_value: 4 to 236
+  stat_label: Homes newly listed, eight service cities, October 2026. Realtor.com
+  points:
+  - Long Beach 236. Torrance 88. Redondo Beach 60.
+  - Lakewood 40. Cerritos 36. Gardena 32.
+  - Cypress 24. El Segundo 4.
+  - New listings that month, not total homes for sale.
+  cta: Comment 'SELLER' to see your city
+captions:
+  default: 'Eight cities I work in. Here''s how many homes came newly on the market in October.
+
+
+    Long Beach 236
+
+    Torrance 88
+
+    Redondo Beach 60
+
+    Lakewood 40
+
+    Cerritos 36
+
+    Gardena 32
+
+    Cypress 24
+
+    El Segundo 4
+
+
+    That''s new listings for the month. Not everything sitting for sale, just what showed up.
+
+
+    The spread is the part worth keeping. Someone shopping in Long Beach saw a completely different October than someone shopping in El Segundo. Not better or worse. Just more of it.
+
+
+    And if you listed in a city near the bottom of that list, you had less company on the market than the county-level headlines would suggest.
+
+
+    That''s what October did. Where it goes next is a different conversation, and I won''t pretend to know.
+
+
+    Source: Realtor.com residential data, October 2026
+
+
+    Comment ''SELLER'' and I''ll pull the numbers for your city.
+
+
+    #LongBeachRealEstate #TorranceRealEstate #RedondoBeach #LakewoodCA #CerritosCA #SouthBayHomes #OrangeCountyRealEstate'
+  linkedin: 'New-listing counts are the number I put in front of a seller deciding between listing now and waiting.
+
+
+    Per Realtor.com residential data for October 2026, homes newly listed across the eight cities I work in: Long Beach 236, Torrance 88, Redondo Beach 60, Lakewood 40, Cerritos 36, Gardena 32, Cypress 24, El Segundo 4. These are new listings for the month, not active inventory.
+
+
+    Takeaway: supply is not a regional story, it is a city one. A competition conversation built on county-level numbers can miss the spread between two cities in the same county.
+
+
+    Which do you lead with when a seller asks what they are up against, new listings or active inventory?
+
+
+    Source: Realtor.com, October 2026
+
+
+    #RealEstate #HousingMarket #LosAngeles'
+  tiktok: 'october new listings: long beach 236, torrance 88, el segundo 4. same county, completely different month. #realestate #longbeach #torrance #housingmarket #realestatetips'
+sources:
+- https://www.realtor.com/research/data/

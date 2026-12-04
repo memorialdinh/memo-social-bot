@@ -1,0 +1,18 @@
+id: s2
+kind: story
+track: community
+topic: What a partition action is when several heirs inherit one house and cannot agree what to do with it and why the first call is an attorney not a listing, no statute cite no timeline no figure
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: REAL ESTATE 101
+  headline: Three heirs. One house. No *agreement*.
+  subhead: General information, not legal advice. Ask your own attorney.
+  term: Partition action
+  pos: noun · co-owned property
+  definition: A lawsuit one co-owner files when co-owners cannot agree what to do with the property.
+  why: It is the formal route when a deadlock will not break on its own.
+  example: Two siblings want to sell. One wants to stay. Nobody will sign.
+  cta: DM 'SELLER' for my inherited-home list
+sources: []
