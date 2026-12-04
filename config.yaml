@@ -41,6 +41,12 @@ routing:
   reel:  [instagram, facebook, linkedin, tiktok]
   story: [instagram, facebook]                      # LinkedIn/TikTok have no story API
 
+# Memo, Dec 4 2026: "Can the carousel be a reel as well" -> every Canva carousel
+# posts as a reel (its slides made into a video by bot/carousel_reel.py) on these
+# platforms, INSTEAD of the slide post. LinkedIn keeps the multi-image post.
+# Remove a platform here to go back to slides there.
+carousel_as_reel: [instagram, facebook]
+
 # Daily volume the content writer aims for.
 # Cut from 3 posts / 2 reels / 5 stories on Memo's instruction, Nov 12 2026:
 # "Slow down on posting on my social media, I think 3 a day is good."

@@ -70,6 +70,10 @@ Canva carousels, three a day, **replacing** other feed items (he chose "replace"
   the "Book 15 minutes" button. The Wed/Sun Spotlight takes `r1` or `r2`.
 - If a carousel is missing for a day (the task failed), fall back to the Nov 25 cadence above for the
   missing slots: `p2` at 07:05 for a missing `c1`, `r3` at 12:05 for a missing `c2`, `p1` for a missing `c3`.
+**Memo, Dec 4 2026: "Can the carousel be a reel as well"** — every carousel now posts on Instagram and Facebook as a
+**reel** made from its slides (bot/carousel_reel.py, run by the render step), instead of the slide post; LinkedIn keeps
+the slides. Nothing changes for the writer: still no p1/p2/r3 on carousel days, and the carousel still counts as one feed item.
+So `s1` teasers should say "Watch today's reel 👉" rather than "Swipe through".
 This paragraph overrides the Nov 25 paragraph above and the "Canva carousels (Nov 18)" bullet below where they conflict.
 
 **Memo cut the volume on Nov 12, 2026:** "Slow down on posting on my social media, I

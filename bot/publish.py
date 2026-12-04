@@ -45,6 +45,18 @@ def post_carousel(item: Item, plat: str, clients: dict) -> tuple[str, str]:
     cap = item.caption(plat)
     title = (item.d.get("design") or {}).get("headline", "").replace("*", "")
     m, li = clients["meta"], clients["linkedin"]
+    # Memo, Dec 4 2026: carousels post as reels on these platforms (bot/carousel_reel.py).
+    # No reel made yet (e.g. the Prepare run hasn't happened) -> the slides post as before.
+    reel = ROOT / item.d["reel_media"] if item.d.get("reel_media") else None
+    if reel and reel.exists() and plat in CFG.get("carousel_as_reel", []):
+        if plat == "instagram":
+            if not m.ready_ig():
+                return "waiting", "instagram keys not set"
+            return "posted", m.ig_reel(reel, cap)
+        if plat == "facebook":
+            if not m.ready_fb():
+                return "waiting", "facebook keys not set"
+            return "posted", m.fb_reel(reel, cap)
     if plat == "instagram":
         if not m.ready_ig():
             return "waiting", "instagram keys not set"

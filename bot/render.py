@@ -1560,7 +1560,11 @@ def _stamp(item: Item, plat: str):
 
 def render_item(item: Item, force: bool = False) -> list[str]:
     if item.is_carousel:
-        return []  # slides come finished from Canva (tools/fetch_media.py downloads them)
+        # Slides come finished from Canva (tools/fetch_media.py downloads them); the
+        # only thing made here is the reel version of them (bot/carousel_reel.py).
+        from .carousel_reel import attach
+        rel = attach(item, force)
+        return [rel] if rel else []
     made = []
     changed = False
     mdir = item.path.parent / "media"
