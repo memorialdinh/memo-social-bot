@@ -51,7 +51,19 @@ captions:
 
 
     #RealEstate #Gardena #PropertyManagement'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18042955613847246'
+    at: '2026-12-04T12:15:55-08:00'
+  facebook:
+    state: posted
+    id: '29117446697877333'
+    at: '2026-12-04T12:16:04-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7534712161554677760
+    at: '2026-12-04T12:16:08-08:00'
 media:
   instagram: &id001
   - queue/2026-12-04/media/c2-1.jpg

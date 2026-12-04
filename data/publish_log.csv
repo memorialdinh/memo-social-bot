@@ -790,3 +790,6 @@ at,day,item,kind,track,platform,result,remote_id,detail
 2026-12-04T07:15:20-08:00,2026-12-04,s1,story,seller_education,facebook,posted,1146233464972679,
 2026-12-04T10:15:22-08:00,2026-12-04,s2,story,buyer_education,instagram,posted,18225748504342523,
 2026-12-04T10:15:22-08:00,2026-12-04,s2,story,buyer_education,facebook,posted,993440143440712,
+2026-12-04T12:15:22-08:00,2026-12-04,c2,post,laws_and_updates,instagram,posted,18042955613847246,
+2026-12-04T12:15:22-08:00,2026-12-04,c2,post,laws_and_updates,facebook,posted,29117446697877333,
+2026-12-04T12:15:22-08:00,2026-12-04,c2,post,laws_and_updates,linkedin,posted,urn:li:ugcPost:7534712161554677760,
