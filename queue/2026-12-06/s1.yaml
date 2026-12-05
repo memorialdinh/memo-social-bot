@@ -19,3 +19,23 @@ design:
   cta: Reply 'INVEST' with your answer
 sources:
 - https://www.irs.gov/pub/irs-prior/i8824--2026.pdf
+status: {}
+media:
+  instagram: queue/2026-12-06/media/s1-instagram.jpg
+  facebook: queue/2026-12-06/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-12-06T07:05-08:00
+  instagram: 2026-12-06T07:09-08:00
+rendered:
+  instagram:
+    theme: slate
+    deco: rules
+    side: left
+    center: false
+    template: quiz
+  facebook:
+    theme: silver
+    deco: dots
+    side: left
+    center: false
+    template: quiz
