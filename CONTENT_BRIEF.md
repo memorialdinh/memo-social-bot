@@ -74,6 +74,8 @@ Canva carousels, three a day, **replacing** other feed items (he chose "replace"
 **reel** made from its slides (bot/carousel_reel.py, run by the render step), instead of the slide post; LinkedIn keeps
 the slides. Nothing changes for the writer: still no p1/p2/r3 on carousel days, and the carousel still counts as one feed item.
 So `s1` teasers should say "Watch today's reel 👉" rather than "Swipe through".
+**Memo, Dec 4 2026 (evening): "turn back to slides"** — carousels post as swipe-through slides again on Instagram and
+Facebook (config `carousel_as_reel: []`). `s1` teasers go back to "Swipe through today's post 👉". Overrides the paragraph above.
 **Memo, Dec 4 2026 (later): "pause the other reels that being post"** — the bot's own reels are PAUSED
 (config `paused_kinds: [reel]`; publish skips them). Until Memo says to resume: **write no `r1`, `r2` or `r3`**.
 On carousel days write only `s1`, `s2`. The day is then 3 feed items (the 3 carousel reels) + 2 stories.

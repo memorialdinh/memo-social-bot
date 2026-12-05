@@ -45,7 +45,9 @@ routing:
 # posts as a reel (its slides made into a video by bot/carousel_reel.py) on these
 # platforms, INSTEAD of the slide post. LinkedIn keeps the multi-image post.
 # Remove a platform here to go back to slides there.
-carousel_as_reel: [instagram, facebook]
+# Memo, Dec 4 2026 (later): "turn back to slides" -> carousels post as swipe-through
+# slides again on Instagram and Facebook. Add platforms back here to use reels again.
+carousel_as_reel: []
 
 # Memo, Dec 4 2026: "pause the other reels that being post" -> the bot's own reels
 # (r1/r2/r3) don't post; carousels (kind: post) still go out as reels above.
