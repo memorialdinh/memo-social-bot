@@ -73,7 +73,19 @@ captions:
   tiktok: ten months of 2026 and typical values barely moved. cerritos +2.4%, cypress +2.1%, lakewood +0.8%, torrance +0.4%, gardena +0.1%. zillow zhvi, jan 31 to oct 31.
 sources:
 - https://www.zillow.com/research/data/
-status: {}
+status:
+  instagram:
+    state: skipped
+    detail: reels paused (config paused_kinds)
+    at: '2026-12-04T21:15:29-08:00'
+  facebook:
+    state: skipped
+    detail: reels paused (config paused_kinds)
+    at: '2026-12-04T21:15:29-08:00'
+  linkedin:
+    state: skipped
+    detail: reels paused (config paused_kinds)
+    at: '2026-12-04T21:15:29-08:00'
 media:
   instagram: queue/2026-12-04/media/r2-instagram.mp4
   facebook: queue/2026-12-04/media/r2-facebook.mp4
