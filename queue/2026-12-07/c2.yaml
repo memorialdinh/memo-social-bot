@@ -1,4 +1,3 @@
-# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
 id: c2
 kind: post
 carousel: true
@@ -55,13 +54,15 @@ captions:
 
 
     #RealEstate #ShortTermRental #RealEstateInvesting'
-media_src:
-- https://export-download.canva.com/4QG0g/DAHc4c4QG0g/-1/0/0001-536452691069123862.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T042310Z&X-Amz-Expires=52879&X-Amz-Signature=bd5c83ff8a32e96243bb599458f20076eba583037e5ae13d1cd478b294845983&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A04%3A29%20GMT
-- https://export-download.canva.com/4QG0g/DAHc4c4QG0g/-1/0/0002-536452691069123862.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T110523Z&X-Amz-Expires=29445&X-Amz-Signature=22d2f8e6750fdbdd3dcfb55a4c773c36c91de719f87217b1bf90eb7caa915900&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A16%3A08%20GMT
-- https://export-download.canva.com/4QG0g/DAHc4c4QG0g/-1/0/0003-536452691069123862.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T124335Z&X-Amz-Expires=24034&X-Amz-Signature=d858b789b2d5def26ab94a5f4f20deb1c44fa5d5305bba7b79679fae0d69e52c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A24%3A09%20GMT
-- https://export-download.canva.com/4QG0g/DAHc4c4QG0g/-1/0/0004-536452691069123862.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T184257Z&X-Amz-Expires=90460&X-Amz-Signature=ccbe625b64f3a1e4ae8f68abbb163e2695135c746d99df6be6127f878b97e2f2&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A50%3A37%20GMT
 status: {}
-media: {}
+media:
+  instagram: &id001
+  - queue/2026-12-07/media/c2-1.jpg
+  - queue/2026-12-07/media/c2-2.jpg
+  - queue/2026-12-07/media/c2-3.jpg
+  - queue/2026-12-07/media/c2-4.jpg
+  facebook: *id001
+  linkedin: *id001
 rendered:
   instagram:
     template: carousel
@@ -72,3 +73,7 @@ rendered:
   linkedin:
     template: carousel
     theme: canva
+schedule:
+  facebook: 2026-12-07T12:05-08:00
+  instagram: 2026-12-07T12:05-08:00
+  linkedin: 2026-12-07T12:05-08:00
