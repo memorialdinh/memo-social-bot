@@ -16,7 +16,11 @@ design:
   example: Two siblings want to sell. One wants to stay. Nobody will sign.
   cta: DM 'SELLER' for my inherited-home list
 sources: []
-status: {}
+status:
+  facebook:
+    state: posted
+    id: '1403488641862484'
+    at: '2026-12-05T10:05:20-08:00'
 media:
   instagram: queue/2026-12-05/media/s2-instagram.jpg
   facebook: queue/2026-12-05/media/s2-facebook.jpg
