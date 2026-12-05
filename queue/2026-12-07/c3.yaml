@@ -1,0 +1,71 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: buyer_education
+topic: 'Canva carousel LA County property tax deadlines for new homeowners: 1st installment due Nov 1, delinquent after close of business Dec 10, 10 percent penalty; 2nd installment due Feb 1, delinquent after close of business April 10 (weekend date moves to next business day), 10 percent plus 10 dollar cost; eCheck online free, card processing fee, online until 11:59 pm PT on delinquency date; request a duplicate bill (LA County TTC)'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: New homeowner? Dec 10 is the date.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/iz4gqagdpdo0ybx
+sources:
+- https://ttc.lacounty.gov/secured-property-taxes-general-information/
+captions:
+  default: 'New homeowner in LA County? Mark Dec 10.
+
+
+    The 1st property tax installment was due Nov 1. It''s delinquent after close of business Dec 10, and a 10% penalty is added.
+
+    The 2nd installment is due Feb 1 and delinquent after close of business April 10 (a weekend date moves to the next business day): 10% penalty plus a $10 cost.
+
+    Paying online by eCheck is free. Card payments carry a processing fee. Online payments are accepted until 11:59 p.m. PT on the delinquency date.
+
+    Missing your bill? You can request a duplicate. Bought this year? Supplemental bills after a change in ownership are separate, so watch the mail.
+
+
+    Source: LA County Treasurer and Tax Collector, ttc.lacounty.gov (as of Dec 5, 2026)
+
+
+    DM me ''BUYER'' and I''ll send you my new-owner checklist.
+
+
+    #LACounty #PropertyTax #NewHomeowner #FirstTimeHomeBuyer #LongBeach #Torrance #SouthBayHomes'
+  linkedin: 'A practical reminder for clients who closed this year in Los Angeles County.
+
+
+    Per the LA County Treasurer and Tax Collector: the first installment of the secured property tax bill is due November 1 and becomes delinquent at close of business December 10, with a 10% penalty. The second installment is due February 1 and becomes delinquent at close of business April 10, with a 10% penalty plus a $10 cost; a delinquency date that falls on a weekend moves to the next business day. Online payments by eCheck are free; card payments carry a processing fee.
+
+
+    Takeaway: a quick check-in with recent buyers before Dec 10 is easy client care.
+
+
+    Do you send property tax reminders to your past clients?
+
+
+    Source: LA County Treasurer and Tax Collector (ttc.lacounty.gov)
+
+
+    #RealEstate #PropertyTax #LosAngeles'
+media_src:
+- https://export-download.canva.com/a3zi4/DAHc4ca3zi4/-1/0/0001-6476700598661997239.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T083330Z&X-Amz-Expires=37598&X-Amz-Signature=6015e993d7ddd9d485f59ad2d4da34f75ffe2c8e631b6d0c9c1da4a21dd42cad&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A00%3A08%20GMT
+- https://export-download.canva.com/a3zi4/DAHc4ca3zi4/-1/0/0002-6476700598661997239.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T100016Z&X-Amz-Expires=32520&X-Amz-Signature=ddeb127ea2cd2660226553b74b713915c4f0d09d6b2ace004c46d53613b5dd8f&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A02%3A16%20GMT
+- https://export-download.canva.com/a3zi4/DAHc4ca3zi4/-1/0/0003-6476700598661997239.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T052308Z&X-Amz-Expires=51496&X-Amz-Signature=1267321c09729474c3fc1695fc49b805863eb3142cdf9e647c52f9946d1c3cd9&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A41%3A24%20GMT
+- https://export-download.canva.com/a3zi4/DAHc4ca3zi4/-1/0/0004-6476700598661997239.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T001003Z&X-Amz-Expires=68556&X-Amz-Signature=cfe41551ce462954d1325fdeebb275060c6b771deff58125579c2296b57a9f65&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A12%3A39%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

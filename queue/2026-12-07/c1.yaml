@@ -1,0 +1,71 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Canva carousel coming soon Gardena: Normandie Crossing Specific Plan, 5.3-acre area at 16829, 16835 and 16907 S. Normandie Ave for residential use; Ordinance No. 1878 adopted at the Jan 28 2025 City Council meeting; Vesting Tentative Map No. 83922 approved by Resolution No. 6685 (Jan 2025); city page lists no construction start or completion date (City of Gardena Planning Projects)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: New homes approved on Normandie.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/ilh3ahm1t8zzb2j
+sources:
+- https://cityofgardena.org/?p=26821
+captions:
+  default: 'Gardena: new homes are approved on Normandie Ave.
+
+
+    The City Council adopted the Normandie Crossing Specific Plan (Ordinance No. 1878) at its Jan 28, 2025 meeting.
+
+    It covers a 5.3-acre area at 16829, 16835 and 16907 S. Normandie Ave for residential use. Vesting Tentative Map No. 83922 was approved by Resolution No. 6685 (January 2025).
+
+    The city''s Planning Projects page lists no construction start or completion date yet.
+
+    Want to see the specific plan, the EIR and the council records? They''re linked on that page, and the Planning Division takes questions.
+
+
+    Source: City of Gardena Planning Projects page (as of Dec 5, 2026)
+
+
+    DM me ''SELLER'' if you live nearby and want to talk through your plans.
+
+
+    #Gardena #GardenaCA #GardenaRealEstate #SouthBayHomes #LACounty #ComingSoon'
+  linkedin: 'A residential project to watch in Gardena.
+
+
+    Per the City of Gardena, the City Council adopted the Normandie Crossing Specific Plan (Ordinance No. 1878) at its January 28, 2025 meeting. The plan covers a 5.3-acre area at 16829, 16835 and 16907 S. Normandie Avenue for residential use, and Vesting Tentative Map No. 83922 was approved by Resolution No. 6685 (January 2025). The city''s Planning Projects page does not list a construction start or completion date.
+
+
+    Takeaway: approved is not the same as under construction. The public record is the best place to follow a project from entitlement to permits.
+
+
+    Are you tracking approved projects near your clients'' homes?
+
+
+    Source: City of Gardena (cityofgardena.org)
+
+
+    #RealEstate #Gardena #Housing'
+media_src:
+- https://export-download.canva.com/5qLcw/DAHc4a5qLcw/-1/0/0001-4358882875330917837.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T194945Z&X-Amz-Expires=84567&X-Amz-Signature=d932dadec7a64187d38c4a74bffb176f81bb72a8966287379c17150bd1d4a222&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A19%3A12%20GMT
+- https://export-download.canva.com/5qLcw/DAHc4a5qLcw/-1/0/0002-4358882875330917837.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T041443Z&X-Amz-Expires=54748&X-Amz-Signature=14f58a05705109f4503a961e5f5115d09cc703119f1894c2eaa4abf017bf9a29&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A27%3A11%20GMT
+- https://export-download.canva.com/5qLcw/DAHc4a5qLcw/-1/0/0003-4358882875330917837.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T072621Z&X-Amz-Expires=43763&X-Amz-Signature=f71020df4b33561bb21f547c801c1996198baaf18d814508a949a050d98d3e8c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A35%3A44%20GMT
+- https://export-download.canva.com/5qLcw/DAHc4a5qLcw/-1/0/0004-4358882875330917837.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T024200Z&X-Amz-Expires=59068&X-Amz-Signature=b75b3fdd4b22b7d343f22466b2eb10e0a50d87e515d7eaca9c01ddbd917f61c4&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2019%3A06%3A28%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
