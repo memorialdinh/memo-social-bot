@@ -1,0 +1,21 @@
+id: s1
+kind: story
+track: investment
+topic: Teaser quiz for c1 on how long a 1031 exchange seller has to identify a replacement property, answered by DM
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: QUICK QUIZ
+  headline: Sold a rental. How long to *identify* a replacement?
+  subhead: General information, not tax advice. Ask your own CPA.
+  options:
+  - 30 days
+  - 45 days
+  - 180 days
+  answer: B
+  explain: 45 days to identify, 180 days to receive it. IRS, Instructions for Form 8824, 2026.
+  reveal: false
+  cta: Reply 'INVEST' with your answer
+sources:
+- https://www.irs.gov/pub/irs-prior/i8824--2026.pdf

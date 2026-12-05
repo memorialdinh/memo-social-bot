@@ -1,0 +1,18 @@
+id: s2
+kind: story
+track: community
+topic: Who to call first when a house passes to you after a death, the title or escrow company, the county assessor and your own attorney, and what each one is for, no statute cite no deadline no figure
+time: auto
+approved: true
+design:
+  template: tip
+  kicker: WHEN A HOME IS INHERITED
+  headline: A house just passed to you. Who to *call*.
+  subhead: General information, not legal or tax advice. Ask your own attorney.
+  points:
+  - 'Title or escrow company: how the property is held, and what is recorded.'
+  - 'County assessor: they record the change in ownership for the tax roll.'
+  - 'Your own attorney: whether a trust or probate governs what happens next.'
+  - No rush to list. Nothing has to be decided this week.
+  cta: DM 'SELLER' for the first three calls
+sources: []
