@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-06T01:29-08:00",
+  "updated": "2026-12-06T13:31-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 222,
-      "avg_rate": 0.026,
+      "posts": 221,
+      "avg_rate": 0.0257,
       "avg_eng": 2.7,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0003
     },
     "kind:reel": {
-      "posts": 117,
-      "avg_rate": 0.0147,
-      "avg_eng": 1.7,
+      "posts": 116,
+      "avg_rate": 0.0141,
+      "avg_eng": 1.6,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0002
     },
     "platform:instagram": {
-      "posts": 423,
-      "avg_rate": 0.0178,
+      "posts": 426,
+      "avg_rate": 0.0175,
       "avg_eng": 1.6,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0001
     },
     "kind:post": {
-      "posts": 316,
-      "avg_rate": 0.0121,
+      "posts": 320,
+      "avg_rate": 0.012,
       "avg_eng": 1.2,
       "avg_save_rate": 0.0001,
-      "avg_share_rate": 0.0032
+      "avg_share_rate": 0.0031
     },
     "platform:facebook": {
-      "posts": 197,
-      "avg_rate": 0.0055,
+      "posts": 199,
+      "avg_rate": 0.0054,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0051
+      "avg_share_rate": 0.005
     },
     "kind:story": {
-      "posts": 187,
-      "avg_rate": 0.0163,
+      "posts": 189,
+      "avg_rate": 0.0162,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0002
@@ -52,14 +52,14 @@
     },
     "track:market_update": {
       "posts": 55,
-      "avg_rate": 0.023,
+      "avg_rate": 0.0229,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0182
     },
     "template:tip": {
-      "posts": 52,
-      "avg_rate": 0.0054,
+      "posts": 53,
+      "avg_rate": 0.0053,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -93,7 +93,7 @@
       "avg_share_rate": 0.0
     },
     "theme:goldrush": {
-      "posts": 43,
+      "posts": 44,
       "avg_rate": 0.0025,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -121,15 +121,15 @@
       "avg_share_rate": 0.0
     },
     "track:community": {
-      "posts": 10,
+      "posts": 11,
       "avg_rate": 0.0,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "track:investment": {
-      "posts": 37,
-      "avg_rate": 0.0069,
+      "posts": 40,
+      "avg_rate": 0.0063,
       "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -184,7 +184,7 @@
       "avg_share_rate": 0.0
     },
     "theme:slate": {
-      "posts": 31,
+      "posts": 32,
       "avg_rate": 0.0012,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
@@ -212,7 +212,7 @@
       "avg_share_rate": 0.0
     },
     "template:quiz": {
-      "posts": 63,
+      "posts": 64,
       "avg_rate": 0.0026,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -254,36 +254,36 @@
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 57,
-      "avg_rate": 0.0121,
+      "posts": 61,
+      "avg_rate": 0.0116,
       "avg_eng": 0.6,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
-      "posts": 57,
-      "avg_rate": 0.0121,
+      "posts": 61,
+      "avg_rate": 0.0116,
       "avg_eng": 0.6,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "track:laws_and_updates": {
-      "posts": 7,
-      "avg_rate": 0.0108,
-      "avg_eng": 0.4,
+      "posts": 9,
+      "avg_rate": 0.0081,
+      "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "track:coming_soon": {
       "posts": 7,
-      "avg_rate": 0.0077,
-      "avg_eng": 0.3,
+      "avg_rate": 0.0111,
+      "avg_eng": 0.4,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (222 vs 10 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (221 vs 11 posts).",
     "Real Talk gets saved the most (0.05% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.7%."
@@ -341,7 +341,7 @@
       "caption": "After getting a few DMs about my before-and-now photos on how I stay motivated, consistent, and what I\u2019m doing, I wanted to share what\u2019s bee",
       "saves": 2,
       "shares": 3,
-      "rate": 0.1379,
+      "rate": 0.137,
       "permalink": "https://www.instagram.com/reel/DgbItazPLpS/"
     },
     {
