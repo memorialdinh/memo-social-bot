@@ -1,0 +1,76 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: seller_education
+topic: 'Canva carousel selling a home built before 1978: federal lead disclosure rule (EPA), give the Protect Your Family From Lead in Your Home pamphlet, disclose known lead info plus records and reports, Lead Warning Statement, buyers get 10 days for an inspection or risk assessment, keep signed disclosures 3 years after the sale, some sales exempt like foreclosure sales (EPA.gov)'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Selling a home built before 1978?
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/bqto9y4a1hqgspu
+sources:
+- https://www.epa.gov/lead/lead-based-paint-disclosure-rule-section-1018-title-x
+- https://www.epa.gov/system/files/documents/2024-09/lead-disclosure-rule-fact-sheet.pdf
+captions:
+  default: 'Selling a home built before 1978? There''s a federal step before the contract is signed.
+
+
+    The EPA lead disclosure rule covers most housing built before 1978. Before signing, sellers:
+
+    1. Give buyers the "Protect Your Family From Lead in Your Home" pamphlet
+
+    2. Disclose what they know about lead-based paint and hazards, plus any records and reports
+
+    3. Include the Lead Warning Statement
+
+    Buyers get 10 days to do a lead-based paint inspection or risk assessment. Keep a signed copy of the disclosures for 3 years after the sale.
+
+    Some sales are exempt, like foreclosure sales. Talk to your attorney about your situation.
+
+
+    Source: EPA.gov (as of Dec 6, 2026)
+
+
+    Comment SELLER and I''ll send you my seller prep list.
+
+
+    #LongBeachRealEstate #SouthBayHomes #LakewoodCA #HomeSellers #SellingAHome #LACountyRealEstate #OrangeCountyRealEstate'
+  linkedin: 'A lot of homes in our area were built before 1978, and that triggers a federal step many sellers don''t know about.
+
+
+    Under the EPA lead-based paint disclosure rule, before the contract is signed sellers must give buyers the "Protect Your Family From Lead in Your Home" pamphlet, disclose known lead-based paint information and available records and reports, and include the Lead Warning Statement. Buyers get a 10-day period for a paint inspection or risk assessment, and EPA says to keep a signed copy of the disclosures for three years after the sale. Some sales, like foreclosure sales, are exempt.
+
+
+    Takeaway: check the year built early so the disclosures don''t slow down escrow. Sellers should confirm details with their attorney.
+
+
+    Do your seller checklists flag the year built up front?
+
+
+    Source: EPA.gov
+
+
+    #RealEstate #HomeSelling #RealEstateCompliance'
+media_src:
+- https://export-download.canva.com/KdDdk/DAHc-cKdDdk/-1/0/0001-8907518602337930394.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T061909Z&X-Amz-Expires=47047&X-Amz-Signature=d73863afccf709f6778f4a40bc576f8de383cc7a06710146ba7fc6c955c9dda7&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2019%3A23%3A16%20GMT
+- https://export-download.canva.com/KdDdk/DAHc-cKdDdk/-1/0/0002-8907518602337930394.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T122902Z&X-Amz-Expires=24593&X-Amz-Signature=010ff7f8db5f50b52e7a176be59b2f6655f025559c26577cd9c675d22bf23128&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2019%3A18%3A55%20GMT
+- https://export-download.canva.com/KdDdk/DAHc-cKdDdk/-1/0/0003-8907518602337930394.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T221454Z&X-Amz-Expires=76060&X-Amz-Signature=ce5be63f0d2eac21bd873d8b71ae4ca9594a4d0440854c2c3bdf1eee09a00fbe&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2019%3A22%3A34%20GMT
+- https://export-download.canva.com/KdDdk/DAHc-cKdDdk/-1/0/0004-8907518602337930394.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T173514Z&X-Amz-Expires=6505&X-Amz-Signature=180477f50d7550337921ab420a7f5e20973634dfbecb1e9cb8d5bda9e193511d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2019%3A23%3A39%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

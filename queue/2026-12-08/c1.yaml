@@ -1,0 +1,71 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Canva carousel coming soon Redondo Beach: South Bay Galleria Phase 2 at 1815 Hawthorne Blvd, 3.26 acres, 3- to 8-story building with 350 homes (15 townhomes, 335 apartments), 8,300 sq ft ground-floor commercial, 10% very low-income or 20% low-income affordable units; approved by the Planning Commission Aug 21 2025; no construction date listed (City of Redondo Beach Major Development Projects)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 350 homes planned at the Galleria.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/ay7txjo9whgqms7
+sources:
+- https://www.redondo.org/departments/community_development/planning/current_projects.php
+captions:
+  default: '350 new homes are planned at the South Bay Galleria in Redondo Beach.
+
+
+    It''s Phase 2 of the South Bay Galleria project at 1815 Hawthorne Blvd, on a 3.26-acre site.
+
+    The plan: a 3- to 8-story building with 350 homes (15 townhomes and 335 apartments), 8,300 sq ft of ground-floor commercial space, and 10% very low-income or 20% low-income affordable units.
+
+    Status: approved by the Planning Commission on August 21, 2025. The city''s project page lists no construction date yet.
+
+    Want to see the plans? They''re on the City''s Major Development Projects page, along with the case planner for questions.
+
+
+    Source: City of Redondo Beach, Major Development Projects (as of Dec 6, 2026)
+
+
+    DM me ''VALUE'' for a home value check.
+
+
+    #RedondoBeach #RedondoBeachRealEstate #SouthBayHomes #SouthBayGalleria #ComingSoon #LACountyRealEstate'
+  linkedin: 'Redondo Beach''s Planning Commission approved Phase 2 of the South Bay Galleria project on August 21, 2025.
+
+
+    Per the City''s Major Development Projects page: a 3- to 8-story mixed-use building at 1815 Hawthorne Blvd on 3.26 acres, with 350 homes (15 townhomes and 335 apartments), 8,300 sq ft of ground-floor commercial space, and 10% very low-income or 20% low-income affordable units. The page lists no construction date.
+
+
+    Takeaway: housing on regional mall sites keeps moving through South Bay planning. The plans and case planner are listed on the City''s page for anyone with questions.
+
+
+    Are you seeing more mall-site housing proposals in your market?
+
+
+    Source: City of Redondo Beach (redondo.org)
+
+
+    #RealEstate #Housing #UrbanPlanning'
+media_src:
+- https://export-download.canva.com/VwaTM/DAHc-fVwaTM/-1/0/0001-2197155155974128691.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T145145Z&X-Amz-Expires=15106&X-Amz-Signature=2d1d0fc06faa9f40d82c70807df46624d698f932a92a482669216449761a91e0&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2019%3A03%3A31%20GMT
+- https://export-download.canva.com/VwaTM/DAHc-fVwaTM/-1/0/0002-2197155155974128691.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T221008Z&X-Amz-Expires=75757&X-Amz-Signature=11a57b06b361def295df6c9222b48262615afcce6305d601350d69db7ac87eac&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2019%3A12%3A45%20GMT
+- https://export-download.canva.com/VwaTM/DAHc-fVwaTM/-1/0/0003-2197155155974128691.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T185905Z&X-Amz-Expires=86535&X-Amz-Signature=d26b86e665e31e4b9d59a7beb22e29ef5118377c5d3610bdb6f50ae52b8ad112&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2019%3A01%3A20%20GMT
+- https://export-download.canva.com/VwaTM/DAHc-fVwaTM/-1/0/0004-2197155155974128691.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T170549Z&X-Amz-Expires=6780&X-Amz-Signature=cbd847c0d24bf2cc547c8004d2a2e2cd7f90ebff7ff401fcc8164c27a5279bee&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2018%3A58%3A49%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

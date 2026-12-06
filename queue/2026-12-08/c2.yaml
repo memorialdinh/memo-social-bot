@@ -1,0 +1,73 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva carousel living in Cypress the rules (kind C city): City landlord/tenant page points to state law AB 1482, rent increases capped at 5% plus local CPI or 10% whichever is lower, just cause, expires Jan 1 2030, generally rentals over 15 years old on 2+ unit properties with exemptions; since Jan 1 2020 landlords must accept Section 8 and VASH vouchers (FEHA source of income); Valley Vista Services exclusive trash hauler 714-380-5450; no local rent rules or pending items found on city pages'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Living in Cypress: the rules.'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/l4hk4cuambbuvj8
+sources:
+- https://www.cypressca.org/departments/community-development/housing-division/information-for-landlords-and-tenants
+- https://www.cypressca.org/departments/public-works/trash-recycling/frequently-asked-questions
+- https://www.cypressca.org/resident/utilities-information
+captions:
+  default: 'Renting out a unit in Cypress? Here''s what the City points to.
+
+
+    The City''s landlord and tenant page points to state law AB 1482 (the Tenant Protection Act). Yearly rent increases are capped at 5% plus local CPI, or 10%, whichever is lower, and landlords need just cause to end a tenancy. The law runs until Jan 1, 2030.
+
+    It generally covers rentals older than 15 years on properties with two or more units, with exemptions.
+
+    Since Jan 1, 2020, refusing renters who use rental assistance counts as housing discrimination under FEHA. Landlords must accept Section 8 and VASH vouchers.
+
+    New owner? Valley Vista Services is the city''s exclusive trash hauler. Call 714-380-5450 to start service.
+
+
+    Source: City of Cypress (as of Dec 6, 2026)
+
+
+    DM me ''INVEST'' with your rental questions. For your specific situation, talk to an attorney.
+
+
+    #Cypress #CypressCA #OrangeCountyRealEstate #OCRealEstate #RentalProperty #RealEstateInvesting #Landlord'
+  linkedin: 'City by city: Cypress (Orange County).
+
+
+    The City of Cypress''s landlord and tenant page points owners to state law, AB 1482: annual rent increases capped at 5% plus local CPI or 10%, whichever is lower; just cause required to end a tenancy; generally applies to housing older than 15 years on properties with two or more units, with exemptions; in effect until January 1, 2030. The same page notes that since January 1, 2020, landlords must accept Section 8 and VASH vouchers under FEHA source-of-income rules.
+
+
+    Takeaway: for Cypress rentals, the state rules are the starting point. Confirm coverage and exemptions with an attorney before a rent change.
+
+
+    How are your landlord clients handling AB 1482 compliance?
+
+
+    Source: City of Cypress (cypressca.org)
+
+
+    #RealEstate #Landlord #PropertyManagement'
+media_src:
+- https://export-download.canva.com/Rhez0/DAHc-aRhez0/-1/0/0001-7646510708114528158.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T154157Z&X-Amz-Expires=14283&X-Amz-Signature=1c2d8b2ca6f486c6a39a49cc8507c38e1ce59df4938a5adabfab2749bafe9517&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2019%3A40%3A00%20GMT
+- https://export-download.canva.com/Rhez0/DAHc-aRhez0/-1/0/0002-7646510708114528158.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T115410Z&X-Amz-Expires=26295&X-Amz-Signature=0621d79e649d3a829f80f24b14bec043d976d7ef73a26d3e47ddd54770f62b7a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2019%3A12%3A25%20GMT
+- https://export-download.canva.com/Rhez0/DAHc-aRhez0/-1/0/0003-7646510708114528158.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T022842Z&X-Amz-Expires=61540&X-Amz-Signature=5291271ad08a658d7f3b8eb1606c28f6750ddb3e2ff1f785c9ca773d1fab6733&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2019%3A34%3A22%20GMT
+- https://export-download.canva.com/Rhez0/DAHc-aRhez0/-1/0/0004-7646510708114528158.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261205%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T235636Z&X-Amz-Expires=70569&X-Amz-Signature=000409d84bcd00eaa8079bb455ed08a1bfd714535da18a69262464ab96553952&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2006%20Dec%202026%2019%3A32%3A45%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
