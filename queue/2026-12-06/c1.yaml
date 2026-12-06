@@ -54,7 +54,19 @@ captions:
 
 
     #RealEstate #1031Exchange #RealEstateInvesting'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18114416678257621'
+    at: '2026-12-06T07:15:54-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1199018276458937'
+    at: '2026-12-06T07:16:03-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7535361432096440320
+    at: '2026-12-06T07:16:06-08:00'
 media:
   instagram: &id001
   - queue/2026-12-06/media/c1-1.jpg
