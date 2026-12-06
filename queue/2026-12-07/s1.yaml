@@ -1,0 +1,20 @@
+id: s1
+kind: story
+track: coming_soon
+topic: Teaser quiz for c1 on what city approval of a residential project does and does not mean, permits construction and inspections still follow, answered by DM, no figure no date
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: COMING SOON
+  headline: A project gets *approved*. When do people move in?
+  subhead: General information only. Every city runs its own process.
+  options:
+  - Once the plan is approved
+  - Once permits and building are done
+  - Once the EIR is published
+  answer: B
+  explain: Approved means entitled. Permits, construction and inspections all come after.
+  reveal: false
+  cta: Reply 'SELLER' with your answer
+sources: []

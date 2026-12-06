@@ -1,0 +1,19 @@
+id: s2
+kind: story
+track: buyer_education
+topic: What home acquisition debt is and the limit on deductible mortgage interest 750000 or 375000 filing separately 1 million for debt secured Oct 1987 through Dec 15 2017 IRS Publication 936
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: REAL ESTATE 101
+  headline: Your mortgage interest deduction has a *limit*.
+  subhead: General information, not tax advice. Ask your own CPA.
+  term: Home acquisition debt
+  pos: noun · mortgage interest
+  definition: A loan you took out to buy, build or substantially improve your home, secured by that home.
+  why: Interest is deductible on up to $750,000 of it, or $375,000 filing separately, and only if you itemize.
+  example: Secured Oct 1987 through Dec 15, 2017? That limit is $1 million. IRS Pub 936, Dec 2026.
+  cta: DM 'BUYER' for my year-end list
+sources:
+- https://www.irs.gov/publications/p936
