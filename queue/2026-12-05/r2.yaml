@@ -49,7 +49,19 @@ captions:
     #RealEstate #Mortgage #HomeBuying'
   tiktok: 'the lender says ''one more document'' and i have learned that means at least three more. #closingday #firsttimehomebuyer #realestatetips #homebuying #escrow'
 sources: []
-status: {}
+status:
+  instagram:
+    state: skipped
+    detail: reels paused (config paused_kinds)
+    at: '2026-12-05T21:15:46-08:00'
+  facebook:
+    state: skipped
+    detail: reels paused (config paused_kinds)
+    at: '2026-12-05T21:15:46-08:00'
+  linkedin:
+    state: skipped
+    detail: reels paused (config paused_kinds)
+    at: '2026-12-05T21:15:46-08:00'
 media:
   instagram: queue/2026-12-05/media/r2-instagram.mp4
   facebook: queue/2026-12-05/media/r2-facebook.mp4
