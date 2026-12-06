@@ -53,7 +53,19 @@ captions:
 
 
     #RealEstate #ADU #RealEstateInvesting'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18436382575144944'
+    at: '2026-12-06T12:15:57-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1199270946433670'
+    at: '2026-12-06T12:16:06-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7535436946219630592
+    at: '2026-12-06T12:16:10-08:00'
 media:
   instagram: &id001
   - queue/2026-12-06/media/c2-1.jpg
