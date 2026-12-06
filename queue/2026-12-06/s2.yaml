@@ -16,7 +16,15 @@ design:
   - No rush to list. Nothing has to be decided this week.
   cta: DM 'SELLER' for the first three calls
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18184526521441911'
+    at: '2026-12-06T10:15:26-08:00'
+  facebook:
+    state: posted
+    id: '1489634756690674'
+    at: '2026-12-06T10:15:31-08:00'
 media:
   instagram: queue/2026-12-06/media/s2-instagram.jpg
   facebook: queue/2026-12-06/media/s2-facebook.jpg
