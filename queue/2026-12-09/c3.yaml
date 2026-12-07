@@ -1,3 +1,4 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
 id: c3
 kind: post
 carousel: true
@@ -62,10 +63,10 @@ captions:
 
     #RealEstate #Mortgage #HomeBuying'
 media_src:
-- https://export-download.canva.com/gOD4k/DAHdETgOD4k/-1/0/0001-5544455684471038382.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T221030Z&X-Amz-Expires=76695&X-Amz-Signature=7f4de69f39cb0faacddfd783d1fc31c6b39ed9d508af23c7eb440d955fb2cda4&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A28%3A45%20GMT
-- https://export-download.canva.com/gOD4k/DAHdETgOD4k/-1/0/0002-5544455684471038382.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T060243Z&X-Amz-Expires=47674&X-Amz-Signature=4e5b49bf777e3e66b59ffaf1390c266c192184f77665453673079ec40d60254c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A17%3A17%20GMT
-- https://export-download.canva.com/gOD4k/DAHdETgOD4k/-1/0/0003-5544455684471038382.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T230144Z&X-Amz-Expires=73087&X-Amz-Signature=d310cf0be93f523a61f32598140ff5b987ff5380ac4c46b65470e3cf2c4d847e&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A19%3A51%20GMT
-- https://export-download.canva.com/gOD4k/DAHdETgOD4k/-1/0/0004-5544455684471038382.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T032442Z&X-Amz-Expires=55963&X-Amz-Signature=acd3bd1d62de956e0fec20bf0376abc6b5081a58b18b654d3fe58868f92f074f&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A19%3A53%20GMT
+- https://export-download.canva.com/gOD4k/DAHdETgOD4k/-1/0/0001-3906271325264507509.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T121504Z&X-Amz-Expires=25747&X-Amz-Signature=a2d0e4d6c76638de4e87d4e1f5e59aa59b16ad1298177f2e8a164f8a1fe49a6b&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A24%3A11%20GMT
+- https://export-download.canva.com/gOD4k/DAHdETgOD4k/-1/0/0002-3906271325264507509.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T145235Z&X-Amz-Expires=15278&X-Amz-Signature=5a03da8f65e4c49b70feff08246f84871beee755808ed8f56596c259a2a0472b&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A07%3A13%20GMT
+- https://export-download.canva.com/gOD4k/DAHdETgOD4k/-1/0/0003-3906271325264507509.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T174643Z&X-Amz-Expires=7792&X-Amz-Signature=a415c01bc81854628d783c4bdf4aeb3b6be2bda2e9447d72a4cf2fa17b7b04bb&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A56%3A35%20GMT
+- https://export-download.canva.com/gOD4k/DAHdETgOD4k/-1/0/0004-3906271325264507509.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T050929Z&X-Amz-Expires=51718&X-Amz-Signature=181ef812e746dfd1d8eb4d4753fa562b8757a083ea44b1e28e89873b7631b34b&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A31%3A27%20GMT
 status: {}
 media: {}
 rendered:
