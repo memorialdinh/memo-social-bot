@@ -17,7 +17,15 @@ design:
   cta: DM 'BUYER' for my year-end list
 sources:
 - https://www.irs.gov/publications/p936
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18119337932106250'
+    at: '2026-12-07T10:15:41-08:00'
+  facebook:
+    state: posted
+    id: '2207558803469260'
+    at: '2026-12-07T10:15:45-08:00'
 media:
   instagram: queue/2026-12-07/media/s2-instagram.jpg
   facebook: queue/2026-12-07/media/s2-facebook.jpg
