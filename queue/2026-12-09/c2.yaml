@@ -1,0 +1,73 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva carousel living in Cerritos the rules: City prohibits short-term rentals single-family homes 31 days or fewer incl. vacation rentals and home-sharing (Cerritos News Mar 2025); boarding house permit CMC 20.30.137 & 22.40.250 owner on site, max 2 boarders, 31+ days each, annual renewal, inspection first; no street parking 3-5 a.m. without City-issued overnight permit CMC 10.02.040, annual permits expire Dec 31, 30 one-day permits per household per calendar year'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Living in Cerritos: the rules'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/7LmANIahZPA_Pem
+sources:
+- https://www.cerritos.gov/media/ui5ph2mu/cnews2025_03mar.pdf
+- https://www.cerritos.gov/media/ct1nwvwt/boarding-house.pdf
+- https://www.cerritos.gov/community-safety/parking-permits/
+captions:
+  default: 'Thinking about buying in Cerritos? Know the house rules first.
+
+
+    Short-term rentals: Cerritos prohibits renting a single-family home, in whole or in part, for 31 days or fewer. Vacation rentals and home-sharing are both banned.
+
+    Renting a room: you need a boarding house permit (Municipal Code 20.30.137 and 22.40.250). Owner lives on site, max 2 boarders, each staying 31+ days, renewed yearly with an inspection first.
+
+    Street parking: no parking on public streets 3 a.m. to 5 a.m. without a City-issued overnight parking permit (CMC 10.02.040). Annual permits expire Dec 31, and each household gets 30 one-day overnight permits per calendar year.
+
+    Rules can change, so check with the City before you act.
+
+
+    Source: City of Cerritos (Cerritos News, Mar 2025; boarding house permit packet; parking permits page)
+
+
+    Comment BUYER and I''ll walk you through buying in Cerritos.
+
+
+    #Cerritos #CerritosCA #CerritosRealEstate #LACountyHomes #HomeBuying #SoCalRealEstate #Landlord'
+  linkedin: 'City rules matter as much as state law. Three from Cerritos:
+
+
+    The City prohibits short-term rentals of single-family homes (31 days or fewer), including vacation rentals and home-sharing (Cerritos News, Mar 2025). Renting a room requires a boarding house permit under Municipal Code 20.30.137 and 22.40.250: owner-occupied, max two boarders, each staying 31+ days, renewed annually after an inspection. And CMC 10.02.040 bars street parking from 3 a.m. to 5 a.m. without a City-issued overnight parking permit; annual permits expire Dec 31.
+
+
+    Takeaway: buyers counting on rental income or extra roommates should check local rules before they write an offer.
+
+
+    What local rule has caught one of your clients off guard?
+
+
+    Source: City of Cerritos
+
+
+    #RealEstate #Cerritos #PropertyManagement'
+media_src:
+- https://export-download.canva.com/1Yg14/DAHdEU1Yg14/-1/0/0001-5147013016551533883.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T121253Z&X-Amz-Expires=25237&X-Amz-Signature=3c7a3160c2f74e564d05541f0fe2d9745c93c936d40b9508b53a9d4dd26f753b&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A13%3A30%20GMT
+- https://export-download.canva.com/1Yg14/DAHdEU1Yg14/-1/0/0002-5147013016551533883.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T144943Z&X-Amz-Expires=18456&X-Amz-Signature=bf99a5b32f17425daae810f3add06cc219ebe08e445fdaf79b97b94935a77092&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A57%3A19%20GMT
+- https://export-download.canva.com/1Yg14/DAHdEU1Yg14/-1/0/0003-5147013016551533883.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T165157Z&X-Amz-Expires=8935&X-Amz-Signature=e889bfe3881fbeba6de293593d46fb6e7ff47f815edb803437812968644dae02&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A20%3A52%20GMT
+- https://export-download.canva.com/1Yg14/DAHdEU1Yg14/-1/0/0004-5147013016551533883.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T024155Z&X-Amz-Expires=58799&X-Amz-Signature=c6c66d55765df04b7498e83cbc86d60e8efc1c39969768b464819624e7d5f3df&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A01%3A54%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

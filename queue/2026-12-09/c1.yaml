@@ -1,0 +1,73 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: local_spotlight
+topic: 'Canva carousel Signal Hill local spotlight: completely surrounded by the City of Long Beach, City Hall 2175 Cherry Ave; Shell hit oil at Alamitos Well No. 1 June 23 1921; incorporated 1924 to avoid Long Beach per-barrel oil tax; Discovery Well Park 2200 Temple Ave (playground, pickleball, BBQ areas); Panorama Promenade 2398 Dawson Ave (walking trails, dawn to dusk)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Signal Hill: the city inside Long Beach'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/LD-Gd5kbsR9A--y
+sources:
+- https://www.cityofsignalhill.org/218/History-of-Signal-Hill
+- https://www.cityofsignalhill.org/199/Parks
+- https://www.cityofsignalhill.org/143/Park-Locations
+- https://www.cityofsignalhill.org/facilities/Facility/Details/8
+- https://www.cityofsignalhill.org/facilities/facility/details/Panorama-Promenade-5
+captions:
+  default: 'Signal Hill is a whole city sitting inside Long Beach.
+
+
+    It''s completely surrounded by the City of Long Beach, with its own City Hall at 2175 Cherry Ave.
+
+    Shell hit oil at Alamitos Well No. 1 on June 23, 1921. In 1924, locals voted to incorporate to avoid Long Beach''s per-barrel oil tax.
+
+    Weekend spots: Discovery Well Park (2200 Temple Ave) has a playground, pickleball and BBQ areas. Panorama Promenade (2398 Dawson Ave) has walking trails, open dawn to dusk.
+
+
+    Source: City of Signal Hill (History of Signal Hill; Parks)
+
+
+    Comment VALUE for a free home value check.
+
+
+    #SignalHill #SignalHillCA #LongBeach #LongBeachRealEstate #LACountyHomes #SouthBayHomes #SoCalRealEstate'
+  linkedin: 'Signal Hill is one of the more unusual cities around: it is completely surrounded by the City of Long Beach.
+
+
+    Its story is oil. Shell hit oil at Alamitos Well No. 1 on June 23, 1921, and in 1924 locals voted to incorporate to avoid Long Beach''s per-barrel oil tax. Today the city lists parks like Discovery Well Park at 2200 Temple Ave and Panorama Promenade at 2398 Dawson Ave.
+
+
+    Takeaway: the city line, not the mailing address, decides which local rules and services apply to a home.
+
+
+    Which local city history surprised you most?
+
+
+    Source: City of Signal Hill
+
+
+    #RealEstate #LosAngelesCounty #LocalHistory'
+media_src:
+- https://export-download.canva.com/q0_NE/DAHdEYq0_NE/-1/0/0001-6290927321806408106.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T205559Z&X-Amz-Expires=80192&X-Amz-Signature=1cb40d2b75fd8fa9f4d1ad1eef0f6a89f21ed9ef11633797c5e138ddba10632a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A12%3A31%20GMT
+- https://export-download.canva.com/q0_NE/DAHdEYq0_NE/-1/0/0002-6290927321806408106.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T052535Z&X-Amz-Expires=49182&X-Amz-Signature=2c075a2b366355a5c26e5e9320d4cbef4102e0238f6ab93d495f84a0a2d33006&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A05%3A17%20GMT
+- https://export-download.canva.com/q0_NE/DAHdEYq0_NE/-1/0/0003-6290927321806408106.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T175210Z&X-Amz-Expires=5845&X-Amz-Signature=09b9d83f7de5d74e38f10a5c3931e6cdef61ad24f4ca59c78f9373f7f604e687&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A29%3A35%20GMT
+- https://export-download.canva.com/q0_NE/DAHdEYq0_NE/-1/0/0004-6290927321806408106.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T015139Z&X-Amz-Expires=62894&X-Amz-Signature=724e56e6fb0543e807e5068eab7ca34171cade1ed1e2087c01e623931cf52026&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2019%3A19%3A53%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
