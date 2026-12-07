@@ -1,0 +1,41 @@
+id: s1
+kind: story
+track: investment
+topic: Teaser quiz for c2 on which California law sets the statewide cap on how much the rent on a covered rental can go up in a year AB 1482 Tenant Protection Act not Prop 13 not Costa-Hawkins no percentage no dollar figure
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: QUICK QUIZ
+  headline: Which law *caps* a yearly rent increase statewide?
+  subhead: 'General information, not legal advice. Source: City of Cypress.'
+  options:
+  - AB 1482
+  - Prop 13
+  - Costa-Hawkins
+  answer: A
+  explain: AB 1482, the Tenant Protection Act. Coverage and exemptions vary by property.
+  reveal: false
+  cta: Reply 'INVEST' with your answer
+sources:
+- https://www.cypressca.org/departments/community-development/housing-division/information-for-landlords-and-tenants
+status: {}
+media:
+  instagram: queue/2026-12-08/media/s1-instagram.jpg
+  facebook: queue/2026-12-08/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-12-08T07:06-08:00
+  instagram: 2026-12-08T07:11-08:00
+rendered:
+  instagram:
+    theme: aurum
+    deco: halo
+    side: left
+    center: false
+    template: quiz
+  facebook:
+    theme: porcelain
+    deco: rules
+    side: left
+    center: false
+    template: quiz
