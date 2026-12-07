@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:31-08:00",
+  "updated": "2026-12-07T02:32-08:00",
   "scores": {
     "track:untagged": {
       "posts": 221,
@@ -16,21 +16,21 @@
       "avg_share_rate": 0.0002
     },
     "platform:instagram": {
-      "posts": 426,
-      "avg_rate": 0.0175,
+      "posts": 427,
+      "avg_rate": 0.0174,
       "avg_eng": 1.6,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0001
     },
     "kind:post": {
-      "posts": 320,
-      "avg_rate": 0.012,
+      "posts": 322,
+      "avg_rate": 0.0119,
       "avg_eng": 1.2,
       "avg_save_rate": 0.0001,
       "avg_share_rate": 0.0031
     },
     "platform:facebook": {
-      "posts": 199,
+      "posts": 200,
       "avg_rate": 0.0054,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
@@ -86,8 +86,8 @@
       "avg_share_rate": 0.025
     },
     "track:buyer_education": {
-      "posts": 100,
-      "avg_rate": 0.0046,
+      "posts": 102,
+      "avg_rate": 0.0045,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -171,7 +171,7 @@
     },
     "track:local_spotlight": {
       "posts": 13,
-      "avg_rate": 0.0076,
+      "avg_rate": 0.0075,
       "avg_eng": 0.8,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -254,15 +254,15 @@
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 61,
-      "avg_rate": 0.0116,
+      "posts": 63,
+      "avg_rate": 0.0112,
       "avg_eng": 0.6,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
-      "posts": 61,
-      "avg_rate": 0.0116,
+      "posts": 63,
+      "avg_rate": 0.0112,
       "avg_eng": 0.6,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -341,7 +341,7 @@
       "caption": "After getting a few DMs about my before-and-now photos on how I stay motivated, consistent, and what I\u2019m doing, I wanted to share what\u2019s bee",
       "saves": 2,
       "shares": 3,
-      "rate": 0.137,
+      "rate": 0.1356,
       "permalink": "https://www.instagram.com/reel/DgbItazPLpS/"
     },
     {
