@@ -1,4 +1,3 @@
-# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
 id: c3
 kind: post
 carousel: true
@@ -79,3 +78,7 @@ rendered:
   linkedin:
     template: carousel
     theme: canva
+schedule:
+  facebook: 2026-12-09T17:05-08:00
+  instagram: 2026-12-09T17:05-08:00
+  linkedin: 2026-12-09T17:05-08:00
