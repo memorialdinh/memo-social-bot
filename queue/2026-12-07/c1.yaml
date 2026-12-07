@@ -51,7 +51,19 @@ captions:
 
 
     #RealEstate #Gardena #Housing'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18322407949304668'
+    at: '2026-12-07T07:16:02-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1200180019676096'
+    at: '2026-12-07T07:16:11-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7535723854938259456
+    at: '2026-12-07T07:16:14-08:00'
 media:
   instagram: &id001
   - queue/2026-12-07/media/c1-1.jpg
