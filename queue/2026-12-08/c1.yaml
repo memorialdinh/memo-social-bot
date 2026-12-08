@@ -51,7 +51,19 @@ captions:
 
 
     #RealEstate #Housing #UrbanPlanning'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17891157441625324'
+    at: '2026-12-08T07:15:44-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1201326439561454'
+    at: '2026-12-08T07:15:55-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7536086177800540160
+    at: '2026-12-08T07:15:58-08:00'
 media:
   instagram: &id001
   - queue/2026-12-08/media/c1-1.jpg

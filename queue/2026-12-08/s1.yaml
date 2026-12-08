@@ -19,7 +19,15 @@ design:
   cta: Reply 'INVEST' with your answer
 sources:
 - https://www.cypressca.org/departments/community-development/housing-division/information-for-landlords-and-tenants
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17999262114045352'
+    at: '2026-12-08T07:16:08-08:00'
+  facebook:
+    state: posted
+    id: '1476481600550054'
+    at: '2026-12-08T07:16:14-08:00'
 media:
   instagram: queue/2026-12-08/media/s1-instagram.jpg
   facebook: queue/2026-12-08/media/s1-facebook.jpg
