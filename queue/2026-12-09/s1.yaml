@@ -18,3 +18,23 @@ design:
   reveal: false
   cta: Reply 'SELLER' with your answer
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-09/media/s1-instagram.jpg
+  facebook: queue/2026-12-09/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-12-09T07:04-08:00
+  instagram: 2026-12-09T07:10-08:00
+rendered:
+  instagram:
+    theme: porcelain
+    deco: grid
+    side: left
+    center: false
+    template: quiz
+  facebook:
+    theme: aurum
+    deco: glow
+    side: left
+    center: false
+    template: quiz
