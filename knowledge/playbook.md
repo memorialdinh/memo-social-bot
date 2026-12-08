@@ -147,16 +147,29 @@ From `data/insights.json` and `data/posts.csv`, **as of Dec 6, 2026.**
   `propertytax.lacounty.gov`, not `assessor.` or `ttc.`. **No source is blocked until it has been
   tried search-first** — the old per-site wall list is retired.
 - **⚠ `c3` publishes ~70 minutes late, every day.** Nov 30 – Dec 5, six for six: scheduled **17:05**,
-  posted **18:15–18:16**, while `c1` and `c2` land on time. The publisher has no run in the 17:00
-  hour. IG hour 17 reads **1.10–1.12×** against hour 18 at **0.78–0.86×**. **Cron is Memo's — tell
-  him every week it persists.**
+  posted **18:15–18:16**, while `c1` and `c2` land on time. IG hour 17 reads **1.10–1.12×** against
+  hour 18 at **0.78–0.86×**.
+  **🔴 Corrected Dec 7, 2026 — "the publisher has no run in the 17:00 hour" was wrong.**
+  `publish.yml` runs `cron: "*/15 * * * *"`, every hour of the day, and its own header comment says
+  why that does not help: *"GitHub throttles scheduled workflows on free runners and actually
+  delivers one every 30-45 minutes. That is not a fault and cannot be fixed from here."* `plan.py`
+  already compensates by placing posts at :02–:11 of the hour so a 45-minute delay still lands
+  inside the chosen hour — but a 70-minute delay clears it. **So there is no cron to fix, and
+  nothing in this repo can make a free-runner schedule fire on time.** The only real levers are
+  (a) move `c3` earlier — at **16:05** a 45–70 minute throttle lands it in hour 17, the strong one —
+  or (b) accept hour 18. (a) changes the 07:05 / 12:05 / 17:05 cadence Memo set on Nov 25 and the
+  Canva task writes, so it is **his call, not Mentor's or Scribe's**. Stop reporting it as a missing
+  cron run; report it as a cadence choice with a named fix.
 - **🔴 The `reveal: false` hole recurred Dec 3.** `queue/2026-12-03/s1` put its only claim and its
   CFPB attribution in `explain`, which `render.py:1144` does not draw when `reveal: false` — so a
   lending question published with no source, no date and no qualifier, and no `subhead` to hold
   them. Second time after `2026-11-17/s1`. **Every `quiz` story gets a `subhead`** (§7 rule 13).
-- **Three of five feed items a day sit outside every automated check** — carousel graphic text is a
-  Canva JPG and carousel captions come from another task. The hand sweep (§7 rule 12) is the only
-  thing that reads them; it caught Nov 24 and cleared all 21 of Nov 30 – Dec 6, and the Dec 5
+- **Carousel captions are now inside the automated check; their graphics still are not.**
+  **Changed Dec 7, 2026:** the Nov 24 steering phrasings and invented CTA keywords are encoded in
+  `bot/validate.py` (§7 rule 12), so that class fails validation rather than needing a human. What
+  remains outside any grep is the carousel **graphic text**, which is a Canva JPG. The hand sweep
+  (§7 rule 12) is still the only thing that reads those; it caught Nov 24 and cleared all 21 of
+  Nov 30 – Dec 6, and the Dec 5
   `c1-4.jpg` spot-check carried its dated source, the qualifier, Equal Housing and DRE #02066757
   (`common.py:120` also appends the footer to every caption, carousels included). **⚠ But seven of
   21 said "Comment X" where the rest said "DM me 'X'" — valid keywords, and the engagement bot
@@ -176,11 +189,21 @@ From `data/insights.json` and `data/posts.csv`, **as of Dec 6, 2026.**
 
 ## 7. Standing rules for Mentor
 
-1. **Never plan a topic without `python -m bot.seen`** — fallbacks and bench rows included. His real
-   history is ~200 posts back to May 2026 in `data/posts.csv`, which predates this bot. **Run
-   `--plan` clean before pushing**; it only reads `p`/`r` rows, so **hand-run every story topic** and
-   say so in the report. Feed it a full topic sentence: a bare headline under-matches, a long one
-   over-matches on place names.
+1. **Never plan a topic without `python -m bot.seen`, AND a `--terms` keyword scan** — fallbacks and
+   bench rows included. His real history is ~200 posts back to May 2026 in `data/posts.csv`, which
+   predates this bot. **Run `--plan` clean before pushing**; it now reads `s` and `c` rows as well as
+   `p`/`r`, so a story topic is covered by `--plan` (hand-running it is still fine).
+   **⚠ Rewritten Dec 7, 2026: one `bot.seen` call is not a sufficient check.** It returned `fresh`
+   for the Dec 9 `s1` row — "does selling as-is remove the duty to disclose" — which Memo published
+   **Oct 22 and Sep 23**, and which `CONTENT_BRIEF` already lists as burned. Mentor's Dec 6 hand-run
+   reported the same row fresh, so **the miss is reproducible, not a one-off.** A keyword grep of the
+   `caption` column found it instantly. The tool is fixed where it could be (hyphenated terms kept
+   whole, light stemming, rare compounds flagged outright) and now **prints the nearest captions and
+   the shared words whenever nothing crosses the threshold** — the ranking is rarity-weighted so a
+   distinctive shared word floats above generic ones. **Read that list; "nothing over 50%" is not
+   "fresh".** Then run `--terms` with the two or three words that carry the subject.
+   Feed it a full topic sentence *and* a short keyword scan: a bare query over-matches on generic
+   words, a long one dilutes the score, and neither length is safe alone.
 2. **Balance the week across the audiences in §3** — not five buyer posts in a row. Say in the row
    when a piece exists only because an audience needs it, put the ledger in the plan, and **when an
    audience gets zero rows, say so in the ledger and in the report.**
@@ -225,13 +248,21 @@ From `data/insights.json` and `data/posts.csv`, **as of Dec 6, 2026.**
    anything not `posted`. **Check scheduled-vs-posted times too** — a late post still reads
    `posted`, and that is how the `c3` slip was found. **A `skipped` state is not a failure when a
    kind is paused, but the work it displaced is** — that belongs in the report.
-12. **Sweep the carousels by hand, every run.** Their graphic text is a JPG no grep can read and
-   their captions live outside Scribe's `design:` fields, so the rendered-field sweep misses them.
-   Read every carousel caption of the last seven days against §5 and grep for Fair Housing proxies —
-   *lifestyle, fit, right for you, attracts a different buyer, character, safe, quiet, family,
-   school, exclusive, up-and-coming* — then clear §6's known false positives instead of re-reporting
-   them. Check the CTA keyword is one the engagement bot answers, and **read one carousel's last
-   slide as an image** for the dated source, the qualifier, Equal Housing and the DRE number.
+12. **Sweep the carousels by hand, every run** — but the steering phrasings are now automated.
+   **Added Dec 7, 2026:** `bot/validate.py` BLOCK now carries the exact phrasings that shipped on
+   Nov 24 — *neighborhood for every lifestyle, where you'd/you would fit, where you belong, attracts
+   a different buyer, up-and-coming, good/great/top/best schools,* and *"<place> that's right for
+   you"* — so `python -m bot.validate` **fails** on them instead of relying on a human noticing.
+   Measured before adding: across all 590 captions in `posts.csv` and all 341 queued items, these
+   patterns hit `queue/2026-11-24/c1` **and nothing else** — zero false positives. Bare `fit` and
+   bare `lifestyle` are deliberately **warnings, not blocks**, because "doesn't fit how you live"
+   (Nov 5) and "fits your lifestyle" (Jun 30) are real copy. An invented CTA keyword now warns too
+   (`DM me LONG BEACH` → *not one the engagement bot answers*).
+   **The hand sweep is still required for what a grep cannot read**: carousel *graphic* text is a
+   JPG, so read every carousel caption of the last seven days against §5, watch the proxies the
+   validator does not encode (*character, safe, quiet, family, school, exclusive*), clear §6's known
+   false positives instead of re-reporting them, and **read one carousel's last slide as an image**
+   for the dated source, the qualifier, Equal Housing and the DRE number.
 13. **⚠ NEW Dec 6, 2026 — sweep the rendered field, and every `quiz` needs a `subhead`.**
    `render.py:1144` gates `explain` behind `reveal`, and every story runs `reveal: false`, so
    anything in `explain` was never published. **On a legal, tax or lending quiz the `subhead` carries

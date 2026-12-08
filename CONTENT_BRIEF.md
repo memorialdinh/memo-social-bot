@@ -320,13 +320,30 @@ the one being gently roasted, or in on the joke with the viewer.
    `data/posts.csv`, in the `caption` column. Read the captions from the **last 120 days** and skip
    any topic whose hook or core idea already appeared. A rate update with a new weekly number is
    fine to repeat; an evergreen explainer is not.
-   **Run the checker — don't eyeball it:**
+   **Run the checker — don't eyeball it. Then run the keyword scan too:**
    ```
    python -m bot.seen "your topic here" "another topic"
-   python -m bot.seen --plan          # checks every topic in week-plan.md
+   python -m bot.seen --plan                        # every p/r/s/c topic in week-plan.md
+   python -m bot.seen --terms "as-is|as is" "disclos"   # literal keyword scan
    ```
-   It prints `fresh` or `ALREADY COVERED` with the matching post and date, and exits 1 on a hit.
+   It prints `ALREADY COVERED` with the matching post and date, and exits 1 on a hit.
    Run it on every topic BEFORE writing, and again on the week plan after you rewrite it on Sundays.
+
+   **⚠ A clean `bot.seen` is NOT proof, and both checks are mandatory (added Dec 7, 2026).**
+   On Dec 7 it returned `fresh` for "selling a California home as-is does not remove the seller's
+   duty to disclose", a topic Memo had published on **Oct 22** ("'As-is' doesn't mean buy it blind",
+   Instagram and Facebook) and again **Sep 23** — 48 days inside the window, and named in the
+   skip-list above. Three causes, now fixed: hyphenated terms were split and dropped, so `as-is` was
+   invisible; `disclose` did not match `disclosure`; and a long topic sentence dilutes the score,
+   because it is the share of the topic's words found in a caption. **The third cause cannot be
+   fixed by lowering the threshold** — measured, not assumed: the top-scoring caption for that topic
+   matched on generic words (*california / know / sell*), so any threshold that catches real repeats
+   floods false positives. So the tool now also **prints the nearest captions and the words they
+   share whenever nothing crosses the threshold** — read them and judge, the score is not proof —
+   and **flags a rare hyphenated term outright** (`compound as-is`).
+   **Always pair it with `--terms`** using the two or three words that carry the subject. That is the
+   check that caught Oct 22 when the sentence check did not. A short query over-matches and a long
+   one dilutes, so neither length is safe on its own.
    Already covered in Oct 2026, so you can skip proposing these at all: pre-qualified vs
    pre-approved, Zestimate accuracy, ADUs, inherited/probate homes, open-house checklists, cheap
    pre-listing fixes, closing costs first-timers forget, "as-is" and disclosures, the 20%-down myth,

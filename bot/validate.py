@@ -21,11 +21,36 @@ BLOCK = [
     r"\bsafe neighborhood\b", r"\bexclusive (community|neighborhood)\b", r"\bbachelor pad\b",
     r"\b(christian|church|jewish|muslim|hispanic|asian|white|black) (neighborhood|community|area)\b",
     r"\bno (kids|children|pets allowed for families)\b", r"\bable[- ]bodied\b",
+    # Steering — playbook section 5. Matching a PERSON to a PLACE breaks Fair
+    # Housing even when every word sounds warm. All of these ran live on
+    # queue/2026-11-24/c1 and nothing automated caught them, because the hand
+    # sweep was the only thing reading carousel captions. Measured against all
+    # 590 captions in data/posts.csv: these patterns hit that post and nothing
+    # else. Bare "fit" and bare "lifestyle" are NOT here on purpose — "doesn't
+    # fit how you live" (Nov 5) and "fits your lifestyle" (Jun 30) are real
+    # copy, so they warn below instead of blocking.
+    r"\bneighborhood[s]?\s+(for|with)\s+every\s+lifestyle\b",
+    r"\bwhere\s+you(?:['’]d|\s+would)?\s+fit\b",
+    r"\bwhere\s+you\s+belong\b",
+    r"\battract[s]?\s+(?:a\s+)?different\s+(?:buyer|kind|crowd)",
+    r"\bup[- ]and[- ]coming\b",
+    r"\b(?:good|great|top|best)\s+schools?\b",
+    r"\b(?:neighborhood|community|area|city|town|zip)\w*\s+(?:that(?:'s|’s)?\s+|is\s+)?right\s+for\s+you\b",
 ]
 WARN = [
     r"\bbest agent\b", r"\b#1\b", r"\bnumber one\b", r"\bwill (go up|appreciate|increase) in value\b",
     r"\bcan't lose\b", r"\bprices will\b", r"\brates will\b",
+    # Fair Housing adjacents: legitimate in some copy, steering in others, so the
+    # writer decides. "lifestyle" is only steering when it describes who a PLACE
+    # suits; the same word about a home's layout is fine.
+    r"\blifestyle\b", r"\bright\s+for\s+you\b", r"\bfind\s+yours\b",
 ]
+
+# Keyword CTAs the engagement bot actually answers (playbook section 5). An
+# invented one means the DMs it earns go unanswered — queue/2026-11-24/c1 said
+# "DM me LONG BEACH", which nothing replies to.
+CTA_KEYWORDS = {"RATES", "BUYER", "SELLER", "VALUE", "PROP 19", "AGREEMENT",
+                "MATH", "INVEST", "BDAY", "PLAN"}
 
 
 TEMPLATES = ("tip", "process", "checklist", "quiz", "explainer", "compare", "cta", "spotlight",
@@ -95,6 +120,42 @@ def length_warnings(d: dict) -> list[str]:
     return w
 
 
+# Acronyms and label words that legitimately appear in caps next to a CTA and
+# are not meant to be engagement keywords.
+SAFE_CAPS = {
+    "DM", "DRE", "IRS", "CFPB", "FHA", "VA", "HUD", "HOA", "ADU", "JADU", "PMMS",
+    "CPA", "EPA", "BOE", "FTB", "FHFA", "MLS", "PMI", "STR", "TDS", "NHD", "ZIP",
+    "CFR", "ULA", "CMC", "ESMC", "GMC", "LBMC", "SB", "AB", "PT", "PST", "USD",
+    "CAR", "ICA", "LLC", "AND", "THE", "FOR", "YOU", "OK",
+}
+
+
+def cta_keyword_warnings(d: dict) -> list[str]:
+    """A keyword CTA only pays off if the engagement bot answers that word.
+
+    queue/2026-11-24/c1 said "DM me LONG BEACH"; nothing replies to that, so
+    every DM it earned went unanswered. Only text around a DM/Comment/Reply verb
+    is examined, so quiz options ("Comment A, B or C") and prose are left alone.
+    """
+    out, seen = [], set()
+    texts = [str((d.get("design") or {}).get("cta") or "")]
+    texts += [str(v) for v in (d.get("captions") or {}).values()]
+    for t in texts:
+        for sentence in re.split(r"[.!?\n]", t):
+            if not re.search(r"\b(DM|Comment|Reply|Text|Message)\b", sentence, re.I):
+                continue
+            stripped = sentence
+            for kw in sorted(CTA_KEYWORDS, key=len, reverse=True):
+                stripped = re.sub(re.escape(kw), " ", stripped)
+            for tok in re.findall(r"\b[A-Z][A-Z0-9]{2,}\b", stripped):
+                if tok in SAFE_CAPS or tok in seen:
+                    continue
+                seen.add(tok)
+                out.append(f"CTA keyword '{tok}' is not one the engagement bot answers "
+                           f"(use one of: {', '.join(sorted(CTA_KEYWORDS))})")
+    return out
+
+
 def check(item) -> tuple[list[str], list[str]]:
     errs, warns = [], []
     d = item.d
@@ -111,6 +172,7 @@ def check(item) -> tuple[list[str], list[str]]:
         errs.append("quote template needs design.quote")
     errs += template_errors(design)
     warns += length_warnings(design)
+    warns += cta_keyword_warnings(d)
     if item.kind != "story":
         for p in item.platforms():
             cap = item.caption(p)
