@@ -1,0 +1,20 @@
+id: s1
+kind: story
+track: seller_education
+topic: Why a seller orders a pre-listing inspection before going on the market and what it changes about how repairs get negotiated, no figure, no statute cite
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: QUICK QUIZ
+  headline: Why inspect your house *before* you list it?
+  subhead: General information, not legal advice. Every house and every sale is different.
+  options:
+  - To skip the buyer's inspection
+  - To see what a buyer will see
+  - To raise the appraised value
+  answer: B
+  explain: Knowing early turns a surprise repair request into a decision you planned for.
+  reveal: false
+  cta: Reply 'SELLER' with your answer
+sources: []

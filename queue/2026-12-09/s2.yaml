@@ -1,0 +1,19 @@
+id: s2
+kind: story
+track: community
+topic: What cost basis means on an inherited house and why gain is measured from the home's value at the date of death rather than what the previous owner originally paid, no figure no threshold no deadline no statute cite
+time: auto
+approved: true
+design:
+  template: tip
+  kicker: WHEN A HOME IS INHERITED
+  headline: Inherited a house? Forget what they *paid*.
+  subhead: 'General information, not tax advice. Ask your own CPA. Source: IRS.gov, 2026.'
+  points:
+  - Basis is the number your gain gets measured from.
+  - Inherited property is generally valued as of the date of death.
+  - Not what the previous owner paid for it decades ago.
+  - That difference can change the tax math if you sell.
+  cta: DM 'SELLER' for the inherited-home basics
+sources:
+- https://www.irs.gov/node/17430
