@@ -1,0 +1,71 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: investment
+topic: Canva carousel rental depreciation basics IRS Pub 527 (2025) land not depreciable residential rental 27.5-year straight-line mid-month convention starts when ready and available to rent depreciation allowed or allowable reduces basis at sale
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Rental depreciation, explained.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/8raorik45dmx3d9
+sources:
+- https://www.irs.gov/publications/p527
+captions:
+  default: 'Your rental''s building wears out on paper. The land never does.
+
+
+    3 IRS rules on rental depreciation (Pub. 527):
+
+    Land isn''t depreciable. Only the building counts.
+
+    Residential rental property uses the straight-line method, a 27.5-year recovery period and a mid-month convention. It starts when the home is ready and available to rent.
+
+    Depreciation you deducted, or could have deducted, lowers your basis when you sell.
+
+
+    Every situation is different. Run it by your CPA.
+
+
+    Source: IRS Publication 527 (2025), irs.gov
+
+
+    Comment INVEST and I''ll send you my rental checklist. Or grab 15 minutes: tidycal.com/memorialdinh/15-minute-call
+
+
+    #LongBeachRealEstate #SouthBayHomes #LACountyRealEstate #OrangeCountyRealEstate #RentalProperty #RealEstateInvesting #Landlord'
+  linkedin: 'Rental depreciation is one of the most misunderstood parts of owning a rental. Three rules from IRS Publication 527 (2025): land isn''t depreciable, so only the building counts; residential rental property uses the straight-line method over a 27.5-year recovery period with a mid-month convention, starting when the property is ready and available to rent; and depreciation you deducted, or could have deducted, reduces your basis for figuring gain when you sell.
+
+
+    Takeaway: the land/building split and the "could have deducted" rule both show up at sale time. Bring the CPA in early.
+
+
+    How do you see owners handling the land/building split?
+
+
+    Source: IRS Publication 527 (2025)
+
+
+    #RealEstate #RealEstateInvesting #TaxPlanning'
+media_src:
+- https://export-download.canva.com/UHttM/DAHdKTUHttM/-1/0/0002-5144761320152760951.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T041711Z&X-Amz-Expires=53444&X-Amz-Signature=7e91d8cdd25230f7ca769641a71ae32177ed85ab315ea9a25e896a8d2ae29c8c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2019%3A07%3A55%20GMT
+- https://export-download.canva.com/UHttM/DAHdKTUHttM/-1/0/0003-5144761320152760951.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T161044Z&X-Amz-Expires=10846&X-Amz-Signature=f3e70e2f8de3e42f0c57565d71d67df07c346cb8819609fd1a8fb13bc25da7e7&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2019%3A11%3A30%20GMT
+- https://export-download.canva.com/UHttM/DAHdKTUHttM/-1/0/0004-5144761320152760951.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T175006Z&X-Amz-Expires=6651&X-Amz-Signature=0f70e79213a41720686877a803df19f5bb797567755fbc01a78f953229e4fc31&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2019%3A40%3A57%20GMT
+- https://export-download.canva.com/UHttM/DAHdKTUHttM/-1/0/0005-5144761320152760951.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T194320Z&X-Amz-Expires=85403&X-Amz-Signature=b62fd495c6325b8e7ff0b3721fd6b89be4c0807440522b0d8f566605b4689e18&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2019%3A26%3A43%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

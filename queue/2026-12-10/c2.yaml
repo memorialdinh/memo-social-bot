@@ -1,0 +1,69 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: Canva carousel living in Agoura Hills the rules short-term rentals Ord 23-467 Feb 8 2023 annual business license plus Finance Department registration 3-night minimum occupancy 2 more than twice bedrooms max 14 no renters under 18 one STR per owner local contact 15 min phone 30 min in person if complaints repeat quiet 10pm-10am
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Living in Agoura Hills: the rules.'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/lgb6p9djdwsnxib
+sources:
+- https://agourahillscity.org/home/showpublisheddocument/28770/638245997087830000
+captions:
+  default: 'Thinking about buying in Agoura Hills to run a short-term rental? Know the City''s rules first.
+
+
+    License + registration: every short-term rental needs a City business license each year and registration with the Finance Department (Ord. No. 23-467, adopted Feb 8, 2023).
+
+    Stays: 3-night minimum. Max occupancy is 2 more than twice the bedrooms, up to 14. No renting to anyone under 18. One short-term rental unit per owner.
+
+    Neighbors: a local contact must answer complaints by phone within 15 minutes, and in person within 30 if complaints repeat or the guest can''t be reached. No outdoor amplified noise 10 p.m. to 10 a.m.
+
+
+    Rules can change, so check with the City before you buy or list.
+
+
+    Source: City of Agoura Hills, Short-Term Rental Program
+
+
+    Comment BUYER and I''ll walk you through buying in Agoura Hills.
+
+
+    #AgouraHills #AgouraHillsRealEstate #LACountyRealEstate #LACountyHomes #ShortTermRental #HomeBuying #SoCalRealEstate'
+  linkedin: 'City rules matter as much as state law. Agoura Hills regulates short-term rentals under Ordinance No. 23-467 (adopted Feb 8, 2023): an annual City business license and registration with the Finance Department, a three-night minimum stay, occupancy capped at two more than twice the bedrooms (max 14), no renters under 18, and one short-term rental unit per owner. A local contact must answer complaints by phone within 15 minutes, and in person within 30 if complaints repeat or the guest can''t be reached.
+
+
+    Takeaway: buyers counting on short-term rental income should confirm the local program before writing an offer.
+
+
+    What local rule has surprised your clients most?
+
+
+    Source: City of Agoura Hills
+
+
+    #RealEstate #ShortTermRentals #AgouraHills'
+media_src:
+- https://export-download.canva.com/5ZHl4/DAHdKc5ZHl4/-1/0/0002-546586100679472410.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T140646Z&X-Amz-Expires=18042&X-Amz-Signature=edd428c45a3ffb32994e5a8436d4440a97f36b66f2dea699c7990b014dc9a505&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2019%3A07%3A28%20GMT
+- https://export-download.canva.com/5ZHl4/DAHdKc5ZHl4/-1/0/0003-546586100679472410.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T094227Z&X-Amz-Expires=35807&X-Amz-Signature=76867f93c52dd0f5ade012eb807793bb945357fa1f0fdda3d4f4d8fac8cdff27&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2019%3A39%3A14%20GMT
+- https://export-download.canva.com/5ZHl4/DAHdKc5ZHl4/-1/0/0004-546586100679472410.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T111557Z&X-Amz-Expires=27778&X-Amz-Signature=fcc087f3c91e8ea92572d8ea441c001fb648f153751ecd94f4fe1fdc640ea279&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2018%3A58%3A55%20GMT
+- https://export-download.canva.com/5ZHl4/DAHdKc5ZHl4/-1/0/0005-546586100679472410.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T205348Z&X-Amz-Expires=82382&X-Amz-Signature=1e916a27d6bad3522968d02ae3087cf251ce39f53cf1b70171e2a2811322e6d4&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2019%3A46%3A50%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

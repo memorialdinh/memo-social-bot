@@ -1,0 +1,66 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: coming_soon
+topic: Canva carousel approved for El Segundo Pacific Coast Commons 257 apartments 6 townhomes 11252 sq ft commercial 3 parking structures 825 spaces bounded by PCH Holly Indiana Palm City Council approved March 15 and April 19 2022 construction not started 5 land use districts
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Pacific Coast Commons.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/kso4vkyijcjo2jm
+sources:
+- https://www.elsegundo.gov/government/departments/community-development/planning-division/approved-projects/approved-projects
+captions:
+  default: 'El Segundo has an approved project near PCH that hasn''t broken ground.
+
+
+    Pacific Coast Commons: 257 apartments + 6 townhomes, 11,252 sq ft of commercial space and 3 parking structures with 825 spaces, in the area bounded by PCH, Holly Ave, Indiana St and Palm Ave.
+
+    Status: approved by the City Council on March 15 and April 19, 2022. The City''s page says the developer has not started construction.
+
+    Want the details? The City''s Planning Division "Approved Projects" page has the plan info.
+
+
+    Source: City of El Segundo, Planning Division
+
+
+    Live nearby? Comment VALUE and I''ll send you a home value check.
+
+
+    #ElSegundo #ElSegundoRealEstate #SouthBayHomes #SouthBayRealEstate #LACountyRealEstate #BeachCitiesLiving'
+  linkedin: 'Pacific Coast Commons in El Segundo is approved but not under construction. Per the City''s Planning Division, the City Council approved it on March 15 and April 19, 2022: 257 apartments, 6 townhome condominiums, 11,252 sq ft of commercial space and three parking structures with 825 spaces, in the area bounded by PCH, Holly Avenue, Indiana Street and Palm Avenue. The City notes the developer has not started construction.
+
+
+    Takeaway: an approval is a milestone, not a timeline. Watch the City''s project page for changes.
+
+
+    Which approved-but-unbuilt projects are you tracking in your market?
+
+
+    Source: City of El Segundo
+
+
+    #RealEstate #ElSegundo #Development'
+media_src:
+- https://export-download.canva.com/dEGCo/DAHdKTdEGCo/-1/0/0002-8655317230852661282.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T171344Z&X-Amz-Expires=8567&X-Amz-Signature=1bcaad5733a24d8db86d7fdcc905b3ba9aef0eb530921bbc51fd363912557357&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2019%3A36%3A31%20GMT
+- https://export-download.canva.com/dEGCo/DAHdKTdEGCo/-1/0/0003-8655317230852661282.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T223836Z&X-Amz-Expires=76643&X-Amz-Signature=e4016824d9de555635ff322923f6181b70e3e594b558e8c1895b60d8f38ac663&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2019%3A55%3A59%20GMT
+- https://export-download.canva.com/dEGCo/DAHdKTdEGCo/-1/0/0004-8655317230852661282.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T051541Z&X-Amz-Expires=52552&X-Amz-Signature=30879c3f603d66ba139ad763e492c471dd4534770a5b017f1f2dbd0504a1213a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2019%3A51%3A33%20GMT
+- https://export-download.canva.com/dEGCo/DAHdKTdEGCo/-1/0/0005-8655317230852661282.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T061820Z&X-Amz-Expires=48256&X-Amz-Signature=7ec2a630b45e2e274491b200bca6cfc20f5057a7662f69360ea0d8d06b8fe662&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2008%20Dec%202026%2019%3A42%3A36%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
