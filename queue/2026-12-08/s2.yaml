@@ -17,7 +17,15 @@ design:
   cta: DM 'BUYER' for my escrow questions
 sources:
 - https://www.consumerfinance.gov/rules-policy/regulations/1024/17
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17915263860306218'
+    at: '2026-12-08T10:15:26-08:00'
+  facebook:
+    state: posted
+    id: '1165964479251189'
+    at: '2026-12-08T10:15:31-08:00'
 media:
   instagram: queue/2026-12-08/media/s2-instagram.jpg
   facebook: queue/2026-12-08/media/s2-facebook.jpg
