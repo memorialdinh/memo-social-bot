@@ -1,0 +1,13 @@
+id: s2
+kind: story
+track: motivation
+topic: Clarity register quote one of two, you cannot control rates but you can control what you understand, re-angled off the Dec 3 s2 know-your-number quote which ran seven days earlier, no figure no urgency no promise
+time: auto
+approved: true
+design:
+  template: quote
+  kicker: PERSPECTIVE
+  quote: You can't control rates. You can control what you know.
+  subhead: Only one of those was ever up to you.
+  cta: DM 'RATES' for the weekly average
+sources: []

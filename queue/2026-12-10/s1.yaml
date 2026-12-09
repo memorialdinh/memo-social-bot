@@ -1,0 +1,22 @@
+id: s1
+kind: story
+track: buyer_education
+topic: What the gap is called when a relative sells you their home for less than it is worth, a gift of equity, no figure no tax threshold no lender overlay, carries the weekly 15-minute-call offer as cta_sub
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: POP QUIZ
+  headline: What's the gap called when *family* sells to you?
+  subhead: 'General information, not tax or lending advice. Source: HUD.gov, 2026.'
+  options:
+  - A seller credit
+  - A gift of equity
+  - A price reduction
+  answer: B
+  explain: It is the difference between the sale price and the appraised value.
+  reveal: false
+  cta: Reply 'BUYER' with your answer
+  cta_sub: tidycal.com/memorialdinh/15-minute-call
+sources:
+- https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18-Glossary.pdf
