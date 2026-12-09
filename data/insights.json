@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T04:22-08:00",
+  "updated": "2026-12-08T16:20-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 221,
-      "avg_rate": 0.0257,
+      "posts": 223,
+      "avg_rate": 0.026,
       "avg_eng": 2.7,
       "avg_save_rate": 0.0003,
-      "avg_share_rate": 0.0003
+      "avg_share_rate": 0.0004
     },
     "kind:reel": {
       "posts": 116,
@@ -16,29 +16,29 @@
       "avg_share_rate": 0.0002
     },
     "platform:instagram": {
-      "posts": 431,
-      "avg_rate": 0.0174,
+      "posts": 437,
+      "avg_rate": 0.0175,
       "avg_eng": 1.6,
       "avg_save_rate": 0.0002,
-      "avg_share_rate": 0.0001
+      "avg_share_rate": 0.0002
     },
     "kind:post": {
-      "posts": 326,
-      "avg_rate": 0.0118,
+      "posts": 331,
+      "avg_rate": 0.0121,
       "avg_eng": 1.2,
       "avg_save_rate": 0.0001,
       "avg_share_rate": 0.0031
     },
     "platform:facebook": {
-      "posts": 202,
-      "avg_rate": 0.0054,
+      "posts": 204,
+      "avg_rate": 0.0053,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.005
+      "avg_share_rate": 0.0049
     },
     "kind:story": {
-      "posts": 191,
-      "avg_rate": 0.016,
+      "posts": 194,
+      "avg_rate": 0.0157,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0002
@@ -86,7 +86,7 @@
       "avg_share_rate": 0.025
     },
     "track:buyer_education": {
-      "posts": 105,
+      "posts": 106,
       "avg_rate": 0.0043,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
@@ -128,8 +128,8 @@
       "avg_share_rate": 0.0
     },
     "track:investment": {
-      "posts": 40,
-      "avg_rate": 0.0069,
+      "posts": 41,
+      "avg_rate": 0.0067,
       "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -171,7 +171,7 @@
     },
     "track:local_spotlight": {
       "posts": 13,
-      "avg_rate": 0.0074,
+      "avg_rate": 0.0094,
       "avg_eng": 0.8,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -184,8 +184,8 @@
       "avg_share_rate": 0.0
     },
     "theme:slate": {
-      "posts": 32,
-      "avg_rate": 0.0012,
+      "posts": 33,
+      "avg_rate": 0.0011,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -198,7 +198,7 @@
       "avg_share_rate": 0.0
     },
     "theme:aurum": {
-      "posts": 33,
+      "posts": 34,
       "avg_rate": 0.0006,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
@@ -212,7 +212,7 @@
       "avg_share_rate": 0.0
     },
     "template:quiz": {
-      "posts": 65,
+      "posts": 66,
       "avg_rate": 0.0025,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -247,43 +247,43 @@
       "avg_share_rate": 0.0
     },
     "template:explainer": {
-      "posts": 26,
-      "avg_rate": 0.0041,
+      "posts": 27,
+      "avg_rate": 0.004,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 67,
-      "avg_rate": 0.0107,
+      "posts": 71,
+      "avg_rate": 0.0104,
       "avg_eng": 0.6,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
-      "posts": 67,
-      "avg_rate": 0.0107,
+      "posts": 71,
+      "avg_rate": 0.0104,
       "avg_eng": 0.6,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "track:laws_and_updates": {
-      "posts": 9,
-      "avg_rate": 0.008,
+      "posts": 11,
+      "avg_rate": 0.0065,
       "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "track:coming_soon": {
-      "posts": 10,
-      "avg_rate": 0.0073,
-      "avg_eng": 0.3,
+      "posts": 12,
+      "avg_rate": 0.0061,
+      "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (221 vs 11 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (223 vs 11 posts).",
     "Real Talk gets saved the most (0.05% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.7%."
@@ -294,8 +294,8 @@
   "followers": {
     "instagram": {
       "first": 817,
-      "latest": 821,
-      "change": 4
+      "latest": 822,
+      "change": 5
     },
     "facebook": {
       "first": 217,
@@ -317,6 +317,19 @@
       "shares": "1",
       "rate": "1.0",
       "permalink": "https://www.facebook.com/1152148721145893/posts/1160733303620768"
+    },
+    {
+      "platform": "instagram",
+      "posted_at": "2026-12-08T10:45-08:00",
+      "kind": "post",
+      "track": "",
+      "template": "",
+      "theme": "",
+      "caption": "\ud83c\udfe1 COMING SOON | WINCHESTER, CA | $649,000  Space, comfort, and endless possibilities! Get ready to discover this beautiful two-story home in",
+      "saves": 0,
+      "shares": 1,
+      "rate": 0.119,
+      "permalink": "https://www.instagram.com/p/Dgsrfnko0p9/"
     },
     {
       "platform": "instagram",
@@ -354,21 +367,8 @@
       "caption": "After getting a few DMs about my before-and-now photos on how I stay motivated, consistent, and what I\u2019m doing, I wanted to share what\u2019s bee",
       "saves": 2,
       "shares": 3,
-      "rate": 0.1385,
+      "rate": 0.1376,
       "permalink": "https://www.instagram.com/reel/DgbItazPLpS/"
-    },
-    {
-      "platform": "instagram",
-      "posted_at": "2026-11-02T21:52-08:00",
-      "kind": "post",
-      "track": "humor",
-      "template": "meme",
-      "theme": "noir",
-      "caption": "Nobody has ever sent a quick question.  And nobody has ever been more guilty of answering it at length, immediately, than me.  \"No rush\" is ",
-      "saves": "1",
-      "shares": "0",
-      "rate": "0.0323",
-      "permalink": "https://www.instagram.com/p/DfRLHOUDdkQ/"
     }
   ],
   "errors": []
