@@ -1,0 +1,76 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: buyer_education
+topic: 'Canva carousel using an IRA for a down payment: 10% additional tax on early IRA distributions, first-time homebuyer exception up to $10,000 total (IRS Topic 557, Pub 590-B 2025), first-time = no present interest in a main home in the 2 years before acquisition incl. spouse, use within 120 days, regular income tax can still apply; 401(k) plan loans max 50% of vested balance or $50,000 whichever is less if the plan offers loans (IRS Retirement Topics: Loans)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Using your IRA for a down payment?
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/mkwmcual1f6ujoo
+sources:
+- https://www.irs.gov/taxtopics/tc557
+- https://www.irs.gov/publications/p590b
+- https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-loans
+captions:
+  default: 'Thinking about pulling from your IRA for a down payment? Know the rule before you touch it.
+
+
+    IRA withdrawals before 59½ usually come with a 10% additional tax. There''s a first-time homebuyer exception: up to $10,000 total per person, counting all your prior qualifying withdrawals.
+
+    "First-time" means no ownership interest in a main home during the 2 years before you buy, and your spouse has to meet that too. The money has to be used within 120 days.
+
+    Regular income tax can still apply. A 401(k) plays by different rules: if your plan offers loans, the max is 50% of your vested balance or $50,000, whichever is less.
+
+
+    Talk to your CPA before you move any retirement money.
+
+
+    Source: IRS.gov (Topic 557, Publication 590-B, Retirement Topics: Loans)
+
+
+    Comment BUYER and I''ll send you my buyer roadmap.
+
+
+    #FirstTimeHomeBuyer #LongBeachRealEstate #SouthBayHomes #LACountyHomes #OrangeCountyRealEstate #DownPayment #HomeBuyingTips'
+  linkedin: 'Buyers ask me about using retirement money for a down payment more often than you''d think. The IRS rules are specific.
+
+
+    IRA withdrawals before age 59½ generally carry a 10% additional tax on top of regular income tax. One exception: qualified first-time homebuyer distributions, capped at $10,000 total across all such withdrawals. "First-time" means no present interest in a main home during the 2 years ending on the purchase date (a spouse must meet it too), and the funds must be used within 120 days.
+
+    401(k) money is different. If the plan allows loans, the maximum is generally 50% of the vested balance or $50,000, whichever is less.
+
+
+    Takeaway: the right source of funds depends on the account type and the buyer''s tax picture, so a CPA belongs in the conversation early.
+
+
+    Have you seen buyers use retirement funds well, or regret it?
+
+
+    Source: IRS.gov (Topic 557, Publication 590-B, Retirement Topics: Loans)
+
+
+    #RealEstate #FirstTimeHomeBuyer #PersonalFinance'
+media_src:
+- https://export-download.canva.com/Hw2nw/DAHdQfHw2nw/-1/0/0001-6012830252512647954.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T230458Z&X-Amz-Expires=71543&X-Amz-Signature=6add653613e9780d2f4f8ae3fef1d9912b5a3b6a045bad766f02d2a5c58a6005&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2009%20Dec%202026%2018%3A57%3A21%20GMT
+- https://export-download.canva.com/Hw2nw/DAHdQfHw2nw/-1/0/0002-6012830252512647954.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T195502Z&X-Amz-Expires=85876&X-Amz-Signature=ee00b38e8885012d97f49ad8c50d5703beac7d8e4c0994172b3ff11a05b52911&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2009%20Dec%202026%2019%3A46%3A18%20GMT
+- https://export-download.canva.com/Hw2nw/DAHdQfHw2nw/-1/0/0003-6012830252512647954.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T231313Z&X-Amz-Expires=73294&X-Amz-Signature=c9812e2985f03237fbc3b88df8a6dee00568b6878a1333fe4ddb71ca0b88c217&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2009%20Dec%202026%2019%3A34%3A47%20GMT
+- https://export-download.canva.com/Hw2nw/DAHdQfHw2nw/-1/0/0004-6012830252512647954.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261209%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261209T100527Z&X-Amz-Expires=33176&X-Amz-Signature=ee2264563762fd974c7be93e34fdac7cb4dbf8ff0bbf5a35daf3f0d9a88ade76&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2009%20Dec%202026%2019%3A18%3A23%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
