@@ -53,7 +53,19 @@ captions:
 
 
     #RealEstate #Cerritos #PropertyManagement'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18140234479581692'
+    at: '2026-12-09T12:16:12-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1202712022756229'
+    at: '2026-12-09T12:16:23-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7536524182356934656
+    at: '2026-12-09T12:16:27-08:00'
 media:
   instagram: &id001
   - queue/2026-12-09/media/c2-1.jpg
