@@ -11,3 +11,23 @@ design:
   subhead: Only one of those was ever up to you.
   cta: DM 'RATES' for the weekly average
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-10/media/s2-instagram.jpg
+  facebook: queue/2026-12-10/media/s2-facebook.jpg
+schedule:
+  facebook: 2026-12-10T10:04-08:00
+  instagram: 2026-12-10T10:09-08:00
+rendered:
+  instagram:
+    theme: graphite
+    deco: halo
+    side: right
+    center: true
+    template: quote
+  facebook:
+    theme: noir
+    deco: rules
+    side: left
+    center: false
+    template: quote
