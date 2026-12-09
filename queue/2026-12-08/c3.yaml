@@ -56,7 +56,19 @@ captions:
 
 
     #RealEstate #HomeSelling #RealEstateCompliance'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18070847837619382'
+    at: '2026-12-08T17:49:04-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1201813109512787'
+    at: '2026-12-08T17:49:12-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7536245552108294144
+    at: '2026-12-08T17:49:16-08:00'
 media:
   instagram: &id001
   - queue/2026-12-08/media/c3-1.jpg
