@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T16:20-08:00",
+  "updated": "2026-12-09T05:36-08:00",
   "scores": {
     "track:untagged": {
       "posts": 223,
-      "avg_rate": 0.026,
+      "avg_rate": 0.0258,
       "avg_eng": 2.7,
       "avg_save_rate": 0.0003,
-      "avg_share_rate": 0.0004
+      "avg_share_rate": 0.0003
     },
     "kind:reel": {
       "posts": 116,
@@ -16,21 +16,21 @@
       "avg_share_rate": 0.0002
     },
     "platform:instagram": {
-      "posts": 437,
-      "avg_rate": 0.0175,
+      "posts": 438,
+      "avg_rate": 0.0173,
       "avg_eng": 1.6,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0002
     },
     "kind:post": {
-      "posts": 331,
-      "avg_rate": 0.0121,
+      "posts": 333,
+      "avg_rate": 0.0118,
       "avg_eng": 1.2,
       "avg_save_rate": 0.0001,
-      "avg_share_rate": 0.0031
+      "avg_share_rate": 0.003
     },
     "platform:facebook": {
-      "posts": 204,
+      "posts": 205,
       "avg_rate": 0.0053,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
@@ -44,7 +44,7 @@
       "avg_share_rate": 0.0002
     },
     "track:seller_education": {
-      "posts": 90,
+      "posts": 92,
       "avg_rate": 0.0034,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -254,16 +254,16 @@
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 71,
-      "avg_rate": 0.0104,
-      "avg_eng": 0.6,
+      "posts": 73,
+      "avg_rate": 0.0101,
+      "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
-      "posts": 71,
-      "avg_rate": 0.0104,
-      "avg_eng": 0.6,
+      "posts": 73,
+      "avg_rate": 0.0101,
+      "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
@@ -276,7 +276,7 @@
     },
     "track:coming_soon": {
       "posts": 12,
-      "avg_rate": 0.0061,
+      "avg_rate": 0.006,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -320,19 +320,6 @@
     },
     {
       "platform": "instagram",
-      "posted_at": "2026-12-08T10:45-08:00",
-      "kind": "post",
-      "track": "",
-      "template": "",
-      "theme": "",
-      "caption": "\ud83c\udfe1 COMING SOON | WINCHESTER, CA | $649,000  Space, comfort, and endless possibilities! Get ready to discover this beautiful two-story home in",
-      "saves": 0,
-      "shares": 1,
-      "rate": 0.119,
-      "permalink": "https://www.instagram.com/p/Dgsrfnko0p9/"
-    },
-    {
-      "platform": "instagram",
       "posted_at": "2026-11-18T18:56-08:00",
       "kind": "story",
       "track": "",
@@ -369,6 +356,19 @@
       "shares": 3,
       "rate": 0.1376,
       "permalink": "https://www.instagram.com/reel/DgbItazPLpS/"
+    },
+    {
+      "platform": "instagram",
+      "posted_at": "2026-11-02T21:52-08:00",
+      "kind": "post",
+      "track": "humor",
+      "template": "meme",
+      "theme": "noir",
+      "caption": "Nobody has ever sent a quick question.  And nobody has ever been more guilty of answering it at length, immediately, than me.  \"No rush\" is ",
+      "saves": "1",
+      "shares": "0",
+      "rate": "0.0323",
+      "permalink": "https://www.instagram.com/p/DfRLHOUDdkQ/"
     }
   ],
   "errors": []
