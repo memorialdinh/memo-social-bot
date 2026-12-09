@@ -17,7 +17,15 @@ design:
   cta: DM 'SELLER' for the inherited-home basics
 sources:
 - https://www.irs.gov/node/17430
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18655163233048841'
+    at: '2026-12-09T10:15:16-08:00'
+  facebook:
+    state: posted
+    id: '1704376571028861'
+    at: '2026-12-09T10:15:22-08:00'
 media:
   instagram: queue/2026-12-09/media/s2-instagram.jpg
   facebook: queue/2026-12-09/media/s2-facebook.jpg
