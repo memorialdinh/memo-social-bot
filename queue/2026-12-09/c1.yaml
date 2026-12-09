@@ -53,7 +53,19 @@ captions:
 
 
     #RealEstate #LosAngelesCounty #LocalHistory'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18026351807945944'
+    at: '2026-12-09T07:16:13-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1202465669447531'
+    at: '2026-12-09T07:16:20-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7536448668887851009
+    at: '2026-12-09T07:16:23-08:00'
 media:
   instagram: &id001
   - queue/2026-12-09/media/c1-1.jpg

@@ -18,7 +18,15 @@ design:
   reveal: false
   cta: Reply 'SELLER' with your answer
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18256285951313110'
+    at: '2026-12-09T07:16:30-08:00'
+  facebook:
+    state: posted
+    id: '2691869927920967'
+    at: '2026-12-09T07:16:35-08:00'
 media:
   instagram: queue/2026-12-09/media/s1-instagram.jpg
   facebook: queue/2026-12-09/media/s1-facebook.jpg
