@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-09T05:36-08:00",
+  "updated": "2026-12-09T20:33-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 223,
-      "avg_rate": 0.0258,
+      "posts": 222,
+      "avg_rate": 0.0265,
       "avg_eng": 2.7,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0003
     },
+    "kind:post": {
+      "posts": 339,
+      "avg_rate": 0.0124,
+      "avg_eng": 1.2,
+      "avg_save_rate": 0.0002,
+      "avg_share_rate": 0.003
+    },
+    "platform:instagram": {
+      "posts": 443,
+      "avg_rate": 0.0176,
+      "avg_eng": 1.6,
+      "avg_save_rate": 0.0003,
+      "avg_share_rate": 0.0002
+    },
+    "platform:facebook": {
+      "posts": 207,
+      "avg_rate": 0.0052,
+      "avg_eng": 0.0,
+      "avg_save_rate": 0.0,
+      "avg_share_rate": 0.0048
+    },
     "kind:reel": {
-      "posts": 116,
-      "avg_rate": 0.0144,
+      "posts": 115,
+      "avg_rate": 0.0143,
       "avg_eng": 1.7,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0002
     },
-    "platform:instagram": {
-      "posts": 438,
-      "avg_rate": 0.0173,
-      "avg_eng": 1.6,
-      "avg_save_rate": 0.0002,
-      "avg_share_rate": 0.0002
-    },
-    "kind:post": {
-      "posts": 333,
-      "avg_rate": 0.0118,
-      "avg_eng": 1.2,
-      "avg_save_rate": 0.0001,
-      "avg_share_rate": 0.003
-    },
-    "platform:facebook": {
-      "posts": 205,
-      "avg_rate": 0.0053,
-      "avg_eng": 0.0,
-      "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0049
-    },
     "kind:story": {
-      "posts": 194,
-      "avg_rate": 0.0157,
+      "posts": 196,
+      "avg_rate": 0.0156,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0002
     },
     "track:seller_education": {
-      "posts": 92,
-      "avg_rate": 0.0034,
+      "posts": 93,
+      "avg_rate": 0.0036,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -58,8 +58,8 @@
       "avg_share_rate": 0.0182
     },
     "template:tip": {
-      "posts": 53,
-      "avg_rate": 0.0053,
+      "posts": 54,
+      "avg_rate": 0.0052,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -86,8 +86,8 @@
       "avg_share_rate": 0.025
     },
     "track:buyer_education": {
-      "posts": 106,
-      "avg_rate": 0.0043,
+      "posts": 108,
+      "avg_rate": 0.0042,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -107,8 +107,8 @@
       "avg_share_rate": 0.0238
     },
     "theme:noir": {
-      "posts": 38,
-      "avg_rate": 0.0062,
+      "posts": 39,
+      "avg_rate": 0.006,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0004,
       "avg_share_rate": 0.0
@@ -121,7 +121,7 @@
       "avg_share_rate": 0.0
     },
     "track:community": {
-      "posts": 11,
+      "posts": 12,
       "avg_rate": 0.0,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
@@ -170,10 +170,10 @@
       "avg_share_rate": 0.0
     },
     "track:local_spotlight": {
-      "posts": 13,
-      "avg_rate": 0.0094,
-      "avg_eng": 0.8,
-      "avg_save_rate": 0.0,
+      "posts": 15,
+      "avg_rate": 0.0136,
+      "avg_eng": 0.9,
+      "avg_save_rate": 0.0028,
       "avg_share_rate": 0.0
     },
     "theme:carbon": {
@@ -191,8 +191,8 @@
       "avg_share_rate": 0.0
     },
     "theme:porcelain": {
-      "posts": 44,
-      "avg_rate": 0.0032,
+      "posts": 45,
+      "avg_rate": 0.0031,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -212,8 +212,8 @@
       "avg_share_rate": 0.0
     },
     "template:quiz": {
-      "posts": 66,
-      "avg_rate": 0.0025,
+      "posts": 67,
+      "avg_rate": 0.0024,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -254,23 +254,23 @@
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 73,
-      "avg_rate": 0.0101,
+      "posts": 79,
+      "avg_rate": 0.0108,
       "avg_eng": 0.5,
-      "avg_save_rate": 0.0,
+      "avg_save_rate": 0.0005,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
-      "posts": 73,
-      "avg_rate": 0.0101,
+      "posts": 79,
+      "avg_rate": 0.0108,
       "avg_eng": 0.5,
-      "avg_save_rate": 0.0,
+      "avg_save_rate": 0.0005,
       "avg_share_rate": 0.0
     },
     "track:laws_and_updates": {
-      "posts": 11,
-      "avg_rate": 0.0065,
-      "avg_eng": 0.3,
+      "posts": 13,
+      "avg_rate": 0.0055,
+      "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
@@ -283,8 +283,8 @@
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (223 vs 11 posts).",
-    "Real Talk gets saved the most (0.05% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (222 vs 12 posts).",
+    "Local Spotlight gets saved the most (0.28% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.7%."
   ],
@@ -299,8 +299,8 @@
     },
     "facebook": {
       "first": 217,
-      "latest": 302,
-      "change": 85
+      "latest": 303,
+      "change": 86
     }
   },
   "note": "directives are mandatory for the content writer; tips are advisory",
@@ -317,6 +317,19 @@
       "shares": "1",
       "rate": "1.0",
       "permalink": "https://www.facebook.com/1152148721145893/posts/1160733303620768"
+    },
+    {
+      "platform": "instagram",
+      "posted_at": "2026-12-09T07:16-08:00",
+      "kind": "post",
+      "track": "local_spotlight",
+      "template": "carousel",
+      "theme": "canva",
+      "caption": "Signal Hill is a whole city sitting inside Long Beach.  It's completely surrounded by the City of Long Beach, with its own City Hall at 2175",
+      "saves": 1,
+      "shares": 0,
+      "rate": 0.0833,
+      "permalink": "https://www.instagram.com/p/Dgu4RgLF5Im/"
     },
     {
       "platform": "instagram",
@@ -356,19 +369,6 @@
       "shares": 3,
       "rate": 0.1376,
       "permalink": "https://www.instagram.com/reel/DgbItazPLpS/"
-    },
-    {
-      "platform": "instagram",
-      "posted_at": "2026-11-02T21:52-08:00",
-      "kind": "post",
-      "track": "humor",
-      "template": "meme",
-      "theme": "noir",
-      "caption": "Nobody has ever sent a quick question.  And nobody has ever been more guilty of answering it at length, immediately, than me.  \"No rush\" is ",
-      "saves": "1",
-      "shares": "0",
-      "rate": "0.0323",
-      "permalink": "https://www.instagram.com/p/DfRLHOUDdkQ/"
     }
   ],
   "errors": []
