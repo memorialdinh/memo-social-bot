@@ -49,7 +49,19 @@ captions:
 
 
     #RealEstate #ShortTermRentals #AgouraHills'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17935667874422062'
+    at: '2026-12-10T12:16:13-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1203857055975059'
+    at: '2026-12-10T12:16:21-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7536886561318285312
+    at: '2026-12-10T12:16:25-08:00'
 media:
   instagram: &id001
   - queue/2026-12-10/media/c2-1.jpg
