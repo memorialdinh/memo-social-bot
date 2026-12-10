@@ -17,3 +17,23 @@ design:
   cta: DM 'SELLER' for my deadline checklist
 sources:
 - https://dre.ca.gov/files/pdf/refbook/ref20.pdf
+status: {}
+media:
+  instagram: queue/2026-12-11/media/s2-instagram.jpg
+  facebook: queue/2026-12-11/media/s2-facebook.jpg
+schedule:
+  facebook: 2026-12-11T10:10-08:00
+  instagram: 2026-12-11T10:09-08:00
+rendered:
+  instagram:
+    theme: ivory
+    deco: rules
+    side: left
+    center: false
+    template: explainer
+  facebook:
+    theme: goldrush
+    deco: halo
+    side: left
+    center: false
+    template: explainer
