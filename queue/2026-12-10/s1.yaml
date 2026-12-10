@@ -20,7 +20,15 @@ design:
   cta_sub: tidycal.com/memorialdinh/15-minute-call
 sources:
 - https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18-Glossary.pdf
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18060758039586464'
+    at: '2026-12-10T07:16:33-08:00'
+  facebook:
+    state: posted
+    id: '1836783810687468'
+    at: '2026-12-10T07:16:39-08:00'
 media:
   instagram: queue/2026-12-10/media/s1-instagram.jpg
   facebook: queue/2026-12-10/media/s1-facebook.jpg
