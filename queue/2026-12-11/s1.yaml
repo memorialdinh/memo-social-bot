@@ -1,0 +1,21 @@
+id: s1
+kind: story
+track: investment
+topic: What a lender means by occupancy on a mortgage, whether you will live in the home yourself, principal residence vs second residence vs investment property per CFPB Regulation C comment 4(a)(6), no rate no down-payment figure no ratio; re-angled off the week plan's duplex row, which the Nov 21 house hacking posts had already used as a hook
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: POP QUIZ
+  headline: What does a lender mean by *occupancy*?
+  subhead: 'General information, not lending advice. Not a loan offer. Source: CFPB.gov.'
+  options:
+  - How many people live there
+  - Whether you will live there yourself
+  - How long you plan to own it
+  answer: B
+  explain: Principal residence, second residence or investment property. Whether you occupy it sets the category.
+  reveal: false
+  cta: Reply 'INVEST' with your answer
+sources:
+- https://www.consumerfinance.gov/rules-policy/regulations/1003/2021-01-01/interp-4/
