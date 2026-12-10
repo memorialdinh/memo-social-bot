@@ -1,0 +1,78 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: seller_education
+topic: 'Canva carousel selling a California home three safety items: smoke detector written statement of compliance before close of escrow unless exempt (H&S 13113.8), water heater braced anchored or strapped with seller written certification (H&S 19211), carbon monoxide device owner duty in dwellings with fossil fuel heater or appliance, fireplace or attached garage (H&S 17926, failure does not invalidate transfer of title); DRE Reference Book Ch. 20'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Selling your home? 3 safety items to know.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/yca7sc5wi7o125d
+sources:
+- https://dre.ca.gov/files/pdf/refbook/ref20.pdf
+- https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=17926.
+- https://www.leginfo.ca.gov/pub/09-10/bill/sen/sb_0151-0200/sb_183_bill_20100507_chaptered.pdf
+captions:
+  default: 'Selling your home in California? Three safety items to know, and two of them need a written statement from you before closing.
+
+
+    Smoke alarms: unless exempt, before close of escrow the seller gives the buyer a written statement of smoke detector compliance (H&S Code 13113.8).
+
+    Water heater: it has to be braced, anchored or strapped against earthquakes, and the seller certifies that to the buyer in writing (H&S Code 19211).
+
+    Carbon monoxide alarms: an owner requirement in homes with a fossil-fuel heater or appliance, a fireplace or an attached garage (H&S Code 17926). The statute says a failure to comply doesn''t invalidate a transfer of title, but it''s still the law.
+
+
+    Ask your agent or escrow officer which forms you''ll sign.
+
+
+    Source: CA DRE Reference Book, Ch. 20; CA Health & Safety Code 17926
+
+
+    Comment SELLER and I''ll send you my pre-sale checklist.
+
+
+    #LongBeachRealEstate #SouthBayHomes #LakewoodCA #TorranceRealEstate #OrangeCountyRealEstate #HomeSellingTips #SellingYourHome'
+  linkedin: 'Three seller safety items come up in almost every California resale, and they get confused.
+
+
+    Smoke detectors: unless exempt, the seller provides the buyer a written statement of compliance before close of escrow (H&S Code 13113.8).
+
+    Water heaters: braced, anchored or strapped to resist earthquake motion, with the seller''s written certification to the buyer (H&S Code 19211).
+
+    Carbon monoxide devices: an owner duty in dwellings with a fossil-fuel heater or appliance, fireplace or attached garage (H&S Code 17926). The statute says non-compliance doesn''t invalidate a transfer of title.
+
+
+    Takeaway: two are seller statements tied to the transaction, one is an ongoing owner requirement. Sorting that out early keeps escrow clean.
+
+
+    Which of these do you see sellers miss most often?
+
+
+    Source: CA DRE Reference Book, Ch. 20; CA Health & Safety Code 17926
+
+
+    #RealEstate #HomeSelling #California'
+media_src:
+- https://export-download.canva.com/9Wf_4/DAHdWa9Wf_4/-1/0/0001-8726249127433517569.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T064038Z&X-Amz-Expires=45949&X-Amz-Signature=46553fa4b5e2b3be509ab679ce7e1603cf6d815b3807f55213c8e085f01bf17d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A26%3A27%20GMT
+- https://export-download.canva.com/9Wf_4/DAHdWa9Wf_4/-1/0/0002-8726249127433517569.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261209%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261209T192618Z&X-Amz-Expires=85073&X-Amz-Signature=ce9defdf81b164720369f09b7331da57d4e8766f90bbff1f86447605d0e43667&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A04%3A11%20GMT
+- https://export-download.canva.com/9Wf_4/DAHdWa9Wf_4/-1/0/0003-8726249127433517569.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T111213Z&X-Amz-Expires=29082&X-Amz-Signature=d2483ad20e286621919746e1b539927604ea01b83c880059a9cbe2378c7b44fe&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A16%3A55%20GMT
+- https://export-download.canva.com/9Wf_4/DAHdWa9Wf_4/-1/0/0004-8726249127433517569.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T150325Z&X-Amz-Expires=16237&X-Amz-Signature=6be7a08c2f67c65bc3ef410eee1f5706892987943acd826c45495baf61a28edd&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A34%3A02%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

@@ -1,0 +1,73 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva carousel Alhambra what''s changing: Ordinance O2M26-4861 adopted July 27 2026 effective Sept 6 2026, qualifying no-fault just cause termination requires relocation equal to 3 months'' rent or waiver of final 3 months rent at owner''s option, generally applies to properties under Tenant Protection Act, 4 or fewer units exempt except demolition or substantial remodel, non-compliant notice void, state rent cap and just cause unchanged'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Alhambra: what''s changing.'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/zdb343itj3qf2yz
+sources:
+- https://www.alhambraca.gov/925/Residential-Tenant-Protection-Ordinance
+- https://www.alhambraca.gov/951/Ordinances-and-Municipal-Code
+captions:
+  default: 'Alhambra landlords and renters: a local relocation rule took effect Sept 6, 2026.
+
+
+    Ordinance O2M26-4861 was adopted July 27, 2026. For a qualifying no-fault eviction, the owner pays relocation equal to 3 months'' rent or waives the last 3 months of rent, at the owner''s option.
+
+    It generally applies to rentals already covered by the state Tenant Protection Act, and other state exemptions may apply. Properties with 4 or fewer units are exempt from the city''s increased requirement, except for demolition or substantial remodel.
+
+    Per the city, a notice that doesn''t strictly comply is void. The ordinance doesn''t change the state rent cap or just-cause rules.
+
+
+    The city can''t give legal advice, so talk to an attorney or a qualified housing resource before any notice goes out.
+
+
+    Source: City of Alhambra, Residential Tenant Protection Ordinance page
+
+
+    DM me INVEST with your question.
+
+
+    #Alhambra #AlhambraCA #SanGabrielValley #LACountyRealEstate #LandlordTips #RentalProperty #TenantRights'
+  linkedin: 'Alhambra added a local layer to California''s no-fault eviction rules this year.
+
+
+    Ordinance O2M26-4861 (adopted July 27, 2026, effective Sept 6, 2026) requires relocation assistance equal to three months'' rent, or a waiver of the final three months of rent at the owner''s option, for qualifying no-fault just-cause terminations. It generally applies to properties already under the Tenant Protection Act; properties with four or fewer units are exempt from the increased requirement except in demolition or substantial remodel cases. Per the city, a notice that doesn''t strictly comply is void. The state rent cap and just-cause rules are unchanged.
+
+
+    Takeaway for owners and investors: model this cost before planning a remodel or owner move-in, and get legal advice first.
+
+
+    Are you seeing more cities layer local rules on top of AB 1482?
+
+
+    Source: City of Alhambra, Residential Tenant Protection Ordinance page
+
+
+    #RealEstate #RentalProperty #CaliforniaLaw'
+media_src:
+- https://export-download.canva.com/kivgM/DAHdWYkivgM/-1/0/0001-338294822434360708.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T072634Z&X-Amz-Expires=41860&X-Amz-Signature=c3de3d2039aa5c2d1de7b341a63e31bf8eaff3b825a4b58b322df113b0753763&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A04%3A14%20GMT
+- https://export-download.canva.com/kivgM/DAHdWYkivgM/-1/0/0002-338294822434360708.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T061521Z&X-Amz-Expires=48175&X-Amz-Signature=d21060363c65d805622f789ddebaa931c8b3df10f717b0fe0b6ac7364eceaf78&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A38%3A16%20GMT
+- https://export-download.canva.com/kivgM/DAHdWYkivgM/-1/0/0003-338294822434360708.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T012134Z&X-Amz-Expires=63670&X-Amz-Signature=b53fef5a93c445218321f749d26957e9ac6cf04bbef4abaf883a55f3ee5c9f8b&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A02%3A44%20GMT
+- https://export-download.canva.com/kivgM/DAHdWYkivgM/-1/0/0004-338294822434360708.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261209%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261209T193033Z&X-Amz-Expires=85381&X-Amz-Signature=fbf5940d4f0dccce4cbc6dda02bad09f1c6d655e1afe5564d672c10abe8b547e&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A13%3A34%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

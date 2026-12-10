@@ -1,0 +1,72 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: local_spotlight
+topic: 'Canva carousel Lakewood local spotlight: nation''s first city by contract, incorporated April 16 1954, LA County provides law enforcement road repair building inspection street light maintenance by contract, Mayfair Park 18 acres 5720 Clark Ave flagship recreation facility since 1951, about 150 acres parks and open space, Angelo M. Iacoboni Library 4990 Clark Ave founded 1954'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Lakewood, CA: first city by contract.'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/omy7s1r7hf03m6x
+sources:
+- https://www.lakewoodca.gov/About/About-Lakewood
+- https://www.lakewoodca.gov/About/Our-History/The-Lakewood-Story/05-The-Lakewood-Plan
+- https://www.lakewoodca.gov/Things-to-Do/Parks-Pools-Community-Centers/Mayfair-Park
+- https://lacountylibrary.org/angelo-m-iacoboni-library/
+captions:
+  default: 'Lakewood was the nation''s first "city by contract." Here''s what that means, plus two local spots worth knowing.
+
+
+    Lakewood incorporated April 16, 1954. By contract, LA County provides law enforcement, road repair, building inspection and street light maintenance.
+
+    Mayfair Park at 5720 Clark Ave covers 18 acres and has been Lakewood''s flagship recreation facility since 1951. Citywide, about 150 acres are parks and landscaped open space.
+
+    The Angelo M. Iacoboni Library at 4990 Clark Ave was founded in 1954, the same year Lakewood became a city.
+
+
+    Source: City of Lakewood; LA County Library
+
+
+    DM me BUYER to see homes in Lakewood.
+
+
+    #LakewoodCA #LakewoodRealEstate #LongBeachRealEstate #LACountyHomes #SoCalLiving #HomeBuyers'
+  linkedin: 'Lakewood is a piece of California municipal history: the city calls itself the nation''s first "city by contract."
+
+
+    Incorporated April 16, 1954, Lakewood contracts with Los Angeles County for law enforcement, road repair, building inspection and street light maintenance, a model that later spread across the county. About 150 acres of the city are parks and landscaped open space, anchored by 18-acre Mayfair Park, Lakewood''s flagship recreation facility since 1951.
+
+
+    Takeaway: when buyers compare cities, how services are delivered is worth understanding alongside price.
+
+
+    Do your buyers ask how city services work where they''re looking?
+
+
+    Source: City of Lakewood; LA County Library
+
+
+    #RealEstate #LosAngelesCounty #LocalGovernment'
+media_src:
+- https://export-download.canva.com/9UsOU/DAHdWf9UsOU/-1/0/0001-7471996632212498430.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261209%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261209T203521Z&X-Amz-Expires=82785&X-Amz-Signature=44cef86eddd802b8e42c5655433ba8f2ad8027b5a27513bbf6260ece7036edf5&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A35%3A06%20GMT
+- https://export-download.canva.com/9UsOU/DAHdWf9UsOU/-1/0/0002-7471996632212498430.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T174746Z&X-Amz-Expires=5477&X-Amz-Signature=385b4dff0db234287142dab310a3146463e690c50365c26e7b2ebe4dabea3a2a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A19%3A03%20GMT
+- https://export-download.canva.com/9UsOU/DAHdWf9UsOU/-1/0/0003-7471996632212498430.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261209%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261209T215834Z&X-Amz-Expires=78202&X-Amz-Signature=e7a2f00fe10a98292ee21af69062439b099652b7489cef76fd3252b638dd427c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A41%3A56%20GMT
+- https://export-download.canva.com/9UsOU/DAHdWf9UsOU/-1/0/0004-7471996632212498430.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T021614Z&X-Amz-Expires=60285&X-Amz-Signature=68a3168a9e2a0b6d08f7187a74413502dd4ebe3c4141edace85dc66351644172&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2019%3A00%3A59%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
