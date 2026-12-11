@@ -1,0 +1,69 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: investment
+topic: 'Canva carousel IRS passive loss special allowance for rental real estate: up to $25,000 with active participation ($12,500 MFS living apart all year), reduced by 50% of modified AGI over $100,000, generally gone at $150,000 ($50,000-$75,000 MFS), at least 10% interest by value, disallowed losses carry forward, IRS Pub 925 (2025)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Rental losing money? Know the $25K rule.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/802a28woi03pgjv
+sources:
+- https://www.irs.gov/publications/p925
+captions:
+  default: 'Your rental shows a loss on paper. Can it lower your tax bill? Maybe.
+
+
+    If you actively participate in a rental, up to $25,000 of rental loss can offset other income ($12,500 if married filing separately and living apart all year).
+
+    That $25,000 shrinks by 50% of modified AGI over $100,000. At $150,000 or more, it''s generally gone. (Married filing separately: $50,000 to $75,000.)
+
+    You need at least a 10% interest (by value) to actively participate. Losses you can''t use carry forward to future years.
+
+
+    Every situation is different. Talk to your CPA before you count on it.
+
+
+    Source: IRS Publication 925 (2025)
+
+
+    DM me INVEST and let''s talk rentals.
+
+
+    #LongBeachRealEstate #LakewoodCA #SouthBayRealEstate #RentalProperty #RealEstateInvesting #LACountyHomes #SoCalRealEstate'
+  linkedin: 'Rental owners often see a paper loss and assume it lowers their taxes. IRS Publication 925 (2025) sets the limits: with active participation, up to $25,000 of passive rental loss can offset nonpassive income ($12,500 if married filing separately and living apart all year). The allowance is reduced by 50% of modified AGI over $100,000 and is generally gone at $150,000 ($50,000 to $75,000 if married filing separately). Active participation requires at least a 10% interest by value, and disallowed losses carry forward.
+
+
+    Takeaway: run the numbers with a CPA before underwriting a rental on its tax benefits.
+
+
+    Do your investor clients factor the $25K phaseout into their purchase math?
+
+
+    Source: IRS Publication 925 (2025)
+
+
+    #RealEstateInvesting #TaxPlanning #RentalProperty'
+media_src:
+- https://export-download.canva.com/sl2XE/DAHdcYsl2XE/-1/0/0001-6146812547258467328.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T194422Z&X-Amz-Expires=86753&X-Amz-Signature=85529b844c27d38e0b9c0cab8f3d87c860aaec2ed7a1bc97113e185de42bb050&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2019%3A50%3A15%20GMT
+- https://export-download.canva.com/sl2XE/DAHdcYsl2XE/-1/0/0002-6146812547258467328.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261211%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261211T100848Z&X-Amz-Expires=34205&X-Amz-Signature=b29ace1cff42297a6affa6ec29291064fb57040392c5efc077b07e3298e3ebb6&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2019%3A38%3A53%20GMT
+- https://export-download.canva.com/sl2XE/DAHdcYsl2XE/-1/0/0003-6146812547258467328.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T180446Z&X-Amz-Expires=91421&X-Amz-Signature=6981956a4e1cb2e365ae72eae100e73b8ff4f59d1d05de11b0d0820b8891ed98&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2019%3A28%3A27%20GMT
+- https://export-download.canva.com/sl2XE/DAHdcYsl2XE/-1/0/0004-6146812547258467328.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T232519Z&X-Amz-Expires=72429&X-Amz-Signature=2f1df516a1918b058292a5e4c9ffbc48a21633103f50cddf0bec58cc3bf042ef&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2019%3A32%3A28%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

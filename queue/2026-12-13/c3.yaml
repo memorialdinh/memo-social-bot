@@ -1,0 +1,76 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: buyer_education
+topic: 'Canva carousel Buyer Math $5,000 a month at Freddie Mac PMMS 7.23% (Dec 10 2026): loan ~$734,408, ~$816,000 with 10% down, ~$918,000 with 20% down, below LA County Oct 2026 C.A.R. median $955,090, property tax 1%+ (BOE Pub 29), rent 5 yrs $300,000 vs ~$41,426 principal paid; FHA line dropped (LA County limit not verified); no Lakewood median within 3 months'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: What $5,000 a month buys you in LA County
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/gfqnqk36ie2y2ml
+sources:
+- https://www.freddiemac.com/pmms
+- https://www.car.org/aboutus/mediacenter/newsreleases/2026releases/october2026sales
+- https://www.boe.ca.gov/proptaxes/pdf/pub29.pdf
+captions:
+  default: 'What does $5,000 a month actually buy you in LA County? Let''s run it backwards.
+
+
+    At Freddie Mac''s 30-year fixed average of 7.23% (week of Dec 10, 2026), $5,000 a month in principal & interest supports a loan of about $734,408.
+
+    With 10% down, that''s about an $816,000 home. With 20% down, about $918,000.
+
+    LA County''s October 2026 median was $955,090 (C.A.R.). Property tax (about 1%+ of the price a year), insurance, HOA and PMI come on top.
+
+    Same $5,000 as rent for 5 years: $300,000 paid, $0 principal. As a mortgage: about $41,426 of principal paid (appreciation not counted). Not a like-for-like comparison, since owners also pay those extra costs.
+
+
+    Source: Freddie Mac PMMS; C.A.R.; CA BOE Publication 29
+
+
+    DM me RATES and I''ll run your real numbers.
+
+
+    Estimates only. Your numbers depend on your credit, loan and lender. Not a commitment to lend.
+
+
+    #LACountyHomes #LongBeachRealEstate #LakewoodCA #FirstTimeHomeBuyer #SoCalRealEstate #HomeBuyingTips'
+  linkedin: 'Working a monthly budget backwards is a clear way to set a price range. At the Freddie Mac PMMS 30-year fixed average of 7.23% (week of Dec 10, 2026), a $5,000 principal-and-interest payment supports a loan of about $734,408: roughly an $816,000 purchase with 10% down or $918,000 with 20% down. That sits below the October 2026 LA County median of $955,090 reported by C.A.R., before property tax (1% plus voter-approved debt under Prop 13), insurance, HOA and mortgage insurance.
+
+
+    Takeaway: starting from the payment, not the list price, gives buyers a realistic range.
+
+
+    Do your clients start from payment or from price?
+
+
+    Estimates only. Not a commitment to lend.
+
+
+    Source: Freddie Mac PMMS; C.A.R.; CA BOE Publication 29
+
+
+    #Mortgage #HomeBuying #LosAngeles'
+media_src:
+- https://export-download.canva.com/2uVn4/DAHdcf2uVn4/-1/0/0001-4630225372824033167.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261211%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261211T083333Z&X-Amz-Expires=40039&X-Amz-Signature=7ecfdb39f7e235511ff79515b352f0cf662182eca3427fc263e4152b7fc9fab3&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2019%3A40%3A52%20GMT
+- https://export-download.canva.com/2uVn4/DAHdcf2uVn4/-1/0/0002-4630225372824033167.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261211%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261211T052123Z&X-Amz-Expires=50842&X-Amz-Signature=78a6aef12fcab11e411c527c10cf3794c233b2af772e462c1c616112398f2d4a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2019%3A28%3A45%20GMT
+- https://export-download.canva.com/2uVn4/DAHdcf2uVn4/-1/0/0003-4630225372824033167.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261211%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261211T130114Z&X-Amz-Expires=23767&X-Amz-Signature=cd8e73b6c2538e65175f45c6fd72b705996981cf1c72b18b91d74e2ace663ae8&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2019%3A37%3A21%20GMT
+- https://export-download.canva.com/2uVn4/DAHdcf2uVn4/-1/0/0004-4630225372824033167.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261211%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261211T114242Z&X-Amz-Expires=25953&X-Amz-Signature=5551702b4b38a6aaef252f959b232fa427033ab715c02608e89fbc87a4af1590&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2018%3A55%3A15%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
