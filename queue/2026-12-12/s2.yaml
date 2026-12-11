@@ -18,3 +18,23 @@ design:
   cta: DM 'SELLER' for my home prep list
 sources:
 - https://pw.lacounty.gov/wmd/nfip/documents/Protect%20Your%20Home%20From%20Flooding.pdf
+status: {}
+media:
+  instagram: queue/2026-12-12/media/s2-instagram.jpg
+  facebook: queue/2026-12-12/media/s2-facebook.jpg
+schedule:
+  facebook: 2026-12-12T10:04-08:00
+  instagram: 2026-12-12T10:06-08:00
+rendered:
+  instagram:
+    theme: graphite
+    deco: arcs
+    side: right
+    center: false
+    template: tip
+  facebook:
+    theme: ivory
+    deco: arcs
+    side: right
+    center: false
+    template: tip

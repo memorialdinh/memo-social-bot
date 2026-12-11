@@ -8,7 +8,7 @@ design:
   template: quiz
   kicker: RATE CHECK
   headline: Did the 30-year average rise or *fall*?
-  subhead: '7.23% 30-yr fixed, as of Dec 10, 2026. Freddie Mac PMMS. Not lending advice.'
+  subhead: 7.23% 30-yr fixed, as of Dec 10, 2026. Freddie Mac PMMS. Not lending advice.
   options:
   - It rose
   - It held flat
@@ -19,3 +19,23 @@ design:
   cta: Reply 'RATES' for this week's numbers
 sources:
 - https://www.freddiemac.com/pmms
+status: {}
+media:
+  instagram: queue/2026-12-12/media/s1-instagram.jpg
+  facebook: queue/2026-12-12/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-12-12T07:05-08:00
+  instagram: 2026-12-12T07:07-08:00
+rendered:
+  instagram:
+    theme: slate
+    deco: dots
+    side: right
+    center: false
+    template: quiz
+  facebook:
+    theme: silver
+    deco: corners
+    side: right
+    center: false
+    template: quiz
