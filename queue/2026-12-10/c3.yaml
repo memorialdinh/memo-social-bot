@@ -46,7 +46,19 @@ captions:
 
 
     #RealEstate #ElSegundo #Development'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18124800976755764'
+    at: '2026-12-10T18:15:54-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1204129615947803'
+    at: '2026-12-10T18:16:05-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7536977090697515008
+    at: '2026-12-10T18:16:09-08:00'
 media:
   instagram: &id001
   - queue/2026-12-10/media/c3-1.jpg
