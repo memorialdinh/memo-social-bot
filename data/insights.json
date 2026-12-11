@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-10T22:49-08:00",
+  "updated": "2026-12-11T09:07-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 222,
-      "avg_rate": 0.0264,
+      "posts": 224,
+      "avg_rate": 0.0261,
       "avg_eng": 2.7,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0003
     },
     "kind:post": {
-      "posts": 345,
-      "avg_rate": 0.0122,
+      "posts": 348,
+      "avg_rate": 0.0121,
       "avg_eng": 1.2,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0029
     },
     "platform:instagram": {
-      "posts": 448,
-      "avg_rate": 0.0175,
+      "posts": 452,
+      "avg_rate": 0.0173,
       "avg_eng": 1.5,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0002
     },
     "platform:facebook": {
-      "posts": 210,
-      "avg_rate": 0.0052,
+      "posts": 211,
+      "avg_rate": 0.0051,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0048
+      "avg_share_rate": 0.0047
     },
     "kind:reel": {
       "posts": 115,
@@ -37,8 +37,8 @@
       "avg_share_rate": 0.0002
     },
     "kind:story": {
-      "posts": 198,
-      "avg_rate": 0.0154,
+      "posts": 200,
+      "avg_rate": 0.0153,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0002
@@ -86,15 +86,15 @@
       "avg_share_rate": 0.0244
     },
     "track:buyer_education": {
-      "posts": 109,
+      "posts": 111,
       "avg_rate": 0.0042,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "theme:goldrush": {
-      "posts": 44,
-      "avg_rate": 0.0025,
+      "posts": 45,
+      "avg_rate": 0.0024,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -128,8 +128,8 @@
       "avg_share_rate": 0.0
     },
     "track:investment": {
-      "posts": 43,
-      "avg_rate": 0.0064,
+      "posts": 44,
+      "avg_rate": 0.0062,
       "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -171,7 +171,7 @@
     },
     "track:local_spotlight": {
       "posts": 15,
-      "avg_rate": 0.0127,
+      "avg_rate": 0.0126,
       "avg_eng": 0.9,
       "avg_save_rate": 0.0023,
       "avg_share_rate": 0.0
@@ -212,7 +212,7 @@
       "avg_share_rate": 0.0
     },
     "template:quiz": {
-      "posts": 68,
+      "posts": 69,
       "avg_rate": 0.0024,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -254,15 +254,15 @@
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 85,
-      "avg_rate": 0.0103,
+      "posts": 87,
+      "avg_rate": 0.0102,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0004,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
-      "posts": 85,
-      "avg_rate": 0.0103,
+      "posts": 87,
+      "avg_rate": 0.0102,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0004,
       "avg_share_rate": 0.0
@@ -283,7 +283,7 @@
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (222 vs 12 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (224 vs 12 posts).",
     "Local Spotlight gets saved the most (0.23% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.7%."
