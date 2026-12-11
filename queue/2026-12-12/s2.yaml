@@ -1,0 +1,20 @@
+id: s2
+kind: story
+track: community
+topic: The walk a homeowner does before the first real rain of the season, gutters downspouts and splash pads cleared, where water collects in an average storm, stormwater draining away from the building, nearby ditches and storm drains clear of debris, and asking the neighbor before regrading between homes; LA County Public Works flood-protection guide; the week's sphere and past-client row; no cost figure, no contractor recommendation, no claim about what any of it prevents; the water heater point from the planned row was dropped because c1 the same morning carries water heater bracing
+time: auto
+approved: true
+design:
+  template: tip
+  kicker: BEFORE THE RAIN
+  headline: Walk the house *before* the next storm.
+  subhead: 'General information only. Source: LA County Public Works flood guide.'
+  points:
+  - Clear the gutters, downspouts and splash pads.
+  - Watch where water collects during an average storm.
+  - Stormwater should always drain away from the building.
+  - Check that nearby ditches and storm drains are clear.
+  - Ask the neighbor before regrading between two homes.
+  cta: DM 'SELLER' for my home prep list
+sources:
+- https://pw.lacounty.gov/wmd/nfip/documents/Protect%20Your%20Home%20From%20Flooding.pdf

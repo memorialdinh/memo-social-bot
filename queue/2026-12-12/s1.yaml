@@ -1,0 +1,21 @@
+id: s1
+kind: story
+track: market_update
+topic: Which way the Freddie Mac 30-year fixed weekly average moved in its newest print, 7.23 percent as of Dec 10 2026 against 7.21 percent the week before, so the answer is up; the week's one fetch and the print did advance past 7.21 so the no-fetch back-on-market swap was not needed; re-angled off the Nov 28 s1 direction quiz 14 days earlier with a new kicker, headline, options and answer, and the dated figure now in the subhead rather than only in explain
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: RATE CHECK
+  headline: Did the 30-year average rise or *fall*?
+  subhead: '7.23% 30-yr fixed, as of Dec 10, 2026. Freddie Mac PMMS. Not lending advice.'
+  options:
+  - It rose
+  - It held flat
+  - It fell
+  answer: A
+  explain: 7.23% as of Dec 10, 2026, up from 7.21% the week before. Freddie Mac PMMS.
+  reveal: false
+  cta: Reply 'RATES' for this week's numbers
+sources:
+- https://www.freddiemac.com/pmms
