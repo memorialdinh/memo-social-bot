@@ -19,7 +19,15 @@ design:
   cta: Reply 'INVEST' with your answer
 sources:
 - https://www.consumerfinance.gov/rules-policy/regulations/1003/2021-01-01/interp-4/
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18160553629458798'
+    at: '2026-12-11T07:16:19-08:00'
+  facebook:
+    state: posted
+    id: '1459522232934618'
+    at: '2026-12-11T07:16:24-08:00'
 media:
   instagram: queue/2026-12-11/media/s1-instagram.jpg
   facebook: queue/2026-12-11/media/s1-facebook.jpg
