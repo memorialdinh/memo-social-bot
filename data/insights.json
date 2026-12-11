@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:59-08:00",
+  "updated": "2026-12-10T22:49-08:00",
   "scores": {
     "track:untagged": {
       "posts": 222,
@@ -9,21 +9,21 @@
       "avg_share_rate": 0.0003
     },
     "kind:post": {
-      "posts": 341,
-      "avg_rate": 0.0123,
+      "posts": 345,
+      "avg_rate": 0.0122,
       "avg_eng": 1.2,
       "avg_save_rate": 0.0002,
-      "avg_share_rate": 0.003
+      "avg_share_rate": 0.0029
     },
     "platform:instagram": {
-      "posts": 445,
-      "avg_rate": 0.0176,
-      "avg_eng": 1.6,
-      "avg_save_rate": 0.0003,
+      "posts": 448,
+      "avg_rate": 0.0175,
+      "avg_eng": 1.5,
+      "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0002
     },
     "platform:facebook": {
-      "posts": 208,
+      "posts": 210,
       "avg_rate": 0.0052,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
@@ -37,16 +37,16 @@
       "avg_share_rate": 0.0002
     },
     "kind:story": {
-      "posts": 197,
-      "avg_rate": 0.0155,
+      "posts": 198,
+      "avg_rate": 0.0154,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0002
     },
     "track:seller_education": {
       "posts": 93,
-      "avg_rate": 0.0038,
-      "avg_eng": 0.1,
+      "avg_rate": 0.0041,
+      "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
@@ -79,11 +79,11 @@
       "avg_share_rate": 0.0
     },
     "theme:graphite": {
-      "posts": 40,
-      "avg_rate": 0.0287,
+      "posts": 41,
+      "avg_rate": 0.028,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.025
+      "avg_share_rate": 0.0244
     },
     "track:buyer_education": {
       "posts": 109,
@@ -142,15 +142,15 @@
       "avg_share_rate": 0.0
     },
     "track:motivation": {
-      "posts": 14,
-      "avg_rate": 0.0071,
+      "posts": 15,
+      "avg_rate": 0.0066,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "template:quote": {
-      "posts": 12,
-      "avg_rate": 0.0033,
+      "posts": 13,
+      "avg_rate": 0.0031,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -171,9 +171,9 @@
     },
     "track:local_spotlight": {
       "posts": 15,
-      "avg_rate": 0.0132,
+      "avg_rate": 0.0127,
       "avg_eng": 0.9,
-      "avg_save_rate": 0.0026,
+      "avg_save_rate": 0.0023,
       "avg_share_rate": 0.0
     },
     "theme:carbon": {
@@ -254,29 +254,29 @@
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 81,
-      "avg_rate": 0.0107,
+      "posts": 85,
+      "avg_rate": 0.0103,
       "avg_eng": 0.5,
-      "avg_save_rate": 0.0005,
+      "avg_save_rate": 0.0004,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
-      "posts": 81,
-      "avg_rate": 0.0107,
+      "posts": 85,
+      "avg_rate": 0.0103,
       "avg_eng": 0.5,
-      "avg_save_rate": 0.0005,
+      "avg_save_rate": 0.0004,
       "avg_share_rate": 0.0
     },
     "track:laws_and_updates": {
-      "posts": 13,
-      "avg_rate": 0.0055,
+      "posts": 15,
+      "avg_rate": 0.0048,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "track:coming_soon": {
-      "posts": 12,
-      "avg_rate": 0.006,
+      "posts": 14,
+      "avg_rate": 0.0052,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -284,12 +284,12 @@
   },
   "directives": [
     "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (222 vs 12 posts).",
-    "Local Spotlight gets saved the most (0.26% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
+    "Local Spotlight gets saved the most (0.23% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.7%."
   ],
   "tips": [
-    "Best-performing look: graphite (2.9%). Weakest: aurum (0.1%)."
+    "Best-performing look: graphite (2.8%). Weakest: aurum (0.1%)."
   ],
   "followers": {
     "instagram": {
@@ -328,7 +328,7 @@
       "caption": "Signal Hill is a whole city sitting inside Long Beach.  It's completely surrounded by the City of Long Beach, with its own City Hall at 2175",
       "saves": 1,
       "shares": 0,
-      "rate": 0.0769,
+      "rate": 0.069,
       "permalink": "https://www.instagram.com/p/Dgu4RgLF5Im/"
     },
     {
