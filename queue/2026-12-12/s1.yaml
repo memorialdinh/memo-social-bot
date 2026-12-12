@@ -19,7 +19,15 @@ design:
   cta: Reply 'RATES' for this week's numbers
 sources:
 - https://www.freddiemac.com/pmms
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18083632361747747'
+    at: '2026-12-12T07:16:19-08:00'
+  facebook:
+    state: posted
+    id: '2679086129244103'
+    at: '2026-12-12T07:16:23-08:00'
 media:
   instagram: queue/2026-12-12/media/s1-instagram.jpg
   facebook: queue/2026-12-12/media/s1-facebook.jpg
