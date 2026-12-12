@@ -20,3 +20,22 @@ design:
 sources:
 - https://www.consumerfinance.gov/data-research/research-reports/homeowners-face-problems-with-mortgage-companies-after-divorce-or-death-of-a-loved-one
 status: {}
+media:
+  instagram: queue/2026-12-13/media/s1-instagram.jpg
+  facebook: queue/2026-12-13/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-12-13T07:03-08:00
+  instagram: 2026-12-13T07:05-08:00
+rendered:
+  instagram:
+    theme: aurum
+    deco: monogram
+    side: left
+    center: false
+    template: quiz
+  facebook:
+    theme: porcelain
+    deco: glow
+    side: right
+    center: false
+    template: quiz
