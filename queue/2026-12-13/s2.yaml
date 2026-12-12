@@ -1,0 +1,14 @@
+id: s2
+kind: story
+track: motivation
+topic: Quote two of two, the empowering register, a payment that still works on a slow month rather than the top of an approval; re-angled off the week plan's waiting-is-an-answer line, which Memo published twice in October, Oct 26 and Oct 27 2026; no figure, no urgency, no promise
+time: auto
+approved: true
+design:
+  template: quote
+  kicker: SUNDAY THOUGHT
+  quote: The right house still works in a bad month.
+  subhead: Approval tells you the ceiling. Your life tells you the number.
+  cta: DM 'BUYER' for a payment, not a price
+sources: []
+status: {}

@@ -1,0 +1,22 @@
+id: s1
+kind: story
+track: community
+topic: What happens to the mortgage when a house passes to you, the loan is not forgiven and stays secured by the home, and a successor in interest has the right to keep making the payments and get loan information without assuming or refinancing the loan, CFPB report Dec 17 2024; re-angled off the week plan's court-confirmation row, which Memo already published on Nov 13 2026 as both a probate-confirmation quiz story and its companion process post; no statute cite, no figure, no timeline, no claim about what a court or a servicer will do
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: POP QUIZ
+  headline: You inherit the house. What about the *loan*?
+  subhead: 'General information, not legal or lending advice. Source: CFPB.gov.'
+  options:
+  - It is forgiven
+  - It stays with the house
+  - It pauses until probate ends
+  answer: B
+  explain: The loan stays with the home. A successor in interest has the right to keep making the payments. CFPB.gov.
+  reveal: false
+  cta: Reply 'SELLER' with A, B or C
+sources:
+- https://www.consumerfinance.gov/data-research/research-reports/homeowners-face-problems-with-mortgage-companies-after-divorce-or-death-of-a-loved-one
+status: {}
