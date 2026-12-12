@@ -1,0 +1,66 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Canva carousel planned for Artesia: LA Metro Southeast Gateway Line, 14.5-mile light rail from Slauson Station (A Line) to proposed Pioneer Station in Artesia, 9 new stations plus C Line infill station at I-105, Metro Board certified EIR/EIS April 2024, design phase, Metro estimated completion 2035, station locations may change, sgl@metro.net 213.922.6262'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Metro rail is planned for Artesia.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/f9fqka5jwaka21g
+sources:
+- https://www.metro.net/projects/southeastgateway/
+captions:
+  default: 'Metro light rail is planned for Artesia. Here''s where it actually stands.
+
+
+    The Southeast Gateway Line: a 14.5-mile light rail line from Slauson Station (A Line) to the proposed Pioneer Station in Artesia, with 9 new stations plus a C Line infill station at the I-105.
+
+    Metro Board certified the EIR/EIS in April 2024. It''s in the design phase now. Metro''s estimated completion: 2035.
+
+    Station locations can still change during design. Questions go to sgl@metro.net or 213.922.6262.
+
+
+    Source: LA Metro, Southeast Gateway Line project page
+
+
+    Thinking about buying in Southeast LA County? DM me BUYER.
+
+
+    #ArtesiaCA #CerritosCA #BellflowerCA #DowneyCA #ParamountCA #LACountyHomes #SoCalRealEstate'
+  linkedin: 'LA Metro''s Southeast Gateway Line is a planned 14.5-mile light rail line from Slauson Station on the A Line to the proposed Pioneer Station in Artesia, with nine new stations and a C Line infill station at the I-105. The Metro Board certified the EIR/EIS in April 2024, the project is in design, and Metro estimates completion in 2035. Station locations may still change.
+
+
+    Takeaway: for long-horizon infrastructure, track the official project page, not headlines.
+
+
+    How far out do your clients look when they weigh planned transit?
+
+
+    Source: LA Metro, Southeast Gateway Line project page
+
+
+    #Infrastructure #LACounty #RealEstate'
+media_src:
+- https://export-download.canva.com/aVFXg/DAHdiUaVFXg/-1/0/0001-7577831431563625318.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T033225Z&X-Amz-Expires=58561&X-Amz-Signature=59b2e51dab9b82348f16c6dda07939433477c1bf40761fcc88fd8fa8576d79ea&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2019%3A48%3A26%20GMT
+- https://export-download.canva.com/aVFXg/DAHdiUaVFXg/-1/0/0002-7577831431563625318.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T115217Z&X-Amz-Expires=28354&X-Amz-Signature=00fea5b5ca7d7a749cad857f968567beb196f00dc1ed0ce0a42a4a48509eeb1a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2019%3A44%3A51%20GMT
+- https://export-download.canva.com/aVFXg/DAHdiUaVFXg/-1/0/0003-7577831431563625318.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T010310Z&X-Amz-Expires=65942&X-Amz-Signature=3601945bc88a74e881948f5f6f28224f83ee729271e8b3b4d4b6fe96c819d29f&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2019%3A22%3A12%20GMT
+- https://export-download.canva.com/aVFXg/DAHdiUaVFXg/-1/0/0004-7577831431563625318.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T052224Z&X-Amz-Expires=50596&X-Amz-Signature=08d4ac082629ba0ad8041197dd115bddcee2fc687937b9aa59a8cb9d01b87707&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2019%3A25%3A40%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

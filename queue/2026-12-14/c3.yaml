@@ -1,0 +1,71 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: buyer_education
+topic: 'Canva carousel check the flood zone before you buy: FEMA Flood Map Service Center msc.fema.gov, most homeowners insurance doesn''t cover flood, federally regulated lenders require flood insurance in SFHAs, NFIP coverage usually starts 30 days after purchase with no wait when bought with a mortgage, up to 250000 building 100000 contents'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Check the flood zone before you buy.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/bfthvo8qqmkvtls
+sources:
+- https://www.floodsmart.gov/get-insured/buy-a-policy
+- https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/fema-answers-to-questions-about-nfip-brochure-06-2023.pdf
+- https://msc.fema.gov/portal/howto
+captions:
+  default: 'Before you buy, check the flood zone. Your homeowners policy likely won''t cover a flood.
+
+
+    Step 1: Search the address on FEMA''s Flood Map Service Center (msc.fema.gov). Most homeowners and renters insurance doesn''t cover flood damage.
+
+    Step 2: In a high-risk area (Special Flood Hazard Area), federally regulated lenders require flood insurance.
+
+    Step 3: NFIP coverage usually takes effect 30 days after purchase, with no wait if you buy it while making a mortgage. NFIP flood policies for homes cover up to $250,000 for the building and $100,000 for contents.
+
+
+    Get quotes early so the premium is in your payment math.
+
+
+    Source: FEMA (FloodSmart.gov, NFIP)
+
+
+    Comment RATES and I''ll help you map the full monthly payment.
+
+
+    #LongBeachRealEstate #SealBeachCA #HuntingtonBeachCA #SoCalHomes #FirstTimeHomeBuyer #FloodInsurance #LACountyHomes'
+  linkedin: 'Flood risk is easy to miss in a Southern California purchase. FEMA notes most homeowners policies do not cover flood. Federally regulated lenders require flood insurance for properties in a Special Flood Hazard Area, NFIP coverage typically starts 30 days after purchase (no wait when bought while making, increasing, extending or renewing a mortgage), and single-family home limits are $250,000 building and $100,000 contents.
+
+
+    Takeaway: pull the FEMA flood map during due diligence, not at closing.
+
+
+    Do you check flood zones before writing offers?
+
+
+    Source: FEMA, FloodSmart.gov
+
+
+    #FloodInsurance #HomeBuying #RealEstate'
+media_src:
+- https://export-download.canva.com/VqQ3Y/DAHdiRVqQ3Y/-1/0/0001-6531870416850880569.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T021022Z&X-Amz-Expires=62326&X-Amz-Signature=a0dd20b391331df7f97560d4621a1a9e307535e50cf66c607d1c436c676dd361&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2019%3A29%3A08%20GMT
+- https://export-download.canva.com/VqQ3Y/DAHdiRVqQ3Y/-1/0/0002-6531870416850880569.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T032751Z&X-Amz-Expires=56634&X-Amz-Signature=bf19faa4fec94c9f86a10ad68ab6806c841cec34fa20719b8f48d26f39250beb&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2019%3A11%3A45%20GMT
+- https://export-download.canva.com/VqQ3Y/DAHdiRVqQ3Y/-1/0/0003-6531870416850880569.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261211%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261211T213638Z&X-Amz-Expires=77981&X-Amz-Signature=7f9da2c7b2006c37de7f510d2aff6b9974b20f00b302c55f9e1af39ec263e395&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2019%3A16%3A19%20GMT
+- https://export-download.canva.com/VqQ3Y/DAHdiRVqQ3Y/-1/0/0004-6531870416850880569.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T143207Z&X-Amz-Expires=16798&X-Amz-Signature=0671d8a239718ca0756820bfa71ab1e982713df7bbe3f5dc16e285c2cd433b88&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2019%3A12%3A05%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
