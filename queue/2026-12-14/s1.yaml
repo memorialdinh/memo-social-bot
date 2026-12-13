@@ -1,0 +1,22 @@
+id: s1
+kind: story
+track: buyer_education
+topic: Teaser quiz for c3 on which loss a standard homeowners policy does not cover, flood, FEMA says most homeowners and renters insurance does not cover flood damage, qualifier and source in the subhead because explain does not render, no figure no waiting period no lender overlay
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: QUICK QUIZ
+  headline: Which one does homeowners insurance *not* cover?
+  subhead: 'General information, not insurance advice. Source: FEMA, FloodSmart.gov,
+    Dec 2026.'
+  options:
+  - A kitchen fire
+  - A flood
+  - A break-in
+  answer: B
+  explain: FEMA says most homeowners and renters insurance does not cover flood damage.
+  reveal: false
+  cta: Reply 'BUYER' with your answer
+sources:
+- https://www.floodsmart.gov/get-insured/buy-a-policy

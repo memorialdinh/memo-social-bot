@@ -1,0 +1,24 @@
+id: s2
+kind: story
+track: seller_education
+topic: What defensible space means on a California home in a designated high fire hazard area, Public Resources Code 4291 requires 100 feet, Zone 1 out to 30 feet and Zone 2 from 30 to 100 feet with annual grass cut to four inches, ongoing upkeep tied to the parcel not a one-time cleanup, CAL FIRE, Zone 0 ember-resistant rules deliberately left out because the rule package is still in OAL review and is not law yet
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: CALIFORNIA RULES
+  headline: Some yards have a *legal* clearance line.
+  subhead: 'General information, not legal advice. Check your parcel with your local
+    fire agency. Source: CAL FIRE, PRC 4291, Dec 2026.'
+  term: Defensible space
+  pos: noun · California fire law
+  definition: The cleared, managed buffer the law requires around a home in a designated
+    high fire hazard area.
+  why: It is ongoing upkeep that comes with the parcel, not a one-time cleanup before
+    you list.
+  example: Zone 1 runs out to 30 feet. Zone 2 runs 30 to 100 feet, with annual grass
+    cut to 4 inches. CAL FIRE, Dec 2026.
+  cta: DM 'SELLER' for my prep list
+sources:
+- https://www.fire.ca.gov/dspace
+- https://bof.fire.ca.gov/projects-and-programs/defensible-space-zones-0-1-and-2
