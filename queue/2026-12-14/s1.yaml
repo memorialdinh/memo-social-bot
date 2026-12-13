@@ -8,8 +8,7 @@ design:
   template: quiz
   kicker: QUICK QUIZ
   headline: Which one does homeowners insurance *not* cover?
-  subhead: 'General information, not insurance advice. Source: FEMA, FloodSmart.gov,
-    Dec 2026.'
+  subhead: 'General information, not insurance advice. Source: FEMA, FloodSmart.gov, Dec 2026.'
   options:
   - A kitchen fire
   - A flood
@@ -20,3 +19,23 @@ design:
   cta: Reply 'BUYER' with your answer
 sources:
 - https://www.floodsmart.gov/get-insured/buy-a-policy
+status: {}
+media:
+  instagram: queue/2026-12-14/media/s1-instagram.jpg
+  facebook: queue/2026-12-14/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-12-14T07:11-08:00
+  instagram: 2026-12-14T07:07-08:00
+rendered:
+  instagram:
+    theme: noir
+    deco: arcs
+    side: left
+    center: false
+    template: quiz
+  facebook:
+    theme: graphite
+    deco: beam
+    side: left
+    center: false
+    template: quiz

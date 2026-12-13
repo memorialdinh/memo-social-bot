@@ -8,17 +8,33 @@ design:
   template: explainer
   kicker: CALIFORNIA RULES
   headline: Some yards have a *legal* clearance line.
-  subhead: 'General information, not legal advice. Check your parcel with your local
-    fire agency. Source: CAL FIRE, PRC 4291, Dec 2026.'
+  subhead: 'General information, not legal advice. Check your parcel with your local fire agency. Source: CAL FIRE, PRC 4291, Dec 2026.'
   term: Defensible space
   pos: noun · California fire law
-  definition: The cleared, managed buffer the law requires around a home in a designated
-    high fire hazard area.
-  why: It is ongoing upkeep that comes with the parcel, not a one-time cleanup before
-    you list.
-  example: Zone 1 runs out to 30 feet. Zone 2 runs 30 to 100 feet, with annual grass
-    cut to 4 inches. CAL FIRE, Dec 2026.
+  definition: The cleared, managed buffer the law requires around a home in a designated high fire hazard area.
+  why: It is ongoing upkeep that comes with the parcel, not a one-time cleanup before you list.
+  example: Zone 1 runs out to 30 feet. Zone 2 runs 30 to 100 feet, with annual grass cut to 4 inches. CAL FIRE, Dec 2026.
   cta: DM 'SELLER' for my prep list
 sources:
 - https://www.fire.ca.gov/dspace
 - https://bof.fire.ca.gov/projects-and-programs/defensible-space-zones-0-1-and-2
+status: {}
+media:
+  instagram: queue/2026-12-14/media/s2-instagram.jpg
+  facebook: queue/2026-12-14/media/s2-facebook.jpg
+schedule:
+  facebook: 2026-12-14T10:08-08:00
+  instagram: 2026-12-14T10:10-08:00
+rendered:
+  instagram:
+    theme: carbon
+    deco: dots
+    side: right
+    center: false
+    template: explainer
+  facebook:
+    theme: aurum
+    deco: monogram
+    side: right
+    center: false
+    template: explainer
