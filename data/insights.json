@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-12T08:04-08:00",
+  "updated": "2026-12-12T21:23-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 228,
-      "avg_rate": 0.0276,
+      "posts": 230,
+      "avg_rate": 0.0264,
       "avg_eng": 2.7,
-      "avg_save_rate": 0.0003,
+      "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0003
     },
     "kind:post": {
-      "posts": 355,
-      "avg_rate": 0.0123,
+      "posts": 359,
+      "avg_rate": 0.0121,
       "avg_eng": 1.2,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0028
     },
     "platform:instagram": {
-      "posts": 461,
-      "avg_rate": 0.0182,
+      "posts": 466,
+      "avg_rate": 0.0176,
       "avg_eng": 1.5,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0002
     },
     "platform:facebook": {
-      "posts": 214,
-      "avg_rate": 0.0051,
+      "posts": 216,
+      "avg_rate": 0.005,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0047
+      "avg_share_rate": 0.0046
     },
     "kind:reel": {
-      "posts": 116,
-      "avg_rate": 0.0176,
+      "posts": 117,
+      "avg_rate": 0.0148,
       "avg_eng": 1.7,
       "avg_save_rate": 0.0003,
-      "avg_share_rate": 0.0002
+      "avg_share_rate": 0.0001
     },
     "kind:story": {
-      "posts": 204,
-      "avg_rate": 0.015,
-      "avg_eng": 0.4,
+      "posts": 206,
+      "avg_rate": 0.0155,
+      "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0002
     },
@@ -52,14 +52,14 @@
     },
     "track:market_update": {
       "posts": 56,
-      "avg_rate": 0.0225,
+      "avg_rate": 0.0231,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0179
     },
     "template:tip": {
-      "posts": 54,
-      "avg_rate": 0.0052,
+      "posts": 55,
+      "avg_rate": 0.0051,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -79,15 +79,15 @@
       "avg_share_rate": 0.0
     },
     "theme:graphite": {
-      "posts": 41,
-      "avg_rate": 0.028,
+      "posts": 42,
+      "avg_rate": 0.0273,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0244
+      "avg_share_rate": 0.0238
     },
     "track:buyer_education": {
       "posts": 111,
-      "avg_rate": 0.0042,
+      "avg_rate": 0.0041,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -121,7 +121,7 @@
       "avg_share_rate": 0.0
     },
     "track:community": {
-      "posts": 12,
+      "posts": 13,
       "avg_rate": 0.0,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
@@ -170,10 +170,10 @@
       "avg_share_rate": 0.0
     },
     "track:local_spotlight": {
-      "posts": 15,
-      "avg_rate": 0.0126,
-      "avg_eng": 0.9,
-      "avg_save_rate": 0.0023,
+      "posts": 17,
+      "avg_rate": 0.0111,
+      "avg_eng": 0.8,
+      "avg_save_rate": 0.002,
       "avg_share_rate": 0.0
     },
     "theme:carbon": {
@@ -185,8 +185,8 @@
     },
     "theme:slate": {
       "posts": 34,
-      "avg_rate": 0.0011,
-      "avg_eng": 0.0,
+      "avg_rate": 0.0021,
+      "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
@@ -213,7 +213,7 @@
     },
     "template:quiz": {
       "posts": 70,
-      "avg_rate": 0.0023,
+      "avg_rate": 0.0028,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -254,23 +254,23 @@
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 93,
-      "avg_rate": 0.0108,
+      "posts": 97,
+      "avg_rate": 0.0103,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0004,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
-      "posts": 93,
-      "avg_rate": 0.0108,
+      "posts": 97,
+      "avg_rate": 0.0103,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0004,
       "avg_share_rate": 0.0
     },
     "track:laws_and_updates": {
-      "posts": 17,
-      "avg_rate": 0.0118,
-      "avg_eng": 0.4,
+      "posts": 19,
+      "avg_rate": 0.0105,
+      "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
@@ -283,20 +283,19 @@
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.8% vs 0.0% over the last 60 days (228 vs 12 posts).",
-    "Write 3 reels and 2 posts today instead of 2 and 3. Reels are at 1.8% against 1.2% for static posts.",
-    "Local Spotlight gets saved the most (0.23% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (230 vs 13 posts).",
+    "Local Spotlight gets saved the most (0.20% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.7%."
   ],
   "tips": [
-    "Best-performing look: graphite (2.8%). Weakest: aurum (0.1%)."
+    "Best-performing look: graphite (2.7%). Weakest: aurum (0.1%)."
   ],
   "followers": {
     "instagram": {
       "first": 817,
-      "latest": 824,
-      "change": 7
+      "latest": 825,
+      "change": 8
     },
     "facebook": {
       "first": 217,
