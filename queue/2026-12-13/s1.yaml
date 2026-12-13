@@ -19,7 +19,15 @@ design:
   cta: Reply 'SELLER' with A, B or C
 sources:
 - https://www.consumerfinance.gov/data-research/research-reports/homeowners-face-problems-with-mortgage-companies-after-divorce-or-death-of-a-loved-one
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18100093658262469'
+    at: '2026-12-13T07:15:59-08:00'
+  facebook:
+    state: posted
+    id: '1639314350715508'
+    at: '2026-12-13T07:16:04-08:00'
 media:
   instagram: queue/2026-12-13/media/s1-instagram.jpg
   facebook: queue/2026-12-13/media/s1-facebook.jpg

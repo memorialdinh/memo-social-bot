@@ -49,7 +49,19 @@ captions:
 
 
     #RealEstateInvesting #TaxPlanning #RentalProperty'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18219034285362819'
+    at: '2026-12-13T07:15:37-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1207030398991058'
+    at: '2026-12-13T07:15:45-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7537898075114188800
+    at: '2026-12-13T07:15:48-08:00'
 media:
   instagram: &id001
   - queue/2026-12-13/media/c1-1.jpg
