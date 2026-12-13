@@ -1,0 +1,68 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Canva carousel in the works in Long Beach: Del Amo Boulevard Complete Street Project, two segments Long Beach Blvd to Atlantic Ave and Orange Ave to Cherry Ave, separated bikeways each direction, outermost vehicle lane removed, new crosswalks at Locust Ave and 49th St, City lists construction start October 2026 and completion Summer 2027 barring weather or other delays, streetscipprojects@longbeach.gov'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Del Amo Blvd gets a redesign.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/oyluvdl1175h5v1
+sources:
+- https://longbeach.gov/pw/projects/del-amo-boulevard-complete-street-project/
+captions:
+  default: 'Del Amo Blvd in Long Beach has a redesign in the works. Here''s what the City lists.
+
+
+    Two stretches: Long Beach Blvd to Atlantic Ave, and Orange Ave to Cherry Ave.
+
+    Separated bikeways in each direction, with the outer car lane removed. New crosswalks at Locust Ave and 49th St.
+
+    The City lists a construction start of October 2026 and completion in Summer 2027, barring weather or other delays. Check the project page for current status.
+
+    Meeting slides and display boards are on the City''s project page. Questions go to streetscipprojects@longbeach.gov.
+
+
+    Source: City of Long Beach Public Works, Del Amo Boulevard Complete Street Project page
+
+
+    Thinking about buying near Del Amo? DM me ''BUYER''.
+
+
+    #LongBeachCA #LongBeachRealEstate #DelAmoBlvd #LakewoodCA #LBC #LACountyHomes #SouthBayHomes'
+  linkedin: 'Long Beach Public Works lists a Complete Street redesign of Del Amo Boulevard on two segments: Long Beach Blvd to Atlantic Ave, and Orange Ave to Cherry Ave. The plan adds physically separated bikeways in each direction, permanently removes the outermost vehicle lane, and adds crosswalks at Locust Ave and 49th St. The City''s schedule lists a construction start of October 2026 and completion in Summer 2027, barring weather delays and other unforeseen circumstances; check the project page for current status.
+
+
+    Takeaway: buyers and sellers near the corridor should know the timeline and where to find the City''s materials.
+
+
+    Do you track public works projects near the homes you''re buying or selling?
+
+
+    Source: City of Long Beach Public Works
+
+
+    #LongBeach #Infrastructure #RealEstate'
+media_src:
+- https://export-download.canva.com/RjKl4/DAHdoRRjKl4/-1/0/0001-1311072651551860191.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T123535Z&X-Amz-Expires=23177&X-Amz-Signature=125c36e6e74c50e61943d719f1d6a9397129443b22182e995c3644d1df3d0f74&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2019%3A01%3A52%20GMT
+- https://export-download.canva.com/RjKl4/DAHdoRRjKl4/-1/0/0002-1311072651551860191.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T082714Z&X-Amz-Expires=37864&X-Amz-Signature=702d1f5ec513e8f206d5f5d8772a4abb8750bf1dcfe2ad5293a27364c6d13dd5&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2018%3A58%3A18%20GMT
+- https://export-download.canva.com/RjKl4/DAHdoRRjKl4/-1/0/0003-1311072651551860191.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T101026Z&X-Amz-Expires=32716&X-Amz-Signature=959e55293311ec2b19a24a8aa828a6e3dc0a2aca1835f4e65b12f4209df3a368&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2019%3A15%3A42%20GMT
+- https://export-download.canva.com/RjKl4/DAHdoRRjKl4/-1/0/0004-1311072651551860191.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T203043Z&X-Amz-Expires=81318&X-Amz-Signature=aaf60bb76b0e8186c7f9da6e57f9963c07434c21c982253f3670812fa3fb0cef&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2019%3A06%3A01%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
