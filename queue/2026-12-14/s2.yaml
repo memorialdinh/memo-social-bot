@@ -18,7 +18,15 @@ design:
 sources:
 - https://www.fire.ca.gov/dspace
 - https://bof.fire.ca.gov/projects-and-programs/defensible-space-zones-0-1-and-2
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18156505990540733'
+    at: '2026-12-14T10:15:19-08:00'
+  facebook:
+    state: posted
+    id: '1700865921386979'
+    at: '2026-12-14T10:15:23-08:00'
 media:
   instagram: queue/2026-12-14/media/s2-instagram.jpg
   facebook: queue/2026-12-14/media/s2-facebook.jpg
