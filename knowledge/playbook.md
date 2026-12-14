@@ -108,84 +108,98 @@ These are not optional and they are not footnotes. A post that breaks one doesn'
 
 ## 6. What actually works, from Memo's own numbers
 
-From `data/insights.json` and `data/posts.csv`, **as of Dec 6, 2026.**
+From `data/insights.json` and `data/posts.csv`, **as of Dec 13, 2026.**
 
 - **Still reach-starved, so read almost every 0.0% as a reach reading, not a content one.** IG
-  Nov 30 – Dec 6: 56 rows, **2,160 reach, 109 engagements, 2 saves, 3 shares.** Facebook: 28 rows,
-  **8 reach, 0 engagements** — keep posting, never optimise it. **Followers are not the signal**
-  (IG 817 → 821); never cite them as growth.
+  Dec 7–13: 40 rows, **1,571 reach, 41 engagements, 1 save, 1 share** — reach down a quarter on the
+  week before. Facebook: 17 rows, **1 reach, 0 engagements** — keep posting, never optimise it.
+  **Followers are not the signal** (IG 817 → 825); never cite them as growth.
 - **🔴 THE REEL PAUSE IS THE BIGGEST FACT IN THIS FILE.** `config.yaml → paused_kinds: [reel]`
   (Memo, Dec 4 2026). Dec 4–5 had reels written, rendered and **skipped**; Dec 6 on are two-item
   days. **Scribe writes `s1` and `s2` and nothing else** — 100% stories, the one format that has
-  never converted (Nov 30 – Dec 6: 14 rows, 319 reach, **3 engagements**). Plan around it, don't
+  never converted (Dec 7–13: 17 rows, 338 reach, **4 engagements**; Nov 30 – Dec 6: 14 rows, 319
+  reach, 3 engagements. Two weeks, 31 rows, seven engagements). Plan around it, don't
   argue with it: **`process` and `stat` are impossible** (stop-listed for stories), **humor is
   impossible** (`meme` is reel-only), **the Spotlight series is frozen** (`spotlight` is not a story
   template) and **agents get zero rows.** Keep a reel bench in the week plan so lifting it is free.
-- **His own camera is the ceiling, sixth week running.** IG Nov 30 – Dec 6: his **14 untagged rows
-  took 88 engagements on 928 reach (9.5%)**; the bot's **42 rows took 21 on 1,232 (1.7%)**. The
-  Dec 1 before-and-now fitness reel alone did **292 reach and 40 engagements** — twice the bot's
-  whole week from one post. Fitness journey, showing days, escrow wins, family. **The bot cannot
+- **His own camera is the ceiling, seventh week running.** IG Dec 7–13: his **11 untagged rows took
+  33 engagements on 810 reach (4.07%)**; the bot's **29 rows took 8 on 761 (1.05%)**. The Dec 12
+  morning-run reel alone did **246 reach and 8 engagements** — as many engagements as the bot's
+  entire week, from one post, and the Dec 9 "Getting it in" post took 8 more on 66 reach (12.1%),
+  the highest rate of the week. Fitness journey, showing days, escrow wins, family. **The bot cannot
   make this; it needs his camera.** Say it when a week looks flat.
 - **The carousels are the only thing the bot publishes that earns, and now the only feed it has.**
-  Nov 30 – Dec 6: **19 carousel rows took 15 of the bot's 21 engagements on 631 of its 1,232
-  reach** — **0.79 per item against 0.21 for stories and 0.33 for the nine pre-pause reels.**
-  Lifetime `template:carousel` **n=61, 1.16%, 0.6 per item**, three times the next template. Six
-  weeks of the same reading. **Plan the stories around the carousels, never against them.**
+  Dec 7–13: **21 carousel rows took 27 engagements on 921 reach — 1.29 per item**, against **0.24
+  for the 17 stories** (4 engagements all week). Lifetime `template:carousel` **n=97, 1.0%, 0.5 per
+  item**, still the best of any template at n≥20. **Seven weeks of the same reading. Plan the
+  stories around the carousels, never against them.**
 - **Local is the best subject the bot touches, and the compliance risk sits in the same place.**
-  `track:local_spotlight` **n=13 at 0.8 per item**, the highest of any track the bot writes. Gardena
-  (Dec 2) and Cypress (Dec 5) are the correct shape: **places and sourced facts, nobody described.**
-  Nov 24's Long Beach caption is the same idea done wrong and it is still live. **Places, not people.**
+  `track:local_spotlight` **n=17 at 0.8 per item**, the highest of any track the bot writes, and the
+  Dec 9 Signal Hill carousel took the bot's best rate of the week (6.45%). Gardena, Cypress, Signal
+  Hill and Lakewood are the correct shape: **places and sourced facts, nobody described.** Nov 24's
+  Long Beach caption is the same idea done wrong and it is **still live. Places, not people.**
 - **Agent attraction is the weakest thing the bot makes.** `template:spotlight` **n=21 at 0.1%**,
   `track:agent_attraction` **n=34 at 0.2%** — below every other template and track with n≥20. Two a
   week is Memo's Oct 28 instruction and Mentor doesn't overrule it, but **never downgrade the series
   into a story to keep the count**; that spends a scarce slot on the worst track. Bench it instead.
 - **🟢 THE FETCH WALL IS BEATEN — search first, never type a URL.** `PROVENANCE_REQUIRED` is a
-  **per-URL permission prompt, and a URL handed back by `WebSearch` does not trigger it.** Dec 3
-  unblocked the FHFA release after 16 failed runs; Dec 4 the LA County supplemental tax pages after
-  five; Dec 5 and Dec 6 landed PMMS and IRS Form 8824 the same way. **Every failure since has been a
-  typed hostname** (`ttc.lacounty.gov`, `elsegundo.gov`). Note which host answered:
-  `propertytax.lacounty.gov`, not `assessor.` or `ttc.`. **No source is blocked until it has been
-  tried search-first** — the old per-site wall list is retired.
-- **⚠ `c3` publishes ~70 minutes late, every day.** Nov 30 – Dec 5, six for six: scheduled **17:05**,
-  posted **18:15–18:16**, while `c1` and `c2` land on time. IG hour 17 reads **1.10–1.12×** against
-  hour 18 at **0.78–0.86×**.
-  **🔴 Corrected Dec 7, 2026 — "the publisher has no run in the 17:00 hour" was wrong.**
-  `publish.yml` runs `cron: "*/15 * * * *"`, every hour of the day, and its own header comment says
-  why that does not help: *"GitHub throttles scheduled workflows on free runners and actually
-  delivers one every 30-45 minutes. That is not a fault and cannot be fixed from here."* `plan.py`
-  already compensates by placing posts at :02–:11 of the hour so a 45-minute delay still lands
-  inside the chosen hour — but a 70-minute delay clears it. **So there is no cron to fix, and
-  nothing in this repo can make a free-runner schedule fire on time.** The only real levers are
-  (a) move `c3` earlier — at **16:05** a 45–70 minute throttle lands it in hour 17, the strong one —
-  or (b) accept hour 18. (a) changes the 07:05 / 12:05 / 17:05 cadence Memo set on Nov 25 and the
-  Canva task writes, so it is **his call, not Mentor's or Scribe's**. Stop reporting it as a missing
-  cron run; report it as a cadence choice with a named fix.
-- **🔴 The `reveal: false` hole recurred Dec 3.** `queue/2026-12-03/s1` put its only claim and its
-  CFPB attribution in `explain`, which `render.py:1144` does not draw when `reveal: false` — so a
-  lending question published with no source, no date and no qualifier, and no `subhead` to hold
-  them. Second time after `2026-11-17/s1`. **Every `quiz` story gets a `subhead`** (§7 rule 13).
-- **Carousel captions are now inside the automated check; their graphics still are not.**
-  **Changed Dec 7, 2026:** the Nov 24 steering phrasings and invented CTA keywords are encoded in
-  `bot/validate.py` (§7 rule 12), so that class fails validation rather than needing a human. What
-  remains outside any grep is the carousel **graphic text**, which is a Canva JPG. The hand sweep
-  (§7 rule 12) is still the only thing that reads those; it caught Nov 24 and cleared all 21 of
-  Nov 30 – Dec 6, and the Dec 5
-  `c1-4.jpg` spot-check carried its dated source, the qualifier, Equal Housing and DRE #02066757
-  (`common.py:120` also appends the footer to every caption, carousels included). **⚠ But seven of
-  21 said "Comment X" where the rest said "DM me 'X'" — valid keywords, and the engagement bot
-  answers DMs.** Those comments may go nowhere. The Canva task writes them: **flag it, don't fix it.**
-- **`ca_cities.json` carries Realtor.com through Oct 2026, ZHVI/ZORI through Oct 31, ACS 2020–2024
-  and the C.A.R. October county table** — unusable under the pause, since no story template carries
-  a `stat`. **Never build a row on the owner/renter split** (tenure edges toward who lives where),
-  and `redfin` is `null` everywhere, so no sale-to-list figure exists. **Format stays unmeasured and
-  no track, template or theme finding exists beyond the carousels — do not invent one.** 221 rows
-  sit in `track:untagged` (Memo's own camera), which is why "write an extra Untagged piece" is an
-  artifact.
+  **per-URL permission prompt, and a URL handed back by `WebSearch` does not trigger it.** Settled
+  Dec 3–6 across FHFA, LA County tax, PMMS and IRS Form 8824; **every failure since has been a typed
+  hostname**, and Dec 7–13 had none. Note which host answered (`propertytax.lacounty.gov`, not
+  `assessor.` or `ttc.`). **No source is blocked until it has been tried search-first.**
+- **⚠ `c3` publishes late, every day, and the lateness is variable.** Dec 7–12: **19:16** (131 min),
+  **17:48** (43 min, still inside hour 17), then **18:15** four days running (70 min). `c1` and `c2`
+  land on time every day. IG hour 17 reads **1.10–1.12×** against hour 18 at **0.78–0.86×**.
+  **Cause settled Dec 7 — there is no cron to fix.** `publish.yml` runs `*/15` every hour; GitHub
+  throttles free-runner schedules to one run every 30–45 minutes (its own header says so), and
+  `plan.py` already places posts at :02–:11 so a 45-minute delay still lands in the chosen hour. A
+  70-minute delay clears it. Two levers only: **(a) move `c3` to 16:05**, so a throttle lands it in
+  hour 17, the strong one, or **(b) accept hour 18.** (a) changes the 07:05 / 12:05 / 17:05 cadence
+  Memo set on Nov 25 and the Canva task writes, so it is **his call, not Mentor's or Scribe's**.
+  Report it as a cadence choice with a named fix, never as a missing cron run.
+- **🟢 The `reveal: false` hole is closed in practice — Dec 7–13 is the first fully clean week.**
+  All **seven** `quiz` stories carried a `subhead`, and each carried its qualifier *and* its source
+  in that field; the Dec 12 rate quiz put *"7.23% 30-yr fixed, as of Dec 10, 2026. Freddie Mac PMMS.
+  Not lending advice."* there. It failed twice before (`2026-11-17/s1`, `2026-12-03/s1`), so the
+  rule is what fixed it, not luck. **Every `quiz` story gets a `subhead`** (§7 rule 13) — keep it.
+- **Carousel captions are now inside the automated check; their graphics still are not.** Since
+  Dec 7 the Nov 24 steering phrasings and invented CTA keywords are encoded in `bot/validate.py`
+  (§7 rule 12), so that class fails validation instead of needing a human. **The carousel *graphic*
+  text is a Canva JPG and no grep can read it** — the hand sweep is the only thing that does. It
+  caught Nov 24 and has cleared all 42 carousels since (Dec 12's `c3-4.jpg` spot-check carried its
+  source, the qualifier, Equal Housing and DRE #02066757; `common.py:120` appends the footer to
+  every caption too). **⚠ And "Comment X" is spreading, not shrinking: 10 of 21
+  carousels Dec 7–13, against 7 of 21 the week before** — valid keywords, but the engagement bot
+  answers DMs, so those comments may go nowhere. The Canva task writes them: **flag it, don't fix it.**
+- **`ca_cities.json`** carries Realtor.com through Oct 2026, ZHVI/ZORI through Oct 31, ACS 2020–2024
+  and the C.A.R. October county table — **unusable under the pause**, since no story template carries
+  a `stat`. **Never build a row on the owner/renter split** (tenure edges toward who lives where);
+  `redfin` is `null` everywhere, so no sale-to-list figure exists. **No track, template or theme
+  finding exists beyond the carousels — do not invent one.** 230 rows sit in `track:untagged` (Memo's
+  own camera), which is why "write an extra Untagged piece" is an artifact.
+- **🔴 NEW Dec 13 — the publisher can drop an item outright, not just post it late.**
+  `queue/2026-12-07/c2` (El Segundo STR pilot) is `state: missed, detail: "more than 6:00:00 late"`
+  on all three platforms: scheduled 12:05, **never posted**, so Dec 7 published four bot items
+  instead of five. This is a different failure from the `c3` slip and `status:` reads `missed`, not
+  `posted`, so §7 rule 11's scheduled-vs-posted sweep catches it only if `missed` is checked as well
+  as late times. **Check for `missed` every run.** A dropped carousel is the bot's best format lost
+  for a day; nothing re-queues it.
+- **⚠ NEW Dec 13 — a keyword scan is a floor, not a ceiling.** The Dec 13 run nearly planned "a
+  leased solar system or PPA at sale". `bot.seen` scored it 13% and a `--terms` scan of
+  `solar lease|power purchase` returned **zero** — but Nov 23 had run *"'The house has solar' is not
+  one fact… panels can be owned [or leased]"*, the same teaching, 20 days earlier. It was caught only
+  by grepping the bare word `solar` and reading the caption. **Scan the bare subject noun too, not
+  only the phrase you plan to use**, and read what comes back.
 - **Standing false positives, so they stop being re-reported:** the "REAL ESTATE 101" / "INVESTOR
   101" kicker trips a bare-number grep; `posts.csv` truncates captions at 140 chars so "no DRE
   footer" is an artifact; **"single-family" is a property type, not familial status**; **"quieter
   story" / "quietly" / "a quiet data point" are not the Fair Housing "quiet"**; **"100+ new trees"
-  on a city project is not a deal count**; **`#1031Exchange` is not a "#1" claim.**
+  on a city project is not a deal count**; **`#1031Exchange` is not a "#1" claim**; and **`--plan`'s rare-compound flag fires on ordinary
+  hyphenated English** — Dec 13 it called "one-year home warranty" covered by a Nov 4 post reading
+  "One year. Opposite directions." and "official-looking letter" covered by a Nov 27 post reading
+  "Two official-looking numbers". **Both unrelated. Reword the row to clear the gate, don't drop a
+  topic a hand check cleared** — but read the matched caption first, because the Dec 9 as-is miss
+  proves the flag is sometimes right.
 
 ## 7. Standing rules for Mentor
 
@@ -194,16 +208,13 @@ From `data/insights.json` and `data/posts.csv`, **as of Dec 6, 2026.**
    predates this bot. **Run `--plan` clean before pushing**; it now reads `s` and `c` rows as well as
    `p`/`r`, so a story topic is covered by `--plan` (hand-running it is still fine).
    **⚠ Rewritten Dec 7, 2026: one `bot.seen` call is not a sufficient check.** It returned `fresh`
-   for the Dec 9 `s1` row — "does selling as-is remove the duty to disclose" — which Memo published
-   **Oct 22 and Sep 23**, and which `CONTENT_BRIEF` already lists as burned. Mentor's Dec 6 hand-run
-   reported the same row fresh, so **the miss is reproducible, not a one-off.** A keyword grep of the
-   `caption` column found it instantly. The tool is fixed where it could be (hyphenated terms kept
-   whole, light stemming, rare compounds flagged outright) and now **prints the nearest captions and
-   the shared words whenever nothing crosses the threshold** — the ranking is rarity-weighted so a
-   distinctive shared word floats above generic ones. **Read that list; "nothing over 50%" is not
-   "fresh".** Then run `--terms` with the two or three words that carry the subject.
-   Feed it a full topic sentence *and* a short keyword scan: a bare query over-matches on generic
-   words, a long one dilutes the score, and neither length is safe alone.
+   for the Dec 9 `s1` row ("does selling as-is remove the duty to disclose"), which Memo published
+   **Oct 22 and Sep 23** and which `CONTENT_BRIEF` already lists as burned; a keyword grep found it
+   instantly. The tool now **prints the nearest captions and the shared words whenever nothing
+   crosses the threshold**, rarity-weighted. **Read that list; "nothing over 50%" is not "fresh".**
+   Then run `--terms` on the two or three words that carry the subject **and on the bare subject
+   noun** (the Dec 13 solar near-miss, §6). A bare query over-matches, a long one dilutes the score,
+   and neither length is safe alone.
 2. **Balance the week across the audiences in §3** — not five buyer posts in a row. Say in the row
    when a piece exists only because an audience needs it, put the ledger in the plan, and **when an
    audience gets zero rows, say so in the ledger and in the report.**
