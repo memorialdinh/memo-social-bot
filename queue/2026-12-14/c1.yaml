@@ -46,7 +46,19 @@ captions:
 
 
     #Infrastructure #LACounty #RealEstate'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18096070640242329'
+    at: '2026-12-14T07:15:38-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1208115595549205'
+    at: '2026-12-14T07:15:47-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7538260471821344768
+    at: '2026-12-14T07:15:50-08:00'
 media:
   instagram: &id001
   - queue/2026-12-14/media/c1-1.jpg

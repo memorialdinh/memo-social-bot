@@ -19,7 +19,15 @@ design:
   cta: Reply 'BUYER' with your answer
 sources:
 - https://www.floodsmart.gov/get-insured/buy-a-policy
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18118680329168362'
+    at: '2026-12-14T07:15:59-08:00'
+  facebook:
+    state: posted
+    id: '1533914135255347'
+    at: '2026-12-14T07:16:07-08:00'
 media:
   instagram: queue/2026-12-14/media/s1-instagram.jpg
   facebook: queue/2026-12-14/media/s1-facebook.jpg
