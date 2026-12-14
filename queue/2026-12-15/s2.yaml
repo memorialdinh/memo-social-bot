@@ -1,0 +1,19 @@
+id: s2
+kind: story
+track: seller_education
+topic: What a home warranty actually is in a California sale, called a home protection contract under California law and licensed by the California Department of Insurance, not an insurance policy and not a replacement for homeowners insurance, optional and negotiated between buyer and seller like any other term, with coverage exclusions and dollar limits living in the plan contract itself, the day's education piece, no provider named no price and no claim about what a plan prevents or pays
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: SELLER 101
+  headline: A home warranty is *not* insurance.
+  subhead: 'General information, not legal advice. Coverage varies by plan. Source: California Dept. of Insurance, 2026.'
+  term: Home protection contract
+  pos: noun · California term for a home warranty
+  definition: A contract where a company agrees to repair or replace covered home systems and appliances.
+  why: It is optional and negotiated like any other term in the deal. These companies are licensed by the California Department of Insurance, but the contract is not homeowners insurance and does not replace it.
+  example: What is covered, what is excluded and the dollar limits all live in the contract. The Department says every plan carries dozens of exclusions.
+  cta: DM 'SELLER' before you negotiate terms
+sources:
+- https://www.insurance.ca.gov/01-consumers/105-type/Home-Protection-Contracts.cfm

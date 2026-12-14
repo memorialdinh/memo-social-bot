@@ -1,0 +1,20 @@
+id: s1
+kind: story
+track: buyer_education
+topic: Quiz on what a conditionally approved purchase loan still needs, that the underwriter has signed off subject to conditions and that clear to close is the later sign-off once every condition is cleared, the story questionnaire from the Dec 15 week plan row, definitional vocabulary only, no figure no rate no timeline and no claim about any particular file, qualifier in the subhead because explain does not render on stories
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: QUICK QUIZ
+  headline: Conditionally approved. What is *still* missing?
+  subhead: General information, not lending advice. Not a loan offer.
+  options:
+  - Nothing, the loan is done
+  - Conditions the underwriter still wants
+  - Only the appraisal
+  answer: B
+  explain: Clear to close comes later, once every condition has been cleared.
+  reveal: false
+  cta: Reply 'BUYER' with your answer
+sources: []
