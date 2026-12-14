@@ -1,0 +1,71 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: local_spotlight
+topic: 'Canva carousel Cerritos local spotlight: incorporated April 24 1956 as the City of Dairy Valley, charter city vote Feb 17 1959, renamed Cerritos 1967, Cerritos Library dedicated Oct 13 1973 at Bloomfield Ave and 183rd St, Heritage Park 18600 Bloomfield Ave Old Boston 1776 theme with covered bridge play island, Cerritos Center for the Performing Arts opened Jan 13 1993'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'CERRITOS: IT STARTED AS DAIRY VALLEY'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/jhnnxkv8k0ky7jr
+sources:
+- https://www.cerritos.gov/city-government/history-of-cerritos/
+- https://library.cerritos.gov/about-the-library/local-history/
+- https://www.cerritos.gov/recreation-culture/parks/heritage-park/
+- https://ccpa.cerritos.gov/about-us/history/
+captions:
+  default: 'Cerritos didn''t start as Cerritos. It started as Dairy Valley.
+
+
+    Incorporated April 24, 1956 as the City of Dairy Valley. Residents voted to become a charter city on Feb 17, 1959.
+
+    The name changed to Cerritos in 1967.
+
+    The Cerritos Library was dedicated Oct 13, 1973 at Bloomfield Ave and 183rd St, with 18,000 sq ft of space.
+
+    Heritage Park (18600 Bloomfield Ave) has an Old Boston 1776 theme, a covered bridge play island and a bronze Paul Revere sculpture. The Cerritos Center for the Performing Arts opened Jan 13, 1993.
+
+
+    Source: City of Cerritos; Cerritos Library; Cerritos Center for the Performing Arts
+
+
+    Thinking about Cerritos? DM me VALUE.
+
+
+    #Cerritos #CerritosCA #LACountyHomes #LongBeachRealEstate #SoCalRealEstate #LocalSpotlight'
+  linkedin: 'Cerritos is a good example of how much a city''s history shapes what buyers see today. It was incorporated on April 24, 1956 as the City of Dairy Valley, voted to become a charter city on Feb 17, 1959, and took the name Cerritos in 1967. Civic anchors followed: the Cerritos Library was dedicated on Oct 13, 1973, and the Cerritos Center for the Performing Arts opened on Jan 13, 1993.
+
+
+    Takeaway: knowing a city''s story helps buyers understand its layout, parks and civic spaces.
+
+
+    What local history do your clients ask about most?
+
+
+    Source: City of Cerritos; Cerritos Library; Cerritos Center for the Performing Arts
+
+
+    #RealEstate #Cerritos #LosAngeles'
+media_src:
+- https://export-download.canva.com/z2SYU/DAHduSz2SYU/-1/0/0001-1774943516224507785.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T170229Z&X-Amz-Expires=8986&X-Amz-Signature=482328c49ccbb75cfda71a8af7b0fe41505a258b454b811e435a06e0174f143c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2019%3A32%3A15%20GMT
+- https://export-download.canva.com/z2SYU/DAHduSz2SYU/-1/0/0002-1774943516224507785.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T162710Z&X-Amz-Expires=11210&X-Amz-Signature=5092e8a871846a2defb78cee6c5ba6e5ea03de393e38d2f5ea8fc66ce9b77094&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2019%3A34%3A00%20GMT
+- https://export-download.canva.com/z2SYU/DAHduSz2SYU/-1/0/0003-1774943516224507785.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T192245Z&X-Amz-Expires=85568&X-Amz-Signature=8133d71248abab18426734c891bb8e107f1a5d6edd7335405879418f6cd8193d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2019%3A08%3A53%20GMT
+- https://export-download.canva.com/z2SYU/DAHduSz2SYU/-1/0/0004-1774943516224507785.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T155205Z&X-Amz-Expires=14074&X-Amz-Signature=eb40bb1b9753b692ab63dfc3a42c346e71e9cabb89b1919662644f53eeafa141&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2019%3A46%3A39%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

@@ -1,0 +1,70 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva carousel living in Artesia the rules (kind C city): Ord. 24-960 (Dec 16 2024) makes it unlawful in any zone to offer, provide, allow or facilitate a rental under 30 consecutive days, or advertise one (AMC 9-2.4601-4602); violations public nuisance, civil penalties, administrative fines or misdemeanor, strict liability (9-2.4603); city DIF schedule: ADUs under 750 sq ft exempt from development impact fees; nothing new for 2027 found on city pages (leginfo bill pages unreachable again so no kind A)'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'LIVING IN ARTESIA: THE RULES'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/n339END1Pnthb0W
+sources:
+- https://ecode360.com/46726399
+- https://www.cityofartesia.us/DocumentCenter/View/7256
+- https://www.cityofartesia.us/509/Development-Impact-Fees
+captions:
+  default: 'Thinking about renting out a room or a back house in Artesia for weekend stays? Read this first.
+
+
+    Artesia Ordinance 24-960 (Dec 16, 2024) makes it unlawful, in any zone, to offer, provide, allow or facilitate a rental under 30 consecutive days. Advertising one is unlawful too.
+
+    Violations are a public nuisance with civil penalties, administrative fines or misdemeanor charges, and they''re strict liability.
+
+    Building an ADU for longer-term rent instead? The city''s fee schedule says ADUs under 750 sq ft are exempt from development impact fees. Bigger ones are assessed in proportion to the main home.
+
+    Nothing new for 2027 found on the city''s pages as of Dec 2026.
+
+
+    Source: Artesia Municipal Code 9-2.4601 to 9-2.4603; City of Artesia Development Impact Fees
+
+
+    Own in Artesia and weighing your rental options? DM me INVEST.
+
+
+    #Artesia #ArtesiaCA #LACountyHomes #ADU #SoCalRealEstate #RealEstateInvesting #LandlordTips'
+  linkedin: 'Local rules can matter more than state law for owners weighing short-term rentals. In Artesia, Ordinance 24-960 (Dec 16, 2024) makes it unlawful in any zone to offer, allow or facilitate a rental under 30 consecutive days, or to advertise one (Artesia Municipal Code 9-2.4601 to 9-2.4602). Violations are treated as a public nuisance and a strict liability offense, with civil penalties, administrative fines or misdemeanor charges (9-2.4603). For owners looking at longer-term rentals instead, the city''s development impact fee schedule exempts ADUs under 750 sq ft.
+
+
+    Takeaway: in Artesia, the rental strategy is 30 days or longer.
+
+
+    Are your investor clients shifting from short-term to ADU plans?
+
+
+    Source: Artesia Municipal Code; City of Artesia Development Impact Fees
+
+
+    #RealEstate #ADU #LosAngeles'
+media_src:
+- https://export-download.canva.com/J6wzg/DAHduTJ6wzg/-1/0/0001-7237809866033250252.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T144045Z&X-Amz-Expires=17111&X-Amz-Signature=c7d6a5a1f1533fce4fe35915175325b5f9c4ff62bfbef2c15ff066c7437725b0&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2019%3A25%3A56%20GMT
+- https://export-download.canva.com/J6wzg/DAHduTJ6wzg/-1/0/0002-7237809866033250252.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T020019Z&X-Amz-Expires=62309&X-Amz-Signature=059dd7cacff061d12c5036ce27a7994c165805505ede6372bcf19f73209cd6f1&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2019%3A18%3A48%20GMT
+- https://export-download.canva.com/J6wzg/DAHduTJ6wzg/-1/0/0003-7237809866033250252.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T164420Z&X-Amz-Expires=9636&X-Amz-Signature=4e763637472cca34c83b8469b92407ec606e4af705e6c7b5fdda66e129c9aef9&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2019%3A24%3A56%20GMT
+- https://export-download.canva.com/J6wzg/DAHduTJ6wzg/-1/0/0004-7237809866033250252.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T192516Z&X-Amz-Expires=85282&X-Amz-Signature=8265a4b54e84baa45fdda22ed8bc2ab3d315421763a81a20508ac581aba558a7&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2019%3A06%3A38%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
