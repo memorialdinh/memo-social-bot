@@ -1,0 +1,1 @@
+- LinkedIn key expires in about 8 days. Generate a new one at linkedin.com/developers/tools/oauth/token-generator and update the LINKEDIN_TOKEN secret (2 minutes).
