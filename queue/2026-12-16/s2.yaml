@@ -1,0 +1,19 @@
+id: s2
+kind: story
+track: community
+topic: What an estate sale company does and does not handle when a family clears out an inherited house and what usually gets decided before one is called, contents sold on site rather than the house itself, authority to sell the contents settled first, the will or trust checked for items promised to someone, family papers and keepsakes pulled before anything is priced, and what happens to whatever does not sell agreed up front; the day's education piece and the first inheritor and trustee row from the Dec 16 week plan; gentle and procedural, no cost figure no percentage no company named no timeline and no claim about what an estate is required to do
+time: auto
+approved: true
+design:
+  template: tip
+  kicker: CLEARING THE HOUSE
+  headline: Before you call an *estate sale* company.
+  subhead: General information, not legal or tax advice.
+  points:
+  - They sell what is inside. They do not sell the house.
+  - Authority to sell the contents gets settled before a date is set.
+  - Check the will or trust for items promised to someone.
+  - Pull family papers, photos and keepsakes before anything is priced.
+  - Agree up front on what happens to whatever does not sell.
+  cta: DM 'SELLER' for the first-steps list
+sources: []

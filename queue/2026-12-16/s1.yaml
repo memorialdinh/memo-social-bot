@@ -1,0 +1,21 @@
+id: s1
+kind: story
+track: investment
+topic: Quiz on what an HOA reserve study actually tells a buyer, that it weighs what the association has set aside against what its shared components will cost to repair or replace, physical analysis plus financial analysis per the California DRE reserve study guidelines, the story questionnaire and the week's investor row from the Dec 16 week plan, no dollar figure no percentage no funding ratio and no claim about any particular association, qualifier and source in the subhead because explain does not render on stories
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: INVESTOR QUIZ
+  headline: An HOA *reserve study*. What does it tell you?
+  subhead: 'General information, not legal or financial advice. Read the association''s own documents. Source: CA DRE.'
+  options:
+  - Next year's dues
+  - Set aside vs replacement cost
+  - If it passed inspection
+  answer: B
+  explain: It weighs what the association has set aside against what its shared components will cost to repair or replace. CA DRE.
+  reveal: false
+  cta: Reply 'INVEST' with A, B or C
+sources:
+- https://www.dre.ca.gov/files/pdf/re25.pdf
