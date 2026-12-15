@@ -17,7 +17,15 @@ design:
   cta: DM 'SELLER' before you negotiate terms
 sources:
 - https://www.insurance.ca.gov/01-consumers/105-type/Home-Protection-Contracts.cfm
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18129205852713351'
+    at: '2026-12-15T10:15:17-08:00'
+  facebook:
+    state: posted
+    id: '2288530275880748'
+    at: '2026-12-15T10:15:22-08:00'
 media:
   instagram: queue/2026-12-15/media/s2-instagram.jpg
   facebook: queue/2026-12-15/media/s2-facebook.jpg
