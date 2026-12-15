@@ -48,7 +48,19 @@ captions:
 
 
     #LongBeach #Infrastructure #RealEstate'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18113076476256316'
+    at: '2026-12-15T07:15:46-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1209208102106621'
+    at: '2026-12-15T07:15:55-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7538622892125691904
+    at: '2026-12-15T07:15:58-08:00'
 media:
   instagram: &id001
   - queue/2026-12-15/media/c1-1.jpg
