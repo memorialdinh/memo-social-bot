@@ -1,0 +1,73 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Canva carousel coming soon Carson: Envision Carson (Imperial Avalon Specific Plan) 21207 S. Avalon Blvd, 1,115 homes (351 townhomes, 764 apartments), 10,000 sq ft restaurant space, about 111,581 sq ft publicly accessible open space; City status report Mar 3 2026 lists under construction, about 24 months to completion, townhomes and apartments in building plan check; staff line 310-952-1761'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: COMING SOON TO CARSON
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/drcuby6kba5vo1k
+sources:
+- https://s3.us-west-004.backblazeb2.com/agendalink-pdf/carsonca/pdfs/topics/694462566f3a63004a9e5b59/03-03-26_CC_CD_PROJECTS_final__1_.pdf
+- https://ci.carson.ca.us/CommunityDevelopment/ImperialAvalon.aspx
+- https://ceqanet.lci.ca.gov/2021010116/8
+captions:
+  default: '1,115 homes are planned on Avalon Blvd in Carson.
+
+
+    The project is called Envision Carson, at 21207 S. Avalon Blvd.
+
+    The plan: 351 townhomes, 764 apartments, 10,000 sq ft of restaurant space and about 111,581 sq ft of publicly accessible open space.
+
+    Status: the City''s March 3, 2026 report lists it as under construction, with about 24 months to completion. Townhomes and apartments were in building plan check at that point. That''s the latest City status I found, and timelines can change.
+
+    Want to see the plans? The City posts the Imperial Avalon Specific Plan on its website.
+
+
+    Source: City of Carson, Community Development Project Status Report (Mar 3, 2026)
+
+
+    Looking in the South Bay? Comment BUYER.
+
+
+    #Carson #CarsonCA #SouthBayRealEstate #SouthBayHomes #LACountyHomes #NewConstruction #LongBeachRealEstate'
+  linkedin: 'A large residential project is planned in Carson.
+
+
+    Envision Carson, at 21207 S. Avalon Blvd, calls for 1,115 homes (351 townhomes and 764 apartments), 10,000 sq ft of restaurant space and about 111,581 sq ft of publicly accessible open space. The City''s March 3, 2026 project status report lists it as under construction, with about 24 months to completion, and the townhomes and apartments in building plan check. Timelines can change.
+
+
+    Takeaway: city status reports are a good first stop for where a project actually stands.
+
+
+    Which South Bay projects are your clients asking about?
+
+
+    Source: City of Carson, Community Development Project Status Report (Mar 3, 2026)
+
+
+    #RealEstate #SouthBay #HousingDevelopment'
+media_src:
+- https://export-download.canva.com/7ozaE/DAHd0R7ozaE/-1/0/0001-5750496191060093509.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T231741Z&X-Amz-Expires=72867&X-Amz-Signature=8db2c2fe69db5c45aa9adc15411e9b7c1b7ab0a5dafb0be1670f88900ec4d255&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2015%20Dec%202026%2019%3A32%3A08%20GMT
+- https://export-download.canva.com/7ozaE/DAHd0R7ozaE/-1/0/0002-5750496191060093509.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261215%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261215T135722Z&X-Amz-Expires=21371&X-Amz-Signature=696b1b2f9c4592f5c61d692b8b501fcc420c7eb8f4c1b199d8bb2deaffa725e4&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2015%20Dec%202026%2019%3A53%3A33%20GMT
+- https://export-download.canva.com/7ozaE/DAHd0R7ozaE/-1/0/0003-5750496191060093509.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261215%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261215T154023Z&X-Amz-Expires=13442&X-Amz-Signature=a5cd6bdae1291359c5639a1328ac1bf4f60f4f9365057e8ae158be2d82192650&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2015%20Dec%202026%2019%3A24%3A25%20GMT
+- https://export-download.canva.com/7ozaE/DAHd0R7ozaE/-1/0/0004-5750496191060093509.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261215%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261215T060358Z&X-Amz-Expires=46382&X-Amz-Signature=757751e84e2f4cd168cc6fa4a53eb37ddbacc7b89560a3406f95bde8a6931858&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2015%20Dec%202026%2018%3A57%3A00%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
