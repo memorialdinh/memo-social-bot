@@ -19,3 +19,23 @@ design:
   cta: Reply 'INVEST' with A, B or C
 sources:
 - https://www.dre.ca.gov/files/pdf/re25.pdf
+status: {}
+media:
+  instagram: queue/2026-12-16/media/s1-instagram.jpg
+  facebook: queue/2026-12-16/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-12-16T07:11-08:00
+  instagram: 2026-12-16T07:05-08:00
+rendered:
+  instagram:
+    theme: slate
+    deco: halo
+    side: left
+    center: false
+    template: quiz
+  facebook:
+    theme: goldrush
+    deco: grid
+    side: left
+    center: false
+    template: quiz
