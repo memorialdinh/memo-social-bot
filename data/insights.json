@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-15T02:59-08:00",
+  "updated": "2026-12-15T12:53-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 229,
-      "avg_rate": 0.0261,
+      "posts": 230,
+      "avg_rate": 0.026,
       "avg_eng": 2.6,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0003
     },
     "kind:post": {
-      "posts": 370,
-      "avg_rate": 0.0116,
+      "posts": 374,
+      "avg_rate": 0.0115,
       "avg_eng": 1.1,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0027
     },
     "platform:instagram": {
-      "posts": 474,
-      "avg_rate": 0.0171,
-      "avg_eng": 1.5,
+      "posts": 479,
+      "avg_rate": 0.0169,
+      "avg_eng": 1.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0001
     },
     "platform:facebook": {
-      "posts": 222,
-      "avg_rate": 0.0049,
+      "posts": 224,
+      "avg_rate": 0.0048,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0045
     },
     "kind:reel": {
-      "posts": 117,
-      "avg_rate": 0.0146,
+      "posts": 118,
+      "avg_rate": 0.0144,
       "avg_eng": 1.7,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0001
     },
     "kind:story": {
-      "posts": 209,
-      "avg_rate": 0.0152,
+      "posts": 211,
+      "avg_rate": 0.0151,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0002
     },
     "track:seller_education": {
-      "posts": 97,
-      "avg_rate": 0.0038,
+      "posts": 98,
+      "avg_rate": 0.0037,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -65,9 +65,9 @@
       "avg_share_rate": 0.0
     },
     "theme:ivory": {
-      "posts": 39,
-      "avg_rate": 0.0039,
-      "avg_eng": 0.2,
+      "posts": 40,
+      "avg_rate": 0.0038,
+      "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
@@ -86,8 +86,8 @@
       "avg_share_rate": 0.0238
     },
     "track:buyer_education": {
-      "posts": 116,
-      "avg_rate": 0.0041,
+      "posts": 117,
+      "avg_rate": 0.004,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -171,7 +171,7 @@
     },
     "track:local_spotlight": {
       "posts": 17,
-      "avg_rate": 0.0105,
+      "avg_rate": 0.0104,
       "avg_eng": 0.8,
       "avg_save_rate": 0.0017,
       "avg_share_rate": 0.0
@@ -198,7 +198,7 @@
       "avg_share_rate": 0.0
     },
     "theme:aurum": {
-      "posts": 34,
+      "posts": 35,
       "avg_rate": 0.0006,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
@@ -212,7 +212,7 @@
       "avg_share_rate": 0.0
     },
     "template:quiz": {
-      "posts": 71,
+      "posts": 72,
       "avg_rate": 0.0027,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -247,43 +247,43 @@
       "avg_share_rate": 0.0
     },
     "template:explainer": {
-      "posts": 29,
-      "avg_rate": 0.0037,
+      "posts": 30,
+      "avg_rate": 0.0036,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 109,
-      "avg_rate": 0.0091,
+      "posts": 113,
+      "avg_rate": 0.0087,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
-      "posts": 109,
-      "avg_rate": 0.0091,
+      "posts": 113,
+      "avg_rate": 0.0087,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0
     },
     "track:laws_and_updates": {
-      "posts": 23,
-      "avg_rate": 0.0084,
+      "posts": 25,
+      "avg_rate": 0.0076,
       "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "track:coming_soon": {
-      "posts": 18,
-      "avg_rate": 0.0039,
-      "avg_eng": 0.2,
+      "posts": 20,
+      "avg_rate": 0.0035,
+      "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (229 vs 13 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (230 vs 13 posts).",
     "Local Spotlight gets saved the most (0.17% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.7%."
@@ -294,8 +294,8 @@
   "followers": {
     "instagram": {
       "first": 817,
-      "latest": 825,
-      "change": 8
+      "latest": 824,
+      "change": 7
     },
     "facebook": {
       "first": 217,
