@@ -50,7 +50,19 @@ captions:
 
 
     #RealEstate #ADU #LosAngeles'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18445618498183957'
+    at: '2026-12-16T12:15:36-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1210533291974102'
+    at: '2026-12-16T12:15:43-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7539060726703968256
+    at: '2026-12-16T12:15:46-08:00'
 media:
   instagram: &id001
   - queue/2026-12-16/media/c2-1.jpg
