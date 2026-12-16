@@ -1,0 +1,72 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva carousel living in Avalon the rules (kind C city): one resident vehicle permit per household, a new one issued only upon expiration, nonrenewal or revocation of two existing permits, autoettes generally one permit per dwelling unit (AMC 4-4.1703, 4-4.1704); transient rental under 30 days needs a City license renewed by January 1 each year, cap of 410 licenses and permits, licenses not transferable with limited exceptions (AMC 3-1.302, 3-1.309, 3-1.315, 3-1.316, Ord. 1227-25 effective Oct 2 2025)'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'LIVING IN AVALON: THE RULES'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/1esrfwsvU0JN_Bb
+sources:
+- https://ecode360.com/49551170
+- https://ecode360.com/35893645
+captions:
+  default: 'Thinking about a place in Avalon? The rules on Catalina are their own thing.
+
+
+    Cars: generally one resident vehicle permit per household, and a new one is issued only after two existing permits expire, aren''t renewed or are revoked. Autoettes: generally one permit per dwelling unit.
+
+    Short-term rentals: renting for under 30 days generally takes a City license, renewed by January 1 each year. Some properties with an existing conditional use permit are exempt. The code sets a cap of 410 licenses and permits.
+
+    Buying? Those licenses don''t transfer, with limited exceptions, so check with the City before you count on that income.
+
+    The rental rules were updated by Ordinance No. 1227-25, effective October 2, 2025.
+
+
+    Source: City of Avalon Municipal Code, Title 3 (Transient Rentals) and Title 4 (Registration of Vehicles)
+
+
+    Looking at rental property? DM me ''INVEST''.
+
+
+    #AvalonCA #CatalinaIsland #LACountyRealEstate #LongBeachRealEstate #SouthBayRealEstate #ShortTermRental #RealEstateInvesting'
+  linkedin: 'Avalon is a good reminder that city code can change the math on a property.
+
+
+    Under the Avalon Municipal Code, renting for under 30 days generally requires a City license (holders of certain existing conditional use permits are exempt) that''s renewed by January 1 each year, and the code sets a cap of 410 licenses and permits. Licenses don''t transfer, with limited exceptions. Ordinance No. 1227-25, effective October 2, 2025, updated those rules. Cars are limited too: generally one resident vehicle permit per household, with a new one issued only after two existing permits expire, aren''t renewed or are revoked.
+
+
+    Takeaway: a seller''s short-term rental income isn''t automatically the buyer''s. Check the license before the offer.
+
+
+    What city rule has surprised you most in a transaction?
+
+
+    Source: City of Avalon Municipal Code, 3-1.302 to 3-1.316 and 4-4.1703 to 4-4.1704
+
+
+    #RealEstate #RealEstateInvesting #ShortTermRentals'
+media_src:
+- https://export-download.canva.com/8dxeI/DAHd6e8dxeI/-1/0/0001-4792355473188513372.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T063931Z&X-Amz-Expires=45773&X-Amz-Signature=b0bf2859031d0f8d4259bae6a0d33b97a079f24b2b36712cada778c35fe27037&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2019%3A22%3A24%20GMT
+- https://export-download.canva.com/8dxeI/DAHd6e8dxeI/-1/0/0002-4792355473188513372.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T150400Z&X-Amz-Expires=15186&X-Amz-Signature=926bb6fd4a70e1e390f54197b3ca8d89579487295478d17d75d6210886f42f28&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2019%3A17%3A06%20GMT
+- https://export-download.canva.com/8dxeI/DAHd6e8dxeI/-1/0/0003-4792355473188513372.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T114921Z&X-Amz-Expires=28448&X-Amz-Signature=41450e7c2b3c8ac8be87ec97f55590bef7009b3e820704246949b1812d713bb3&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2019%3A43%3A29%20GMT
+- https://export-download.canva.com/8dxeI/DAHd6e8dxeI/-1/0/0004-4792355473188513372.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T105424Z&X-Amz-Expires=29888&X-Amz-Signature=269998cbc62ed96087be6597a472f3cabd864acacb63faf9137b4d1666874acb&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2019%3A12%3A32%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

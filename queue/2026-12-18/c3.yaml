@@ -1,0 +1,75 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Canva carousel coming soon Santa Ana: OC Streetcar (OCTA), 4.15 miles and 16 stops from Santa Ana Regional Transportation Center to Harbor Blvd and Westminster Ave in Garden Grove, planned every 10 to 15 minutes, regular one-way fare $2; in testing, ran under its own power in downtown Santa Ana June 2026, OCTA lists service starting early 2027; outreach team 714-560-5923'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: COMING SOON TO SANTA ANA
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/nUuCbgbwHo4NRI6
+sources:
+- https://www.octa.net/programs-projects/projects/rail-projects/oc-streetcar/overview
+- https://www.octa.net/programs-projects/projects/rail-projects/oc-streetcar/construction
+- https://www.octa.net/programs-projects/projects/rail-projects/oc-streetcar/project-status
+- https://www.octa.net/news/news-releases/major-transportation-improvements-orange-county-2026
+- https://octa.net/pdf/ocstreetcar.pdf
+captions:
+  default: 'Orange County''s first modern streetcar is in testing.
+
+
+    The OC Streetcar covers 4.15 miles with 16 stops, from the Santa Ana Regional Transportation Center to Harbor Blvd and Westminster Ave in Garden Grove.
+
+    Planned service: every 10 to 15 minutes, with a regular one-way fare of $2.
+
+    Status: streetcars ran under their own power in downtown Santa Ana in June 2026. OCTA lists service starting early 2027. Timing can change, so check OCTA for the opening date.
+
+    Live or work nearby? Keep tracks and travel lanes clear. Vehicles blocking the streetcar may be towed. OCTA''s outreach team is at 714-560-5923.
+
+
+    Source: Orange County Transportation Authority (OCTA), OC Streetcar
+
+
+    Selling in Orange County? Comment SELLER.
+
+
+    #SantaAna #GardenGrove #OCStreetcar #OrangeCountyRealEstate #OCRealEstate #OCHomes #DowntownSantaAna'
+  linkedin: 'Orange County''s first modern streetcar is getting close to carrying passengers.
+
+
+    The OC Streetcar covers 4.15 miles with 16 stops between the Santa Ana Regional Transportation Center and Harbor Blvd and Westminster Ave in Garden Grove. OCTA plans service every 10 to 15 minutes. Streetcars ran under their own power in downtown Santa Ana in June 2026, and OCTA lists service starting early 2027. Timing can change.
+
+
+    Takeaway: when clients ask about a transit project, the agency''s own project page is the place to start for status.
+
+
+    Which Orange County projects are your clients asking about?
+
+
+    Source: Orange County Transportation Authority (OCTA), OC Streetcar project pages and December 2026 news release
+
+
+    #RealEstate #OrangeCounty #Transit'
+media_src:
+- https://export-download.canva.com/9zCFs/DAHd6T9zCFs/-1/0/0001-521817126103760828.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T014700Z&X-Amz-Expires=63962&X-Amz-Signature=4a7b49bf837b2c5ea1f71942dcc97e188bc1cee6d9dcef163f577665cb3e3523&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2019%3A33%3A02%20GMT
+- https://export-download.canva.com/9zCFs/DAHd6T9zCFs/-1/0/0002-521817126103760828.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T164806Z&X-Amz-Expires=10404&X-Amz-Signature=192f82d51e015e7e0e6657ae4ae1e76fd9249712a6de0e589ac698bcc06c8c92&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2019%3A41%3A30%20GMT
+- https://export-download.canva.com/9zCFs/DAHd6T9zCFs/-1/0/0003-521817126103760828.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261215%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261215T202035Z&X-Amz-Expires=81676&X-Amz-Signature=625f5203190664014d767628ce0efb65ae0cece620289e0b184fba494c94f0cf&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2019%3A01%3A51%20GMT
+- https://export-download.canva.com/9zCFs/DAHd6T9zCFs/-1/0/0004-521817126103760828.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T003221Z&X-Amz-Expires=69029&X-Amz-Signature=a43cc68cfdec2aaec13c2b1ecebf8a8112fda616b6a27ce2fa029c2e01119893&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2019%3A42%3A50%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

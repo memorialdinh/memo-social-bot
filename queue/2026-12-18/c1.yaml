@@ -1,0 +1,74 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: buyer_education
+topic: 'Canva carousel earthquake insurance before you close: homeowners insurance does not cover earthquake damage except fire, insurers must offer earthquake coverage every other year, 30 days to accept and no reply is a rejection, CEA deductibles 5 to 25 percent with a 15 percent minimum for dwelling coverage over $1 million or certain pre-1980 homes without verified retrofit, retrofit discount up to 25 percent (CA Dept. of Insurance guide)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: DOES YOUR POLICY COVER A QUAKE?
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/ODgtShZDCKyJLKT
+sources:
+- https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/eq-ins.cfm
+- https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/upload/IG-Earthquake-Insurance-Updated-102924.pdf
+- https://www.earthquakeauthority.com/california-earthquake-insurance-policies/homeowners/coverages-and-deductibles
+captions:
+  default: 'Does your homeowners policy cover an earthquake? In California, the damage isn''t covered, except fire.
+
+
+    Insurers must offer you earthquake coverage every other year. You have 30 days to accept, and no reply counts as a no.
+
+    California Earthquake Authority (CEA) deductibles run from 5% to 25%. For homes with dwelling coverage over $1 million, and certain pre-1980 homes without a verified retrofit, the lowest is 15%.
+
+    Older home that''s been properly retrofitted? Ask about the CEA premium discount. It can be up to 25%.
+
+
+    Ask your insurance agent for the quote while you''re still in escrow, not after you move in.
+
+
+    Source: California Department of Insurance, Earthquake Insurance guide; California Earthquake Authority
+
+
+    Buying this year or next? Comment BUYER.
+
+
+    #LongBeachRealEstate #SouthBayHomes #LakewoodCA #TorranceCA #LACountyHomes #OrangeCountyRealEstate #HomeBuyerTips'
+  linkedin: 'A lot of buyers budget for homeowners insurance and never ask the earthquake question.
+
+
+    Per the California Department of Insurance, homeowners insurance does not cover earthquake damage, except fire. Insurers must offer earthquake coverage every other year, and you have 30 days to accept. No reply counts as a rejection. California Earthquake Authority deductibles run from 5% to 25%, with a 15% minimum for homes with a dwelling coverage limit over $1 million and certain pre-1980 homes not verified as retrofitted. Properly retrofitted older homes may qualify for a discount of up to 25%.
+
+
+    Takeaway: the year a home was built and its retrofit paperwork belong in the insurance conversation before closing.
+
+
+    When do you bring up earthquake coverage with a buyer?
+
+
+    Source: California Department of Insurance, Earthquake Insurance guide; California Earthquake Authority
+
+
+    #RealEstate #HomeBuying #Insurance'
+media_src:
+- https://export-download.canva.com/olcOE/DAHd6QolcOE/-1/0/0001-3085491216363698979.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T154606Z&X-Amz-Expires=11459&X-Amz-Signature=e91105e66c332a303fb6c90f93d749c9ce8a1a06c527e707eaf5c0ad985c980c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2018%3A57%3A05%20GMT
+- https://export-download.canva.com/olcOE/DAHd6QolcOE/-1/0/0002-3085491216363698979.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T064633Z&X-Amz-Expires=46243&X-Amz-Signature=da44ca74a14a962a9a84492fa6eef3de1aaa1ee657f44ce4cf925c2bc685732f&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2019%3A37%3A16%20GMT
+- https://export-download.canva.com/olcOE/DAHd6QolcOE/-1/0/0003-3085491216363698979.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T064340Z&X-Amz-Expires=44071&X-Amz-Signature=d7126afdd1ea5394912343da60daa9269af3ca1ffb4784a6e6142350bfa275d4&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2018%3A58%3A11%20GMT
+- https://export-download.canva.com/olcOE/DAHd6QolcOE/-1/0/0004-3085491216363698979.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T072007Z&X-Amz-Expires=43130&X-Amz-Signature=49a7118e21e708bc8d74c286b484735d89a7142f063577b45f2b652ce8af911d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2016%20Dec%202026%2019%3A18%3A57%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
