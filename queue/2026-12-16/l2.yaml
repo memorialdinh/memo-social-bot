@@ -12,7 +12,15 @@ design:
   template_note: Custom listing story made by Claude
 sources:
 - https://idx.homespotter.com/hs_crmls/crmls/SB26258255
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17959471530037733'
+    at: '2026-12-16T15:06:11-08:00'
+  facebook:
+    state: posted
+    id: '1207863431911613'
+    at: '2026-12-16T15:06:16-08:00'
 media:
   instagram: queue/2026-12-16/media/l2-instagram.jpg
   facebook: queue/2026-12-16/media/l2-facebook.jpg
