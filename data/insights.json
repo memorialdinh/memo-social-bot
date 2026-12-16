@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15T22:49-08:00",
+  "updated": "2026-12-16T04:53-08:00",
   "scores": {
     "track:untagged": {
       "posts": 232,
-      "avg_rate": 0.0266,
+      "avg_rate": 0.0269,
       "avg_eng": 2.6,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0003
@@ -17,7 +17,7 @@
     },
     "platform:instagram": {
       "posts": 482,
-      "avg_rate": 0.0173,
+      "avg_rate": 0.0174,
       "avg_eng": 1.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0001
@@ -31,14 +31,14 @@
     },
     "kind:reel": {
       "posts": 119,
-      "avg_rate": 0.0147,
+      "avg_rate": 0.0146,
       "avg_eng": 1.7,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0001
     },
     "kind:story": {
       "posts": 212,
-      "avg_rate": 0.016,
+      "avg_rate": 0.0162,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0002
@@ -87,7 +87,7 @@
     },
     "track:buyer_education": {
       "posts": 117,
-      "avg_rate": 0.0045,
+      "avg_rate": 0.0044,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -171,7 +171,7 @@
     },
     "track:local_spotlight": {
       "posts": 17,
-      "avg_rate": 0.0104,
+      "avg_rate": 0.0103,
       "avg_eng": 0.8,
       "avg_save_rate": 0.0017,
       "avg_share_rate": 0.0
@@ -255,21 +255,21 @@
     },
     "template:carousel": {
       "posts": 115,
-      "avg_rate": 0.0086,
+      "avg_rate": 0.0085,
       "avg_eng": 0.4,
-      "avg_save_rate": 0.0003,
+      "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
       "posts": 115,
-      "avg_rate": 0.0086,
+      "avg_rate": 0.0085,
       "avg_eng": 0.4,
-      "avg_save_rate": 0.0003,
+      "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0
     },
     "track:laws_and_updates": {
       "posts": 25,
-      "avg_rate": 0.0075,
+      "avg_rate": 0.0074,
       "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -328,7 +328,7 @@
       "caption": "Signal Hill is a whole city sitting inside Long Beach.  It's completely surrounded by the City of Long Beach, with its own City Hall at 2175",
       "saves": 1,
       "shares": 0,
-      "rate": 0.0588,
+      "rate": 0.0571,
       "permalink": "https://www.instagram.com/p/Dgu4RgLF5Im/"
     },
     {
