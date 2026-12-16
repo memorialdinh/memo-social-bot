@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-15T12:53-08:00",
+  "updated": "2026-12-15T22:49-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 230,
-      "avg_rate": 0.026,
+      "posts": 232,
+      "avg_rate": 0.0266,
       "avg_eng": 2.6,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0003
     },
     "kind:post": {
-      "posts": 374,
-      "avg_rate": 0.0115,
+      "posts": 376,
+      "avg_rate": 0.0114,
       "avg_eng": 1.1,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0027
     },
     "platform:instagram": {
-      "posts": 479,
-      "avg_rate": 0.0169,
+      "posts": 482,
+      "avg_rate": 0.0173,
       "avg_eng": 1.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0001
     },
     "platform:facebook": {
-      "posts": 224,
+      "posts": 225,
       "avg_rate": 0.0048,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0045
+      "avg_share_rate": 0.0044
     },
     "kind:reel": {
-      "posts": 118,
-      "avg_rate": 0.0144,
+      "posts": 119,
+      "avg_rate": 0.0147,
       "avg_eng": 1.7,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0001
     },
     "kind:story": {
-      "posts": 211,
-      "avg_rate": 0.0151,
+      "posts": 212,
+      "avg_rate": 0.016,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0002
     },
     "track:seller_education": {
-      "posts": 98,
+      "posts": 100,
       "avg_rate": 0.0037,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -87,7 +87,7 @@
     },
     "track:buyer_education": {
       "posts": 117,
-      "avg_rate": 0.004,
+      "avg_rate": 0.0045,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -199,8 +199,8 @@
     },
     "theme:aurum": {
       "posts": 35,
-      "avg_rate": 0.0006,
-      "avg_eng": 0.0,
+      "avg_rate": 0.002,
+      "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
@@ -213,7 +213,7 @@
     },
     "template:quiz": {
       "posts": 72,
-      "avg_rate": 0.0027,
+      "avg_rate": 0.0034,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -254,22 +254,22 @@
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 113,
-      "avg_rate": 0.0087,
-      "avg_eng": 0.5,
+      "posts": 115,
+      "avg_rate": 0.0086,
+      "avg_eng": 0.4,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
-      "posts": 113,
-      "avg_rate": 0.0087,
-      "avg_eng": 0.5,
+      "posts": 115,
+      "avg_rate": 0.0086,
+      "avg_eng": 0.4,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0
     },
     "track:laws_and_updates": {
       "posts": 25,
-      "avg_rate": 0.0076,
+      "avg_rate": 0.0075,
       "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -283,13 +283,13 @@
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.6% vs 0.0% over the last 60 days (230 vs 13 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.7% vs 0.0% over the last 60 days (232 vs 13 posts).",
     "Local Spotlight gets saved the most (0.17% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.7%."
   ],
   "tips": [
-    "Best-performing look: graphite (2.7%). Weakest: aurum (0.1%)."
+    "Best-performing look: graphite (2.7%). Weakest: aurum (0.2%)."
   ],
   "followers": {
     "instagram": {
@@ -299,8 +299,8 @@
     },
     "facebook": {
       "first": 217,
-      "latest": 309,
-      "change": 92
+      "latest": 310,
+      "change": 93
     }
   },
   "note": "directives are mandatory for the content writer; tips are advisory",
