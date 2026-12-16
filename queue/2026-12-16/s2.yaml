@@ -17,7 +17,15 @@ design:
   - Agree up front on what happens to whatever does not sell.
   cta: DM 'SELLER' for the first-steps list
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18121508057041314'
+    at: '2026-12-16T10:15:17-08:00'
+  facebook:
+    state: posted
+    id: '4535914929954058'
+    at: '2026-12-16T10:15:23-08:00'
 media:
   instagram: queue/2026-12-16/media/s2-instagram.jpg
   facebook: queue/2026-12-16/media/s2-facebook.jpg
