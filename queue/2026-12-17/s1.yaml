@@ -1,0 +1,22 @@
+id: s1
+kind: story
+track: buyer_education
+topic: Quiz on who picks the escrow company in a California sale, that the escrow holder is normally agreed upon by the principals and both parties must ultimately agree per the California DRE escrow pamphlet for consumers, that a broker may recommend one but may not require it as a condition, and that local custom varies by county so some official county guidance describes the listing side usually choosing; the story questionnaire and the day's client-facing piece carrying the weekly 15-minute call offer as cta_sub from the Dec 17 week plan; no fee figure no provider named no county-by-county claim, qualifier and source in the subhead because explain does not render on stories
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: BUYER QUIZ
+  headline: Who picks the *escrow* company?
+  subhead: 'General information, not legal advice. Custom varies by county. Source: CA DRE.'
+  options:
+  - The buyer, always
+  - The seller, always
+  - Whoever the two sides agree on
+  answer: C
+  explain: 'It is a term of the contract. CA DRE: normally agreed upon by the principals, and both must agree.'
+  reveal: false
+  cta: Reply 'BUYER' with A, B or C
+  cta_sub: tidycal.com/memorialdinh/15-minute-call
+sources:
+- https://www.dre.ca.gov/files/pdf/escrow_info_consumers.pdf
