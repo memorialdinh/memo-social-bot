@@ -11,3 +11,23 @@ design:
   subhead: The why matters as much as the number.
   cta: DM 'BUYER' and we'll walk the numbers
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-17/media/s2-instagram.jpg
+  facebook: queue/2026-12-17/media/s2-facebook.jpg
+schedule:
+  facebook: 2026-12-17T10:02-08:00
+  instagram: 2026-12-17T10:09-08:00
+rendered:
+  instagram:
+    theme: slate
+    deco: dots
+    side: left
+    center: true
+    template: quote
+  facebook:
+    theme: aurum
+    deco: beam
+    side: right
+    center: true
+    template: quote

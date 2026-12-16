@@ -20,3 +20,23 @@ design:
   cta_sub: tidycal.com/memorialdinh/15-minute-call
 sources:
 - https://www.dre.ca.gov/files/pdf/escrow_info_consumers.pdf
+status: {}
+media:
+  instagram: queue/2026-12-17/media/s1-instagram.jpg
+  facebook: queue/2026-12-17/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-12-17T07:09-08:00
+  instagram: 2026-12-17T07:02-08:00
+rendered:
+  instagram:
+    theme: ivory
+    deco: frame
+    side: left
+    center: false
+    template: quiz
+  facebook:
+    theme: graphite
+    deco: corners
+    side: right
+    center: false
+    template: quiz
