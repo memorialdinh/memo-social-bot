@@ -1,0 +1,79 @@
+id: l3
+kind: post
+carousel: true
+track: local_spotlight
+topic: 'Home tour carousel: 30720 Expedition Dr, Winchester CA, MLS SB26258255, kitchen, loft, primary suite, patio, owned solar with leased Powerwall, Winchester Ridge location'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: TOUR 30720 EXPEDITION DR
+  template_note: Custom 9-slide listing carousel made by Claude
+sources:
+- https://idx.homespotter.com/hs_crmls/crmls/SB26258255
+captions:
+  default: 'Take the full tour of 30720 Expedition Dr 👉 swipe
+
+
+    $644,500 | 5 bed | 3 bath | 2,540 sq ft | built 2022
+
+    Quartz island kitchen, a big upstairs loft, a primary suite with a walk-in closet, a covered patio and 5.12 kW owned solar.
+
+
+    Save this post if you''re house hunting in the Temecula Valley area. Tours: DM "BUYER" or theprestige.luxe
+
+
+    #WinchesterCA #JustListed #HomeTour #RiversideCountyHomes #TemeculaValleyRealEstate #MurrietaHomes #MenifeeHomes #SolarHome #PrestigeLuxuryGroup #EpiqueRealty
+
+
+    Memorial "Memo" Dinh | REALTOR® | CA DRE #02066757 | Co-listed w/ Beverly Grabel DRE #01216278 | Epique Realty DRE #02215280 | Cover is a virtual twilight photo. Info deemed reliable; buyer to verify. Equal Housing Opportunity.'
+  linkedin: 'Take the tour: 30720 Expedition Dr, Winchester, CA | $644,500
+
+
+    5 bedrooms, 3 baths, 2,540 sq ft, built 2022 with owned solar, in the Winchester Ridge community of Southwest Riverside County.
+
+
+    For anyone relocating or helping a client relocate: this is the trade-off a lot of SoCal households are making right now. More bedrooms and a newer home, in exchange for a longer drive to LA or Orange County.
+
+
+    Agents: MLS #SB26258255. Reach out to me or my co-listing agent Beverly Grabel for showing instructions and disclosures.
+
+
+    Tours and details: 562-253-9034 | theprestige.luxe
+
+
+    #RealEstate #RiversideCounty #WinchesterCA #Relocation #JustListed #EpiqueRealty
+
+
+    Memorial "Memo" Dinh | REALTOR® | CA DRE #02066757 | Co-listed w/ Beverly Grabel DRE #01216278 | Epique Realty DRE #02215280 | Prestige Luxury Group | Info deemed reliable; buyer to verify. Equal Housing Opportunity.'
+status: {}
+media:
+  instagram: &id001
+  - queue/2026-12-17/media/l3-1.jpg
+  - queue/2026-12-17/media/l3-2.jpg
+  - queue/2026-12-17/media/l3-3.jpg
+  - queue/2026-12-17/media/l3-4.jpg
+  - queue/2026-12-17/media/l3-5.jpg
+  - queue/2026-12-17/media/l3-6.jpg
+  - queue/2026-12-17/media/l3-7.jpg
+  - queue/2026-12-17/media/l3-8.jpg
+  - queue/2026-12-17/media/l3-9.jpg
+  facebook: *id001
+  linkedin: *id001
+rendered:
+  instagram:
+    template: carousel
+    theme: custom
+  facebook:
+    template: carousel
+    theme: custom
+  linkedin:
+    template: carousel
+    theme: custom
+schedule:
+  instagram: 2026-12-17T14:05-08:00
+  facebook: 2026-12-17T14:05-08:00
+  linkedin: 2026-12-17T14:05-08:00

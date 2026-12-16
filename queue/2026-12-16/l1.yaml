@@ -1,0 +1,110 @@
+id: l1
+kind: post
+track: local_spotlight
+topic: 'Just Listed: 30720 Expedition Dr, Winchester CA, MLS SB26258255, $644,500, 5 bed 3 bath 2,540 sq ft, built 2022, owned solar, Powerwall lease assumed by buyer, co-listed with Beverly Grabel'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'JUST LISTED: 30720 EXPEDITION DR'
+  template_note: Custom listing graphics made by Claude, one per platform
+sources:
+- https://idx.homespotter.com/hs_crmls/crmls/SB26258255
+captions:
+  default: '5 bedrooms. Under $650K. Southwest Riverside County. 👀
+
+
+    Just listed in Winchester Ridge: 30720 Expedition Dr
+
+    $644,500 | 5 bed | 3 bath | 2,540 sq ft | built 2022
+
+
+    The kitchen sells this one: big quartz island, stainless appliances, gas range, wide open to the family room. Plus a big upstairs loft and owned solar.
+
+
+    Buyer tip: "solar" isn''t one thing. Here the panels are owned, but the Powerwall battery is leased and transfers to the buyer. Always ask.
+
+
+    DM "BUYER" or book a tour 👉 theprestige.luxe
+
+
+    #WinchesterCA #JustListed #RiversideCountyHomes #TemeculaValleyRealEstate #MenifeeHomes #5BedroomHome #SolarHome #SoCalRealEstate #PrestigeLuxuryGroup #EpiqueRealty
+
+
+    Memorial "Memo" Dinh | REALTOR® | CA DRE #02066757 | Co-listed w/ Beverly Grabel DRE #01216278 | Epique Realty DRE #02215280 | Info deemed reliable; buyer to verify. Equal Housing Opportunity.'
+  facebook: 'NEW LISTING in Winchester 🏡
+
+
+    30720 Expedition Dr, Winchester, CA 92596
+
+    $644,500 | 5 beds | 3 baths | 2,540 sq ft | built 2022
+
+
+    What stands out:
+
+    • Quartz island kitchen with stainless appliances and a gas range
+
+    • Open family room with high ceilings
+
+    • Large upstairs loft (media room, office or gym)
+
+    • 5.12 kW owned solar + Tesla Powerwall (battery lease assumed by buyer)
+
+    • Tankless water heater, covered patio with fan
+
+    • 2-car garage with overhead storage
+
+    • Winchester Ridge community
+
+
+    Know someone who''s been priced out of 5 bedrooms closer to the coast? Tag them or share this post.
+
+
+    Private tours: call/text 562-253-9034 or book at theprestige.luxe
+
+
+    #WinchesterCA #JustListed #InlandEmpireRealEstate #RiversideCounty #HomesForSale #SolarHome #EpiqueRealty
+
+
+    Memorial "Memo" Dinh | REALTOR® | CA DRE #02066757 | Co-listed w/ Beverly Grabel DRE #01216278 | Epique Realty DRE #02215280 | Prestige Luxury Group | Info deemed reliable; buyer to verify. Equal Housing Opportunity.'
+  linkedin: 'Just listed: 30720 Expedition Dr, Winchester, CA | $644,500
+
+
+    5 bedrooms, 3 baths, 2,540 sq ft, built 2022 with owned solar, in the Winchester Ridge community of Southwest Riverside County.
+
+
+    For anyone relocating or helping a client relocate: this is the trade-off a lot of SoCal households are making right now. More bedrooms and a newer home, in exchange for a longer drive to LA or Orange County.
+
+
+    Agents: MLS #SB26258255. Reach out to me or my co-listing agent Beverly Grabel for showing instructions and disclosures.
+
+
+    Tours and details: 562-253-9034 | theprestige.luxe
+
+
+    #RealEstate #RiversideCounty #WinchesterCA #Relocation #JustListed #EpiqueRealty
+
+
+    Memorial "Memo" Dinh | REALTOR® | CA DRE #02066757 | Co-listed w/ Beverly Grabel DRE #01216278 | Epique Realty DRE #02215280 | Prestige Luxury Group | Info deemed reliable; buyer to verify. Equal Housing Opportunity.'
+status: {}
+media:
+  instagram: queue/2026-12-16/media/l1-instagram.jpg
+  facebook: queue/2026-12-16/media/l1-facebook.jpg
+  linkedin: queue/2026-12-16/media/l1-linkedin.jpg
+rendered:
+  instagram:
+    template: listing
+    theme: custom
+  facebook:
+    template: listing
+    theme: custom
+  linkedin:
+    template: listing
+    theme: custom
+schedule:
+  instagram: 2026-12-16T14:05-08:00
+  facebook: 2026-12-16T14:05-08:00
+  linkedin: 2026-12-16T14:05-08:00

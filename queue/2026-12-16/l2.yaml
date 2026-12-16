@@ -1,0 +1,28 @@
+id: l2
+kind: story
+track: local_spotlight
+topic: 'Just Listed story: 30720 Expedition Dr, Winchester, $644,500, DM EXPEDITION for a tour'
+time: '14:35'
+approved: true
+platforms:
+- instagram
+- facebook
+design:
+  headline: JUST LISTED $644,500
+  template_note: Custom listing story made by Claude
+sources:
+- https://idx.homespotter.com/hs_crmls/crmls/SB26258255
+status: {}
+media:
+  instagram: queue/2026-12-16/media/l2-instagram.jpg
+  facebook: queue/2026-12-16/media/l2-facebook.jpg
+rendered:
+  instagram:
+    template: listing
+    theme: custom
+  facebook:
+    template: listing
+    theme: custom
+schedule:
+  instagram: 2026-12-16T14:35-08:00
+  facebook: 2026-12-16T14:41-08:00
