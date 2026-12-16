@@ -51,7 +51,19 @@ captions:
 
 
     #RealEstate #Cerritos #LosAngeles'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18131888096002646'
+    at: '2026-12-16T07:15:35-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1210291045331660'
+    at: '2026-12-16T07:15:42-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7538985224752480256
+    at: '2026-12-16T07:15:45-08:00'
 media:
   instagram: &id001
   - queue/2026-12-16/media/c1-1.jpg
