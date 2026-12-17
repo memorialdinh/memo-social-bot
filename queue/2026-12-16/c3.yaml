@@ -58,7 +58,19 @@ captions:
 
 
     #Mortgage #HomeBuying #LosAngeles'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18049706894904041'
+    at: '2026-12-16T18:15:32-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1210760445284720'
+    at: '2026-12-16T18:15:38-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7539151306054176768
+    at: '2026-12-16T18:15:42-08:00'
 media:
   instagram: &id001
   - queue/2026-12-16/media/c3-1.jpg
