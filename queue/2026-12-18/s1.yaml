@@ -20,3 +20,23 @@ design:
 sources:
 - https://www.boe.ca.gov/proptaxes/pdf/pub29.pdf
 - https://boe.ca.gov/proptaxes/calendar.htm
+status: {}
+media:
+  instagram: queue/2026-12-18/media/s1-instagram.jpg
+  facebook: queue/2026-12-18/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-12-18T07:10-08:00
+  instagram: 2026-12-18T07:09-08:00
+rendered:
+  instagram:
+    theme: porcelain
+    deco: halo
+    side: right
+    center: false
+    template: quiz
+  facebook:
+    theme: slate
+    deco: arcs
+    side: right
+    center: false
+    template: quiz
