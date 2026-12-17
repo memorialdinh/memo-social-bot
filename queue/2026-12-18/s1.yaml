@@ -1,0 +1,22 @@
+id: s1
+kind: story
+track: community
+topic: Quiz on what the county does on January 1, the lien date, when the assessor values taxable property and the tax lien attaches at 12:01 a.m. for the fiscal year whose taxes are collected after that date, per California State Board of Equalization Publication 29 and the BOE property tax calendar citing Rev. & Tax. Code section 2192; the story questionnaire and the first sphere and past-client row from the Dec 18 week plan; no amount no rate no due date no exemption figure and no claim about anyone's assessment, qualifier and source in the subhead because explain does not render on stories
+time: auto
+approved: true
+design:
+  template: quiz
+  kicker: HOMEOWNER QUIZ
+  headline: What happens on *January 1*, county-wise?
+  subhead: 'General information, not tax advice. Source: California State Board of Equalization.'
+  options:
+  - Your next tax bill gets mailed
+  - Next year's taxable value gets set
+  - Nothing that touches your property
+  answer: B
+  explain: January 1 is the lien date. The assessor values taxable property as of 12:01 a.m., and the tax lien attaches then, for the fiscal year whose taxes are collected after it.
+  reveal: false
+  cta: Reply 'VALUE' with A, B or C
+sources:
+- https://www.boe.ca.gov/proptaxes/pdf/pub29.pdf
+- https://boe.ca.gov/proptaxes/calendar.htm

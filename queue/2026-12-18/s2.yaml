@@ -1,0 +1,18 @@
+id: s2
+kind: story
+track: seller_education
+topic: Explainer on what back on market means when a listing returns to active after a pending sale does not close, that the status reports the escrow ended and not the reason it ended, that the reason can sit with the buyer's loan or the buyer's own circumstances as easily as with the house, and that the disclosures and any reports already ordered are where a buyer looks next; the day's education piece from the Dec 18 week plan, banked last week and never spent; no figure, no claim about why any particular escrow fell apart and no implication about the condition of a relisted home
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: SELLER 101
+  headline: What *'back on market'* actually means.
+  subhead: General information, not legal advice.
+  term: Back on market
+  pos: noun · listing status
+  definition: A listing that went pending and has returned to active because that sale did not close.
+  why: It tells you the escrow ended. It does not tell you why it ended.
+  example: A loan that did not come together, or a buyer whose own plans changed, reads exactly the same from the outside as a problem with the house.
+  cta: DM 'SELLER' before you relist
+sources: []
