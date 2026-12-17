@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-16T23:45-08:00",
+  "updated": "2026-12-17T10:39-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 235,
-      "avg_rate": 0.0269,
-      "avg_eng": 2.6,
+      "posts": 237,
+      "avg_rate": 0.028,
+      "avg_eng": 2.7,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0003
     },
     "kind:post": {
-      "posts": 385,
+      "posts": 388,
       "avg_rate": 0.0117,
       "avg_eng": 1.1,
       "avg_save_rate": 0.0002,
-      "avg_share_rate": 0.0027
+      "avg_share_rate": 0.0026
     },
     "platform:instagram": {
-      "posts": 492,
-      "avg_rate": 0.0175,
+      "posts": 497,
+      "avg_rate": 0.0179,
       "avg_eng": 1.5,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0002
     },
     "platform:facebook": {
-      "posts": 229,
+      "posts": 230,
       "avg_rate": 0.0047,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0044
+      "avg_share_rate": 0.0043
     },
     "kind:reel": {
       "posts": 119,
@@ -37,8 +37,8 @@
       "avg_share_rate": 0.0001
     },
     "kind:story": {
-      "posts": 217,
-      "avg_rate": 0.0159,
+      "posts": 220,
+      "avg_rate": 0.0169,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0002
@@ -65,8 +65,8 @@
       "avg_share_rate": 0.0
     },
     "theme:ivory": {
-      "posts": 40,
-      "avg_rate": 0.0038,
+      "posts": 41,
+      "avg_rate": 0.0037,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -86,8 +86,8 @@
       "avg_share_rate": 0.0238
     },
     "track:buyer_education": {
-      "posts": 119,
-      "avg_rate": 0.0044,
+      "posts": 120,
+      "avg_rate": 0.0043,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -128,9 +128,9 @@
       "avg_share_rate": 0.0
     },
     "track:investment": {
-      "posts": 47,
-      "avg_rate": 0.0058,
-      "avg_eng": 0.3,
+      "posts": 49,
+      "avg_rate": 0.0055,
+      "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
@@ -142,15 +142,15 @@
       "avg_share_rate": 0.0
     },
     "track:motivation": {
-      "posts": 16,
-      "avg_rate": 0.0062,
+      "posts": 17,
+      "avg_rate": 0.0058,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "template:quote": {
-      "posts": 14,
-      "avg_rate": 0.0029,
+      "posts": 15,
+      "avg_rate": 0.0027,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -171,10 +171,10 @@
     },
     "track:local_spotlight": {
       "posts": 22,
-      "avg_rate": 0.0148,
+      "avg_rate": 0.0133,
       "avg_eng": 0.8,
       "avg_save_rate": 0.0013,
-      "avg_share_rate": 0.0011
+      "avg_share_rate": 0.0008
     },
     "theme:carbon": {
       "posts": 33,
@@ -184,7 +184,7 @@
       "avg_share_rate": 0.0
     },
     "theme:slate": {
-      "posts": 35,
+      "posts": 36,
       "avg_rate": 0.0019,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -212,7 +212,7 @@
       "avg_share_rate": 0.0
     },
     "template:quiz": {
-      "posts": 73,
+      "posts": 74,
       "avg_rate": 0.0033,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -254,15 +254,15 @@
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 121,
-      "avg_rate": 0.0085,
+      "posts": 123,
+      "avg_rate": 0.0083,
       "avg_eng": 0.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0
     },
     "theme:canva": {
-      "posts": 121,
-      "avg_rate": 0.0085,
+      "posts": 123,
+      "avg_rate": 0.0083,
       "avg_eng": 0.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0
@@ -283,21 +283,21 @@
     },
     "template:listing": {
       "posts": 3,
-      "avg_rate": 0.031,
+      "avg_rate": 0.0242,
       "avg_eng": 1.3,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0078
+      "avg_share_rate": 0.0061
     },
     "theme:custom": {
       "posts": 3,
-      "avg_rate": 0.031,
+      "avg_rate": 0.0242,
       "avg_eng": 1.3,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0078
+      "avg_share_rate": 0.0061
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.7% vs 0.0% over the last 60 days (235 vs 14 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.8% vs 0.0% over the last 60 days (237 vs 14 posts).",
     "Local Spotlight gets saved the most (0.13% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.7%."
@@ -343,7 +343,7 @@
       "caption": "Signal Hill is a whole city sitting inside Long Beach.  It's completely surrounded by the City of Long Beach, with its own City Hall at 2175",
       "saves": 1,
       "shares": 0,
-      "rate": 0.0571,
+      "rate": 0.0556,
       "permalink": "https://www.instagram.com/p/Dgu4RgLF5Im/"
     },
     {
@@ -356,7 +356,7 @@
       "caption": "5 bedrooms. Under $650K. Southwest Riverside County. \ud83d\udc40  Just listed in Winchester Ridge: 30720 Expedition Dr $644,500 | 5 bed | 3 bath | 2,5",
       "saves": 0,
       "shares": 1,
-      "rate": 0.093,
+      "rate": 0.0727,
       "permalink": "https://www.instagram.com/p/DhBvlyhI5wd/"
     },
     {
