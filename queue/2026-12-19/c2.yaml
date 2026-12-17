@@ -1,0 +1,76 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva carousel new rule alert (kind A federal): CFPB final rule amending Regulation X, Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties, published Dec 14 2026, effective March 1 2027 with optional early compliance, mandatory compliance December 13 2027: servicers may evaluate incomplete loss mitigation applications in more situations, procedural safeguards extended to options offered that way; current rule generally no first foreclosure filing until more than 120 days delinquent (12 CFR 1024.41)'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: MORTGAGE HELP RULES CHANGE IN 2027
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/piPJBtsSuOBF4i6
+sources:
+- https://www.consumerfinance.gov/rules-policy/final-rules/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x/
+- https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/
+- https://files.consumerfinance.gov/f/documents/cfpb_Executive_Summary_of_Mortgage_Servicing_Rule_12.14.26.pdf
+- https://www.consumerfinance.gov/rules-policy/regulations/1024/41/
+- https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/
+captions:
+  default: 'New federal rule: how mortgage servicers review homeowners who fall behind is changing in 2027.
+
+
+    The CFPB published the final rule on December 14, 2026. It takes effect March 1, 2027, when servicers can choose to comply early under certain conditions. They must comply starting December 13, 2027.
+
+    What changes: servicers may evaluate incomplete applications for mortgage help in more situations, and safeguards are extended to the options offered that way.
+
+    Today''s rule: generally, no first foreclosure notice or filing until a loan is more than 120 days delinquent.
+
+
+    Worried about a payment? Call your servicer right away. The HOPE Hotline is open 24/7 at (888) 995-4673, and you don''t have to pay anyone to help you avoid foreclosure.
+
+
+    Source: Consumer Financial Protection Bureau (CFPB), Regulation X final rule
+
+
+    Want to know what your home is worth today? Comment VALUE.
+
+
+    #LACountyHomes #OrangeCountyRealEstate #LongBeachRealEstate #SouthBayHomes #TorranceCA #LakewoodCA #HomeownerTips'
+  linkedin: 'A final federal rule changes how mortgage servicers can review borrowers who fall behind. It takes effect March 1, 2027, and servicers must comply starting December 13, 2027.
+
+
+    The CFPB''s amendments to Regulation X, published December 14, 2026, expand when servicers may evaluate incomplete loss mitigation applications and extend procedural safeguards to the options offered on that basis. Early compliance is optional from March 1, subject to conditions. The current regulation generally bars the first foreclosure notice or filing until a loan is more than 120 days delinquent.
+
+
+    Takeaway: call early. The first call is to the servicer.
+
+
+    What do you tell a client who says they may miss a payment?
+
+
+    Source: Consumer Financial Protection Bureau (CFPB), Regulation X final rule and 12 CFR 1024.41
+
+
+    #RealEstate #Mortgage #Homeowners'
+media_src:
+- https://export-download.canva.com/AmlAE/DAHeAYAmlAE/-1/0/0001-483536638906379753.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T015551Z&X-Amz-Expires=64513&X-Amz-Signature=aac0da113ecc1aaa9c0005d32e88984f6f8a8b700b807c1ff005d49fb033c94f&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A51%3A04%20GMT
+- https://export-download.canva.com/AmlAE/DAHeAYAmlAE/-1/0/0002-483536638906379753.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T204257Z&X-Amz-Expires=83313&X-Amz-Signature=b13d78ee7848c12d6d88fb22d67b7a06e22e5bdfa8701e65c590e13d08639453&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A51%3A30%20GMT
+- https://export-download.canva.com/AmlAE/DAHeAYAmlAE/-1/0/0003-483536638906379753.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T044553Z&X-Amz-Expires=53359&X-Amz-Signature=1291d46dc6d636198488bb2caabf6e28f8ba6152eb0387b8fd446f36b5a8d3ad&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A35%3A12%20GMT
+- https://export-download.canva.com/AmlAE/DAHeAYAmlAE/-1/0/0004-483536638906379753.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T225137Z&X-Amz-Expires=76268&X-Amz-Signature=87e02ada39b456637a6da89ab77405c22a44ac90dd62d9ee568ce2cc4ef0cd9a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2020%3A02%3A45%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

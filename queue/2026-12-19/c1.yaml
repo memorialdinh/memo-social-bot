@@ -1,0 +1,73 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: seller_education
+topic: 'Canva carousel Form 1099-S when you sell: person responsible for closing generally files it with the IRS and gives the seller a copy; main home sold for $250,000 or less ($500,000 if certified married) with a signed certification of full exclusion can mean no 1099-S; if you receive one you must report the sale even if the gain is excludable, and also if not all of the gain can be excluded (IRS instructions Dec 2026, Topic 701)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: SELLING YOUR HOME? MEET FORM 1099-S
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/OrRxfBVLLEM7yRP
+sources:
+- https://www.irs.gov/instructions/i1099s
+- https://www.irs.gov/taxtopics/tc701
+captions:
+  default: 'Selling your home? Get to know one closing form before tax time: Form 1099-S.
+
+
+    The person responsible for closing generally files it with the IRS and sends you a copy.
+
+    Main home, sale price $250,000 or less ($500,000 if you certify you''re married)? A signed certification that your full gain is excludable can mean no 1099-S. Each seller must certify, other conditions apply, and above that price this exception doesn''t apply.
+
+    If you receive a 1099-S, you must report the sale on your tax return, even if the gain is excludable. You must also report it if you can''t exclude all of your gain.
+
+
+    Ask about it before you sign closing papers, and bring the form to your CPA.
+
+
+    Source: IRS, Instructions for Form 1099-S (Dec 2026) and Topic no. 701
+
+
+    Thinking about selling? Comment SELLER.
+
+
+    #LongBeachRealEstate #SouthBayHomes #LakewoodCA #TorranceCA #LACountyHomes #OrangeCountyRealEstate #HomeSellerTips'
+  linkedin: 'Whether a home seller owes tax on the sale is one question. Whether the sale has to be reported is another.
+
+
+    Per the IRS, the person responsible for closing generally files Form 1099-S and gives the seller a copy. There''s an exception for a main home sold for $250,000 or less ($500,000 if the seller certifies they''re married), when each seller signs a certification that the full gain is excludable and the other conditions are met. If a seller receives a 1099-S, the sale must be reported, even if the gain is excludable. It must also be reported if the seller can''t exclude all of the gain.
+
+
+    Takeaway: ask about the 1099-S before closing day, and loop in a CPA early.
+
+
+    How do you prepare sellers for the paperwork after closing?
+
+
+    Source: IRS, Instructions for Form 1099-S (Dec 2026) and Topic no. 701
+
+
+    #RealEstate #HomeSelling #Taxes'
+media_src:
+- https://export-download.canva.com/-TUVI/DAHeAV-TUVI/-1/0/0001-169410563554166852.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T070256Z&X-Amz-Expires=43901&X-Amz-Signature=cb4a5cfdb421433861a6c18392443dfb274306f44819df99f4d7d53c91a95741&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A14%3A37%20GMT
+- https://export-download.canva.com/-TUVI/DAHeAV-TUVI/-1/0/0002-169410563554166852.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T090918Z&X-Amz-Expires=36707&X-Amz-Signature=db8d1c15653305cb74b156f835ecb6a15c15483ef6806c0cb93191aa6304f058&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A21%3A05%20GMT
+- https://export-download.canva.com/-TUVI/DAHeAV-TUVI/-1/0/0003-169410563554166852.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T060439Z&X-Amz-Expires=50437&X-Amz-Signature=c57360e42a67e1f1262e4b7023ac35733bcd19a717b9cc6d4efd2eefea6bbbfc&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2020%3A05%3A16%20GMT
+- https://export-download.canva.com/-TUVI/DAHeAV-TUVI/-1/0/0004-169410563554166852.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T144546Z&X-Amz-Expires=18403&X-Amz-Signature=b72ddb440dd3fb002bc043caa09d31ae0c03aa120580293900ffe2072fa32b83&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A52%3A29%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

@@ -1,0 +1,74 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c3
+kind: post
+carousel: true
+track: local_spotlight
+topic: 'Canva carousel El Segundo local spotlight: name means the second in Spanish for Standard Oil of California second West Coast refinery on 840 acres of farmland, Chevron refinery since 1911; more than 15 parks plus skate park dog park community garden; Hilltop Park Maryland St and Grand Ave; weekly year-round El Segundo Certified Farmers Market downtown'
+time: '17:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: GET TO KNOW EL SEGUNDO
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/pt3wWfm_0AIOkQN
+sources:
+- https://www.elsegundobusiness.com/why-el-segundo/first-in-business-innovation
+- https://www.elsegundorecparks.gov/about-us
+- https://www.elsegundorecparks.gov/Home/Components/FacilityDirectory/FacilityDirectory/1543/268864
+- https://www.elsegundorecparks.gov/programs-services/el-segundo-certified-farmers-market
+captions:
+  default: 'El Segundo means "the second" in Spanish. The second what? A refinery.
+
+
+    Standard Oil of California bought 840 acres of farmland here for its second West Coast refinery. Today it''s the Chevron refinery, in the community since 1911.
+
+    The City looks after more than 15 parks, plus a skate park, a dog park and a community garden.
+
+    Hilltop Park, at Maryland St and Grand Ave, has a playground, picnic tables and a pool that opens in summer.
+
+    The El Segundo Certified Farmers Market runs weekly, all year long, in downtown. Confirm the day with the City before you go.
+
+
+    Source: City of El Segundo (ElSegundoBusiness.com and ElSegundoRecParks.gov)
+
+
+    Looking in the South Bay? Comment BUYER.
+
+
+    #ElSegundo #ElSegundoCA #SouthBayHomes #SouthBayRealEstate #LACountyHomes #BeachCities #DowntownElSegundo'
+  linkedin: 'El Segundo is named after a business decision.
+
+
+    Standard Oil of California bought 840 acres of farmland for its second West Coast refinery, and "El Segundo" means "the second" in Spanish. The Chevron refinery has been part of the community since 1911. Today the City also maintains more than 15 parks, a skate park, a dog park and a community garden, and downtown hosts a weekly certified farmers market all year long.
+
+
+    Takeaway: a city''s origin story is a good place to start when you''re getting to know it.
+
+
+    Which South Bay city has the best origin story?
+
+
+    Source: City of El Segundo (ElSegundoBusiness.com and ElSegundoRecParks.gov)
+
+
+    #RealEstate #SouthBay #ElSegundo'
+media_src:
+- https://export-download.canva.com/AJYRI/DAHeAZAJYRI/-1/0/0001-169410561341598766.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T040425Z&X-Amz-Expires=56739&X-Amz-Signature=325b2f78ce631f6d3e4b1b2384b6ccc615078b3ba83b99b216ddb3a1bdb14548&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A50%3A04%20GMT
+- https://export-download.canva.com/AJYRI/DAHeAZAJYRI/-1/0/0002-169410561341598766.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T052412Z&X-Amz-Expires=52877&X-Amz-Signature=a88c7f42b4cf9b5baee609f784ede4c103d566fa35c5b2b3f01eaef118910632&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2020%3A05%3A29%20GMT
+- https://export-download.canva.com/AJYRI/DAHeAZAJYRI/-1/0/0003-169410561341598766.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T012110Z&X-Amz-Expires=66025&X-Amz-Signature=692f36a9a0239be3ef1ae7071bde496a50bac6a84f66ad884b4c469b7ffdddbd&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A41%3A35%20GMT
+- https://export-download.canva.com/AJYRI/DAHeAZAJYRI/-1/0/0004-169410561341598766.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T134723Z&X-Amz-Expires=21179&X-Amz-Signature=7a05f60214aa96219f258090ec54c728755acb08b543271e28ed514ad7f344bb&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A40%3A22%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
