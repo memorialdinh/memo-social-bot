@@ -50,7 +50,19 @@ captions:
 
 
     #RealEstate #OrangeCounty #ADU'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18126440824954549'
+    at: '2026-12-17T12:15:57-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1211591855201579'
+    at: '2026-12-17T12:16:05-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7539423209629057024
+    at: '2026-12-17T12:16:09-08:00'
 media:
   instagram: &id001
   - queue/2026-12-17/media/c2-1.jpg
