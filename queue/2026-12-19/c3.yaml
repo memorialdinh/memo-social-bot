@@ -1,4 +1,3 @@
-# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
 id: c3
 kind: post
 carousel: true
@@ -55,13 +54,15 @@ captions:
 
 
     #RealEstate #SouthBay #ElSegundo'
-media_src:
-- https://export-download.canva.com/AJYRI/DAHeAZAJYRI/-1/0/0001-169410561341598766.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T040425Z&X-Amz-Expires=56739&X-Amz-Signature=325b2f78ce631f6d3e4b1b2384b6ccc615078b3ba83b99b216ddb3a1bdb14548&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A50%3A04%20GMT
-- https://export-download.canva.com/AJYRI/DAHeAZAJYRI/-1/0/0002-169410561341598766.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T052412Z&X-Amz-Expires=52877&X-Amz-Signature=a88c7f42b4cf9b5baee609f784ede4c103d566fa35c5b2b3f01eaef118910632&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2020%3A05%3A29%20GMT
-- https://export-download.canva.com/AJYRI/DAHeAZAJYRI/-1/0/0003-169410561341598766.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T012110Z&X-Amz-Expires=66025&X-Amz-Signature=692f36a9a0239be3ef1ae7071bde496a50bac6a84f66ad884b4c469b7ffdddbd&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A41%3A35%20GMT
-- https://export-download.canva.com/AJYRI/DAHeAZAJYRI/-1/0/0004-169410561341598766.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T134723Z&X-Amz-Expires=21179&X-Amz-Signature=7a05f60214aa96219f258090ec54c728755acb08b543271e28ed514ad7f344bb&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2019%3A40%3A22%20GMT
 status: {}
-media: {}
+media:
+  instagram: &id001
+  - queue/2026-12-19/media/c3-1.jpg
+  - queue/2026-12-19/media/c3-2.jpg
+  - queue/2026-12-19/media/c3-3.jpg
+  - queue/2026-12-19/media/c3-4.jpg
+  facebook: *id001
+  linkedin: *id001
 rendered:
   instagram:
     template: carousel
@@ -72,3 +73,7 @@ rendered:
   linkedin:
     template: carousel
     theme: canva
+schedule:
+  facebook: 2026-12-19T17:05-08:00
+  instagram: 2026-12-19T17:05-08:00
+  linkedin: 2026-12-19T17:05-08:00
