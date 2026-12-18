@@ -16,7 +16,15 @@ design:
   example: A loan that did not come together, or a buyer whose own plans changed, reads exactly the same from the outside as a problem with the house.
   cta: DM 'SELLER' before you relist
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18109791005456694'
+    at: '2026-12-18T10:15:18-08:00'
+  facebook:
+    state: posted
+    id: '1170568722235067'
+    at: '2026-12-18T10:15:24-08:00'
 media:
   instagram: queue/2026-12-18/media/s2-instagram.jpg
   facebook: queue/2026-12-18/media/s2-facebook.jpg
