@@ -20,7 +20,15 @@ design:
 sources:
 - https://www.boe.ca.gov/proptaxes/pdf/pub29.pdf
 - https://boe.ca.gov/proptaxes/calendar.htm
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18127992760998885'
+    at: '2026-12-18T07:16:05-08:00'
+  facebook:
+    state: posted
+    id: '1869202450994966'
+    at: '2026-12-18T07:16:10-08:00'
 media:
   instagram: queue/2026-12-18/media/s1-instagram.jpg
   facebook: queue/2026-12-18/media/s1-facebook.jpg
