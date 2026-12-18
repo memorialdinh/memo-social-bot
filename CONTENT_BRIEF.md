@@ -38,6 +38,33 @@ likes, comments, saves or shares across all their posts. Do not write them until
 In your report, say "Stop list applied". Re-check monthly: if a format on the stop list is asked
 for by an `insights.json` directive, skip it anyway and note it.
 
+## HOOK RULES — the Cerritos breakout (Memo, Dec 17, 2026: "see the algorithm and follow it")
+`queue/2026-12-16/c1` (Cerritos, slide 1 "CERRITOS: IT STARTED AS DAIRY VALLEY") reached **4.5K views in 2 days** on
+Instagram, 3.5x his best post ever (1,280) and ~35x a normal local carousel (~100–130). The **Dec 5 Cypress carousel had
+the same kind of fact (founded as "Dairy City") under "Cypress turns 70. Meet the city." and got 130.** Same format, same
+photo style, same subject type. The only real difference was the slide-1 headline. So:
+1. **Slide 1 headline = a surprise in 8 words or less.** A real, sourced fact that contradicts what people assume:
+   "[City] didn't start as [City]", "[City] used to be called ___", "[City] is a city inside a city",
+   "Your tax bill is set on a day you never see". Put the surprising part in gold on line 2.
+   **Banned slide-1 headlines:** "Get to know ___", "Meet ___", "___ turns 70", "Local spotlight", "Coming soon to ___",
+   "Living in ___". They describe the post instead of making someone stop.
+2. **Caption line 1 repeats the hook word for word**, then pays it off. No setup sentence before it.
+3. **Add one easy comment question** after the payoff ("Did you know this one?", "What's the oldest spot you know in
+   ___?"). The Cerritos post reached strangers but only 11 of 4,500 liked it, because the only ask was a DM.
+   A question is not a keyword, so it does not break the one-keyword rule; the engagement bot replies to comments.
+   Keep the one DM keyword CTA after it.
+4. **Origin-story series:** one per city, never twice for the same city. Every fact from the city's own site, read
+   that day. Candidates to verify (do NOT publish from this list): La Palma, Paramount, Bellflower, Artesia,
+   Hawaiian Gardens, Norwalk, Downey, Lomita, Hermosa Beach, Manhattan Beach, Torrance, Long Beach.
+   Places and history only, never who lives there (Fair Housing, playbook §5).
+5. **Stories ride the same hook as a `quiz`:** "What was Cerritos called in 1956?" with the answer and source in the
+   `subhead`. Do this the day a hook carousel posts, and tease the carousel.
+6. **Every education carousel, not only local ones, gets a surprise headline.** "DOES YOUR POLICY COVER A QUAKE?" is the
+   right shape (a question the reader thinks they know). "SELLING YOUR HOME? MEET FORM 1099-S" is the wrong one.
+7. **Reels, when they return:** the hook is the on-screen text in the first second, Memo on camera, no logo intro.
+8. **Measure it.** Mentor logs every hook carousel vs the ~130-view local baseline. If the next three surprise
+   headlines don't clear 500 views, the win was Cerritos itself (or an outside share), not the hook: say so and stop.
+
 ## Daily output (write it for TOMORROW's date)
 Folder: `queue/YYYY-MM-DD/` — one YAML file per item.
 

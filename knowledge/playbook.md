@@ -110,6 +110,13 @@ These are not optional and they are not footnotes. A post that breaks one doesn'
 
 From `data/insights.json` and `data/posts.csv`, **as of Dec 13, 2026.**
 
+- **🟢 NEW Dec 17 — THE HEADLINE IS THE LEVER.** `queue/2026-12-16/c1` Cerritos ("IT STARTED AS DAIRY VALLEY") hit
+  **4.5K IG views in two days**, his best post ever by 3.5x, while the Dec 5 Cypress carousel with the same kind of
+  founding-name fact under "Cypress turns 70. Meet the city." took **130**. Format, photo and subject held constant;
+  the slide-1 hook changed. Engagement did not follow reach (11 likes, 3 comments, about 0.3%), because the only ask
+  was a DM. Rules are in CONTENT_BRIEF "HOOK RULES". **n=1 until three more hook carousels report;** pull the post's
+  shares, saves and non-follower share from insights before calling it a pattern.
+
 - **Still reach-starved, so read almost every 0.0% as a reach reading, not a content one.** IG
   Dec 7–13: 40 rows, **1,571 reach, 41 engagements, 1 save, 1 share** — reach down a quarter on the
   week before. Facebook: 17 rows, **1 reach, 0 engagements** — keep posting, never optimise it.
