@@ -8,7 +8,7 @@ design:
   template: quiz
   kicker: RATE CHECK
   headline: Which way did the *30-year average* move?
-  subhead: '7.15% 30-yr fixed, as of Dec 17, 2026. Freddie Mac PMMS. Not lending advice.'
+  subhead: 7.15% 30-yr fixed, as of Dec 17, 2026. Freddie Mac PMMS. Not lending advice.
   options:
   - Up
   - Unchanged
@@ -19,3 +19,23 @@ design:
   cta: Reply 'RATES' with A, B or C
 sources:
 - https://www.freddiemac.com/pmms
+status: {}
+media:
+  instagram: queue/2026-12-19/media/s1-instagram.jpg
+  facebook: queue/2026-12-19/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-12-19T07:06-08:00
+  instagram: 2026-12-19T07:10-08:00
+rendered:
+  instagram:
+    theme: goldrush
+    deco: glow
+    side: left
+    center: false
+    template: quiz
+  facebook:
+    theme: graphite
+    deco: dots
+    side: right
+    center: false
+    template: quiz
