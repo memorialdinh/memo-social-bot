@@ -1,0 +1,91 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: investment
+topic: 'Canva carousel IRS under-15-day rental rule (Topic no. 415): use the home
+  as a residence and rent it fewer than 15 days in the year, don''t report the rent
+  and don''t deduct rental expenses; 15 days or more the rent is taxable, generally
+  Schedule E, expenses split between rental and personal days; tax rule is not permission,
+  Lakewood bans short-term rentals (Ord. 2023-2)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: RENT YOUR HOME 14 DAYS. REPORT ZERO RENT.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/0_JfJKvAe88j24O
+sources:
+- https://www.irs.gov/taxtopics/tc415
+- https://www.irs.gov/newsroom/renting-your-vacation-home-youtube-video-text-script
+- https://www.lakewoodca.gov/Business/Short-term-rentals
+captions:
+  default: 'Rent your home 14 days. Report zero rent.
+
+
+    It''s a real IRS rule. Use the home as a residence and rent it fewer than 15 days
+    in the year, and you don''t report the rental income. You also don''t deduct rental
+    expenses.
+
+
+    Hit day 15 and it changes. The rent is taxable, it generally goes on Schedule
+    E, and expenses get split between rental days and personal days.
+
+
+    One more catch: a tax rule is not permission to rent. Lakewood, for one, bans
+    short-term rentals. Call your city first, then talk to your CPA.
+
+
+    Did you know this one?
+
+
+    Source: IRS Topic no. 415; City of Lakewood Ordinance 2023-2
+
+
+    Comment INVEST for the worksheet.
+
+
+    #LakewoodCA #LongBeachRealEstate #SouthBayRealEstate #LACountyHomes #OrangeCountyRealEstate
+    #RentalProperty #RealEstateInvesting'
+  linkedin: 'There''s a short line in the tax rules many homeowners never hear about:
+    the under-15-day rental rule.
+
+
+    Per IRS Topic no. 415, if you use a dwelling as a residence and rent it fewer
+    than 15 days in the year, you don''t report the rental income and you don''t deduct
+    rental expenses. At 15 days or more, the rent is taxable, generally on Schedule
+    E, and expenses are divided between rental and personal use.
+
+
+    Takeaway: the tax answer and the zoning answer are two different questions. Lakewood,
+    for example, bans short-term rentals under Ordinance 2023-2. Check the city first,
+    then the CPA.
+
+
+    Which local rental rule surprises your clients most?
+
+
+    Source: IRS Topic no. 415; City of Lakewood
+
+
+    #RealEstate #RealEstateInvesting #Homeownership'
+media_src:
+- https://export-download.canva.com/ELpIQ/DAHeGRELpIQ/-1/0/0001-9164225023025181676.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261218%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261218T030841Z&X-Amz-Expires=58530&X-Amz-Signature=018ec3a1ed6760dfbc4fa521c51dc25c38cba4d5abeed320b6fce2e57f72124d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2018%20Dec%202026%2019%3A24%3A11%20GMT
+- https://export-download.canva.com/ELpIQ/DAHeGRELpIQ/-1/0/0002-9164225023025181676.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261218%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261218T175229Z&X-Amz-Expires=6322&X-Amz-Signature=0dfe2e15f224341a26575c4135f5591c29cfc2f703e051d3cb017ca22fd57df6&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2018%20Dec%202026%2019%3A37%3A51%20GMT
+- https://export-download.canva.com/ELpIQ/DAHeGRELpIQ/-1/0/0003-9164225023025181676.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T224208Z&X-Amz-Expires=74981&X-Amz-Signature=89ec11760dfa3bb65b49a16a8b0afd8cd3664cf27ad9d19ab7499fa9939e1787&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2018%20Dec%202026%2019%3A31%3A49%20GMT
+- https://export-download.canva.com/ELpIQ/DAHeGRELpIQ/-1/0/0004-9164225023025181676.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261218%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261218T145406Z&X-Amz-Expires=17865&X-Amz-Signature=aae45ddc634e90404b37ea0f9ae147f357aaf9cb660340785fbeaac0a876bf84&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2018%20Dec%202026%2019%3A51%3A51%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
