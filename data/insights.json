@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-17T23:11-08:00",
+  "updated": "2026-12-18T10:22-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 237,
-      "avg_rate": 0.028,
+      "posts": 236,
+      "avg_rate": 0.029,
       "avg_eng": 2.7,
       "avg_save_rate": 0.0002,
-      "avg_share_rate": 0.0003
+      "avg_share_rate": 0.0004
     },
     "kind:post": {
-      "posts": 394,
-      "avg_rate": 0.012,
+      "posts": 395,
+      "avg_rate": 0.0125,
       "avg_eng": 1.1,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0027
     },
     "platform:instagram": {
-      "posts": 500,
-      "avg_rate": 0.0181,
+      "posts": 503,
+      "avg_rate": 0.0184,
       "avg_eng": 1.5,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0003
@@ -30,21 +30,21 @@
       "avg_share_rate": 0.0043
     },
     "kind:reel": {
-      "posts": 119,
-      "avg_rate": 0.0145,
+      "posts": 118,
+      "avg_rate": 0.0142,
       "avg_eng": 1.7,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0001
     },
     "kind:story": {
-      "posts": 220,
-      "avg_rate": 0.0169,
+      "posts": 223,
+      "avg_rate": 0.0167,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0002
     },
     "track:seller_education": {
-      "posts": 100,
+      "posts": 101,
       "avg_rate": 0.0036,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -65,8 +65,8 @@
       "avg_share_rate": 0.0
     },
     "theme:ivory": {
-      "posts": 41,
-      "avg_rate": 0.0037,
+      "posts": 42,
+      "avg_rate": 0.0036,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -86,8 +86,8 @@
       "avg_share_rate": 0.0238
     },
     "track:buyer_education": {
-      "posts": 120,
-      "avg_rate": 0.0043,
+      "posts": 122,
+      "avg_rate": 0.0042,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -121,7 +121,7 @@
       "avg_share_rate": 0.0
     },
     "track:community": {
-      "posts": 14,
+      "posts": 15,
       "avg_rate": 0.0,
       "avg_eng": 0.0,
       "avg_save_rate": 0.0,
@@ -171,10 +171,10 @@
     },
     "track:local_spotlight": {
       "posts": 24,
-      "avg_rate": 0.0174,
+      "avg_rate": 0.0171,
       "avg_eng": 0.9,
       "avg_save_rate": 0.0012,
-      "avg_share_rate": 0.0027
+      "avg_share_rate": 0.0019
     },
     "theme:carbon": {
       "posts": 33,
@@ -191,7 +191,7 @@
       "avg_share_rate": 0.0
     },
     "theme:porcelain": {
-      "posts": 46,
+      "posts": 47,
       "avg_rate": 0.003,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -212,8 +212,8 @@
       "avg_share_rate": 0.0
     },
     "template:quiz": {
-      "posts": 74,
-      "avg_rate": 0.0033,
+      "posts": 75,
+      "avg_rate": 0.0032,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -247,29 +247,29 @@
       "avg_share_rate": 0.0
     },
     "template:explainer": {
-      "posts": 30,
-      "avg_rate": 0.0036,
+      "posts": 31,
+      "avg_rate": 0.0035,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 129,
-      "avg_rate": 0.0093,
+      "posts": 131,
+      "avg_rate": 0.009,
       "avg_eng": 0.4,
       "avg_save_rate": 0.0002,
-      "avg_share_rate": 0.0004
+      "avg_share_rate": 0.0002
     },
     "theme:canva": {
-      "posts": 127,
-      "avg_rate": 0.0087,
+      "posts": 129,
+      "avg_rate": 0.0085,
       "avg_eng": 0.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0
     },
     "track:laws_and_updates": {
       "posts": 29,
-      "avg_rate": 0.0082,
+      "avg_rate": 0.0078,
       "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -290,20 +290,20 @@
     },
     "theme:custom": {
       "posts": 5,
-      "avg_rate": 0.0322,
-      "avg_eng": 1.2,
+      "avg_rate": 0.0308,
+      "avg_eng": 1.4,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0128
+      "avg_share_rate": 0.0092
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.8% vs 0.0% over the last 60 days (237 vs 14 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.9% vs 0.0% over the last 60 days (236 vs 15 posts).",
     "Local Spotlight gets saved the most (0.12% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.7%."
   ],
   "tips": [
-    "Best-performing look: custom (3.2%). Weakest: slate (0.2%).",
+    "Best-performing look: custom (3.1%). Weakest: slate (0.2%).",
     "Not enough data yet to judge: template:listing (fewer than 4 posts each). Keep writing them so they can be measured."
   ],
   "followers": {
@@ -343,7 +343,7 @@
       "caption": "Take the full tour of 30720 Expedition Dr \ud83d\udc49 swipe  $644,500 | 5 bed | 3 bath | 2,540 sq ft | built 2022 Quartz island kitchen, a big upstair",
       "saves": 0,
       "shares": 1,
-      "rate": 0.0952,
+      "rate": 0.0882,
       "permalink": "https://www.instagram.com/p/DhEfbm6DJQF/"
     },
     {
@@ -374,16 +374,16 @@
     },
     {
       "platform": "instagram",
-      "posted_at": "2026-11-26T06:39-08:00",
-      "kind": "story",
+      "posted_at": "2026-12-18T09:35-08:00",
+      "kind": "post",
       "track": "",
       "template": "",
       "theme": "",
-      "caption": "",
-      "saves": "0",
-      "shares": "1",
-      "rate": "0.0678",
-      "permalink": "https://www.instagram.com/stories/memotherealtor/4038980343402642566"
+      "caption": "You\u2019ve seen the AI version of what I\u2019m aiming for. Now here\u2019s the REAL transformation. \ud83d\udc40\ud83d\udd25  Some of you wanted to see more of my actual progr",
+      "saves": 0,
+      "shares": 1,
+      "rate": 0.2931,
+      "permalink": "https://www.instagram.com/p/DhGTXrGPjHT/"
     }
   ],
   "errors": []
