@@ -53,7 +53,19 @@ captions:
 
 
     #RealEstate #SouthBay #HousingDevelopment'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17947103736402992'
+    at: '2026-12-17T18:16:33-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1211814938512604'
+    at: '2026-12-17T18:16:42-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7539513956948959232
+    at: '2026-12-17T18:16:45-08:00'
 media:
   instagram: &id001
   - queue/2026-12-17/media/c3-1.jpg
