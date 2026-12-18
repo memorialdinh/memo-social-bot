@@ -1,0 +1,19 @@
+id: s2
+kind: story
+track: community
+topic: Tip on the short walk-around to do before leaving the house empty for a week over the holidays, the main water shutoff and whether it turns, the water heater and its own shutoff, setting the thermostat rather than switching it off, asking the post office to hold mail and packages, and leaving a key and a phone number with one person nearby; the day's education piece and the second sphere and past-client row from the Dec 19 week plan, which must not be cut; seasonal and useful with no pitch, no cost figure, no product or brand, no contractor recommendation, and no claim about what any of it prevents or about insurance
+time: auto
+approved: true
+design:
+  template: tip
+  kicker: BEFORE YOU TRAVEL
+  headline: A short walk-around *before you go*.
+  subhead: General information only.
+  points:
+  - Find the main water shutoff, and check that it actually turns.
+  - Look at the water heater and where its own shutoff sits.
+  - Set the thermostat where you want it rather than off.
+  - Ask the post office to hold mail and packages while you travel.
+  - Leave a key and your phone number with one person nearby.
+  cta: DM 'SELLER' with your questions
+sources: []
