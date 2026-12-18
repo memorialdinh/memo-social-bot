@@ -52,7 +52,19 @@ captions:
 
 
     #RealEstate #RealEstateInvesting #ShortTermRentals'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18364897414222082'
+    at: '2026-12-18T12:16:01-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1212670411760390'
+    at: '2026-12-18T12:16:10-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7539785616151212033
+    at: '2026-12-18T12:16:13-08:00'
 media:
   instagram: &id001
   - queue/2026-12-18/media/c2-1.jpg
