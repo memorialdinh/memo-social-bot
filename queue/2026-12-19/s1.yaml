@@ -1,41 +1,19 @@
 id: s1
 kind: story
-track: market_update
-topic: Quiz on which way the Freddie Mac 30-year fixed-rate weekly average moved in its newest print, which eased to 7.15 percent from 7.23 percent the week before, as of December 17 2026, per the Freddie Mac Primary Mortgage Market Survey reached search-first; the week's rate row and the story questionnaire from the Dec 19 week plan, run rather than swapped because the print advanced past 7.23 percent; the figure and its as-of date sit in the subhead because stories have no caption and explain does not render, release day never stated, what happened stated and never where it goes next
+track: buyer_education
+topic: Explainer on the escrow or impound account a lender sets up to pay property taxes and insurance out of the monthly mortgage payment, that the servicer pays those bills on the borrower's behalf, and that the total payment moves when taxes or premiums change; rewritten from the planned rate quiz because the Dec 18 growth plan dropped the quiz template, and it rides alongside the day's rate reel as the education piece; verified same day on the CFPB Ask CFPB page, no figure, no lender named, nothing that reads as lending advice
 time: auto
 approved: true
 design:
-  template: quiz
-  kicker: RATE CHECK
-  headline: Which way did the *30-year average* move?
-  subhead: 7.15% 30-yr fixed, as of Dec 17, 2026. Freddie Mac PMMS. Not lending advice.
-  options:
-  - Up
-  - Unchanged
-  - Down
-  answer: C
-  explain: The 30-year fixed-rate average eased to 7.15% from 7.23% the week before, and the 15-year averaged 6.55%, as of Dec 17, 2026 (Freddie Mac PMMS). A weekly survey average is not a quote on your loan.
-  reveal: false
-  cta: Reply 'RATES' with A, B or C
+  template: explainer
+  kicker: REAL ESTATE 101
+  headline: Your mortgage payment isn't just the *loan*.
+  subhead: "General information, not lending advice. Source: CFPB."
+  term: Escrow account
+  pos: noun · also called an impound account
+  definition: An account your lender sets up to pay property-related bills, mainly property taxes and insurance, out of a portion of your monthly payment.
+  why: Your servicer pays those bills for you, so they are inside the payment rather than separate from it.
+  example: Taxes or premiums change from year to year, and your total monthly payment changes with them.
+  cta: DM 'BUYER' for my payment breakdown
 sources:
-- https://www.freddiemac.com/pmms
-status: {}
-media:
-  instagram: queue/2026-12-19/media/s1-instagram.jpg
-  facebook: queue/2026-12-19/media/s1-facebook.jpg
-schedule:
-  facebook: 2026-12-19T07:06-08:00
-  instagram: 2026-12-19T07:10-08:00
-rendered:
-  instagram:
-    theme: goldrush
-    deco: glow
-    side: left
-    center: false
-    template: quiz
-  facebook:
-    theme: graphite
-    deco: dots
-    side: right
-    center: false
-    template: quiz
+- https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/

@@ -1,0 +1,19 @@
+id: s1
+kind: story
+track: community
+topic: Explainer on what a successor trustee is, that the trustee holds legal title to trust property and manages it for the beneficiaries, that the role is a duty rather than a gift, that a trustee must do only things that benefit the beneficiaries and may not favor one over another, and that one person can hold more than one role; the second inheritor and trustee row, swapped from the planned trust-versus-own-name quiz because bot.seen found that angle already published Oct 23 and Nov 10 and because the Dec 18 growth plan dropped the quiz template; verified same day on the Orange County Superior Court self-help page, no statute cite, no timeline, no cost figure, no percentage, no claim about what a court will do, nothing about how to hold title
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: REAL ESTATE 101
+  headline: Trustee and beneficiary are two *different* roles.
+  subhead: "General information, not legal advice. Source: Orange County Superior Court."
+  term: Successor trustee
+  pos: noun · trust administration
+  definition: The person who steps in to hold legal title to trust property and manage it for the beneficiaries, as the trust instructs.
+  why: It is a duty, not a gift. One person can hold more than one role, and many families find they do.
+  example: A trustee must do only things that benefit the beneficiaries, and may not favor one beneficiary over another.
+  cta: DM 'SELLER' with your questions
+sources:
+- https://www.occourts.org/self-help/probate/wills-trusts/trusts.html

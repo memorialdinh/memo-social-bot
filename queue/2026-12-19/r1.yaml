@@ -1,0 +1,48 @@
+id: r1
+kind: reel
+track: market_update
+topic: Stat reel on the Freddie Mac 30-year fixed-rate weekly average at 7.15 percent as of December 17 2026, down from 7.23 percent the week before and 6.21 percent a year earlier, and the surprise that the headline number is a weekly survey average built from rates on thousands of loan applications rather than an offer to any one borrower; the first reel after the Dec 18 growth plan lifted the reel pause, and the piece that finally spends the insights stat directive; verified same day on freddiemac.com/pmms reached search-first, release day never stated, nothing about where rates go next
+time: auto
+approved: true
+design:
+  template: stat
+  kicker: RATE CHECK
+  headline: The headline rate is an *average*, not an offer.
+  subhead: What a lender offers you is set by your file, not by a survey.
+  stat_value: 7.15%
+  stat_label: 30-yr fixed weekly average. Freddie Mac PMMS, as of Dec 17, 2026.
+  cta: DM 'RATES' for this week's numbers
+captions:
+  default: |-
+    The headline rate is an average, not an offer.
+
+    7.15% is the 30-year fixed weekly average, as of Dec 17, 2026 (Freddie Mac PMMS). That is down from 7.23% the week before, and it was 6.21% a year ago.
+
+    Here is the part the headline leaves out. Freddie Mac builds that number from rates on thousands of loan applications collected over a single week. It is a survey average looking backward, not a quote anyone handed you.
+
+    What a lender actually offers you comes off your own file: credit, down payment, loan type, the property itself, and the day you lock.
+
+    So read the weekly number like a thermometer, not a price tag. It tells you the direction of the room. It does not tell you your rate.
+
+    Send this to whoever is shopping for a loan this month.
+
+    DM 'RATES' and I'll send you this week's numbers.
+
+    #LongBeachRealEstate #SouthBayHomes #MortgageRates #HomeBuying
+  linkedin: |-
+    The headline rate is an average, not an offer.
+
+    The Freddie Mac Primary Mortgage Market Survey put the 30-year fixed weekly average at 7.15% as of Dec 17, 2026, against 7.23% the prior week and 6.21% a year earlier.
+
+    Worth being precise about what that figure is. It is built from rates on thousands of loan applications collected over one week, and reported as an average of what was offered across that window. It is a backward-looking benchmark, not a priced quote for any individual borrower.
+
+    The practical consequence: when a client opens with "I saw rates are 7.15%," the useful next question is not whether that number is right. It is which inputs on their file move them off it, and by how much. Credit, down payment, loan type, property type and lock timing all sit between the survey and the sheet they sign.
+
+    The benchmark is for measuring direction. The file is what sets the price.
+
+    How do you frame the gap between the headline number and a client's actual quote?
+
+    #RealEstate #HousingMarket #MortgageRates
+  tiktok: that 7.15% you saw is a survey average, not your rate. #mortgagerates #firsttimehomebuyer #realestatetips #homebuying #longbeach
+sources:
+- https://www.freddiemac.com/pmms
