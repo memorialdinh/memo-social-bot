@@ -56,7 +56,15 @@ captions:
 
 
     #RealEstate #Mortgage #Homeowners'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18151246315597296'
+    at: '2026-12-19T12:15:49-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7540147912442519553
+    at: '2026-12-19T12:15:52-08:00'
 media:
   instagram: &id001
   - queue/2026-12-19/media/c2-1.jpg
