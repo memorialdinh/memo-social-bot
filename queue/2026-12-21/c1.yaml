@@ -1,0 +1,82 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Canva carousel under construction in Long Beach: Belmont Plaza Pool (Belmont Beach & Aquatics Center), Termino Ave and Olympic Plaza; original opened 1968, closed 2013, demolished 2014; new 50-meter outdoor competition pool plus recreational pool with zero-depth entry and spray features; construction started May 2026, dewatering wells still going in Nov 2026, City expects opening before the LA28 Games'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: LONG BEACH TORE IT DOWN. IT'S COMING BACK.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/Gqk2rMx5Rcu8ljX
+sources:
+- https://www.longbeach.gov/press-releases/city-of-long-beach-to-celebrate-groundbreaking-of-belmont-plaza-pool/
+- https://www.belmontpool.com/project_updates.php
+- https://www.longbeach.gov/press-releases/long-beach-city-council-approves-construction-contract-for-belmont-beach--aquatics-center/
+captions:
+  default: 'Long Beach tore it down. It''s coming back.
+
+
+    Belmont Plaza Pool opened in 1968, closed in 2013 over seismic concerns, and was demolished in 2014.
+
+
+    Going in at Termino Ave and Olympic Plaza: a 50-meter outdoor competition pool, plus a separate recreational pool with zero-depth entry and spray features.
+
+
+    Status: under construction. In the November 2026 update, crews were still installing dewatering wells. The City expects the pool to open before the LA28 Games. Timing can change.
+
+
+    Did you ever swim at the old one?
+
+
+    Send this to the friend who''s house hunting in Long Beach.
+
+
+    Source: City of Long Beach; BelmontPool.com
+
+
+    Comment BUYER and I''ll send you my buyer roadmap.
+
+
+    #LongBeach #BelmontShore #LongBeachRealEstate #LongBeachCA #LakewoodCA'
+  linkedin: 'Long Beach is rebuilding a pool it demolished 12 years ago.
+
+
+    The original Belmont Plaza Pool opened in 1968, closed in 2013 over seismic concerns and came down in 2014. The City''s replacement includes a 50-meter outdoor competition pool and a separate recreational pool with zero-depth entry. The City Council approved a construction contract of about $60 million in January 2026 (the contract only, not the total project cost).
+
+
+    Status: under construction, with dewatering wells still going in as of the November 2026 project update. The City expects it to open before the LA28 Games.
+
+
+    Takeaway: when a client asks about a project nearby, send them to the official project page, not the rumor.
+
+
+    Which local project do your clients ask about most?
+
+
+    Source: City of Long Beach; BelmontPool.com
+
+
+    #LongBeach #RealEstate #Infrastructure'
+media_src:
+- https://export-download.canva.com/FfAKA/DAHeMbFfAKA/-1/0/0001-2757854651972917756.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261218%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261218T204519Z&X-Amz-Expires=82298&X-Amz-Signature=9ff4fb78488ec4f1db1693253eec1c8f6f59cc21fcb6282bfb3e4f9b8b23445f&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2019%20Dec%202026%2019%3A36%3A57%20GMT
+- https://export-download.canva.com/FfAKA/DAHeMbFfAKA/-1/0/0002-2757854651972917756.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261219%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T163013Z&X-Amz-Expires=9643&X-Amz-Signature=487eeee92a01eeab5d6a8ed9ea8e0ce2eb875925368644d1cf1ade66a88f6012&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2019%20Dec%202026%2019%3A10%3A56%20GMT
+- https://export-download.canva.com/FfAKA/DAHeMbFfAKA/-1/0/0003-2757854651972917756.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261219%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T171802Z&X-Amz-Expires=9236&X-Amz-Signature=4826d782a421c4e98a64eb56aaea6e06523ae088dd948e5edb3cfd226d0080e4&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2019%20Dec%202026%2019%3A51%3A58%20GMT
+- https://export-download.canva.com/FfAKA/DAHeMbFfAKA/-1/0/0004-2757854651972917756.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261219%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T020005Z&X-Amz-Expires=61821&X-Amz-Signature=eb19f5def3d8f4c9542a96b0c0915d7b87a6f5bd28f0964451384a3ebcc5f20b&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2019%20Dec%202026%2019%3A10%3A26%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
