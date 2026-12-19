@@ -74,6 +74,20 @@ photo style, same subject type. The only real difference was the slide-1 headlin
    headlines don't clear 500 views, the win was Cerritos itself (or an outside share), not the hook: say so and stop.
 
 ## Daily output (write it for TOMORROW's date)
+
+> **⚠ OVERRIDE — Dec 18, 2026 (Memo: reels back on, "cut to 3 stronger posts a day").** This block beats every
+> volume number below and in the playbook/week plan.
+> - **Feed = 3 items:** `c1` 07:05 and `c2` 12:05 (Canva carousels) **+ `r1`, one hook reel.** No `c3`, `r2`, `r3`.
+> - **Stories = 1:** `s1`, teasing that day's reel or best carousel. No `s2`.
+> - `config.yaml → paused_ids: [c3, r2, r3, s2]` makes the publisher skip those slots, so writing them is wasted work.
+> - **`r1` rules:** HOOK RULES 1 and 7 apply. On-screen text in the first second is a sourced surprise (an
+>   origin-story city fact or an education myth), Memo's headshot visible, no logo intro, under 15 seconds so it
+>   gets watched to the end, ends with the send line (HOOK RULE 9). Prefer `myth`, `stat`, `process`, `spotlight`.
+>   Agent Spotlights keep Wednesday and Sunday as the `r1` on those days.
+> - **Dropped templates:** no `quiz`, `tip` or `checklist` anywhere (lowest reach and engagement on this account,
+>   Oct 20–Dec 18). `s1` uses `quote` or `explainer`.
+> - Fallbacks: a missing `c1` → `p2` at 07:05; a missing `c2` → `p1` at 12:05. Nothing replaces `c3`.
+> - **Facebook Page gets `r1` only** (config routing). Carousels and stories go to Instagram (+ LinkedIn for carousels).
 Folder: `queue/YYYY-MM-DD/` — one YAML file per item.
 
 | Item | Count | Platforms |

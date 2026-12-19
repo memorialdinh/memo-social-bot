@@ -138,6 +138,12 @@ def main():
                 if not a.dry_run:
                     item.set_status(plat, state="skipped", detail=f"{item.kind}s paused (config paused_kinds)")
                 continue
+            if item.id in (CFG.get("paused_ids") or []):
+                # Memo, Dec 18 2026: "cut to 3 stronger posts". Slots listed in
+                # config paused_ids (e.g. c3, s2) are skipped even if a writer made them.
+                if not a.dry_run:
+                    item.set_status(plat, state="skipped", detail=f"{item.id} paused (config paused_ids)")
+                continue
             if item.needs_approval():
                 if item.state(plat) != "needs_approval":
                     item.set_status(plat, state="needs_approval")

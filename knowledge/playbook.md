@@ -210,6 +210,8 @@ From `data/insights.json` and `data/posts.csv`, **as of Dec 13, 2026.**
 
 ## 7. Standing rules for Mentor
 
+**⚠ Dec 18, 2026 override (Memo): reels back on, 3 feed items a day (`c1`, `c2`, `r1`) + one story (`s1`); `quiz`, `tip`, `checklist` dropped; Facebook Page gets the reel only. CONTENT_BRIEF "Daily output" override block wins over rules 3, 4, 5, 7 and 8 below where they conflict. Measure the change from Dec 20: reach per item and sends per reach, not item counts.**
+
 1. **Never plan a topic without `python -m bot.seen`, AND a `--terms` keyword scan** — fallbacks and
    bench rows included. His real history is ~200 posts back to May 2026 in `data/posts.csv`, which
    predates this bot. **Run `--plan` clean before pushing**; it now reads `s` and `c` rows as well as

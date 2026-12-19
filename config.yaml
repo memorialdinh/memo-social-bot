@@ -36,10 +36,14 @@ platforms:
   tiktok:    { enabled: false, mode: inbox }  # OFF (Memo, Nov 20 2026: skip TikTok). inbox = lands in your TikTok drafts, you tap Post
 
 # What gets posted where
+# Memo, Dec 18 2026 (asked for my opinion, took the recommendation): the Facebook Page
+# reached <1 person per post Oct 20-Dec 18, and Facebook now favors original Reels.
+# So the Page gets the daily hook reel only; carousels and stories stop going there.
+# Add facebook back to post/story to undo.
 routing:
-  post:  [instagram, facebook, linkedin, tiktok]   # TikTok gets an animated version
+  post:  [instagram, linkedin, tiktok]             # TikTok gets an animated version
   reel:  [instagram, facebook, linkedin, tiktok]
-  story: [instagram, facebook]                      # LinkedIn/TikTok have no story API
+  story: [instagram]                                # LinkedIn/TikTok have no story API
 
 # Memo, Dec 4 2026: "Can the carousel be a reel as well" -> every Canva carousel
 # posts as a reel (its slides made into a video by bot/carousel_reel.py) on these
@@ -52,7 +56,14 @@ carousel_as_reel: []
 # Memo, Dec 4 2026: "pause the other reels that being post" -> the bot's own reels
 # (r1/r2/r3) don't post; carousels (kind: post) still go out as reels above.
 # Due items of a paused kind are marked "skipped". Set to [] to resume.
-paused_kinds: [reel]
+# Memo, Dec 18 2026: reels back ON, one a day, hook-first (reels are the main path to
+# non-followers on Instagram and Facebook). Was [reel] from Dec 4.
+paused_kinds: []
+
+# Memo, Dec 18 2026: "cut to 3 stronger posts a day". Feed = c1 (07:05) + c2 (12:05)
+# carousels + r1 hook reel; one story (s1). These slots are skipped by the publisher
+# even if a writer still makes them. Set to [] to go back to 5 a day.
+paused_ids: [c3, r2, r3, s2]   # p1/p2 stay open as fallbacks for a missing c1/c2
 
 # Daily volume the content writer aims for.
 # Cut from 3 posts / 2 reels / 5 stories on Memo's instruction, Nov 12 2026:
@@ -62,9 +73,9 @@ paused_kinds: [reel]
 # Nov 25 2026 (Memo: "from now on post at 7am and 12pm too"): 5 feed items a
 # day. The two extra are fixed-time: p2 at 07:05 and r3 at 12:05 (see CONTENT_BRIEF).
 daily_mix:
-  post: 2
-  reel: 3
-  story: 2
+  post: 0      # feed posts are the Canva carousels c1/c2 (Dec 18 2026)
+  reel: 1      # one hook reel a day (Dec 18 2026)
+  story: 1
 
 # Content tracks and how often each should appear (relative weights)
 tracks:
