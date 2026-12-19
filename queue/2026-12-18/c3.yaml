@@ -55,7 +55,15 @@ captions:
 
 
     #RealEstate #OrangeCounty #Transit'
-status: {}
+status:
+  instagram:
+    state: skipped
+    detail: c3 paused (config paused_ids)
+    at: '2026-12-18T17:08:20-08:00'
+  linkedin:
+    state: skipped
+    detail: c3 paused (config paused_ids)
+    at: '2026-12-18T17:08:20-08:00'
 media:
   instagram: &id001
   - queue/2026-12-18/media/c3-1.jpg
