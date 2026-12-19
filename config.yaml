@@ -35,6 +35,12 @@ platforms:
   linkedin:  { enabled: true }
   tiktok:    { enabled: false, mode: inbox }  # OFF (Memo, Nov 20 2026: skip TikTok). inbox = lands in your TikTok drafts, you tap Post
 
+# Memo, Dec 18 2026 ("do it"): LinkedIn test - the website link leaves the caption and goes
+# in the first comment, posted by the bot right after the post. LinkedIn shows posts with
+# outside links to fewer people. Compare LinkedIn impressions from Dec 19 against before.
+# Set to false to put the link back in the caption.
+linkedin_link_in_comment: true
+
 # What gets posted where
 # Memo, Dec 18 2026 (asked for my opinion, took the recommendation): the Facebook Page
 # reached <1 person per post Oct 20-Dec 18, and Facebook now favors original Reels.

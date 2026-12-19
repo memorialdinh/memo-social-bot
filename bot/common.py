@@ -163,6 +163,8 @@ class Item:
         site = CFG["brand"]["agent_site" if self.track == "agent_attraction" else "website"]
         if site in text:
             return text
+        if platform == "linkedin" and CFG.get("linkedin_link_in_comment"):
+            return text  # the link goes in the first comment instead (linkedin_link_comment)
         code = self.SHORT.get(platform)
         link = f"→ https://{site}/{code}" if code else f"→ https://{site}"
         lines = text.split("\n")
@@ -172,6 +174,17 @@ class Item:
                 tail = "\n".join(lines[i:]).lstrip("\n")
                 return f"{head}\n\n{link}\n\n{tail}"
         return f"{text}\n\n{link}"
+
+    def linkedin_link_comment(self) -> str:
+        """Memo, Dec 18 2026: test the website link in the first LinkedIn comment, since
+        LinkedIn shows posts with outside links to fewer people. Empty when the test is off."""
+        if not CFG.get("linkedin_link_in_comment"):
+            return ""
+        agent = self.track == "agent_attraction"
+        site = CFG["brand"]["agent_site" if agent else "website"]
+        lead = ("See what you'd keep at Epique" if agent
+                else "More local market info and free home tools")
+        return f"{lead} → https://{site}/li"
 
     def save(self):
         with open(self.path, "w", encoding="utf-8") as f:

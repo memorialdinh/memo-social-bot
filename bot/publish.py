@@ -68,7 +68,7 @@ def post_carousel(item: Item, plat: str, clients: dict) -> tuple[str, str]:
     if plat == "linkedin":
         if not li.ready():
             return "waiting", "linkedin keys not set"
-        return "posted", li.post_multi(slides, cap, title)
+        return "posted", li.post_multi(slides, cap, title, first_comment=item.linkedin_link_comment())
     return "skipped", f"carousels not supported on {plat}"
 
 
@@ -104,7 +104,7 @@ def post_one(item: Item, plat: str, clients: dict) -> tuple[str, str]:
         if not li.ready():
             return "waiting", "linkedin keys not set"
         title = (item.d.get("design") or {}).get("headline", "").replace("*", "")
-        return "posted", li.post(media, cap, title)
+        return "posted", li.post(media, cap, title, first_comment=item.linkedin_link_comment())
 
     if plat == "tiktok":
         if not tt.ready():

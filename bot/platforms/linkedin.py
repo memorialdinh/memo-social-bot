@@ -102,7 +102,24 @@ class LinkedIn:
             time.sleep(5)
         return urn
 
-    def post_multi(self, imgs: list[Path], text: str, alt: str = "") -> str:
+    def comment(self, post_urn: str, text: str) -> str:
+        """Comment on Memo's own post as Memo (w_member_social). Used to put his website
+        link in the first comment instead of the caption (Dec 18 2026 test)."""
+        body = {"actor": self.author, "object": post_urn, "message": {"text": text}}
+        r = http("POST", f"{API}/socialActions/{quote(post_urn, safe='')}/comments",
+                 headers=self._h(), json=body)
+        return r.headers.get("x-restli-id") or "commented"
+
+    def _first_comment(self, post_urn: str, text: str) -> None:
+        # Never let a failed comment fail the post: the post is already live.
+        if not text or not post_urn or post_urn == "posted":
+            return
+        try:
+            self.comment(post_urn, text)
+        except Exception as e:  # noqa: BLE001
+            print(f"linkedin: first comment failed on {post_urn}: {e}")
+
+    def post_multi(self, imgs: list[Path], text: str, alt: str = "", first_comment: str = "") -> str:
         """Multi-image post (2-20 images) — how a carousel shows on LinkedIn."""
         images = [{"id": self._upload_image(p), "altText": (alt or "Memo Dinh")[:120]} for p in imgs[:20]]
         body = {
@@ -115,9 +132,11 @@ class LinkedIn:
             "isReshareDisabledByAuthor": False,
         }
         r = http("POST", f"{API}/posts", headers=self._h(), json=body)
-        return r.headers.get("x-restli-id") or r.headers.get("x-linkedin-id") or "posted"
+        urn = r.headers.get("x-restli-id") or r.headers.get("x-linkedin-id") or "posted"
+        self._first_comment(urn, first_comment)
+        return urn
 
-    def post(self, media: Path, text: str, title: str = "") -> str:
+    def post(self, media: Path, text: str, title: str = "", first_comment: str = "") -> str:
         urn = self._upload_video(media) if media.suffix == ".mp4" else self._upload_image(media)
         body = {
             "author": self.author,
@@ -129,4 +148,6 @@ class LinkedIn:
             "isReshareDisabledByAuthor": False,
         }
         r = http("POST", f"{API}/posts", headers=self._h(), json=body)
-        return r.headers.get("x-restli-id") or r.headers.get("x-linkedin-id") or "posted"
+        urn = r.headers.get("x-restli-id") or r.headers.get("x-linkedin-id") or "posted"
+        self._first_comment(urn, first_comment)
+        return urn
