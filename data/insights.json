@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T22:57-08:00",
+  "updated": "2026-12-19T09:52-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 237,
-      "avg_rate": 0.0284,
+      "posts": 239,
+      "avg_rate": 0.0292,
       "avg_eng": 2.8,
       "avg_save_rate": 0.0002,
-      "avg_share_rate": 0.0003
+      "avg_share_rate": 0.0004
     },
     "kind:post": {
-      "posts": 397,
-      "avg_rate": 0.012,
+      "posts": 399,
+      "avg_rate": 0.0121,
       "avg_eng": 1.2,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0026
     },
     "platform:instagram": {
-      "posts": 505,
-      "avg_rate": 0.0181,
+      "posts": 510,
+      "avg_rate": 0.0184,
       "avg_eng": 1.5,
       "avg_save_rate": 0.0002,
-      "avg_share_rate": 0.0002
+      "avg_share_rate": 0.0003
     },
     "platform:facebook": {
       "posts": 234,
@@ -30,32 +30,32 @@
       "avg_share_rate": 0.0043
     },
     "kind:reel": {
-      "posts": 118,
-      "avg_rate": 0.0142,
-      "avg_eng": 1.7,
+      "posts": 119,
+      "avg_rate": 0.014,
+      "avg_eng": 1.6,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0001
     },
     "kind:story": {
-      "posts": 224,
-      "avg_rate": 0.0169,
+      "posts": 226,
+      "avg_rate": 0.0175,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0002
+      "avg_share_rate": 0.0003
     },
     "track:seller_education": {
-      "posts": 101,
+      "posts": 102,
       "avg_rate": 0.0036,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "track:market_update": {
-      "posts": 56,
-      "avg_rate": 0.0231,
+      "posts": 57,
+      "avg_rate": 0.0226,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0179
+      "avg_share_rate": 0.0175
     },
     "template:tip": {
       "posts": 56,
@@ -86,25 +86,25 @@
       "avg_share_rate": 0.0238
     },
     "track:buyer_education": {
-      "posts": 122,
+      "posts": 123,
       "avg_rate": 0.0042,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "theme:goldrush": {
-      "posts": 46,
-      "avg_rate": 0.0024,
+      "posts": 47,
+      "avg_rate": 0.0023,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "template:stat": {
-      "posts": 42,
-      "avg_rate": 0.0269,
+      "posts": 43,
+      "avg_rate": 0.0262,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0238
+      "avg_share_rate": 0.0233
     },
     "theme:noir": {
       "posts": 40,
@@ -114,8 +114,8 @@
       "avg_share_rate": 0.0
     },
     "theme:silver": {
-      "posts": 43,
-      "avg_rate": 0.0049,
+      "posts": 44,
+      "avg_rate": 0.0048,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -171,10 +171,10 @@
     },
     "track:local_spotlight": {
       "posts": 24,
-      "avg_rate": 0.0162,
+      "avg_rate": 0.0156,
       "avg_eng": 0.9,
       "avg_save_rate": 0.0012,
-      "avg_share_rate": 0.0017
+      "avg_share_rate": 0.0015
     },
     "theme:carbon": {
       "posts": 33,
@@ -247,29 +247,29 @@
       "avg_share_rate": 0.0
     },
     "template:explainer": {
-      "posts": 31,
-      "avg_rate": 0.0035,
+      "posts": 32,
+      "avg_rate": 0.0034,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 133,
-      "avg_rate": 0.009,
+      "posts": 134,
+      "avg_rate": 0.0088,
       "avg_eng": 0.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0002
     },
     "theme:canva": {
-      "posts": 131,
-      "avg_rate": 0.0086,
+      "posts": 132,
+      "avg_rate": 0.0084,
       "avg_eng": 0.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0
     },
     "track:laws_and_updates": {
       "posts": 31,
-      "avg_rate": 0.0082,
+      "avg_rate": 0.0081,
       "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -283,24 +283,24 @@
     },
     "template:listing": {
       "posts": 3,
-      "avg_rate": 0.0208,
+      "avg_rate": 0.0199,
       "avg_eng": 1.3,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0052
+      "avg_share_rate": 0.005
     },
     "theme:custom": {
       "posts": 5,
-      "avg_rate": 0.0271,
+      "avg_rate": 0.025,
       "avg_eng": 1.4,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.008
+      "avg_share_rate": 0.0073
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.8% vs 0.0% over the last 60 days (237 vs 15 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 2.9% vs 0.0% over the last 60 days (239 vs 15 posts).",
     "Local Spotlight gets saved the most (0.12% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
-    "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.7%."
+    "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.6%."
   ],
   "tips": [
     "Best-performing look: graphite (2.7%). Weakest: slate (0.2%).",
@@ -309,8 +309,8 @@
   "followers": {
     "instagram": {
       "first": 817,
-      "latest": 824,
-      "change": 7
+      "latest": 823,
+      "change": 6
     },
     "facebook": {
       "first": 217,
@@ -335,6 +335,19 @@
     },
     {
       "platform": "instagram",
+      "posted_at": "2026-12-18T10:21-08:00",
+      "kind": "story",
+      "track": "",
+      "template": "",
+      "theme": "",
+      "caption": "",
+      "saves": 0,
+      "shares": 1,
+      "rate": 0.0909,
+      "permalink": "https://www.instagram.com/stories/memotherealtor/4055036928566523889"
+    },
+    {
+      "platform": "instagram",
       "posted_at": "2026-12-09T07:16-08:00",
       "kind": "post",
       "track": "local_spotlight",
@@ -356,7 +369,7 @@
       "caption": "Take the full tour of 30720 Expedition Dr \ud83d\udc49 swipe  $644,500 | 5 bed | 3 bath | 2,540 sq ft | built 2022 Quartz island kitchen, a big upstair",
       "saves": 0,
       "shares": 1,
-      "rate": 0.0732,
+      "rate": 0.0652,
       "permalink": "https://www.instagram.com/p/DhEfbm6DJQF/"
     },
     {
@@ -371,19 +384,6 @@
       "shares": "1",
       "rate": "0.0893",
       "permalink": "https://www.instagram.com/stories/memotherealtor/4033552779368966225"
-    },
-    {
-      "platform": "instagram",
-      "posted_at": "2026-11-26T06:39-08:00",
-      "kind": "story",
-      "track": "",
-      "template": "",
-      "theme": "",
-      "caption": "",
-      "saves": "0",
-      "shares": "1",
-      "rate": "0.0678",
-      "permalink": "https://www.instagram.com/stories/memotherealtor/4038980343402642566"
     }
   ],
   "errors": []
