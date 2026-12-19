@@ -44,6 +44,31 @@ def stable_int(*parts) -> int:
 
 
 # ── Queue ────────────────────────────────────────────────────
+import re as _re
+
+# Instagram caps posts and reels at 5 hashtags (Mosseri, Dec 19 2025). Facebook reuses the
+# Instagram caption, so it gets the same cap. LinkedIn ranks on dwell time, not tags: 3 max.
+# The first tags are kept, so the writer should put the most specific (city) tags first.
+HASHTAG_CAP = {"instagram": 5, "facebook": 5, "linkedin": 3, "tiktok": 5}
+
+
+def cap_hashtags(text: str, limit: int | None) -> str:
+    """Drop every hashtag after the first `limit`, then tidy the empty space left behind."""
+    if not limit:
+        return text
+    seen = 0
+
+    def keep(m):
+        nonlocal seen
+        seen += 1
+        return m.group(0) if seen <= limit else ""
+
+    # A tag must contain a letter, so "DRE #02066757" is never counted or removed.
+    out = _re.sub(r"(?<![\w&])#(?=\w*[A-Za-z])\w+", keep, text)
+    out = "\n".join(_re.sub(r"[ \t]{2,}", " ", ln).rstrip() for ln in out.split("\n"))
+    return _re.sub(r"\n{3,}", "\n\n", out).strip()
+
+
 class Item:
     """One queued piece of content (queue/YYYY-MM-DD/<id>.yaml)."""
 
@@ -117,6 +142,7 @@ class Item:
         text = (caps.get(platform) or caps.get("default") or "").strip()
         if text:
             text = self._with_site(text, platform)
+            text = cap_hashtags(text, HASHTAG_CAP.get(platform))
         footer_key = "agent_compliance_footer" if self.track == "agent_attraction" else "compliance_footer"
         footer = CFG["brand"][footer_key]
         # Memo, Nov 27 2026: "always add disclaimer to protect me" - every caption gets the

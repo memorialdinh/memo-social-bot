@@ -62,7 +62,15 @@ photo style, same subject type. The only real difference was the slide-1 headlin
 6. **Every education carousel, not only local ones, gets a surprise headline.** "DOES YOUR POLICY COVER A QUAKE?" is the
    right shape (a question the reader thinks they know). "SELLING YOUR HOME? MEET FORM 1099-S" is the wrong one.
 7. **Reels, when they return:** the hook is the on-screen text in the first second, Memo on camera, no logo intro.
-8. **Measure it.** Mentor logs every hook carousel vs the ~130-view local baseline. If the next three surprise
+9. **Write for the send (Dec 18, 2026).** Instagram's head, Adam Mosseri, names three signals that rank content:
+   watch time, likes per reach and **sends per reach** (DM shares), and sends weigh most for reaching people who
+   don't follow Memo. This account has **11 shares on ~500 Instagram rows since Oct 20**, so sends are the gap.
+   On every education and local carousel, the **last slide and the caption's last body line name who to send it
+   to**: "Send this to the friend who's house hunting in Long Beach", "Send this to whoever's selling this year".
+   Name a specific person, never "share this". It goes before the DM keyword CTA, and it replaces rule 3's comment
+   question on education pieces (keep the question on local and origin-story pieces). Save prompts ("Save this
+   for escrow") are second best. **Never "tag a friend"**, which Meta treats as engagement bait.
+10. **Measure it.** Mentor logs every hook carousel vs the ~130-view local baseline. If the next three surprise
    headlines don't clear 500 views, the win was Cerritos itself (or an outside share), not the hook: say so and stop.
 
 ## Daily output (write it for TOMORROW's date)
@@ -130,7 +138,8 @@ report rather than going over.
 - Same topic across platforms, **three captions, not four** (changed Nov 12 2026 — see the
   Facebook note below):
   - **`captions.default`** — the Instagram caption, and **Facebook reads this same text**. Hook
-    line, 2–4 short lines, a keyword CTA ("DM me 'RATES'"), 5–8 local hashtags.
+    line, 2–4 short lines, a CTA, **3–5 hashtags, most specific city tag first** (Instagram's hard cap is 5
+    since Dec 2025; `common.cap_hashtags` cuts everything after the 5th, so a 6th tag is wasted).
   - **`captions.linkedin`**: professional angle. Agents and investors read here. Insight + takeaway + question. Exactly 3 hashtags.
   - **`captions.tiktok`**: one punchy line + 4–5 hashtags (Memo pastes it when he publishes the draft).
   - Write `captions.instagram` **only** when a piece genuinely needs to read differently on

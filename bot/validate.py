@@ -11,7 +11,7 @@ import sys
 from .common import CFG, KINDS, load_items, recent_days
 
 LIMITS = {"instagram": 2200, "facebook": 60000, "linkedin": 3000, "tiktok": 2200}
-HASHTAG_LIMIT = {"instagram": 30}
+HASHTAG_LIMIT = {"instagram": 5}  # IG cap since Dec 2025; publisher trims extras
 
 # Wording that creates legal/compliance risk in real estate advertising.
 BLOCK = [
@@ -181,8 +181,9 @@ def check(item) -> tuple[list[str], list[str]]:
                 continue
             if len(cap) > LIMITS[p]:
                 errs.append(f"{p} caption too long ({len(cap)}/{LIMITS[p]})")
-            if p in HASHTAG_LIMIT and cap.count("#") > HASHTAG_LIMIT[p]:
-                errs.append(f"{p}: too many hashtags")
+            if p in HASHTAG_LIMIT and len(re.findall(r"#(?=\w*[A-Za-z])\w+", cap)) > HASHTAG_LIMIT[p]:
+                # Not an error: common.cap_hashtags trims to the first 5 at publish time.
+                warns.append(f"{p}: more than {HASHTAG_LIMIT[p]} hashtags, extras will be trimmed")
     text = " ".join([str(design), str(d.get("captions", ""))]).lower()
     for pat in BLOCK:
         if re.search(pat, text):
