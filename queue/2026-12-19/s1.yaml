@@ -8,7 +8,7 @@ design:
   template: explainer
   kicker: REAL ESTATE 101
   headline: Your mortgage payment isn't just the *loan*.
-  subhead: "General information, not lending advice. Source: CFPB."
+  subhead: 'General information, not lending advice. Source: CFPB.'
   term: Escrow account
   pos: noun · also called an impound account
   definition: An account your lender sets up to pay property-related bills, mainly property taxes and insurance, out of a portion of your monthly payment.
@@ -17,3 +17,15 @@ design:
   cta: DM 'BUYER' for my payment breakdown
 sources:
 - https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/
+status: {}
+media:
+  instagram: queue/2026-12-19/media/s1-instagram.jpg
+schedule:
+  instagram: 2026-12-19T07:10-08:00
+rendered:
+  instagram:
+    theme: goldrush
+    deco: glow
+    side: left
+    center: false
+    template: explainer

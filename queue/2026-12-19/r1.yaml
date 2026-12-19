@@ -13,36 +13,75 @@ design:
   stat_label: 30-yr fixed weekly average. Freddie Mac PMMS, as of Dec 17, 2026.
   cta: DM 'RATES' for this week's numbers
 captions:
-  default: |-
-    The headline rate is an average, not an offer.
+  default: 'The headline rate is an average, not an offer.
+
 
     7.15% is the 30-year fixed weekly average, as of Dec 17, 2026 (Freddie Mac PMMS). That is down from 7.23% the week before, and it was 6.21% a year ago.
 
+
     Here is the part the headline leaves out. Freddie Mac builds that number from rates on thousands of loan applications collected over a single week. It is a survey average looking backward, not a quote anyone handed you.
+
 
     What a lender actually offers you comes off your own file: credit, down payment, loan type, the property itself, and the day you lock.
 
+
     So read the weekly number like a thermometer, not a price tag. It tells you the direction of the room. It does not tell you your rate.
+
 
     Send this to whoever is shopping for a loan this month.
 
-    DM 'RATES' and I'll send you this week's numbers.
 
-    #LongBeachRealEstate #SouthBayHomes #MortgageRates #HomeBuying
-  linkedin: |-
-    The headline rate is an average, not an offer.
+    DM ''RATES'' and I''ll send you this week''s numbers.
+
+
+    #LongBeachRealEstate #SouthBayHomes #MortgageRates #HomeBuying'
+  linkedin: 'The headline rate is an average, not an offer.
+
 
     The Freddie Mac Primary Mortgage Market Survey put the 30-year fixed weekly average at 7.15% as of Dec 17, 2026, against 7.23% the prior week and 6.21% a year earlier.
 
+
     Worth being precise about what that figure is. It is built from rates on thousands of loan applications collected over one week, and reported as an average of what was offered across that window. It is a backward-looking benchmark, not a priced quote for any individual borrower.
+
 
     The practical consequence: when a client opens with "I saw rates are 7.15%," the useful next question is not whether that number is right. It is which inputs on their file move them off it, and by how much. Credit, down payment, loan type, property type and lock timing all sit between the survey and the sheet they sign.
 
+
     The benchmark is for measuring direction. The file is what sets the price.
 
-    How do you frame the gap between the headline number and a client's actual quote?
 
-    #RealEstate #HousingMarket #MortgageRates
-  tiktok: that 7.15% you saw is a survey average, not your rate. #mortgagerates #firsttimehomebuyer #realestatetips #homebuying #longbeach
+    How do you frame the gap between the headline number and a client''s actual quote?
+
+
+    #RealEstate #HousingMarket #MortgageRates'
+  tiktok: that 7.15% you saw is a survey average, not your rate.
 sources:
 - https://www.freddiemac.com/pmms
+status: {}
+media:
+  instagram: queue/2026-12-19/media/r1-instagram.mp4
+  facebook: queue/2026-12-19/media/r1-facebook.mp4
+  linkedin: queue/2026-12-19/media/r1-linkedin.mp4
+schedule:
+  facebook: 2026-12-19T09:10-08:00
+  instagram: 2026-12-19T09:05-08:00
+  linkedin: 2026-12-19T09:08-08:00
+rendered:
+  instagram:
+    theme: silver
+    deco: rules
+    side: left
+    center: false
+    template: stat
+  facebook:
+    theme: goldrush
+    deco: dots
+    side: left
+    center: true
+    template: stat
+  linkedin:
+    theme: carbon
+    deco: frame
+    side: left
+    center: false
+    template: stat
