@@ -17,7 +17,11 @@ design:
   - Leave a key and your phone number with one person nearby.
   cta: DM 'SELLER' with your questions
 sources: []
-status: {}
+status:
+  instagram:
+    state: skipped
+    detail: s2 paused (config paused_ids)
+    at: '2026-12-19T10:15:25-08:00'
 media:
   instagram: queue/2026-12-19/media/s2-instagram.jpg
   facebook: queue/2026-12-19/media/s2-facebook.jpg
