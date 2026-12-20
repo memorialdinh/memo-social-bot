@@ -19,3 +19,14 @@ sources:
 - https://www.car.org/en/news-events/mediacenter/newsreleases/2026releases/November2026Sales
 - https://www.census.gov/construction/nrs/pdf/newressales.pdf
 status: {}
+media:
+  instagram: queue/2026-12-21/media/s1-instagram.jpg
+schedule:
+  instagram: 2026-12-21T07:07-08:00
+rendered:
+  instagram:
+    theme: aurum
+    deco: beam
+    side: left
+    center: false
+    template: explainer
