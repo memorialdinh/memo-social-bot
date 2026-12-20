@@ -1,0 +1,50 @@
+id: r1
+kind: reel
+track: market_update
+topic: Stat reel on the share of California home sales priced at $1 million and above reaching 35.3 percent in November 2026 against 33.9 percent a year earlier, and the surprise that this is what held the statewide median at $856,380 up 0.3 percent year over year while the Los Angeles County median fell 1.2 percent to $931,450 and Orange County held flat at $1,400,000; the piece that spends the insights stat directive, written for Mon Dec 21 because queue/2026-12-20 was already written and rendered; C.A.R. November 2026 Home Sales and Price Report released Dec 17 2026, confirmed same day on C.A.R.'s own wire release and matched against data/market/ca_cities.json; the sales-pace angle was killed because the seasonally adjusted annual rate teaching already ran Nov 8, so no sales count and no annualized rate appears, and nothing is said about where prices go next
+time: auto
+approved: true
+design:
+  template: stat
+  kicker: MARKET CHECK
+  headline: Over a *third* of CA sales topped $1M.
+  subhead: Up from 33.9% a year earlier. A midpoint moves with the mix.
+  stat_value: 35.3%
+  stat_label: Share of CA sales at $1M and above, Nov 2026. C.A.R.
+  cta: DM 'VALUE' for your home's range
+captions:
+  default: |-
+    Over a third of CA sales topped $1M.
+
+    Homes at $1 million and above were 35.3% of California sales in November 2026, up from 33.9% a year earlier. That's from the C.A.R. November report, released Dec 17, 2026.
+
+    Now look at what the headline price did. The statewide median was $856,380, up 0.3% from a year ago. Los Angeles County's median was $931,450, down 1.2%. Orange County's was $1,400,000, unchanged.
+
+    So the state number held while LA County's slipped. A median is the midpoint of what sold. When pricier homes make up more of the mix, that midpoint holds up even if no single house gained a dollar.
+
+    That's the catch in a headline median. It tells you what sold. It doesn't tell you what yours is worth.
+
+    Send this to whoever is house hunting in LA or Orange County.
+
+    DM 'VALUE' and I'll send you a range for your address, an estimate, not an appraisal.
+
+    #LongBeachRealEstate #SouthBayHomes #OrangeCountyRealEstate #HousingMarket
+  linkedin: |-
+    Over a third of California sales topped $1 million.
+
+    C.A.R.'s November 2026 report, released Dec 17, puts homes at $1 million and above at 35.3% of sales, against 33.9% a year earlier.
+
+    That one line explains a divergence worth noticing. The statewide median came in at $856,380, up 0.3% year over year. Los Angeles County's median was $931,450, down 1.2%. Orange County's held at $1,400,000, flat.
+
+    A median is the midpoint of the homes that closed, so it carries the composition of the month with it. A heavier share of high-priced closings supports the statewide figure independently of what happened to the value of any individual property. C.A.R. says as much in its own closing note: median prices can shift when the mix of properties sold changes.
+
+    The practical read for anyone advising a seller: a statewide median is a measure of the market's composition as much as its pricing, and it is not a substitute for comparable closed sales on their street.
+
+    How do you keep a client from reading a statewide median as their own number?
+
+    #RealEstate #HousingMarket #CaliforniaRealEstate
+  tiktok: a third of california sales were $1m+ last month, and that's why the median held. #realestate #californiarealestate #housingmarket #homevalue #longbeach
+sources:
+- https://www.car.org/en/news-events/mediacenter/newsreleases/2026releases/November2026Sales
+- https://www.prnewswire.com/news-releases/california-home-sales-fall-to-lowest-level-since-may-2020-car-reports-302971014.html
+status: {}

@@ -1,0 +1,21 @@
+id: s1
+kind: story
+track: market_update
+topic: Explainer on what a median sale price is, that it is the midpoint of the homes that sold with half above and half below, that it is not an average and not any one home's value, and that it moves when the mix of homes sold changes as well as when values change; written to run on the 7am story hour ahead of the day's 9am stat reel so the term is taught before the number lands, which is how it serves the Dec 18 override's tease-the-reel rule; C.A.R. November 2026 report closing note and the U.S. Census Bureau New Residential Sales explanatory note both confirmed Dec 19 2026, no figure used on the graphic, nothing about where prices go next and nothing that reads as a valuation of anyone's home
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: REAL ESTATE 101
+  headline: A median is a *midpoint*, not a value.
+  subhead: 'General information only, an estimate is not an appraisal. Sources: C.A.R., U.S. Census Bureau.'
+  term: Median sale price
+  pos: noun · market reports
+  definition: The midpoint of the homes that sold. Half sold for more, half sold for less.
+  why: It is not an average, and it is not a read on what any one home is worth.
+  example: If larger homes happen to make up more of a month's sales, the midpoint rises even when no house gained a dollar.
+  cta: DM 'VALUE' for your home's range
+sources:
+- https://www.car.org/en/news-events/mediacenter/newsreleases/2026releases/November2026Sales
+- https://www.census.gov/construction/nrs/pdf/newressales.pdf
+status: {}
