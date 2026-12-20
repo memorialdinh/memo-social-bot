@@ -1,0 +1,84 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva carousel new law alert (kind A state): SB 1296, Chapter 1025, Statutes of 2026, effective April 1, 2027: landlords or agents must link the written pet policy on the property website and online ads and give a written copy with any rental application; applicant made ineligible or who withdraws because an undisclosed policy may request the application fee back in writing; assistance animals no pet rent or deposit (CRD)'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: HIDDEN PET RULES? ASK FOR YOUR FEE BACK
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/6MbUnniLAVv8Xau
+sources:
+- https://www.dre.ca.gov/Newsroom/DRE_Updates/2026_11_03_Real_Estate_Related_Bill_Summaries_of_Chaptered_Legislation_2026.html
+- https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2026/02/Reasonable-Accommodations_ENG.pdf
+captions:
+  default: 'Hidden pet rules? Ask for your fee back.
+
+
+    That''s coming to California rentals. SB 1296 is now law and takes effect April 1, 2027.
+
+
+    Landlords or their agents will have to link the written pet policy on the property''s website and in online ads, and hand over a written copy with any rental application.
+
+
+    Starting then, if the policy isn''t disclosed, an applicant who becomes ineligible or drops out because of the pet policy can ask for the application fee back in writing.
+
+
+    Already the rule: tenants can''t be charged pet rent or a pet deposit for an assistance animal.
+
+
+    Send this to the friend who''s apartment hunting with a dog.
+
+
+    Source: California DRE (SB 1296, Chapter 1025, Statutes of 2026); California Civil Rights Department
+
+
+    Own a rental? Comment INVEST for the worksheet.
+
+
+    #LongBeachRentals #LosAngelesRentals #OrangeCountyRealEstate #CaliforniaLandlords #PetFriendlyRentals'
+  linkedin: 'California landlords get a new disclosure duty on April 1, 2027.
+
+
+    Under SB 1296 (Chapter 1025, Statutes of 2026), a landlord or agent has to link the written pet policy on the property''s website and in online advertising, and provide a written copy with any rental application.
+
+
+    From that date, if the policy isn''t disclosed and an applicant becomes ineligible or withdraws because of it, the applicant can request a refund of the application fee in writing.
+
+
+    Separate rule, already in place: assistance animals aren''t subject to pet rent or pet deposits.
+
+
+    Takeaway: get the policy in writing and update your listings before April. Check the details with your attorney.
+
+
+    Is your pet policy written down today?
+
+
+    Source: California DRE; California Civil Rights Department
+
+
+    #PropertyManagement #RealEstate #California'
+media_src:
+- https://export-download.canva.com/WzElw/DAHeSZWzElw/-1/0/0001-599504631129938956.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261219%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T214909Z&X-Amz-Expires=78982&X-Amz-Signature=76285a10c695d74a66eac32c503f72ab4a89866d02d3f241e6016d0cb055a599&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2020%20Dec%202026%2019%3A45%3A31%20GMT
+- https://export-download.canva.com/WzElw/DAHeSZWzElw/-1/0/0002-599504631129938956.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261220%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261220T113154Z&X-Amz-Expires=28450&X-Amz-Signature=48bf3274de75fe39f79326b12162024b1a55ed23d7ce2edd02a2e44dfe9c2d77&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2020%20Dec%202026%2019%3A26%3A04%20GMT
+- https://export-download.canva.com/WzElw/DAHeSZWzElw/-1/0/0003-599504631129938956.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261220%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261220T165133Z&X-Amz-Expires=9720&X-Amz-Signature=bd62153c077910629377015e52dbf95e05f859085ef8084a0f2643d7eed6f37d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2020%20Dec%202026%2019%3A33%3A33%20GMT
+- https://export-download.canva.com/WzElw/DAHeSZWzElw/-1/0/0004-599504631129938956.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261220%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261220T081834Z&X-Amz-Expires=39895&X-Amz-Signature=4011cbcb28754bf63511449de89da5fdfc99afd18d4b4e8a35fa740e997f3c6c&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2020%20Dec%202026%2019%3A23%3A29%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva

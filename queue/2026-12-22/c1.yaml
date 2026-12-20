@@ -1,0 +1,81 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: buyer_education
+topic: 'Canva carousel no automatic 3-day right to cancel a home purchase: FTC Cooling-Off Rule excludes real estate, 3-business-day right of rescission does not cover a loan to purchase a principal home (CFPB), California exception when the Transfer Disclosure Statement is delivered after the offer is signed (3 days in person, 5 days by mail, some sales exempt), contingency removal must be in writing (DRE)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: BUYING A HOME? NO 3-DAY UNDO.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/8FGXX3SDvg-2Cy1
+sources:
+- https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help
+- https://www.consumerfinance.gov/ask-cfpb/are-there-situations-where-i-would-not-have-a-right-of-rescission-en-190/
+- https://www.consumerfinance.gov/ask-cfpb/can-i-change-my-mind-after-i-sign-the-loan-closing-documents-for-my-second-mortgage-or-refinance-what-is-the-right-of-rescission-en-186/
+- https://www.dre.ca.gov/files/pdf/re6.pdf
+- https://dre.ca.gov/files/pdf/refbook/ref20.pdf
+captions:
+  default: 'Buying a home? No 3-day undo.
+
+
+    The FTC''s Cooling-Off Rule leaves out real estate. And the 3-business-day right to cancel a loan is for things like refinances and home equity loans, not the loan you use to buy your main home.
+
+
+    Here''s one window California does give you: if the seller''s Transfer Disclosure Statement shows up after your offer is signed, you may be able to cancel in writing. 3 days if it was handed to you, 5 if it was mailed. Some sales are exempt.
+
+
+    Then look at the contingencies in your contract. Removing one has to be in writing, so read that form before you sign it. Questions on your contract? Talk to your attorney.
+
+
+    Send this to the friend who''s house hunting.
+
+
+    Source: FTC.gov; CFPB; California DRE
+
+
+    Comment BUYER and I''ll send you my buyer roadmap.
+
+
+    #LongBeachRealEstate #SouthBayHomes #LakewoodCA #FirstTimeHomeBuyer #CaliforniaRealEstate'
+  linkedin: 'A lot of buyers assume there''s a 3-day window to back out of a home purchase. There''s no automatic one.
+
+
+    The FTC''s Cooling-Off Rule excludes real estate. The federal 3-business-day right of rescission doesn''t cover a loan used to purchase a principal home.
+
+
+    California does open a narrower window. When the Transfer Disclosure Statement is delivered after the offer is signed, the buyer may terminate in writing within 3 days of in-person delivery or 5 days of mailing. Some sales are exempt.
+
+
+    Takeaway: explain the contingencies before the offer goes out, not after. Removing one has to be in writing.
+
+
+    What do your buyers most often get wrong about backing out?
+
+
+    Source: FTC.gov; CFPB; California DRE
+
+
+    #RealEstate #HomeBuying #CaliforniaRealEstate'
+media_src:
+- https://export-download.canva.com/GeAJQ/DAHeSbGeAJQ/-1/0/0001-1504728159685807177.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261220%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261220T101731Z&X-Amz-Expires=31436&X-Amz-Signature=be6e7ecb22be38f39eca51ec28783cd710c3780404a54ba6676f3d06e9045373&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2020%20Dec%202026%2019%3A01%3A27%20GMT
+- https://export-download.canva.com/GeAJQ/DAHeSbGeAJQ/-1/0/0002-1504728159685807177.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261220%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261220T133855Z&X-Amz-Expires=20804&X-Amz-Signature=c1930f0c94b87641cdc5683cc09d2750b84a87539421318287f85096c28e4e31&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2020%20Dec%202026%2019%3A25%3A39%20GMT
+- https://export-download.canva.com/GeAJQ/DAHeSbGeAJQ/-1/0/0003-1504728159685807177.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261220%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261220T172811Z&X-Amz-Expires=7330&X-Amz-Signature=1f8072b96a277c10814e006445511a07c889188d4623b22cd3917d5fc975fe14&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2020%20Dec%202026%2019%3A30%3A21%20GMT
+- https://export-download.canva.com/GeAJQ/DAHeSbGeAJQ/-1/0/0004-1504728159685807177.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261219%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T214205Z&X-Amz-Expires=76436&X-Amz-Signature=53acce46cd3d090229a1a153da9eef6fae69146ee5c69bd469d7f48e18f0f8b9&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2020%20Dec%202026%2018%3A56%3A01%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
