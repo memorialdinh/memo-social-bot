@@ -17,7 +17,11 @@ design:
   cta: DM 'SELLER' with your questions
 sources:
 - https://www.occourts.org/self-help/probate/wills-trusts/trusts.html
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18117537038210625'
+    at: '2026-12-20T07:15:59-08:00'
 media:
   instagram: queue/2026-12-20/media/s1-instagram.jpg
 schedule:
