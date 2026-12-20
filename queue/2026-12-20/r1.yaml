@@ -75,7 +75,19 @@ captions:
     #RealEstate #Leadership #RealEstateAgents'
   tiktok: what happens on my team when your deal falls apart. four things, same day.
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18133296097860417'
+    at: '2026-12-20T09:15:47-08:00'
+  facebook:
+    state: posted
+    id: '1200628656232159'
+    at: '2026-12-20T09:15:53-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7540465039087116288
+    at: '2026-12-20T09:16:01-08:00'
 media:
   instagram: queue/2026-12-20/media/r1-instagram.mp4
   facebook: queue/2026-12-20/media/r1-facebook.mp4
