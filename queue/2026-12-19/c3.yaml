@@ -54,7 +54,15 @@ captions:
 
 
     #RealEstate #SouthBay #ElSegundo'
-status: {}
+status:
+  instagram:
+    state: skipped
+    detail: c3 paused (config paused_ids)
+    at: '2026-12-19T18:15:10-08:00'
+  linkedin:
+    state: skipped
+    detail: c3 paused (config paused_ids)
+    at: '2026-12-19T18:15:10-08:00'
 media:
   instagram: &id001
   - queue/2026-12-19/media/c3-1.jpg
