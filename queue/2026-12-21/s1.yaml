@@ -18,7 +18,11 @@ design:
 sources:
 - https://www.car.org/en/news-events/mediacenter/newsreleases/2026releases/November2026Sales
 - https://www.census.gov/construction/nrs/pdf/newressales.pdf
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18113767076305685'
+    at: '2026-12-21T07:16:02-08:00'
 media:
   instagram: queue/2026-12-21/media/s1-instagram.jpg
 schedule:
