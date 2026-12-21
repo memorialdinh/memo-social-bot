@@ -1,0 +1,21 @@
+id: s1
+kind: story
+track: buyer_education
+topic: Explainer on the preliminary title report, the document that arrives early in escrow listing what is recorded against the property, and on who each title policy actually protects, written as the day's education piece and the day's client-facing row; carries the weekly 15-minute call offer as cta_sub because Thu Dec 24 is Christmas Eve and the week plan moved the offer here; the sourced fact is from the CFPB Ask CFPB page on owner's title insurance, last reviewed Nov 20 2026 and fetched 2026-12-20, that a lender's policy protects the amount the lender lends and an owner's policy is separate and optional; the planned exceptions-section angle is kept definitional only because California Insurance Code 12340.11 could not be reached on leginfo today and the California Land Title Association is not an approved source, so no statute cite, no form number, no fee figure, no company named and no claim about any particular property
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: REAL ESTATE 101
+  headline: The escrow page worth *reading twice*.
+  subhead: 'General information, not legal advice. Read your own report. Source: CFPB, Nov 2026.'
+  term: Preliminary title report
+  pos: noun · escrow
+  definition: The report that arrives early in escrow listing what is recorded against the property.
+  why: Its exceptions are the items a policy lists as not covered. Ask your title officer about each one.
+  example: A lender's policy protects the amount they lend. An owner's policy is separate, and optional.
+  cta: DM 'BUYER' for my escrow questions
+  cta_sub: tidycal.com/memorialdinh/15-minute-call
+sources:
+- https://www.consumerfinance.gov/ask-cfpb/what-is-owners-title-insurance-en-164/
+status: {}
