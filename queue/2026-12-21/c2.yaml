@@ -66,7 +66,15 @@ captions:
 
 
     #RealEstate #PropertyManagement #OrangeCounty'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17900336511615792'
+    at: '2026-12-21T12:16:00-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7540872741575643136
+    at: '2026-12-21T12:16:04-08:00'
 media:
   instagram: &id001
   - queue/2026-12-21/media/c2-1.jpg
