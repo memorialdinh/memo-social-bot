@@ -19,3 +19,14 @@ design:
 sources:
 - https://www.consumerfinance.gov/ask-cfpb/what-is-owners-title-insurance-en-164/
 status: {}
+media:
+  instagram: queue/2026-12-22/media/s1-instagram.jpg
+schedule:
+  instagram: 2026-12-22T07:10-08:00
+rendered:
+  instagram:
+    theme: ivory
+    deco: halo
+    side: left
+    center: false
+    template: explainer

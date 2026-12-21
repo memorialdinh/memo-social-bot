@@ -13,36 +13,73 @@ design:
   stat_label: Limited 203(k) max repair cost. HUD, as of Dec 20, 2026
   cta: DM 'BUYER' to talk through a fixer
 captions:
-  default: |-
-    The repair money can go in the loan.
+  default: 'The repair money can go in the loan.
+
 
     Most buyers walk away from a house that needs work because the repairs have to be paid for in cash, after closing, on top of everything else closing already costs.
 
-    FHA's Limited 203(k) is the version of an FHA loan that doesn't work that way. The repair cost is financed as part of the purchase loan itself. HUD's own pages put the ceiling at $75,000 of repair cost, read Dec 20, 2026.
+
+    FHA''s Limited 203(k) is the version of an FHA loan that doesn''t work that way. The repair cost is financed as part of the purchase loan itself. HUD''s own pages put the ceiling at $75,000 of repair cost, read Dec 20, 2026.
+
 
     Worth saying plainly: a cap is not an approval. Whether a buyer qualifies, which repairs count, and the contractor and draw rules are all decided by the lender on that specific loan and that specific house.
 
-    Around here it matters because so much of what's for sale went up in the 1950s and 60s. The bones are good. The kitchen is from a different decade.
+
+    Around here it matters because so much of what''s for sale went up in the 1950s and 60s. The bones are good. The kitchen is from a different decade.
+
 
     Send this to whoever keeps walking out of houses that need work.
 
-    DM 'BUYER' and we'll talk through what a fixer would actually look like for you.
 
-    #LakewoodRealEstate #LongBeachRealEstate #SouthBayHomes #FHALoan
-  linkedin: |-
-    The repair money can go in the loan.
+    DM ''BUYER'' and we''ll talk through what a fixer would actually look like for you.
 
-    FHA's Limited 203(k) finances the cost of repairs as part of the purchase mortgage rather than leaving it as cash due after closing. HUD's own FHA Connection pages put the ceiling at $75,000 of repair cost, read Dec 20, 2026. The same pages note the ceiling was $35,000 before a case number assigned 11/04/2024, or $50,000 in a Qualified Opportunity Zone.
+
+    #LakewoodRealEstate #LongBeachRealEstate #SouthBayHomes #FHALoan'
+  linkedin: 'The repair money can go in the loan.
+
+
+    FHA''s Limited 203(k) finances the cost of repairs as part of the purchase mortgage rather than leaving it as cash due after closing. HUD''s own FHA Connection pages put the ceiling at $75,000 of repair cost, read Dec 20, 2026. The same pages note the ceiling was $35,000 before a case number assigned 11/04/2024, or $50,000 in a Qualified Opportunity Zone.
+
 
     The reason this is worth knowing in Southern California is inventory age. A large share of what trades in the South Bay and the Gateway Cities was built in the 1950s and 60s, which means a steady supply of structurally sound houses carrying a dated kitchen or a failing system. That gap between a sound house and a move-in-ready one is exactly what this product is scoped to.
 
+
     The caution that belongs next to it: the cap is the only number here. Borrower eligibility, which work is eligible, and the consultant, contractor and draw requirements sit with the lender on the individual file, and the current handbook language governs them.
+
 
     How often are you seeing renovation financing actually used on a purchase, rather than talked about?
 
-    #RealEstate #HomeBuying #Mortgages
+
+    #RealEstate #HomeBuying #Mortgages'
   tiktok: the repair money can go in the loan, not on a credit card after closing.
 sources:
 - https://entp.hud.gov/wink/files/203kc_basics.html
 - https://entp.hud.gov/sfohlp/f17203calc-bkhlp.cfm
 status: {}
+media:
+  instagram: queue/2026-12-22/media/r1-instagram.mp4
+  facebook: queue/2026-12-22/media/r1-facebook.mp4
+  linkedin: queue/2026-12-22/media/r1-linkedin.mp4
+schedule:
+  facebook: 2026-12-22T09:08-08:00
+  instagram: 2026-12-22T09:10-08:00
+  linkedin: 2026-12-22T09:09-08:00
+rendered:
+  instagram:
+    theme: carbon
+    deco: frame
+    side: left
+    center: true
+    template: stat
+  facebook:
+    theme: slate
+    deco: beam
+    side: left
+    center: true
+    template: stat
+  linkedin:
+    theme: graphite
+    deco: halo
+    side: left
+    center: false
+    template: stat
