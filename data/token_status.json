@@ -6,11 +6,11 @@
     "active": true,
     "posts_as": "Memorial (Memo) Dinh",
     "urn": "urn:li:person:f5n2eM2ecy",
-    "days_left": 8,
+    "days_left": 2,
     "estimated": true
   },
   "problems": [
-    "LinkedIn key expires in about 8 days. Generate a new one at linkedin.com/developers/tools/oauth/token-generator and update the LINKEDIN_TOKEN secret (2 minutes)."
+    "LinkedIn key expires in about 2 days. Generate a new one at linkedin.com/developers/tools/oauth/token-generator and update the LINKEDIN_TOKEN secret (2 minutes)."
   ],
-  "checked": "2026-12-15T12:32+00:00"
+  "checked": "2026-12-21T22:53+00:00"
 }
