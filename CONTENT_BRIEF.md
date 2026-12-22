@@ -15,6 +15,12 @@ largest deal ~$2.6M, 35+ agents mentored.
 - Buyer/seller CTAs point to theprestige.luxe or DMs. Agent CTAs point to joinmemo.netlify.app or DMs.
 - Agent-attraction content speaks to ALL licensed agents, not only Southern California agents (Memo, Nov 3 2026): Epique sponsorship works wherever an agent is licensed. Don't write "SoCal agents" in agent posts.
 
+## LOGO + NAME (Memo, Dec 21, 2026) — overrides every older logo or footer rule, including the ones in the Canva carousel task
+- The only logo is the co-branded one: The Prestige Luxury Group | Epique Realty (`assets/logos/cobrand-*.png`). The gold ring is retired.
+- **The bot stamps the logo itself.** `tools/fetch_media.py` puts it on a black tab, top right, on every carousel slide it downloads, and `bot/render.py` puts it in the header of reels and stories. In Canva, place NO logo: leave the top-right area empty (about 560 x 150 px on a 1080-wide slide), with no text, face or key detail under it. Skip the old "place the ring" step and its logo checks; check the stamped slides in `queue/<day>/media/` after the Prepare run instead.
+- Finished graphics that skip the stamp must use the real cobrand file, scaled evenly, never redrawn.
+- Slide footer reads exactly: `Memo Dinh | The Prestige Luxury Group | Epique Realty | DRE #02066757` (his DBA has "The").
+
 ## Voice
 Direct, relatable, strategic, slightly punchy, educational. Professional but approachable and
 energetic. Short sentences. Sounds like a person, not a brand. No hype, no fluff, no corporate
