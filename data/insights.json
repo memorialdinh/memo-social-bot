@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-21T23:56-08:00",
+  "updated": "2026-12-22T12:02-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 235,
+      "posts": 236,
       "avg_rate": 0.03,
       "avg_eng": 3.0,
       "avg_save_rate": 0.0003,
-      "avg_share_rate": 0.0004
+      "avg_share_rate": 0.0006
     },
     "kind:post": {
-      "posts": 396,
-      "avg_rate": 0.0122,
+      "posts": 397,
+      "avg_rate": 0.0119,
       "avg_eng": 1.2,
       "avg_save_rate": 0.0001,
       "avg_share_rate": 0.0026
     },
-    "platform:facebook": {
-      "posts": 230,
-      "avg_rate": 0.0047,
-      "avg_eng": 0.0,
-      "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0043
-    },
     "platform:instagram": {
-      "posts": 519,
+      "posts": 523,
       "avg_rate": 0.0182,
       "avg_eng": 1.5,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0003
     },
     "kind:story": {
-      "posts": 230,
-      "avg_rate": 0.0174,
+      "posts": 231,
+      "avg_rate": 0.0173,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0003
     },
+    "platform:facebook": {
+      "posts": 230,
+      "avg_rate": 0.0043,
+      "avg_eng": 0.0,
+      "avg_save_rate": 0.0,
+      "avg_share_rate": 0.0043
+    },
     "kind:reel": {
-      "posts": 123,
-      "avg_rate": 0.0137,
+      "posts": 125,
+      "avg_rate": 0.0144,
       "avg_eng": 1.7,
       "avg_save_rate": 0.0004,
-      "avg_share_rate": 0.0001
+      "avg_share_rate": 0.0004
     },
     "track:seller_education": {
-      "posts": 102,
-      "avg_rate": 0.0036,
+      "posts": 103,
+      "avg_rate": 0.0035,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -65,8 +65,8 @@
       "avg_share_rate": 0.0
     },
     "theme:ivory": {
-      "posts": 42,
-      "avg_rate": 0.0036,
+      "posts": 43,
+      "avg_rate": 0.0035,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -86,8 +86,8 @@
       "avg_share_rate": 0.0238
     },
     "track:buyer_education": {
-      "posts": 123,
-      "avg_rate": 0.0042,
+      "posts": 125,
+      "avg_rate": 0.0041,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -100,11 +100,11 @@
       "avg_share_rate": 0.0
     },
     "template:stat": {
-      "posts": 44,
-      "avg_rate": 0.0256,
+      "posts": 45,
+      "avg_rate": 0.0251,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0227
+      "avg_share_rate": 0.0222
     },
     "theme:noir": {
       "posts": 42,
@@ -171,13 +171,13 @@
     },
     "track:local_spotlight": {
       "posts": 24,
-      "avg_rate": 0.0153,
+      "avg_rate": 0.0152,
       "avg_eng": 1.0,
       "avg_save_rate": 0.0011,
       "avg_share_rate": 0.0013
     },
     "theme:carbon": {
-      "posts": 33,
+      "posts": 34,
       "avg_rate": 0.0031,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
@@ -227,7 +227,7 @@
     },
     "template:spotlight": {
       "posts": 22,
-      "avg_rate": 0.0024,
+      "avg_rate": 0.0023,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -247,8 +247,8 @@
       "avg_share_rate": 0.0
     },
     "template:explainer": {
-      "posts": 34,
-      "avg_rate": 0.0032,
+      "posts": 35,
+      "avg_rate": 0.0031,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -283,34 +283,48 @@
     },
     "template:listing": {
       "posts": 3,
-      "avg_rate": 0.0219,
+      "avg_rate": 0.0216,
       "avg_eng": 1.7,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0044
+      "avg_share_rate": 0.0043
     },
     "theme:custom": {
       "posts": 5,
-      "avg_rate": 0.0243,
+      "avg_rate": 0.0239,
       "avg_eng": 1.6,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0063
+      "avg_share_rate": 0.0062
+    },
+    "template:offer": {
+      "posts": 1,
+      "avg_rate": 0.0,
+      "avg_eng": 0.0,
+      "avg_save_rate": 0.0,
+      "avg_share_rate": 0.0
+    },
+    "theme:site": {
+      "posts": 1,
+      "avg_rate": 0.0,
+      "avg_eng": 0.0,
+      "avg_save_rate": 0.0,
+      "avg_share_rate": 0.0
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 3.0% vs 0.0% over the last 60 days (235 vs 16 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 3.0% vs 0.0% over the last 60 days (236 vs 16 posts).",
     "Local Spotlight gets saved the most (0.11% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
-    "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.6%."
+    "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.5%."
   ],
   "tips": [
     "Best-performing look: graphite (2.7%). Weakest: aurum (0.2%).",
-    "Not enough data yet to judge: template:listing (fewer than 4 posts each). Keep writing them so they can be measured."
+    "Not enough data yet to judge: template:listing, template:offer (fewer than 4 posts each). Keep writing them so they can be measured."
   ],
   "followers": {
     "instagram": {
       "first": 817,
-      "latest": 825,
-      "change": 8
+      "latest": 824,
+      "change": 7
     },
     "facebook": {
       "first": 217,
@@ -348,6 +362,19 @@
     },
     {
       "platform": "instagram",
+      "posted_at": "2026-12-22T09:59-08:00",
+      "kind": "reel",
+      "track": "",
+      "template": "",
+      "theme": "",
+      "caption": "Winchester \ud83c\udfe1 $644,500  30720 Expedition Dr, Winchester, CA 92596 5 beds | 3 baths | 2,540 sq ft | Built 2022  Why you\u2019ll love it: \u2600\ufe0f Owned s",
+      "saves": 0,
+      "shares": 2,
+      "rate": 0.1194,
+      "permalink": "https://www.instagram.com/reel/DhQpIphTm-s/"
+    },
+    {
+      "platform": "instagram",
       "posted_at": "2026-12-09T07:16-08:00",
       "kind": "post",
       "track": "local_spotlight",
@@ -369,21 +396,8 @@
       "caption": "Take the full tour of 30720 Expedition Dr \ud83d\udc49 swipe  $644,500 | 5 bed | 3 bath | 2,540 sq ft | built 2022 Quartz island kitchen, a big upstair",
       "saves": 0,
       "shares": 1,
-      "rate": 0.0556,
+      "rate": 0.0545,
       "permalink": "https://www.instagram.com/p/DhEfbm6DJQF/"
-    },
-    {
-      "platform": "instagram",
-      "posted_at": "2026-11-18T18:56-08:00",
-      "kind": "story",
-      "track": "",
-      "template": "",
-      "theme": "",
-      "caption": "",
-      "saves": "0",
-      "shares": "1",
-      "rate": "0.0893",
-      "permalink": "https://www.instagram.com/stories/memotherealtor/4033552779368966225"
     }
   ],
   "errors": []
