@@ -18,6 +18,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from bot.common import ROOT, load_items  # noqa: E402
+from bot.render import stamp_cobrand  # noqa: E402
 
 
 FEED_W, FEED_H = 1080, 1350  # Instagram's API refuses feed images taller than 4:5
@@ -52,7 +53,7 @@ def main() -> int:
                 try:
                     r = requests.get(url, timeout=60)
                     r.raise_for_status()
-                    img = fit_feed(Image.open(io.BytesIO(r.content)).convert("RGB"))
+                    img = stamp_cobrand(fit_feed(Image.open(io.BytesIO(r.content)).convert("RGB")))
                     img.save(out, "JPEG", quality=92, optimize=True)
                     print(f"saved {out.relative_to(ROOT)} {img.size}")
                 except Exception as e:  # expired link etc. — leave it for a re-export

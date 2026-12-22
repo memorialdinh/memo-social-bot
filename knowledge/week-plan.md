@@ -88,7 +88,7 @@ measured gap. Scribe is already doing this on every reel it writes — keep it.
   (Dec 14–18, before the template was dropped) each carried the source there too — **rule 13 held for
   a second week.** The Dec 19 `c1-4.jpg` spot-check carried *"Source: IRS.gov, Topic no. 701 (Nov
   2026)"*, *"General info only, not legal, tax or lending advice. Info as of Dec 2026"*, Equal Housing
-  Opportunity and **Memo Dinh | Prestige Luxury Group | Epique Realty | DRE #02066757**.
+  Opportunity and **Memo Dinh | The Prestige Luxury Group | Epique Realty | DRE #02066757**.
 - **🟢 Nothing was dropped this week.** No `missed` state anywhere Dec 14–20; the Dec 7 El Segundo
   drop did not recur. The three `skipped` items (Dec 18 `c3`, Dec 19 `c3`, Dec 19 `s2`) are
   `paused_ids` working as intended, not failures. **`c3` is gone and the lateness finding retires with

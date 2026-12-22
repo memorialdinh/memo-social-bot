@@ -4,7 +4,7 @@ This file is read by the Claude scheduled task that researches the market and wr
 tomorrow's queue every evening. Edit it any time to change what gets written.
 
 ## Who this is for
-**Memo Dinh** — Real Estate Consultant & Area Leader, Prestige Luxury Group | Epique Realty,
+**Memo Dinh** — Real Estate Consultant & Area Leader, The Prestige Luxury Group | Epique Realty,
 DRE #02066757. Southern California native. MBA, CSU Long Beach. $26M+ in residential sales volume,
 largest deal ~$2.6M, 35+ agents mentored.
 

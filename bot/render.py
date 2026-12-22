@@ -576,26 +576,25 @@ def medallion(path: Path | None, size: int, th: Theme) -> Image.Image:
 
 
 def logo_layer(height: int, th: Theme) -> Image.Image:
-    """Epique POWER mark + wordmark lockup. The mark is only ever scaled, never reshaped."""
-    names = ("logo-black.png", "logo.png") if th.light else ("logo-white.png", "logo-gold.png", "logo.png")
-    ink = OBSIDIAN if th.light else CARBON
-    mark = None
-    for name in names:
-        p = ASSETS / "logos" / name
-        if p.exists():
-            im = Image.open(p).convert("RGBA")
-            mh = int(height * 1.12)
-            mark = im.resize((max(1, int(im.width * mh / im.height)), mh), Image.LANCZOS)
-            break
-    word = caps("EPIQUE REALTY", font("head", "Medium", int(height * 0.5)), ink, letter=6)
-    if mark is None:
-        return word
-    gap = int(height * 0.38)
-    w = mark.width + gap + word.width
-    h = max(mark.height, word.height)
-    out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    out.alpha_composite(mark, (0, (h - mark.height) // 2))
-    out.alpha_composite(word, (mark.width + gap, (h - word.height) // 2))
+    """The Prestige Luxury Group | Epique Realty co-branded logo (Memo, Dec 21 2026: the
+    only logo on real estate marketing). His real file, only ever scaled evenly."""
+    im = Image.open(ASSETS / "logos" / f"cobrand-{'black' if th.light else 'gold'}.png").convert("RGBA")
+    h = int(height * 1.45)
+    return im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
+
+
+def stamp_cobrand(slide: Image.Image) -> Image.Image:
+    """Puts the gold co-branded logo on its black tab, flush top right, on a finished
+    carousel slide. Same place and size on every slide."""
+    out = slide.convert("RGB").copy()
+    k = out.width / 1080
+    im = Image.open(ASSETS / "logos" / "cobrand-gold.png").convert("RGBA")
+    w = round(470 * k)
+    lg = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+    pad, vpad = round(32 * k), round(34 * k)
+    pw, ph = w + 2 * pad, lg.height + 2 * vpad
+    out.paste((0, 0, 0), (out.width - pw, 0, out.width, ph))
+    out.paste(lg, (out.width - pw + pad, vpad), lg)
     return out
 
 
@@ -754,20 +753,15 @@ def _layout(item: Item, platform: str, w: int, h: int, variant: int, video: bool
     content: list[Layer] = []
     foot: list[Layer] = []
 
-    # header: Epique lockup + team name, hairline under
+    # header: co-branded logo (it carries the team name), hairline under
     logo = logo_layer(50 if tall else 44, th)
-    team = caps(CFG["brand"]["team"], font("body", "SemiBold", 22 if tall else 19), th.accent, 6)
     if center:
         head.append(Layer(logo, (w - logo.width) // 2, top, 0.0, "fade"))
-        y = top + logo.height + 16
-        head.append(Layer(team, (w - team.width) // 2, y, 0.1, "fade"))
-        y += team.height + 20
+        y = top + logo.height + 24
         r = hairline(130, th.line, 2)
         head.append(Layer(r, (w - r.width) // 2, y, 0.2, "wipe"))
     else:
         head.append(Layer(logo, m, top, 0.0, "fade"))
-        if inner - logo.width > team.width + 30:
-            head.append(Layer(team, m + inner - team.width, top + (logo.height - team.height) // 2, 0.1, "fade"))
         y = top + logo.height + 24
         head.append(Layer(hairline(inner, th.line, 2), m, y, 0.2, "wipe"))
     y += 2 + S(46 if tall else 38)

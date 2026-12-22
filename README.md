@@ -1,6 +1,6 @@
 # Memo Social Bot
 
-Free, self-running social media system for **Memo Dinh | Prestige Luxury Group | Epique Realty**.
+Free, self-running social media system for **Memo Dinh | The Prestige Luxury Group | Epique Realty**.
 
 - **Writes** 10 pieces a day (3 posts, 2 reels, 5 stories) from fresh market research — via a Claude scheduled task
 - **Designs** branded graphics and animated reels with your headshot (black/gold, Space Grotesk)
