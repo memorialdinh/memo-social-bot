@@ -15,10 +15,14 @@ GRAPH = f"https://graph.facebook.com/{VER}"
 
 
 class Meta:
-    def __init__(self):
-        self.token = env("META_PAGE_TOKEN")
-        self.page_id = env("META_PAGE_ID")
-        self.ig_id = env("META_IG_ID")
+    def __init__(self, prefix: str = "META", collab: str | None = None):
+        """prefix "META" = Memo's own Page + Instagram. "META_PRESTIGE" = the second
+        Instagram (@the_prestige_luxury_group). collab = username invited as co-author
+        on feed posts and reels (Instagram doesn't allow it on stories)."""
+        self.token = env(f"{prefix}_PAGE_TOKEN")
+        self.page_id = env(f"{prefix}_PAGE_ID")
+        self.ig_id = env(f"{prefix}_IG_ID")
+        self.collab = collab
 
     def ready_fb(self) -> bool:
         return bool(self.token and self.page_id)
@@ -98,13 +102,23 @@ class Meta:
         self._ig_wait(container)
         return self.post(f"{self.ig_id}/media_publish", data={"creation_id": container})["id"]
 
+    def _ig_create(self, data: dict) -> dict:
+        """Make a post container, inviting the collab account when one is set. If Instagram
+        refuses the invite, the post still goes out without it."""
+        if self.collab:
+            try:
+                return self.post(f"{self.ig_id}/media", data={**data, "collaborators": json.dumps([self.collab])})
+            except ApiError as e:
+                print(f"  collab invite to @{self.collab} refused, posting without it: {str(e)[:200]}")
+        return self.post(f"{self.ig_id}/media", data=data)
+
     def ig_image(self, image_url: str, caption: str, story: bool = False) -> str:
         data = {"image_url": image_url}
         if story:
             data["media_type"] = "STORIES"
         else:
             data["caption"] = caption
-        c = self.post(f"{self.ig_id}/media", data=data)["id"]
+        c = (self.post(f"{self.ig_id}/media", data=data) if story else self._ig_create(data))["id"]
         return self._ig_publish(c)
 
     def ig_carousel(self, image_urls: list[str], caption: str) -> str:
@@ -114,12 +128,11 @@ class Meta:
             c = self.post(f"{self.ig_id}/media", data={"image_url": url, "is_carousel_item": "true"})["id"]
             self._ig_wait(c)
             children.append(c)
-        c = self.post(f"{self.ig_id}/media", data={
-            "media_type": "CAROUSEL", "children": ",".join(children), "caption": caption})["id"]
+        c = self._ig_create({"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption})["id"]
         return self._ig_publish(c)
 
     def ig_reel(self, video: Path, caption: str) -> str:
-        j = self.post(f"{self.ig_id}/media", data={
+        j = self._ig_create({
             "media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"})
         cid = j["id"]
         uri = j.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{cid}"

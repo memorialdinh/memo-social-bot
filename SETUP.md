@@ -64,6 +64,13 @@ Facebook **Page** (Instagram app → Settings → Account type and tools / Accou
    Paste App ID, App Secret, and the token. It prints your values.
 6. Switch the app from **Development** to **Live** (top of the app dashboard) so posts are public.
 
+### Second Instagram: @the_prestige_luxury_group (cross-posting)
+Make it a **Professional** account and link it to its own Facebook **Page** (one Page holds one Instagram).
+In Graph API Explorer generate the token again and tick BOTH Pages and BOTH Instagram accounts, run
+`python3 tools/setup_meta.py`, pick the Prestige Page, and save two extra secrets:
+`META_PRESTIGE_IG_ID` (the Instagram id it prints) and `META_PRESTIGE_PAGE_TOKEN` (the Page token it prints).
+Nothing else changes: the bot starts cross-posting on its next run.
+
 ## Step 4 — LinkedIn (15 min, repeat the last step every ~60 days)
 
 1. Go to **linkedin.com/developers → Create app**. LinkedIn requires a Company Page to attach it to —

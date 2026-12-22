@@ -41,6 +41,16 @@ platforms:
 # Set to false to put the link back in the caption.
 linkedin_link_in_comment: true
 
+# Memo, Dec 21 2026: "Always cross post to the_prestige_luxury_group instagram page when posting on
+# social media". With the META_PRESTIGE_* secrets set, every Instagram post, carousel, reel and story is
+# also posted there. Until then the account is invited as co-author (collab) on posts and reels;
+# accepting the invite puts the post on that page too.
+crosspost:
+  enabled: true
+  instagram: the_prestige_luxury_group
+  invite_until_connected: true
+  max_age_hours: 6
+
 # What gets posted where
 # Memo, Dec 18 2026 (asked for my opinion, took the recommendation): the Facebook Page
 # reached <1 person per post Oct 20-Dec 18, and Facebook now favors original Reels.

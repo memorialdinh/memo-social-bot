@@ -9,7 +9,7 @@ import argparse
 import csv
 import os
 import traceback
-from datetime import timedelta
+from datetime import datetime, timedelta
 
 from .common import CFG, DATA, ROOT, Item, load_items, now, recent_days
 from .platforms.linkedin import LinkedIn
@@ -18,6 +18,7 @@ from .platforms.tiktok import TikTok
 
 DONE = {"posted", "draft_sent", "skipped", "missed"}
 MAX_PER_RUN = 8
+PRESTIGE = "instagram_prestige"   # status key for the second Instagram
 
 
 def public_url(rel: str) -> str:
@@ -114,13 +115,52 @@ def post_one(item: Item, plat: str, clients: dict) -> tuple[str, str]:
     return "skipped", f"unknown platform {plat}"
 
 
+def crosspost(prestige: Meta, t) -> int:
+    """Memo, Dec 21 2026: "Always cross post to the_prestige_luxury_group instagram page".
+    Everything that posted to his own Instagram (posts, carousels, reels, stories) goes to
+    the Prestige Instagram too. Runs on its own: a failure here never touches the main post.
+    Only posts from the last few hours are copied, so connecting it never dumps old ones."""
+    n = 0
+    fresh = timedelta(hours=CFG["crosspost"]["max_age_hours"])
+    clients = {"meta": prestige, "linkedin": None, "tiktok": None}
+    for item in load_items(recent_days(1, 0)):
+        st = item.d["status"].get("instagram") or {}
+        cp = item.d["status"].get(PRESTIGE) or {}
+        if st.get("state") != "posted" or st.get("collab") or cp.get("state") in ("posted", "failed") or n >= MAX_PER_RUN:
+            continue
+        if not st.get("at") or t - datetime.fromisoformat(st["at"]) > fresh:
+            continue
+        try:
+            state, rid = post_one(item, "instagram", clients)
+        except Exception as e:
+            tries = int(cp.get("tries", 0)) + 1
+            item.set_status(PRESTIGE, state="failed" if tries >= 3 else "retry", tries=tries,
+                            error=f"{type(e).__name__}: {e}"[:400])
+            print(f"✗ {item.id} → {PRESTIGE}: {e}")
+            continue
+        if state != "posted":
+            continue
+        item.set_status(PRESTIGE, state="posted", id=str(rid))
+        log({"at": t.isoformat(timespec="seconds"), "day": item.day, "item": item.id, "kind": item.kind,
+             "track": item.track, "platform": PRESTIGE, "result": "posted", "remote_id": rid, "detail": "cross-post"})
+        print(f"✓ {item.id} → {PRESTIGE}: {rid}")
+        n += 1
+    return n
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     t = now()
     late = timedelta(hours=CFG["schedule"]["max_late_hours"])
-    clients = {"meta": Meta(), "linkedin": LinkedIn(), "tiktok": TikTok()}
+    cp = CFG.get("crosspost") or {}
+    prestige = Meta("META_PRESTIGE")
+    direct = bool(cp.get("enabled") and prestige.ready_ig())
+    # Not connected yet -> invite the account as co-author on each post instead. Never both,
+    # so the same post can't show up twice on the Prestige page.
+    invite = cp.get("instagram") if cp.get("enabled") and cp.get("invite_until_connected") and not direct else None
+    clients = {"meta": Meta(collab=invite), "linkedin": LinkedIn(), "tiktok": TikTok()}
     done = 0
 
     for item in load_items(recent_days(2, 0)):
@@ -176,11 +216,14 @@ def main():
             if state == "waiting":
                 print(f"… {item.id} → {plat}: {rid}")
                 continue
-            item.set_status(plat, state=state, id=str(rid))
+            extra = {"collab": invite} if invite and plat == "instagram" and item.kind != "story" else {}
+            item.set_status(plat, state=state, id=str(rid), **extra)
             log({"at": t.isoformat(timespec="seconds"), "day": item.day, "item": item.id, "kind": item.kind,
                  "track": item.track, "platform": plat, "result": state, "remote_id": rid, "detail": ""})
             print(f"✓ {item.id} → {plat}: {state} {rid}")
             done += 1
+    if direct and not a.dry_run:
+        print(f"cross-posted to @{cp['instagram']}: {crosspost(prestige, t)}")
     print(f"done: {done} published this run")
 
 
