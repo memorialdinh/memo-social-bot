@@ -1,0 +1,71 @@
+id: c1
+kind: post
+track: seller_education
+topic: 'Website offer post (finished graphic, not a carousel): theprestige.luxe/seller-plan, "What''s your home worth today?" Approved by Memo Dec 21 2026 to take the c1 slot this day'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- linkedin
+design:
+  headline: WHAT'S YOUR HOME WORTH TODAY?
+  template_note: Finished graphic Memo approved Dec 21 2026. Do not re-render.
+linkedin_comment: Free home value and a plan to sell → https://theprestige.luxe/seller-plan?utm_source=linkedin&utm_medium=social&utm_campaign=memo-social&utm_content=seller-plan
+captions:
+  default: 'When''s the last time you checked what your home is worth?
+
+
+    An online estimate has never walked through your front door. I look at recent sales near you, then show you what it could mean for your next move.
+
+
+    It''s free. Answer a few quick taps and I''ll follow up with your value.
+
+
+    Link in bio, or type in theprestige.luxe/seller-plan
+
+
+    Send this to a homeowner who keeps wondering.
+
+
+    Comment VALUE for your home''s range.
+
+
+    A home value estimate is not an appraisal. If your home is listed with another agent, this is not a solicitation.
+
+
+    #GardenaCA #LakewoodCA #HomeValue #LongBeachHomes #SoCalRealtor'
+  linkedin: 'An online estimate can''t see your remodel, your lot or the house that just sold around the corner.
+
+
+    When a homeowner asks me for a value, I start with recent closed sales nearby, then talk through condition and timing. The number is only useful if it helps you decide something: stay, sell, refinance or wait.
+
+
+    You can request one free on my site and get a simple selling plan with it.
+
+
+    Takeaway: use online estimates as a starting point, not a decision.
+
+
+    How far off was the last online estimate you saw?
+
+
+    Not an appraisal. If your home is listed with another agent, this is not a solicitation.
+
+
+    #RealEstate #HomeValue #Homeowners'
+status: {}
+media:
+  instagram: queue/2026-12-24/media/c1-instagram.jpg
+  linkedin: queue/2026-12-24/media/c1-linkedin.jpg
+rendered:
+  instagram:
+    template: offer
+    theme: site
+    side: left
+  linkedin:
+    template: offer
+    theme: site
+    side: left
+schedule:
+  instagram: 2026-12-24T07:05-08:00
+  linkedin: 2026-12-24T07:05-08:00

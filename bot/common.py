@@ -180,6 +180,8 @@ class Item:
         LinkedIn shows posts with outside links to fewer people. Empty when the test is off."""
         if not CFG.get("linkedin_link_in_comment"):
             return ""
+        if self.d.get("linkedin_comment"):   # Dec 21 2026: a post can carry its own page link
+            return str(self.d["linkedin_comment"])
         agent = self.track == "agent_attraction"
         site = CFG["brand"]["agent_site" if agent else "website"]
         lead = ("See what you'd keep at Epique" if agent

@@ -1,0 +1,70 @@
+# Website offer post, one every other day Dec 22-30 (Memo, Dec 21 2026). Takes the c1 slot, so no c1 carousel or p2 this day.
+id: c1
+kind: post
+track: buyer_education
+topic: 'Website offer post (finished graphic, not a carousel): theprestige.luxe/pre-approval, "Are you lender ready?" Approved by Memo Dec 21 2026 to take the c1 slot this day'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- linkedin
+design:
+  headline: ARE YOU LENDER READY?
+  template_note: Finished graphic Memo approved Dec 21 2026. Do not re-render.
+linkedin_comment: Free pre-approval check, no credit pull → https://theprestige.luxe/pre-approval?utm_source=linkedin&utm_medium=social&utm_campaign=memo-social&utm_content=pre-approval
+captions:
+  default: 'Found the house? The first question is going to be: "Are you pre-approved?"
+
+
+    See where you stand first. No credit pull. No documents. Just quick taps on your budget, down payment and loan type.
+
+
+    Need a lender? I can introduce you to a few, and you pick who you like.
+
+
+    Link in bio, or type in theprestige.luxe/pre-approval
+
+
+    Send this to someone planning to buy in 2027.
+
+
+    Comment BUYER and I''ll send you my buyer roadmap.
+
+
+    I''m not a lender. This check is not a pre-approval or a loan offer.
+
+
+    #LongBeachRealEstate #PreApproved #HomeBuyingTips #LosAngelesRealEstate #SoCalRealtor'
+  linkedin: 'A buyer who finds the right home before talking to a lender is already behind.
+
+
+    Sellers usually want to see a pre-approval with the offer, and getting one takes documents and time. So the first step is knowing where you stand: price range, down payment, loan type, rough credit range.
+
+
+    I built a short check for that. No credit pull, no documents. If you want lender introductions, I''ll make a few and you choose.
+
+
+    Takeaway: get lender ready before you get attached to a house.
+
+
+    Agents and lenders: what holds up your buyers most often?
+
+
+    I''m not a lender. This is not a pre-approval or a loan offer.
+
+
+    #RealEstate #HomeBuying #Mortgage'
+status: {}
+media:
+  instagram: queue/2026-12-28/media/c1-instagram.jpg
+  linkedin: queue/2026-12-28/media/c1-linkedin.jpg
+rendered:
+  instagram:
+    template: offer
+    theme: site
+    side: left
+  linkedin:
+    template: offer
+    theme: site
+    side: left
+schedule: {}

@@ -86,6 +86,9 @@ photo style, same subject type. The only real difference was the slide-1 headlin
 >   Agent Spotlights keep Wednesday and Sunday as the `r1` on those days.
 > - **Dropped templates:** no `quiz`, `tip` or `checklist` anywhere (lowest reach and engagement on this account,
 >   Oct 20–Dec 18). `s1` uses `quote` or `explainer`.
+> - **Website offer posts (Memo, Dec 21, 2026):** on Dec 22, 24, 26, 28 and 30 the `c1` slot is already filled with a finished
+>   graphic (net sheet, home value, buyer plan, pre-approval, first-time buyers). They count as that day's `c1`: write no `p2`,
+>   make no `c1` carousel, don't re-render them, and don't repeat their topic in `r1` or `s1` that day. The Dec 22 carousel moved to Dec 23 `c1`.
 > - Fallbacks: a missing `c1` → `p2` at 07:05; a missing `c2` → `p1` at 12:05. Nothing replaces `c3`.
 > - **Facebook Page gets `r1` only** (config routing). Carousels and stories go to Instagram (+ LinkedIn for carousels).
 Folder: `queue/YYYY-MM-DD/` — one YAML file per item.

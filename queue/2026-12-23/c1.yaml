@@ -1,0 +1,88 @@
+id: c1
+kind: post
+carousel: true
+track: buyer_education
+topic: 'Canva carousel no automatic 3-day right to cancel a home purchase: FTC Cooling-Off Rule excludes real estate, 3-business-day right of rescission does not cover a loan to purchase a principal home (CFPB), California exception when the Transfer Disclosure Statement is delivered after the offer is signed (3 days in person, 5 days by mail, some sales exempt), contingency removal must be in writing (DRE)'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: BUYING A HOME? NO 3-DAY UNDO.
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/8FGXX3SDvg-2Cy1
+sources:
+- https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help
+- https://www.consumerfinance.gov/ask-cfpb/are-there-situations-where-i-would-not-have-a-right-of-rescission-en-190/
+- https://www.consumerfinance.gov/ask-cfpb/can-i-change-my-mind-after-i-sign-the-loan-closing-documents-for-my-second-mortgage-or-refinance-what-is-the-right-of-rescission-en-186/
+- https://www.dre.ca.gov/files/pdf/re6.pdf
+- https://dre.ca.gov/files/pdf/refbook/ref20.pdf
+captions:
+  default: 'Buying a home? No 3-day undo.
+
+
+    The FTC''s Cooling-Off Rule leaves out real estate. And the 3-business-day right to cancel a loan is for things like refinances and home equity loans, not the loan you use to buy your main home.
+
+
+    Here''s one window California does give you: if the seller''s Transfer Disclosure Statement shows up after your offer is signed, you may be able to cancel in writing. 3 days if it was handed to you, 5 if it was mailed. Some sales are exempt.
+
+
+    Then look at the contingencies in your contract. Removing one has to be in writing, so read that form before you sign it. Questions on your contract? Talk to your attorney.
+
+
+    Send this to the friend who''s house hunting.
+
+
+    Source: FTC.gov; CFPB; California DRE
+
+
+    Comment BUYER and I''ll send you my buyer roadmap.
+
+
+    #LongBeachRealEstate #SouthBayHomes #LakewoodCA #FirstTimeHomeBuyer #CaliforniaRealEstate'
+  linkedin: 'A lot of buyers assume there''s a 3-day window to back out of a home purchase. There''s no automatic one.
+
+
+    The FTC''s Cooling-Off Rule excludes real estate. The federal 3-business-day right of rescission doesn''t cover a loan used to purchase a principal home.
+
+
+    California does open a narrower window. When the Transfer Disclosure Statement is delivered after the offer is signed, the buyer may terminate in writing within 3 days of in-person delivery or 5 days of mailing. Some sales are exempt.
+
+
+    Takeaway: explain the contingencies before the offer goes out, not after. Removing one has to be in writing.
+
+
+    What do your buyers most often get wrong about backing out?
+
+
+    Source: FTC.gov; CFPB; California DRE
+
+
+    #RealEstate #HomeBuying #CaliforniaRealEstate'
+status: {}
+media:
+  instagram:
+  - queue/2026-12-23/media/c1-1.jpg
+  - queue/2026-12-23/media/c1-2.jpg
+  - queue/2026-12-23/media/c1-3.jpg
+  - queue/2026-12-23/media/c1-4.jpg
+  linkedin:
+  - queue/2026-12-23/media/c1-1.jpg
+  - queue/2026-12-23/media/c1-2.jpg
+  - queue/2026-12-23/media/c1-3.jpg
+  - queue/2026-12-23/media/c1-4.jpg
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
+schedule:
+  instagram: 2026-12-23T07:05-08:00
+  linkedin: 2026-12-23T07:05-08:00

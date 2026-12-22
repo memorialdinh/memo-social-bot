@@ -1,0 +1,67 @@
+# Website offer post, one every other day Dec 22-30 (Memo, Dec 21 2026). Takes the c1 slot, so no c1 carousel or p2 this day.
+id: c1
+kind: post
+track: buyer_education
+topic: 'Website offer post (finished graphic, not a carousel): theprestige.luxe/buyer-plan, "6 quick questions. your home buying plan." Approved by Memo Dec 21 2026 to take the c1 slot this day'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- linkedin
+design:
+  headline: 6 QUICK QUESTIONS. YOUR HOME BUYING PLAN.
+  template_note: Finished graphic Memo approved Dec 21 2026. Do not re-render.
+linkedin_comment: Get your free home buying plan → https://theprestige.luxe/buyer-plan?utm_source=linkedin&utm_medium=social&utm_campaign=memo-social&utm_content=buyer-plan
+captions:
+  default: 'Don''t start with open houses. Start with a plan.
+
+
+    Six quick taps: where, how much, when, and how you''ll pay for it. You get your own buying plan on the screen, free.
+
+
+    Then we go look at homes that match your numbers.
+
+
+    Link in bio, or type in theprestige.luxe/buyer-plan
+
+
+    Send this to the friend who keeps sending you listings.
+
+
+    Comment BUYER and I''ll send you my buyer roadmap.
+
+
+    I''m not a lender.
+
+
+    #LongBeachHomes #TorranceCA #HomeBuyingTips #HouseHunting #SouthBayRealEstate'
+  linkedin: 'Most home searches start in the wrong place: on a listing app.
+
+
+    The better order is area, budget, timing and financing, then homes. Buyers who settle those four first waste fewer weekends and write cleaner offers.
+
+
+    I turned my first buyer conversation into six quick questions on my site. You get a personal plan on the screen.
+
+
+    Takeaway: decide how you''ll buy before you decide what you''ll buy.
+
+
+    What do you wish you had settled before your first showing?
+
+
+    #RealEstate #HomeBuying #LosAngelesRealEstate'
+status: {}
+media:
+  instagram: queue/2026-12-26/media/c1-instagram.jpg
+  linkedin: queue/2026-12-26/media/c1-linkedin.jpg
+rendered:
+  instagram:
+    template: offer
+    theme: site
+    side: left
+  linkedin:
+    template: offer
+    theme: site
+    side: left
+schedule: {}
