@@ -1,14 +1,7 @@
 id: r1
 kind: reel
 track: agent_attraction
-topic: 'Spotlight 14 how Memo debriefs a listing appointment with a newer agent afterwards: walking the
-  appointment back in sequence within a few days, the agent writing the notes rather than Memo, one change
-  carried into the next appointment and checked first when they get there; the Wednesday Spotlight, carried
-  over from last week''s bench where it was checked; Memo''s own cadence only, no Epique program perk
-  benefit tool or figure named, no income language, never runs down another brokerage; no fetch needed
-  because no external fact is claimed; adjacent to the Nov 10 humor meme about comparables at a listing
-  appointment but a different subject, audience and register, checked both ways Dec 21 (bot.seen clean,
-  --terms ''debrief'' zero)'
+topic: 'Spotlight 14 how Memo debriefs a listing appointment with a newer agent afterwards: walking the appointment back in sequence within a few days, the agent writing the notes rather than Memo, one change carried into the next appointment and checked first when they get there; the Wednesday Spotlight, carried over from last week''s bench where it was checked; Memo''s own cadence only, no Epique program perk benefit tool or figure named, no income language, never runs down another brokerage; no fetch needed because no external fact is claimed; adjacent to the Nov 10 humor meme about comparables at a listing appointment but a different subject, audience and register, checked both ways Dec 21 (bot.seen clean, --terms ''debrief'' zero)'
 time: auto
 approved: true
 design:
@@ -36,12 +29,10 @@ captions:
     So here''s the cadence I run.
 
 
-    Within a few days we walk the whole thing back, in order. What you said first. Where the seller went
-    quiet. Which question you didn''t have an answer behind.
+    Within a few days we walk the whole thing back, in order. What you said first. Where the seller went quiet. Which question you didn''t have an answer behind.
 
 
-    You write the notes, not me. Notes in my handwriting are my opinion. Notes in yours are the ones that
-    change what you do.
+    You write the notes, not me. Notes in my handwriting are my opinion. Notes in yours are the ones that change what you do.
 
 
     Then we pick one change for the next appointment. One. A list of nine corrections works out to zero.
@@ -60,25 +51,19 @@ captions:
   linkedin: 'The listing appointment isn''t where an agent gets better.
 
 
-    Newer agents want to debrief the appointment itself: how it went, whether they won it. But that appointment
-    is a closed event. The only thing still movable is the next one, and what decides it happens in the
-    days right after.
+    Newer agents want to debrief the appointment itself: how it went, whether they won it. But that appointment is a closed event. The only thing still movable is the next one, and what decides it happens in the days right after.
 
 
     The cadence I use has three parts.
 
 
-    We walk the appointment back in sequence within a few days, while recall is still specific. Not "it
-    went well," but what was said first, where the seller disengaged, and which question had nothing behind
-    it.
+    We walk the appointment back in sequence within a few days, while recall is still specific. Not "it went well," but what was said first, where the seller disengaged, and which question had nothing behind it.
 
 
-    The agent writes the notes, not me. Notes in my handwriting record my opinion. Notes in theirs change
-    their behaviour.
+    The agent writes the notes, not me. Notes in my handwriting record my opinion. Notes in theirs change their behaviour.
 
 
-    Then one change, written down, carried into the next appointment and checked first when we get there.
-    One, not a list. Nine corrections at once produce none.
+    Then one change, written down, carried into the next appointment and checked first when we get there. One, not a list. Nine corrections at once produce none.
 
 
     Takeaway: the debrief is the training. It has to be scheduled like training, not left to whoever remembers.
@@ -91,6 +76,33 @@ captions:
 
 
     #RealEstate #Leadership #RealEstateAgents'
-  tiktok: 'the listing appointment isn''t where you get better. the debrief is. #realestateagent #realestatecareer
-    #newagent #realestatetips'
+  tiktok: 'the listing appointment isn''t where you get better. the debrief is. #realestateagent #realestatecareer #newagent #realestatetips'
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-23/media/r1-instagram.mp4
+  facebook: queue/2026-12-23/media/r1-facebook.mp4
+  linkedin: queue/2026-12-23/media/r1-linkedin.mp4
+schedule:
+  facebook: 2026-12-23T09:02-08:00
+  instagram: 2026-12-23T09:08-08:00
+  linkedin: 2026-12-23T09:04-08:00
+rendered:
+  instagram:
+    theme: graphite
+    deco: grid
+    side: left
+    center: false
+    template: spotlight
+  facebook:
+    theme: carbon
+    deco: corners
+    side: left
+    center: false
+    template: spotlight
+  linkedin:
+    theme: aurum
+    deco: monogram
+    side: left
+    center: false
+    template: spotlight

@@ -1,17 +1,8 @@
 id: s1
 kind: story
 track: seller_education
-topic: 'Explainer on an escrow holdback: money kept in escrow at closing for repair work that is not finished
-  yet and released once it is done, on terms both sides sign into the escrow instructions; the day''s
-  education piece and the week''s only move-up-seller row; the sourced rule is from the California DRE
-  Real Estate Reference Book chapter 8 on escrow, that the escrow holder does not have and must not exercise
-  discretionary authority and acts only upon specific written instructions of the principals, corroborated
-  by DRE''s consumer escrow guide; both DRE documents came back from WebFetch as stored copies dated 2026-12-05
-  and 2026-12-02 rather than a live read today, which is disclosed here because the brief asks for a same-day
-  fetch, and the rule is stable published reference text carrying no figure; no dollar figure, no percentage,
-  no timeline, no form number, no escrow or title company named, and no claim that any lender or escrow
-  company will agree to a holdback; HUD form 92476.1M Escrow Agreement for Deferred Repairs was read and
-  deliberately NOT cited because it is a multifamily form and would mislead on a single-family resale'
+topic: 'Explainer on an escrow holdback: money kept in escrow at closing for repair work that is not finished yet and released once it is done, on terms both sides sign into the escrow instructions; the day''s education piece and the week''s only move-up-seller row; the sourced rule is from the California DRE Real Estate Reference Book chapter 8 on escrow, that the escrow holder does not have and must not exercise discretionary authority and acts only upon specific written instructions of the principals, corroborated by DRE''s consumer escrow guide; both DRE documents came back from WebFetch as stored copies dated 2026-12-05 and 2026-12-02 rather than a live read today, which is disclosed here because the brief asks for a same-day fetch, and the rule is stable published reference text carrying no figure; no dollar figure, no percentage, no timeline, no form number, no escrow or title company named, and no claim that any lender or escrow company will agree to a holdback; HUD form 92476.1M
+  Escrow Agreement for Deferred Repairs was read and deliberately NOT cited because it is a multifamily form and would mislead on a single-family resale'
 time: auto
 approved: true
 design:
@@ -23,9 +14,20 @@ design:
   pos: noun · escrow
   definition: Money kept back in escrow at closing for work that isn't finished, released once it is done.
   why: It can let a sale close on schedule instead of waiting on a contractor.
-  example: 'Escrow has no discretion here. It releases only on instructions both sides signed. Source:
-    CA DRE.'
+  example: 'Escrow has no discretion here. It releases only on instructions both sides signed. Source: CA DRE.'
   cta: DM 'SELLER' for my repair questions
 sources:
 - https://www.dre.ca.gov/files/pdf/refbook/ref08.pdf
 - https://www.dre.ca.gov/files/pdf/escrow_info_consumers.pdf
+status: {}
+media:
+  instagram: queue/2026-12-23/media/s1-instagram.jpg
+schedule:
+  instagram: 2026-12-23T07:08-08:00
+rendered:
+  instagram:
+    theme: slate
+    deco: split
+    side: left
+    center: false
+    template: explainer
