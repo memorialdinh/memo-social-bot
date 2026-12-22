@@ -2,6 +2,7 @@
 Writes data/token_status.json; the workflow opens a GitHub issue if action is needed."""
 from __future__ import annotations
 
+import hashlib
 from datetime import datetime, timezone
 
 from .common import CFG, DATA, env, http, write_json
@@ -62,7 +63,13 @@ def main():
             DATA.mkdir(exist_ok=True)
             (DATA / "linkedin_author.txt").write_text(f"urn:li:person:{sub}")
             today = datetime.now(timezone.utc).date()
-            if stamp.exists():
+            # A short one-way fingerprint tells a renewed key from the old one, so
+            # the countdown restarts by itself. The key can't be read back from it.
+            mark = DATA / "linkedin_token_id.txt"
+            fp = hashlib.sha256(("memo-social-bot:" + lt).encode()).hexdigest()[:12]
+            renewed = mark.exists() and mark.read_text().strip() != fp
+            mark.write_text(fp)
+            if stamp.exists() and not renewed:
                 try:
                     first = datetime.fromisoformat(stamp.read_text().strip()).date()
                 except ValueError:
@@ -85,7 +92,6 @@ def main():
                 f"LinkedIn key is not working ({str(e)[:120]}). Generate a new one at "
                 "linkedin.com/developers/tools/oauth/token-generator and update LINKEDIN_TOKEN."
             )
-            stamp.unlink(missing_ok=True)
 
     if env("TIKTOK_REFRESH_TOKEN"):
         from .platforms.tiktok import TikTok
