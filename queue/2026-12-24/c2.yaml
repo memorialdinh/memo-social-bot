@@ -1,0 +1,79 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva carousel Dana Point city rules (kind C city, rotation skipped Azusa because azusaca.gov blocks automated reads): STR permit expires when title transfers (DPMC 5.38.030, exceptions like inheritance); ADU/JADU ban DPMC 5.38.090; caps 115 in the Coastal Zone and 115 outside (no more than 60 non-primary outside), waitlist; ADUs/JADUs can''t be STRs; annual renewal March 1 or another date the City sets; 2-night minimum; HOA CC&Rs must allow'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: DANA POINT RENTAL PERMIT? IT ENDS WHEN YOU SELL
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/Vl-BCTWzq0GhzZF
+sources:
+- https://www.danapoint.org/Services/Permit-Center/Short-Term-Rentals
+- https://ecode360.com/42942432
+- https://ecode360.com/46841302
+captions:
+  default: 'Dana Point rental permit? It ends when you sell.
+
+
+    In Dana Point, a short-term rental permit expires the day title to the property transfers. Narrow exceptions apply, like inheritance.
+
+
+    The City caps permits at 115 in the Coastal Zone and 115 outside it. Outside the Coastal Zone, no more than 60 can be non-primary. Hit the cap and you go on a waitlist.
+
+
+    ADUs and JADUs can''t be used as short-term rentals. Permits renew yearly (March 1 or another date the City sets), stays need a 2-night minimum, and your HOA''s CC&Rs must allow it.
+
+
+    Did you know the permit doesn''t come with the house?
+
+
+    Send this to the friend eyeing a beach rental in Dana Point.
+
+
+    Source: City of Dana Point, Short-Term Rentals page and Municipal Code Ch. 5.38
+
+
+    Own a rental or buying one? Comment INVEST for the worksheet.
+
+
+    #DanaPoint #DanaPointRealEstate #OrangeCountyRealEstate #ShortTermRental #SouthOCHomes'
+  linkedin: 'Buying in Dana Point for short-term rental income? Check the permit first.
+
+
+    Under Dana Point Municipal Code Chapter 5.38, a short-term rental permit expires on the date title to the parcel transfers, with narrow exceptions such as inheritance. The City caps permits at 115 in the Coastal Zone and 115 outside it, with no more than 60 non-primary permits outside the Coastal Zone, and applicants go on a waitlist once a cap is reached. ADUs and JADUs can''t be used as short-term rentals, and HOA CC&Rs must allow them.
+
+
+    Takeaway: don''t count on short-term rental income in a purchase until you know whether you could get your own permit. Talk to your attorney about your situation.
+
+
+    How are you underwriting coastal rentals right now?
+
+
+    Source: City of Dana Point, Municipal Code Ch. 5.38
+
+
+    #RealEstateInvesting #OrangeCounty #ShortTermRentals'
+media_src:
+- https://export-download.canva.com/KDX3k/DAHeeXKDX3k/-1/0/0001-4971374178099756875.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T090910Z&X-Amz-Expires=38068&X-Amz-Signature=5d9a17d103c5a6cc0f0c8f87fe52f134f04891e69c6cf5bd94b8cfc25f72f16f&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2022%20Dec%202026%2019%3A43%3A38%20GMT
+- https://export-download.canva.com/KDX3k/DAHeeXKDX3k/-1/0/0002-4971374178099756875.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T165849Z&X-Amz-Expires=10153&X-Amz-Signature=df039711e6ea5799279bb673fc2c3c4b47df5bf9245174e2d3762ffa4c468010&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2022%20Dec%202026%2019%3A48%3A02%20GMT
+- https://export-download.canva.com/KDX3k/DAHeeXKDX3k/-1/0/0003-4971374178099756875.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T153544Z&X-Amz-Expires=14532&X-Amz-Signature=c235924ec54dbf19d7e471b5009811ddd76f9e5d2193957f66ebb1c05299bec7&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2022%20Dec%202026%2019%3A37%3A56%20GMT
+- https://export-download.canva.com/KDX3k/DAHeeXKDX3k/-1/0/0004-4971374178099756875.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T124219Z&X-Amz-Expires=22534&X-Amz-Signature=3881463aacee815e97d38a9473ec9b2716b6d0cb6e5f580a36ca36f618d8903a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2022%20Dec%202026%2018%3A57%3A53%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
