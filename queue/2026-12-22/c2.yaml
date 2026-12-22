@@ -64,7 +64,16 @@ captions:
 
 
     #PropertyManagement #RealEstate #California'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18137534173685419'
+    collab: the_prestige_luxury_group
+    at: '2026-12-22T12:16:04-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7541235142221004800
+    at: '2026-12-22T12:16:07-08:00'
 media:
   instagram: &id001
   - queue/2026-12-22/media/c2-1.jpg
