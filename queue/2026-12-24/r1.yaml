@@ -1,0 +1,70 @@
+id: r1
+kind: reel
+track: buyer_education
+topic: 'Process reel on what the title company actually does between an accepted offer and closing day: reading the property''s recorded history, the written report of what is recorded against it, clearing old loans liens and clouds off the public record, the payoff demand each existing lender gives to release its lien, and recording at the county. Restores the daily process requirement Memo asked for Oct 28 that has had no home since Dec 4. Steered deliberately away from two adjacent pieces found in checking: Nov 11 r1 was also a buyer_education process reel but on the buyer''s own first 72 hours after acceptance (escrow opens, deposit, disclosures, inspections) with the hook "Offer accepted. The first 72 hours." — zero step overlap here and the hook is rewritten to the public record so it is not the same opening; and Dec 22 s1 taught the preliminary title report itself, so the report is named as one step and not re-taught. Nov 3 r1 taught lender''s vs owner''s title policy, so no policy comparison appears. bot.seen clean at 38 percent against Nov 11 and --terms zero on all five of title search, county recorder/recording the deed, payoff demand, title officer/title company and exception. No figure, no fee, no timeline, no company named, no claim about any particular property. Sourced facts are definitional: constructive notice and the first-to-record priority rule from the CA DRE Real Estate Reference Book chapter 5, and the Preliminary Change of Ownership Report requirement from the L.A. County Registrar-Recorder recording requirements page read 2026-12-22. The DRE chapter came back from WebFetch as a stored copy dated 2026-12-21 rather than a live read tonight, disclosed in the market note; leginfo was tried search-first for Civil Code 1213 and 1214 and failed at the site both ways, so no statute is cited for constructive notice and the DRE wording carries it instead'
+time: auto
+approved: true
+design:
+  template: process
+  kicker: BEFORE YOU CLOSE
+  headline: Your closing waits on the *public record*.
+  subhead: What the title company is doing while you wait.
+  steps:
+  - title: The search
+    detail: Your property's recorded history is read, owner by owner, lien by lien.
+  - title: The report
+    detail: What's recorded against the property comes back to you in writing.
+  - title: Clearing it
+    detail: Old loans, liens and clouds come off the record first.
+  - title: Payoff demands
+    detail: Each existing lender states in writing what releases its lien.
+  - title: Recording
+    detail: 'Deed and ownership report record at the county. Source: DRE, LA County.'
+  cta: DM 'BUYER' for my title checklist
+captions:
+  default: |-
+    Your closing waits on the public record.
+
+    Not just on your loan. On what the county already has on file about the house.
+
+    Here's what's happening in that stretch between accepted offer and closing day.
+
+    The search. Someone reads the property's recorded history, owner by owner, lien by lien.
+
+    The report. What's recorded against it comes back to you in writing.
+
+    Clearing it. Old loans, liens and clouds have to come off the record before your deed can go on it. The Department of Real Estate's own reference book puts it plainly: removing a cloud "may require time and patience."
+
+    Payoff demands. Each existing lender states in writing exactly what it takes to release its lien.
+
+    Recording. The deed records at the county, and in Los Angeles County a completed Preliminary Change of Ownership Report goes with it. The instrument recorded first in the chain of title generally takes priority, which is why nobody treats the order casually.
+
+    None of this is the fun part. All of it is the part that makes the house actually yours on paper.
+
+    Save this for the week after your offer is accepted.
+
+    DM me 'BUYER' and I'll send you the title checklist I walk my buyers through.
+
+    Source: CA DRE Real Estate Reference Book ch. 5; L.A. County Registrar-Recorder recording requirements, read Dec 22, 2026.
+
+    #LongBeachRealEstate #SouthBayHomes #FirstTimeHomeBuyer #EscrowTips
+  linkedin: |-
+    Your closing waits on the public record.
+
+    Buyers tend to picture the weeks between acceptance and closing as the lender's weeks. A good share of that time is spent on the recorded history of the property instead.
+
+    The sequence: the record is searched owner by owner; what is recorded against the property comes back in writing; old loans, liens and clouds are cleared off; each existing lender issues a payoff demand stating what releases its lien; then the deed records at the county, with a Preliminary Change of Ownership Report alongside it in Los Angeles County.
+
+    Two things worth knowing from the state's own reference book. Constructive notice means people are presumed to know the contents of recorded instruments. And the instrument recorded first in the chain of title generally achieves priority.
+
+    Takeaway: the order of recording is not administrative trivia. It is what decides whose interest comes first.
+
+    For the agents and lenders here: what is the one title issue you see stall a file most often?
+
+    Source: CA DRE Real Estate Reference Book ch. 5; L.A. County Registrar-Recorder, read Dec 22, 2026.
+
+    #RealEstate #HousingMarket #Homebuying
+  tiktok: the title company isn't doing paperwork. it's clearing the county record so your deed can go on it. #firsttimehomebuyer #realestatetips #escrow #closingday
+sources:
+- https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf
+- https://www.lavote.gov/home/recorder/property-document-recording/recording-requirements
