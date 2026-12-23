@@ -74,6 +74,10 @@ status:
     state: posted
     id: urn:li:ugcPost:7541235142221004800
     at: '2026-12-22T12:16:07-08:00'
+  facebook:
+    state: skipped
+    detail: already past when Facebook was switched back on
+    at: '2026-12-22T20:33:57-08:00'
 media:
   instagram: &id001
   - queue/2026-12-22/media/c2-1.jpg
@@ -81,6 +85,11 @@ media:
   - queue/2026-12-22/media/c2-3.jpg
   - queue/2026-12-22/media/c2-4.jpg
   linkedin: *id001
+  facebook:
+  - queue/2026-12-22/media/c2-1.jpg
+  - queue/2026-12-22/media/c2-2.jpg
+  - queue/2026-12-22/media/c2-3.jpg
+  - queue/2026-12-22/media/c2-4.jpg
 rendered:
   instagram:
     template: carousel
@@ -94,3 +103,4 @@ rendered:
 schedule:
   instagram: 2026-12-22T12:05-08:00
   linkedin: 2026-12-22T12:05-08:00
+  facebook: 2026-12-22T12:05-08:00

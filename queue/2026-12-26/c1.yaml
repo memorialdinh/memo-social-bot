@@ -1,4 +1,3 @@
-# Website offer post, one every other day Dec 22-30 (Memo, Dec 21 2026). Takes the c1 slot, so no c1 carousel or p2 this day.
 id: c1
 kind: post
 track: buyer_education
@@ -7,6 +6,7 @@ time: 07:05
 approved: true
 platforms:
 - instagram
+- facebook
 - linkedin
 design:
   headline: 6 QUICK QUESTIONS. YOUR HOME BUYING PLAN.
@@ -55,12 +55,17 @@ status: {}
 media:
   instagram: queue/2026-12-26/media/c1-instagram.jpg
   linkedin: queue/2026-12-26/media/c1-linkedin.jpg
+  facebook: queue/2026-12-26/media/c1-instagram.jpg
 rendered:
   instagram:
     template: offer
     theme: site
     side: left
   linkedin:
+    template: offer
+    theme: site
+    side: left
+  facebook:
     template: offer
     theme: site
     side: left

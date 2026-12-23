@@ -57,10 +57,16 @@ crosspost:
 # reached <1 person per post Oct 20-Dec 18, and Facebook now favors original Reels.
 # So the Page gets the daily hook reel only; carousels and stories stop going there.
 # Add facebook back to post/story to undo.
+# UNDONE Dec 22 2026 - Memo: "Make sure all post goes to all pages and account".
+# Facebook gets every post, carousel, reel and story again.
 routing:
-  post:  [instagram, linkedin, tiktok]             # TikTok gets an animated version
+  post:  [instagram, facebook, linkedin, tiktok]   # TikTok gets an animated version
   reel:  [instagram, facebook, linkedin, tiktok]
-  story: [instagram]                                # LinkedIn/TikTok have no story API
+  story: [instagram, facebook]                      # LinkedIn/TikTok have no story API
+
+# Memo, Dec 22 2026: anything listed for Instagram also goes to these, even if the
+# item's own `platforms` list leaves them out (the Dec 18-22 items did).
+follow_instagram: [facebook]
 
 # Memo, Dec 4 2026: "Can the carousel be a reel as well" -> every Canva carousel
 # posts as a reel (its slides made into a video by bot/carousel_reel.py) on these

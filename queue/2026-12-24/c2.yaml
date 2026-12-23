@@ -67,6 +67,11 @@ media:
   - queue/2026-12-24/media/c2-3.jpg
   - queue/2026-12-24/media/c2-4.jpg
   linkedin: *id001
+  facebook:
+  - queue/2026-12-24/media/c2-1.jpg
+  - queue/2026-12-24/media/c2-2.jpg
+  - queue/2026-12-24/media/c2-3.jpg
+  - queue/2026-12-24/media/c2-4.jpg
 rendered:
   instagram:
     template: carousel
@@ -80,3 +85,4 @@ rendered:
 schedule:
   instagram: 2026-12-24T12:05-08:00
   linkedin: 2026-12-24T12:05-08:00
+  facebook: 2026-12-24T12:05-08:00

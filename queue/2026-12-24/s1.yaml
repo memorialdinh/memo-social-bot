@@ -15,12 +15,20 @@ sources: []
 status: {}
 media:
   instagram: queue/2026-12-24/media/s1-instagram.jpg
+  facebook: queue/2026-12-24/media/s1-facebook.jpg
 schedule:
   instagram: 2026-12-24T07:05-08:00
+  facebook: 2026-12-24T07:04-08:00
 rendered:
   instagram:
     theme: goldrush
     deco: glow
+    side: right
+    center: true
+    template: quote
+  facebook:
+    theme: ivory
+    deco: corners
     side: right
     center: true
     template: quote

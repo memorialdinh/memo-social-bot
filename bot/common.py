@@ -97,6 +97,8 @@ class Item:
     def platforms(self) -> list[str]:
         wanted = self.d.get("platforms") or CFG["routing"][self.kind]
         allowed = CFG["routing"][self.kind]
+        if "instagram" in wanted:   # Dec 22 2026: every post goes to every page
+            wanted = list(wanted) + [p for p in CFG.get("follow_instagram") or [] if p not in wanted]
         return [p for p in wanted if p in allowed and CFG["platforms"].get(p, {}).get("enabled", True)]
 
     def needs_approval(self) -> bool:

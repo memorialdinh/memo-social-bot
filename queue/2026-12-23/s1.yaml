@@ -22,12 +22,20 @@ sources:
 status: {}
 media:
   instagram: queue/2026-12-23/media/s1-instagram.jpg
+  facebook: queue/2026-12-23/media/s1-facebook.jpg
 schedule:
   instagram: 2026-12-23T07:08-08:00
+  facebook: 2026-12-23T07:05-08:00
 rendered:
   instagram:
     theme: slate
     deco: split
+    side: left
+    center: false
+    template: explainer
+  facebook:
+    theme: carbon
+    deco: dots
     side: left
     center: false
     template: explainer

@@ -96,7 +96,10 @@ photo style, same subject type. The only real difference was the slide-1 headlin
 >   graphic (net sheet, home value, buyer plan, pre-approval, first-time buyers). They count as that day's `c1`: write no `p2`,
 >   make no `c1` carousel, don't re-render them, and don't repeat their topic in `r1` or `s1` that day. The Dec 22 carousel moved to Dec 23 `c1`.
 > - Fallbacks: a missing `c1` → `p2` at 07:05; a missing `c2` → `p1` at 12:05. Nothing replaces `c3`.
-> - **Facebook Page gets `r1` only** (config routing). Carousels and stories go to Instagram (+ LinkedIn for carousels).
+> - **Every item goes to every page** (Memo, Dec 22, 2026: "Make sure all post goes to all pages and account"; replaces
+>   the Dec 18 "Facebook gets `r1` only" rule). Carousels, posts and reels: Instagram, Facebook, LinkedIn. Stories: Instagram,
+>   Facebook (LinkedIn has none). List `facebook` in `platforms` and give it media. The Prestige Instagram and Facebook Page
+>   are copied automatically by the bot.
 Folder: `queue/YYYY-MM-DD/` — one YAML file per item.
 
 | Item | Count | Platforms |
