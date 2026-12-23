@@ -1,0 +1,77 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: coming_soon
+topic: 'Canva carousel coming soon Redondo Beach: 49-unit mixed-use development at 401-417 S. Pacific Coast Highway (Permit No. 2025-0074), 4 stories/45 ft, 8 affordable units, about 17,000 sq ft ground-floor commercial, two levels of underground parking; Planning Commission denied the CDP Dec 18 2025, applicant appealed, approved by City Council Feb 17 2026; city lists no construction date'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'APPROVED FOR REDONDO BEACH: 49 HOMES ON PCH'
+  template_note: Canva carousel, 4 slides
+  canva_link: https://canva.link/k9ih8q03ijt2v83
+sources:
+- https://www.redondo.org/departments/community_development/planning/current_projects.php
+captions:
+  default: 'Approved for Redondo Beach: 49 homes and shops on South PCH.
+
+
+    The City lists a 4-story, 45-foot mixed-use building at 401–417 S. Pacific Coast Highway. 49 units, 8 of them affordable, about 17,000 sq ft of ground-floor commercial space and two levels of underground parking.
+
+
+    The Planning Commission denied the Coastal Development Permit on Dec 18, 2025. The applicant appealed, and the City Council approved it on Feb 17, 2026. The City lists no construction date yet.
+
+
+    Follow it on the City''s Major Development Projects page under Permit No. 2025-0074.
+
+
+    Have you driven past this stretch of PCH lately?
+
+
+    Send this to your neighbor near South PCH.
+
+
+    Source: City of Redondo Beach, Major Development Projects page
+
+
+    Thinking of buying in Redondo? Comment BUYER.
+
+
+    #RedondoBeach #RedondoBeachRealEstate #SouthBay #SouthBayRealEstate #PCH #LosAngelesCounty'
+  linkedin: 'A 49-unit mixed-use project on South PCH in Redondo Beach is approved, after a reversal.
+
+
+    Per the City of Redondo Beach, the project at 401–417 S. Pacific Coast Highway (Permit No. 2025-0074) is a 4-story, 45-foot building with 49 units (8 affordable), about 17,000 sq ft of ground-floor commercial space and two levels of underground parking, with State Density Bonus Law concessions requested. The Planning Commission denied the Coastal Development Permit and two of three concessions on Dec 18, 2025. The applicant appealed, and the City Council approved the project on Feb 17, 2026. The City lists no construction date.
+
+
+    Takeaway: an approval isn''t a groundbreaking. If you live or work nearby, the City''s Major Development Projects page is where status updates land.
+
+
+    What other South Bay projects are you watching?
+
+
+    Source: City of Redondo Beach, Major Development Projects page
+
+
+    #RedondoBeach #SouthBay #RealEstate'
+media_src:
+- https://export-download.canva.com/vPg78/DAHekivPg78/-1/0/0001-19ed295d15644239b7e27c4640980f5d.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T174110Z&X-Amz-Expires=7206&X-Amz-Signature=9180aaaf1e45ae2b6efe65e91a1be295ded2b4be2826f231e666b24a1c4b2c60&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2023%20Dec%202026%2019%3A41%3A16%20GMT
+- https://export-download.canva.com/vPg78/DAHekivPg78/-1/0/0002-19ed295d15644239b7e27c4640980f5d.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T034535Z&X-Amz-Expires=56249&X-Amz-Signature=5012743434c062dd25d742bf32f7dfa301ee785d1eaa6e7bca39a051700ab436&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2023%20Dec%202026%2019%3A23%3A04%20GMT
+- https://export-download.canva.com/vPg78/DAHekivPg78/-1/0/0003-19ed295d15644239b7e27c4640980f5d.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T162810Z&X-Amz-Expires=13347&X-Amz-Signature=2bf3111d4ad3e09e56d26b5d43879c43d3e2663b9fc5172614292323fa08795d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2023%20Dec%202026%2020%3A10%3A37%20GMT
+- https://export-download.canva.com/vPg78/DAHekivPg78/-1/0/0004-19ed295d15644239b7e27c4640980f5d.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T000753Z&X-Amz-Expires=70581&X-Amz-Signature=617481432826505762cb008d8a4f424a8e3cedd9e7a147f8bebf988949210b25&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2023%20Dec%202026%2019%3A44%3A14%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
