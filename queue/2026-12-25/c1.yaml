@@ -1,4 +1,3 @@
-# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
 id: c1
 kind: post
 carousel: true
@@ -58,13 +57,15 @@ captions:
 
 
     #RedondoBeach #SouthBay #RealEstate'
-media_src:
-- https://export-download.canva.com/vPg78/DAHekivPg78/-1/0/0001-19ed295d15644239b7e27c4640980f5d.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T174110Z&X-Amz-Expires=7206&X-Amz-Signature=9180aaaf1e45ae2b6efe65e91a1be295ded2b4be2826f231e666b24a1c4b2c60&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2023%20Dec%202026%2019%3A41%3A16%20GMT
-- https://export-download.canva.com/vPg78/DAHekivPg78/-1/0/0002-19ed295d15644239b7e27c4640980f5d.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T034535Z&X-Amz-Expires=56249&X-Amz-Signature=5012743434c062dd25d742bf32f7dfa301ee785d1eaa6e7bca39a051700ab436&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2023%20Dec%202026%2019%3A23%3A04%20GMT
-- https://export-download.canva.com/vPg78/DAHekivPg78/-1/0/0003-19ed295d15644239b7e27c4640980f5d.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T162810Z&X-Amz-Expires=13347&X-Amz-Signature=2bf3111d4ad3e09e56d26b5d43879c43d3e2663b9fc5172614292323fa08795d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2023%20Dec%202026%2020%3A10%3A37%20GMT
-- https://export-download.canva.com/vPg78/DAHekivPg78/-1/0/0004-19ed295d15644239b7e27c4640980f5d.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T000753Z&X-Amz-Expires=70581&X-Amz-Signature=617481432826505762cb008d8a4f424a8e3cedd9e7a147f8bebf988949210b25&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2023%20Dec%202026%2019%3A44%3A14%20GMT
 status: {}
-media: {}
+media:
+  instagram: &id001
+  - queue/2026-12-25/media/c1-1.jpg
+  - queue/2026-12-25/media/c1-2.jpg
+  - queue/2026-12-25/media/c1-3.jpg
+  - queue/2026-12-25/media/c1-4.jpg
+  facebook: *id001
+  linkedin: *id001
 rendered:
   instagram:
     template: carousel
@@ -75,3 +76,7 @@ rendered:
   linkedin:
     template: carousel
     theme: canva
+schedule:
+  facebook: 2026-12-25T07:05-08:00
+  instagram: 2026-12-25T07:05-08:00
+  linkedin: 2026-12-25T07:05-08:00
