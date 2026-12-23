@@ -28,6 +28,7 @@ jobs:
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_IG_ID: ${{ secrets.META_IG_ID }}
           META_PRESTIGE_PAGE_TOKEN: ${{ secrets.META_PRESTIGE_PAGE_TOKEN }}
+          META_PRESTIGE_PAGE_ID: ${{ secrets.META_PRESTIGE_PAGE_ID }}
           META_PRESTIGE_IG_ID: ${{ secrets.META_PRESTIGE_IG_ID }}
           LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
           LINKEDIN_AUTHOR_URN: ${{ secrets.LINKEDIN_AUTHOR_URN }}

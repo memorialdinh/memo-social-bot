@@ -19,6 +19,7 @@ from .platforms.tiktok import TikTok
 DONE = {"posted", "draft_sent", "skipped", "missed"}
 MAX_PER_RUN = 8
 PRESTIGE = "instagram_prestige"   # status key for the second Instagram
+PRESTIGE_FB = "facebook_prestige"  # status key for The Prestige Luxury Group Facebook Page
 
 
 def public_url(rel: str) -> str:
@@ -115,36 +116,61 @@ def post_one(item: Item, plat: str, clients: dict) -> tuple[str, str]:
     return "skipped", f"unknown platform {plat}"
 
 
+def prestige_fb_post(item: Item, prestige: Meta) -> tuple[str, str]:
+    """Post one item to the Prestige Facebook Page. The queue often has no Facebook artwork
+    (Memo's own Page only gets reels), so the Instagram artwork is used when it's missing."""
+    cap = item.caption("facebook")
+    media = item.media_paths("facebook") or item.media_paths("instagram")
+    if not media or not all(p.exists() for p in media):
+        raise RuntimeError("media missing")
+    if item.is_carousel:
+        return "posted", prestige.fb_album(media, cap)
+    if item.kind == "story":
+        return "posted", prestige.fb_story_photo(media[0])
+    if media[0].suffix == ".mp4":
+        return "posted", prestige.fb_reel(media[0], cap)
+    return "posted", prestige.fb_photo(media[0], cap)
+
+
 def crosspost(prestige: Meta, t) -> int:
     """Memo, Dec 21 2026: "Always cross post to the_prestige_luxury_group instagram page".
-    Everything that posted to his own Instagram (posts, carousels, reels, stories) goes to
-    the Prestige Instagram too. Runs on its own: a failure here never touches the main post.
+    Dec 22 2026 ("lets connect it"): The Prestige Luxury Group Facebook Page too.
+    Everything that posted to his own Instagram (posts, carousels, reels, stories) goes to both.
+    Runs on its own: a failure here never touches the main post.
     Only posts from the last few hours are copied, so connecting it never dumps old ones."""
     n = 0
     fresh = timedelta(hours=CFG["crosspost"]["max_age_hours"])
     clients = {"meta": prestige, "linkedin": None, "tiktok": None}
+    targets = []
+    if prestige.ready_ig():
+        targets.append((PRESTIGE, lambda i: post_one(i, "instagram", clients)))
+    if CFG["crosspost"].get("facebook_page") and prestige.ready_fb():
+        targets.append((PRESTIGE_FB, lambda i: prestige_fb_post(i, prestige)))
     for item in load_items(recent_days(1, 0)):
         st = item.d["status"].get("instagram") or {}
-        cp = item.d["status"].get(PRESTIGE) or {}
-        if st.get("state") != "posted" or st.get("collab") or cp.get("state") in ("posted", "failed") or n >= MAX_PER_RUN:
+        if st.get("state") != "posted" or not st.get("at") or t - datetime.fromisoformat(st["at"]) > fresh:
             continue
-        if not st.get("at") or t - datetime.fromisoformat(st["at"]) > fresh:
-            continue
-        try:
-            state, rid = post_one(item, "instagram", clients)
-        except Exception as e:
-            tries = int(cp.get("tries", 0)) + 1
-            item.set_status(PRESTIGE, state="failed" if tries >= 3 else "retry", tries=tries,
-                            error=f"{type(e).__name__}: {e}"[:400])
-            print(f"✗ {item.id} → {PRESTIGE}: {e}")
-            continue
-        if state != "posted":
-            continue
-        item.set_status(PRESTIGE, state="posted", id=str(rid))
-        log({"at": t.isoformat(timespec="seconds"), "day": item.day, "item": item.id, "kind": item.kind,
-             "track": item.track, "platform": PRESTIGE, "result": "posted", "remote_id": rid, "detail": "cross-post"})
-        print(f"✓ {item.id} → {PRESTIGE}: {rid}")
-        n += 1
+        for key, send in targets:
+            cp = item.d["status"].get(key) or {}
+            if cp.get("state") in ("posted", "failed") or n >= MAX_PER_RUN:
+                continue
+            if key == PRESTIGE and st.get("collab"):
+                continue  # already shared there as a co-author invite
+            try:
+                state, rid = send(item)
+            except Exception as e:
+                tries = int(cp.get("tries", 0)) + 1
+                item.set_status(key, state="failed" if tries >= 3 else "retry", tries=tries,
+                                error=f"{type(e).__name__}: {e}"[:400])
+                print(f"✗ {item.id} → {key}: {e}")
+                continue
+            if state != "posted":
+                continue
+            item.set_status(key, state="posted", id=str(rid))
+            log({"at": t.isoformat(timespec="seconds"), "day": item.day, "item": item.id, "kind": item.kind,
+                 "track": item.track, "platform": key, "result": "posted", "remote_id": rid, "detail": "cross-post"})
+            print(f"✓ {item.id} → {key}: {rid}")
+            n += 1
     return n
 
 
@@ -156,6 +182,12 @@ def main():
     late = timedelta(hours=CFG["schedule"]["max_late_hours"])
     cp = CFG.get("crosspost") or {}
     prestige = Meta("META_PRESTIGE")
+    if cp.get("enabled"):
+        prestige.find_ids()
+        if prestige.lookup_error:
+            print(f"Prestige key problem: {prestige.lookup_error}")
+        elif prestige.token:
+            print(f"Prestige connected: Page {prestige.ready_fb()}, Instagram {prestige.ready_ig()} {getattr(prestige, 'names', '')}")
     direct = bool(cp.get("enabled") and prestige.ready_ig())
     # Not connected yet -> invite the account as co-author on each post instead. Never both,
     # so the same post can't show up twice on the Prestige page.
@@ -222,8 +254,8 @@ def main():
                  "track": item.track, "platform": plat, "result": state, "remote_id": rid, "detail": ""})
             print(f"✓ {item.id} → {plat}: {state} {rid}")
             done += 1
-    if direct and not a.dry_run:
-        print(f"cross-posted to @{cp['instagram']}: {crosspost(prestige, t)}")
+    if cp.get("enabled") and not a.dry_run and (direct or prestige.ready_fb()):
+        print(f"cross-posted to Prestige: {crosspost(prestige, t)}")
     print(f"done: {done} published this run")
 
 

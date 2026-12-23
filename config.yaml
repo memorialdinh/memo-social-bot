@@ -48,6 +48,7 @@ linkedin_link_in_comment: true
 crosspost:
   enabled: true
   instagram: the_prestige_luxury_group
+  facebook_page: true   # Memo, Dec 22 2026: The Prestige Luxury Group Facebook Page gets everything too
   invite_until_connected: true
   max_age_hours: 6
 

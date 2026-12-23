@@ -23,6 +23,22 @@ class Meta:
         self.page_id = env(f"{prefix}_PAGE_ID")
         self.ig_id = env(f"{prefix}_IG_ID")
         self.collab = collab
+        self.lookup_error = None
+
+    def find_ids(self) -> "Meta":
+        """With only a Page key saved, ask Meta which Page it belongs to and which Instagram
+        is linked to it. Used for the Prestige pair, so Memo only has to save one key."""
+        if self.token and not (self.page_id and self.ig_id):
+            try:
+                me = self.get("me", fields="id,name,instagram_business_account{id,username}")
+            except Exception as e:
+                self.lookup_error = f"{type(e).__name__}: {e}"[:300].replace(self.token, "***")
+                return self
+            ig = me.get("instagram_business_account") or {}
+            self.page_id = self.page_id or me.get("id")
+            self.ig_id = self.ig_id or ig.get("id")
+            self.names = (me.get("name"), ig.get("username"))
+        return self
 
     def ready_fb(self) -> bool:
         return bool(self.token and self.page_id)
