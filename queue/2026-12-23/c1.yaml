@@ -61,7 +61,20 @@ captions:
 
 
     #RealEstate #HomeBuying #CaliforniaRealEstate'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18658900021021410'
+    collab: the_prestige_luxury_group
+    at: '2026-12-23T07:07:58-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1217712014589563'
+    at: '2026-12-23T07:08:06-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7541520028291170305
+    at: '2026-12-23T07:08:09-08:00'
 media:
   instagram:
   - queue/2026-12-23/media/c1-1.jpg

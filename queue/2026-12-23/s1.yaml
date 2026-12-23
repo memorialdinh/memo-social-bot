@@ -19,7 +19,11 @@ design:
 sources:
 - https://www.dre.ca.gov/files/pdf/refbook/ref08.pdf
 - https://www.dre.ca.gov/files/pdf/escrow_info_consumers.pdf
-status: {}
+status:
+  facebook:
+    state: posted
+    id: '1206511301825936'
+    at: '2026-12-23T07:08:14-08:00'
 media:
   instagram: queue/2026-12-23/media/s1-instagram.jpg
   facebook: queue/2026-12-23/media/s1-facebook.jpg
