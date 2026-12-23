@@ -1,47 +1,47 @@
 {
-  "updated": "2026-12-22T12:02-08:00",
+  "updated": "2026-12-22T23:49-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 236,
-      "avg_rate": 0.03,
-      "avg_eng": 3.0,
+      "posts": 234,
+      "avg_rate": 0.0303,
+      "avg_eng": 3.1,
       "avg_save_rate": 0.0003,
-      "avg_share_rate": 0.0006
+      "avg_share_rate": 0.0008
     },
     "kind:post": {
-      "posts": 397,
-      "avg_rate": 0.0119,
+      "posts": 395,
+      "avg_rate": 0.012,
       "avg_eng": 1.2,
-      "avg_save_rate": 0.0001,
+      "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0026
     },
     "platform:instagram": {
-      "posts": 523,
-      "avg_rate": 0.0182,
-      "avg_eng": 1.5,
+      "posts": 524,
+      "avg_rate": 0.0183,
+      "avg_eng": 1.6,
       "avg_save_rate": 0.0002,
-      "avg_share_rate": 0.0003
+      "avg_share_rate": 0.0004
+    },
+    "platform:facebook": {
+      "posts": 228,
+      "avg_rate": 0.0044,
+      "avg_eng": 0.0,
+      "avg_save_rate": 0.0,
+      "avg_share_rate": 0.0044
     },
     "kind:story": {
-      "posts": 231,
+      "posts": 232,
       "avg_rate": 0.0173,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0003
-    },
-    "platform:facebook": {
-      "posts": 230,
-      "avg_rate": 0.0043,
-      "avg_eng": 0.0,
-      "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0043
+      "avg_share_rate": 0.0005
     },
     "kind:reel": {
       "posts": 125,
-      "avg_rate": 0.0144,
-      "avg_eng": 1.7,
+      "avg_rate": 0.0147,
+      "avg_eng": 1.9,
       "avg_save_rate": 0.0004,
-      "avg_share_rate": 0.0004
+      "avg_share_rate": 0.0006
     },
     "track:seller_education": {
       "posts": 103,
@@ -171,7 +171,7 @@
     },
     "track:local_spotlight": {
       "posts": 24,
-      "avg_rate": 0.0152,
+      "avg_rate": 0.0158,
       "avg_eng": 1.0,
       "avg_save_rate": 0.0011,
       "avg_share_rate": 0.0013
@@ -254,22 +254,22 @@
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 139,
-      "avg_rate": 0.0083,
+      "posts": 140,
+      "avg_rate": 0.0085,
       "avg_eng": 0.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0001
     },
     "theme:canva": {
-      "posts": 137,
-      "avg_rate": 0.008,
+      "posts": 138,
+      "avg_rate": 0.0081,
       "avg_eng": 0.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0
     },
     "track:laws_and_updates": {
-      "posts": 34,
-      "avg_rate": 0.0071,
+      "posts": 35,
+      "avg_rate": 0.0077,
       "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -283,17 +283,17 @@
     },
     "template:listing": {
       "posts": 3,
-      "avg_rate": 0.0216,
+      "avg_rate": 0.0211,
       "avg_eng": 1.7,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0043
+      "avg_share_rate": 0.0042
     },
     "theme:custom": {
       "posts": 5,
-      "avg_rate": 0.0239,
-      "avg_eng": 1.6,
+      "avg_rate": 0.0269,
+      "avg_eng": 1.8,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0062
+      "avg_share_rate": 0.0061
     },
     "template:offer": {
       "posts": 1,
@@ -311,7 +311,7 @@
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 3.0% vs 0.0% over the last 60 days (236 vs 16 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 3.0% vs 0.0% over the last 60 days (234 vs 16 posts).",
     "Local Spotlight gets saved the most (0.11% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.5%."
@@ -323,8 +323,8 @@
   "followers": {
     "instagram": {
       "first": 817,
-      "latest": 824,
-      "change": 7
+      "latest": 826,
+      "change": 9
     },
     "facebook": {
       "first": 217,
@@ -349,6 +349,32 @@
     },
     {
       "platform": "instagram",
+      "posted_at": "2026-12-22T15:34-08:00",
+      "kind": "story",
+      "track": "",
+      "template": "",
+      "theme": "",
+      "caption": "",
+      "saves": 0,
+      "shares": 1,
+      "rate": 0.0909,
+      "permalink": "https://www.instagram.com/stories/memotherealtor/4058093324945276004"
+    },
+    {
+      "platform": "instagram",
+      "posted_at": "2026-12-22T09:59-08:00",
+      "kind": "reel",
+      "track": "",
+      "template": "",
+      "theme": "",
+      "caption": "Winchester \ud83c\udfe1 $644,500  30720 Expedition Dr, Winchester, CA 92596 5 beds | 3 baths | 2,540 sq ft | Built 2022  Why you\u2019ll love it: \u2600\ufe0f Owned s",
+      "saves": 0,
+      "shares": 11,
+      "rate": 0.1045,
+      "permalink": "https://www.instagram.com/reel/DhQpIphTm-s/"
+    },
+    {
+      "platform": "instagram",
       "posted_at": "2026-12-18T10:21-08:00",
       "kind": "story",
       "track": "",
@@ -362,19 +388,6 @@
     },
     {
       "platform": "instagram",
-      "posted_at": "2026-12-22T09:59-08:00",
-      "kind": "reel",
-      "track": "",
-      "template": "",
-      "theme": "",
-      "caption": "Winchester \ud83c\udfe1 $644,500  30720 Expedition Dr, Winchester, CA 92596 5 beds | 3 baths | 2,540 sq ft | Built 2022  Why you\u2019ll love it: \u2600\ufe0f Owned s",
-      "saves": 0,
-      "shares": 2,
-      "rate": 0.1194,
-      "permalink": "https://www.instagram.com/reel/DhQpIphTm-s/"
-    },
-    {
-      "platform": "instagram",
       "posted_at": "2026-12-09T07:16-08:00",
       "kind": "post",
       "track": "local_spotlight",
@@ -385,19 +398,6 @@
       "shares": 0,
       "rate": 0.0541,
       "permalink": "https://www.instagram.com/p/Dgu4RgLF5Im/"
-    },
-    {
-      "platform": "instagram",
-      "posted_at": "2026-12-17T16:42-08:00",
-      "kind": "post",
-      "track": "local_spotlight",
-      "template": "carousel",
-      "theme": "custom",
-      "caption": "Take the full tour of 30720 Expedition Dr \ud83d\udc49 swipe  $644,500 | 5 bed | 3 bath | 2,540 sq ft | built 2022 Quartz island kitchen, a big upstair",
-      "saves": 0,
-      "shares": 1,
-      "rate": 0.0545,
-      "permalink": "https://www.instagram.com/p/DhEfbm6DJQF/"
     }
   ],
   "errors": []
