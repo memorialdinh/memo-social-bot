@@ -78,6 +78,10 @@ status:
     state: skipped
     detail: c3 paused (config paused_ids)
     at: '2026-12-20T17:35:52-08:00'
+  facebook:
+    state: skipped
+    detail: c3 paused (config paused_ids)
+    at: '2026-12-22T21:15:27-08:00'
 media:
   instagram: &id001
   - queue/2026-12-20/media/c3-1.jpg

@@ -75,6 +75,10 @@ status:
     state: posted
     id: urn:li:ugcPost:7540510368981221376
     at: '2026-12-20T12:16:08-08:00'
+  facebook:
+    state: missed
+    detail: more than 6:00:00 late
+    at: '2026-12-22T21:15:27-08:00'
 media:
   instagram: &id001
   - queue/2026-12-20/media/c2-1.jpg
