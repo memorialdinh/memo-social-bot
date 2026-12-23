@@ -78,7 +78,20 @@ captions:
     #RealEstate #Leadership #RealEstateAgents'
   tiktok: 'the listing appointment isn''t where you get better. the debrief is. #realestateagent #realestatecareer #newagent #realestatetips'
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18135534463831056'
+    collab: the_prestige_luxury_group
+    at: '2026-12-23T09:16:27-08:00'
+  facebook:
+    state: posted
+    id: '1864936901475061'
+    at: '2026-12-23T09:16:34-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7541552373685682176
+    at: '2026-12-23T09:16:41-08:00'
 media:
   instagram: queue/2026-12-23/media/r1-instagram.mp4
   facebook: queue/2026-12-23/media/r1-facebook.mp4
