@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-22T23:49-08:00",
+  "updated": "2026-12-23T11:43-08:00",
   "scores": {
     "track:untagged": {
-      "posts": 234,
-      "avg_rate": 0.0303,
-      "avg_eng": 3.1,
+      "posts": 229,
+      "avg_rate": 0.0308,
+      "avg_eng": 3.2,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0008
     },
     "kind:post": {
       "posts": 395,
-      "avg_rate": 0.012,
+      "avg_rate": 0.0121,
       "avg_eng": 1.2,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0026
     },
     "platform:instagram": {
-      "posts": 524,
-      "avg_rate": 0.0183,
+      "posts": 523,
+      "avg_rate": 0.0185,
       "avg_eng": 1.6,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0004
@@ -30,22 +30,15 @@
       "avg_share_rate": 0.0044
     },
     "kind:story": {
-      "posts": 232,
-      "avg_rate": 0.0173,
+      "posts": 231,
+      "avg_rate": 0.0172,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0005
     },
-    "kind:reel": {
-      "posts": 125,
-      "avg_rate": 0.0147,
-      "avg_eng": 1.9,
-      "avg_save_rate": 0.0004,
-      "avg_share_rate": 0.0006
-    },
     "track:seller_education": {
-      "posts": 103,
-      "avg_rate": 0.0035,
+      "posts": 104,
+      "avg_rate": 0.0038,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -72,22 +65,22 @@
       "avg_share_rate": 0.0
     },
     "track:agent_attraction": {
-      "posts": 35,
-      "avg_rate": 0.0031,
+      "posts": 36,
+      "avg_rate": 0.003,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "theme:graphite": {
-      "posts": 42,
-      "avg_rate": 0.0273,
+      "posts": 43,
+      "avg_rate": 0.0267,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0238
+      "avg_share_rate": 0.0233
     },
     "track:buyer_education": {
-      "posts": 125,
-      "avg_rate": 0.0041,
+      "posts": 127,
+      "avg_rate": 0.005,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -101,7 +94,7 @@
     },
     "template:stat": {
       "posts": 45,
-      "avg_rate": 0.0251,
+      "avg_rate": 0.0276,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0222
@@ -119,6 +112,13 @@
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
+    },
+    "kind:reel": {
+      "posts": 125,
+      "avg_rate": 0.0155,
+      "avg_eng": 2.0,
+      "avg_save_rate": 0.0004,
+      "avg_share_rate": 0.0006
     },
     "track:community": {
       "posts": 16,
@@ -178,14 +178,14 @@
     },
     "theme:carbon": {
       "posts": 34,
-      "avg_rate": 0.0031,
-      "avg_eng": 0.1,
+      "avg_rate": 0.0064,
+      "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "theme:slate": {
-      "posts": 36,
-      "avg_rate": 0.0019,
+      "posts": 37,
+      "avg_rate": 0.0018,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -226,8 +226,8 @@
       "avg_share_rate": 0.0
     },
     "template:spotlight": {
-      "posts": 22,
-      "avg_rate": 0.0023,
+      "posts": 23,
+      "avg_rate": 0.0022,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -247,22 +247,22 @@
       "avg_share_rate": 0.0
     },
     "template:explainer": {
-      "posts": 35,
-      "avg_rate": 0.0031,
+      "posts": 36,
+      "avg_rate": 0.003,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "template:carousel": {
-      "posts": 140,
-      "avg_rate": 0.0085,
+      "posts": 142,
+      "avg_rate": 0.0086,
       "avg_eng": 0.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0001
     },
     "theme:canva": {
-      "posts": 138,
-      "avg_rate": 0.0081,
+      "posts": 140,
+      "avg_rate": 0.0083,
       "avg_eng": 0.4,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0
@@ -283,17 +283,17 @@
     },
     "template:listing": {
       "posts": 3,
-      "avg_rate": 0.0211,
+      "avg_rate": 0.0208,
       "avg_eng": 1.7,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0042
     },
     "theme:custom": {
       "posts": 5,
-      "avg_rate": 0.0269,
+      "avg_rate": 0.0265,
       "avg_eng": 1.8,
       "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0061
+      "avg_share_rate": 0.006
     },
     "template:offer": {
       "posts": 1,
@@ -311,20 +311,20 @@
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 3.0% vs 0.0% over the last 60 days (234 vs 16 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 3.1% vs 0.0% over the last 60 days (229 vs 16 posts).",
     "Local Spotlight gets saved the most (0.11% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
-    "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.5%."
+    "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 2.8%."
   ],
   "tips": [
-    "Best-performing look: graphite (2.7%). Weakest: aurum (0.2%).",
+    "Best-performing look: graphite (2.7%). Weakest: slate (0.2%).",
     "Not enough data yet to judge: template:listing, template:offer (fewer than 4 posts each). Keep writing them so they can be measured."
   ],
   "followers": {
     "instagram": {
       "first": 817,
-      "latest": 826,
-      "change": 9
+      "latest": 828,
+      "change": 11
     },
     "facebook": {
       "first": 217,
@@ -349,6 +349,19 @@
     },
     {
       "platform": "instagram",
+      "posted_at": "2026-12-22T09:59-08:00",
+      "kind": "reel",
+      "track": "",
+      "template": "",
+      "theme": "",
+      "caption": "Winchester \ud83c\udfe1 $644,500  30720 Expedition Dr, Winchester, CA 92596 5 beds | 3 baths | 2,540 sq ft | Built 2022  Why you\u2019ll love it: \u2600\ufe0f Owned s",
+      "saves": 0,
+      "shares": 14,
+      "rate": 0.1082,
+      "permalink": "https://www.instagram.com/reel/DhQpIphTm-s/"
+    },
+    {
+      "platform": "instagram",
       "posted_at": "2026-12-22T15:34-08:00",
       "kind": "story",
       "track": "",
@@ -357,21 +370,8 @@
       "caption": "",
       "saves": 0,
       "shares": 1,
-      "rate": 0.0909,
+      "rate": 0.1,
       "permalink": "https://www.instagram.com/stories/memotherealtor/4058093324945276004"
-    },
-    {
-      "platform": "instagram",
-      "posted_at": "2026-12-22T09:59-08:00",
-      "kind": "reel",
-      "track": "",
-      "template": "",
-      "theme": "",
-      "caption": "Winchester \ud83c\udfe1 $644,500  30720 Expedition Dr, Winchester, CA 92596 5 beds | 3 baths | 2,540 sq ft | Built 2022  Why you\u2019ll love it: \u2600\ufe0f Owned s",
-      "saves": 0,
-      "shares": 11,
-      "rate": 0.1045,
-      "permalink": "https://www.instagram.com/reel/DhQpIphTm-s/"
     },
     {
       "platform": "instagram",
