@@ -1,7 +1,8 @@
 id: s1
 kind: story
 track: motivation
-topic: 'Quote story for Christmas Eve, the week''s one quote, that closing day is the shortest day you will spend in the house. The week plan''s planned line was "Clarity is not a feeling. It is a number you can repeat out loud." and it was SWAPPED after checking the queue rather than posts.csv: stories carry no caption so bot.seen cannot see them, and a queue sweep of every quote ever written found the number-and-readiness register has run six times in eight weeks, including Oct 26 "You don''t need to feel ready. You need to know your numbers.", Nov 3 twice "You don''t need a bigger budget. You need the real number.", Nov 26 "Thank you for trusting me with your numbers this year.", Dec 3 "You don''t need to feel ready. You need your number." and Dec 13 "Approval tells you the ceiling. Your life tells you the number." The planned line is a near-verbatim repeat of Dec 3, three weeks earlier, and of Oct 26. This replacement is in a register none of the eleven prior quotes used, the transaction being the small part and living there the large part, which also suits Christmas Eve and speaks to past clients and the sphere rather than only to buyers. Keyword scans clean on clarity, know your number and say it out loud. No figure, no urgency, no promise about anyone''s outcome, no hype, no manifest or grind language, and deliberately no family framing on the graphic because Fair Housing proxies are the one thing a holiday card is most likely to slip on. The CTA is pushed into the new year so the card does not read as an ask on a holiday; BUYER rather than VALUE because Dec 24 c1 is already the home-value offer post and the brief bars repeating a carousel''s topic in that day''s story. PLAN was considered and rejected: it is in validate.py''s keyword allowlist but has NO handler in the engagement bot''s config, so a DM to it would go unanswered'
+topic: 'Quote story for Christmas Eve, the week''s one quote, that closing day is the shortest day you will spend in the house. The week plan''s planned line was "Clarity is not a feeling. It is a number you can repeat out loud." and it was SWAPPED after checking the queue rather than posts.csv: stories carry no caption so bot.seen cannot see them, and a queue sweep of every quote ever written found the number-and-readiness register has run six times in eight weeks, including Oct 26 "You don''t need to feel ready. You need to know your numbers.", Nov 3 twice "You don''t need a bigger budget. You need the real number.", Nov 26 "Thank you for trusting me with your numbers this year.", Dec 3 "You don''t need to feel ready. You need your number." and Dec 13 "Approval tells you the ceiling. Your life tells you the number." The planned line is a near-verbatim repeat of Dec 3, three weeks earlier, and of Oct 26. This replacement is in a register none of the eleven prior quotes used, the transaction
+  being the small part and living there the large part, which also suits Christmas Eve and speaks to past clients and the sphere rather than only to buyers. Keyword scans clean on clarity, know your number and say it out loud. No figure, no urgency, no promise about anyone''s outcome, no hype, no manifest or grind language, and deliberately no family framing on the graphic because Fair Housing proxies are the one thing a holiday card is most likely to slip on. The CTA is pushed into the new year so the card does not read as an ask on a holiday; BUYER rather than VALUE because Dec 24 c1 is already the home-value offer post and the brief bars repeating a carousel''s topic in that day''s story. PLAN was considered and rejected: it is in validate.py''s keyword allowlist but has NO handler in the engagement bot''s config, so a DM to it would go unanswered'
 time: auto
 approved: true
 design:
@@ -11,3 +12,15 @@ design:
   subhead: The keys are a start, not a finish line.
   cta: DM 'BUYER' in the new year
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-24/media/s1-instagram.jpg
+schedule:
+  instagram: 2026-12-24T07:05-08:00
+rendered:
+  instagram:
+    theme: goldrush
+    deco: glow
+    side: right
+    center: true
+    template: quote
