@@ -86,7 +86,20 @@ captions:
 sources:
 - https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf
 - https://www.lavote.gov/home/recorder/property-document-recording/recording-requirements
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18451077340178251'
+    collab: the_prestige_luxury_group
+    at: '2026-12-24T09:15:59-08:00'
+  facebook:
+    state: posted
+    id: '4152843598354828'
+    at: '2026-12-24T09:16:11-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7541914664729812992
+    at: '2026-12-24T09:16:18-08:00'
 media:
   instagram: queue/2026-12-24/media/r1-instagram.mp4
   facebook: queue/2026-12-24/media/r1-facebook.mp4
