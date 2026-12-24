@@ -2,13 +2,25 @@
   "meta": {
     "note": "add META_APP_ID + META_APP_SECRET secrets to enable expiry checks"
   },
+  "meta_live": {
+    "works": true,
+    "page": "Memotherealtor",
+    "instagram": "memotherealtor",
+    "instagram_can_publish": true
+  },
+  "meta_prestige_live": {
+    "works": true,
+    "page": "The Prestige Luxury Group",
+    "instagram": "the_prestige_luxury_group",
+    "instagram_can_publish": true
+  },
   "linkedin": {
     "active": true,
     "posts_as": "Memorial (Memo) Dinh",
     "urn": "urn:li:person:f5n2eM2ecy",
-    "days_left": 60,
+    "days_left": 58,
     "estimated": true
   },
   "problems": [],
-  "checked": "2026-12-22T01:23+00:00"
+  "checked": "2026-12-24T21:14+00:00"
 }
