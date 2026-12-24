@@ -26,7 +26,8 @@ largest deal ~$2.6M, 35+ agents mentored.
 - **Photos come from Unsplash and are always credited.** Add `photo: <key>` from `assets/photos.yaml` to a slide; "Photo: Name / Unsplash"
   prints on the graphic, and the same credit goes in the caption. Only photos marked "Free to use under the Unsplash License", never
   Unsplash+. To add one, add its id and photographer to that file. Never caption a photo as a city its photographer doesn't name.
-  Without the `UNSPLASH_ACCESS_KEY` secret the line art is used.
+  How to add one is explained at the top of that file; no key is needed (Unsplash's API rules don't fit finished graphics, so don't use the API).
+  Use photos on covers and reels where one truly fits; line art everywhere else.
 - **Memes: `m1.yaml`.** When a day has `m1.yaml`, it IS that day's third feed item: write no `r1` that day, and leave `m1` alone.
   Already made: Dec 26, 28, 30, Jan 2, 5, 8. Make new ones with `bot/cards.py meme()` (layouts: receipt, pie, bars, translator, thread, alerts).
   Original jokes only, about the process and never about people or places.

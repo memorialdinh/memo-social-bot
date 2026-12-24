@@ -150,10 +150,15 @@ def ground(w, h, th, deco, variant, photo=None):
         return background(w, h, th, deco, variant), None
     im = ImageOps.fit(Image.open(f).convert("RGB"), (w, h), Image.LANCZOS).convert("RGBA")
     ramp = Image.new("L", (1, h))
-    ramp.putdata([int(255 * (0.55 * max(0, 1 - y / (h * 0.2)) + 0.94 * min(1, max(0, (y / h - 0.34) / 0.3))))
+    tall = h > w * 1.4
+    t1, t2 = (0.165, 0.27) if tall else (0.13, 0.235)     # solid behind the logo, then fades into the photo
+    b1, b2, top_a = (0.27, 0.50, 0.45) if tall else (0.36, 0.62, 0.0)
+    clamp = lambda v: min(1.0, max(0.0, v))
+    ramp.putdata([int(255 * max(0.9 * clamp((t2 - y / h) / (t2 - t1)),
+                                top_a + (0.94 - top_a) * clamp((y / h - b1) / (b2 - b1)) if y / h > b1 else top_a * clamp((y / h - t1) / 0.1)))
                   for y in range(h)])
     im.paste(Image.new("RGBA", (w, h), (10, 10, 10, 255)), (0, 0), ramp.resize((w, h)))
-    return im, f'Photo: {info.get("by", "")} / Unsplash'
+    return im, f'{"Stock photo" if info.get("stock") else "Photo"}: {info.get("by", "")} / Unsplash'
 
 
 def frame(im, th, n=None, total=None, credit=None, fine=None, top=64, bottom=56):

@@ -1,37 +1,80 @@
-# Unsplash photo library for the bot (Memo, Dec 24 2026: use Unsplash photos and credit them).
-# Only photos marked "Free to use under the Unsplash License" - never Unsplash+ ones.
-# tools/fetch_photos.py downloads each one to assets/photos/<key>.jpg in the Prepare run.
-# The credit "Photo: <by> / Unsplash" is printed on every graphic automatically.
-# place: only what the photographer states. Leave it out when unknown, and never caption
-# a photo as a city it isn't confirmed to be.
-queenmary:   {id: rggfJ3tZrdQ, by: Bradley Pisney, place: Long Beach}
-lb_marina:   {id: HY2mqOwbGco, by: Ameer Basheer, place: Long Beach}
-lb_aerial:   {id: Gcv031AQUF0, by: Ameer Basheer}
-harbor:      {id: JrOkDyle2rM, by: Alan Jiang}
-dock:        {id: HaRnSW-jqVw, by: Alan Jiang}
-lighthouse:  {id: DBLRp1w6jq4, by: Katie Mukhina}
-skyline:     {id: RDpYzo5DfQA, by: Levan Badzgaradze}
-palms:       {id: vce8Snw_UJQ, by: Pouyan Nahed}
-mb_pier:     {id: X4Dv9ftAhvQ, by: Chris Saran, place: Manhattan Beach}
-mb_sunset:   {id: ZuLQbR3-BUk, by: Chris Saran, place: Manhattan Beach}
-mb_under:    {id: 6IBUKnACCIo, by: Fallon Michael, place: Manhattan Beach}
-rb_sunset:   {id: HZkGsjauVzs, by: Hester Qiang, place: Redondo Beach}
-hb_waves:    {id: mg3kg1q7vdY, by: Marion Michele, place: Hermosa Beach}
-keys:        {id: bqUZEAeWuok, by: Jakub Żerdzicki}
-keys_stairs: {id: V7Q94jc04wQ, by: Jakub Żerdzicki}
-mini_houses: {id: t0CRdNl_mTg, by: Jakub Żerdzicki}
-wallet:      {id: kGE6fLbfKys, by: Jakub Żerdzicki}
-signing:     {id: Qzq00OKwZ98, by: Stefan Vibes}
-house_white: {id: dAvFTeKneyk, by: ubeyonroad, place: Los Angeles}
-house_tan:   {id: nbf9DiDvLeU, by: ubeyonroad, place: Los Angeles}
-coffee:      {id: Ic8RmXGyfNc, by: Nathan Dumlao}
-tacos:       {id: _j4S4V2C8ew, by: Frankie Lopez}
-ramen:       {id: jOFGlU-vpY8, by: Max Oh}
-pancakes:    {id: 09FcOqmi8R0, by: Luke Pennystan}
-dog_startled: {id: -DBYgexx_TU, by: Amie Barron}
-dog_disguise: {id: wOHH-NUTvVc, by: Braydon Anderson}
-dog_window:  {id: qh1w4AqRfvk, by: Nikola Johnny Mirkovic}
-cat_ornery:  {id: SH1bb_6KQeg, by: Steven Van Elk}
-cat_grumpy:  {id: r4skTwMLWqQ, by: Alex 0101}
-cat_stare:   {id: bz_AvHqpPIA, by: Lukasz Szmigiel}
-squirrel:    {id: 3BJxYUPl7Jk, by: lucas Favre}
+# Unsplash photos for the bot's graphics (free Unsplash License, never Unsplash+). Credits come from theprestige-site
+# generator/photos.py and events.py, where each photo page was checked. The credit prints on every graphic automatically.
+# place = what the photographer names. stock: true = no place named, so it prints "Stock photo" and is never captioned as a local spot.
+# To add one: find its credit and "photo-..." id, run the "Fetch photos" action in theprestige-site, save it here as assets/photos/<key>.jpg.
+lb_canal:
+  id: photo-1677104643153-5c9d55bcadd1
+  by: Daniel Stiel
+  place: Long Beach
+lb_sunset:
+  id: photo-1604725333736-1f962a6218d0
+  by: Levan Badzgaradze
+  place: Long Beach
+lb_naples:
+  id: photo-1549998551-5e411816083b
+  by: Ameer Basheer
+  place: Naples, Long Beach
+lb_aerial:
+  id: photo-1602904334518-590316d928d0
+  by: Arthur Reeder
+  place: Long Beach
+lb_palms:
+  id: photo-1562800677-0188def479a1
+  by: Jeanine Lum
+  place: Long Beach
+rb_shore:
+  id: photo-1583876225694-17dd1c814917
+  by: ON MY BLUE JEANS
+  place: Redondo Beach
+rb_aerial:
+  id: photo-1501820548400-ea92fc153b55
+  by: Paul Hanaoka
+  place: Redondo Beach
+rb_street:
+  id: photo-1499310226026-b9d598980b90
+  by: Paul Hanaoka
+  place: South Redondo Beach
+rb_homes:
+  id: photo-1499310392581-322cec0355a6
+  by: Paul Hanaoka
+  place: South Redondo Beach
+torrance_beach:
+  id: photo-1749324214365-7cff06403e88
+  by: Andrea Yoder
+  place: Torrance Beach
+mb_pier:
+  id: photo-1699910969416-4b2f9cdd9b37
+  by: Curtis Hystad
+  place: Manhattan Beach Pier
+es_street:
+  id: photo-1650476569569-165e89053bc7
+  by: Chase Yi
+  place: El Segundo
+es_beach:
+  id: photo-1532450186792-184793eb1101
+  by: Vanessa Dyste
+  place: El Segundo
+oc_street:
+  id: photo-1647893923196-b4df742477a4
+  by: Jeffrey Clayton
+  place: Corona del Mar, Newport Beach
+la_skyline:
+  id: photo-1697510362381-72fe1d682693
+  by: Nikhil Mistry
+  place: Los Angeles
+fireworks:
+  id: photo-1736188550533-2dfdee966ade
+  by: Mauricio Krupka
+  stock: true
+market:
+  id: photo-1591586116988-62fe65164f8d
+  by: Shelley Pauls
+  stock: true
+lights:
+  id: photo-1671202101063-a1c52c035df1
+  by: Bryan Dickerson
+  stock: true
+string_lights:
+  id: photo-1532722459371-5ceb594d5e1c
+  by: Clint McKoy
+  stock: true

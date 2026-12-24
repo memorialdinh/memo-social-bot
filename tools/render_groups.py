@@ -18,7 +18,7 @@ caps = []
 for p in yaml.safe_load(open(sys.argv[1], encoding="utf-8")):
     name = f"{p['day']}-{p['group']}-{p['slot']}"
     keys = [k for k in [p.get("photo")] + [s.get("photo") for s in p.get("slides", [])] if k and photo_info(k)[0]]
-    credit = "".join(f"\n\nPhoto: {photo_info(k)[1]['by']} / Unsplash" for k in dict.fromkeys(keys))
+    credit = "".join(f"\n\n{'Stock photo' if photo_info(k)[1].get('stock') else 'Photo'}: {photo_info(k)[1]['by']} / Unsplash" for k in dict.fromkeys(keys))
     caps.append(f"## {name}\n{p['caption']}{credit}\n")
     if new_only and (not keys or name in done):
         continue

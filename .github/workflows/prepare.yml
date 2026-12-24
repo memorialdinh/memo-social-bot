@@ -3,7 +3,7 @@
 name: Prepare content
 on:
   push:
-    paths: ["queue/**/*.yaml", "config.yaml", "assets/photos.yaml"]
+    paths: ["queue/**/*.yaml", "config.yaml"]
   schedule:
     - cron: "17 3 * * *"        # ~8:17 PM Pacific
   workflow_dispatch:
@@ -22,9 +22,6 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Download carousel slides
         run: python tools/fetch_media.py
-      - name: Download Unsplash photos
-        env: { UNSPLASH_ACCESS_KEY: "${{ secrets.UNSPLASH_ACCESS_KEY }}" }
-        run: python tools/fetch_photos.py
       - name: Redo group posts whose photo just arrived
         run: for f in groups/*.yaml; do python tools/render_groups.py "$f" --new-photos; done
       - name: Check compliance
