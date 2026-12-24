@@ -35,6 +35,29 @@ def main():
     elif tok:
         out["meta"] = {"note": "add META_APP_ID + META_APP_SECRET secrets to enable expiry checks"}
 
+    # Dec 24 2026: ask Meta directly whether each Page key still works. Read-only, posts nothing.
+    # A changed Facebook password kills these keys, and nothing else here would notice.
+    from .platforms.meta import Meta
+    for prefix, label in (("META", "Memo the Realtor"), ("META_PRESTIGE", "The Prestige Luxury Group")):
+        m = Meta(prefix)
+        if not m.token:
+            continue
+        key = prefix.lower() + "_live"
+        try:
+            me = m.get("me", fields="id,name,instagram_business_account{id,username}")
+            ig = me.get("instagram_business_account") or {}
+            out[key] = {"works": True, "page": me.get("name"), "instagram": ig.get("username")}
+            if ig.get("id"):
+                m.ig_id = ig["id"]
+                m.ig_publishing_quota()   # needs the Instagram publishing permission
+                out[key]["instagram_can_publish"] = True
+            else:
+                problems.append(f"{label}: no Instagram is linked to this Facebook key.")
+        except Exception as e:
+            msg = str(e).replace(m.token, "***")[:250]
+            out[key] = {"works": False, "error": msg}
+            problems.append(f"{label} Facebook/Instagram key is not working ({msg[:120]}). It needs a new {prefix}_PAGE_TOKEN.")
+
     lt = env("LINKEDIN_TOKEN")
     if lt and env("LINKEDIN_CLIENT_ID") and env("LINKEDIN_CLIENT_SECRET"):
         try:
