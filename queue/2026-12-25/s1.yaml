@@ -1,23 +1,8 @@
 id: s1
 kind: story
 track: community
-topic: 'Explainer story on a mortgage recast: a lump sum goes against principal and the servicer recalculates
-  the payment over what is left of the term, so the payment drops while the rate and the payoff date stay,
-  and it is not a refinance because the existing loan is not replaced. Mentor''s planned Fri Dec 25 s1
-  row, the sphere and past-client row the week plan says must not be cut, and the right question for the
-  week a year-end bonus lands. bot.seen clean at 16 percent with unrelated nearest captions; --terms zero
-  on recast, re-amortiz, reamortiz, amortiz, lump sum and extra toward principal; --terms servicer found
-  only the Dec 19 federal loss-mitigation rule, a different subject. The one sourced fact is the definition
-  of a refinancing in CFPB''s published Regulation Z, 12 CFR 1026.20(a), that a refinancing occurs when
-  an existing obligation is satisfied and replaced by a new obligation undertaken by the same consumer;
-  stored copy retrieved 2026-12-23 06:47 UTC, disclosed in the market note. No government source describes
-  recasting a performing loan at all: consumerfinance.gov, hud.gov, fhfa.gov, va.gov, ftc.gov, fdic.gov,
-  federalreserve.gov, occ.gov and treasury.gov were all searched and returned only lender and personal-finance
-  pages, which the brief does not count, so the recast mechanic itself is stated definitionally and carries
-  no figure, no fee amount, no percentage, no eligibility claim, no servicer or lender named and no claim
-  about anyone''s loan. The graphic says on its face that not every loan or servicer allows it and that
-  there is usually a fee. Lending topic on a story, and stories carry no caption, so the qualifier and
-  the source ride the subhead per playbook section 5 and rule 13, never the explain field'
+topic: 'Explainer story on a mortgage recast: a lump sum goes against principal and the servicer recalculates the payment over what is left of the term, so the payment drops while the rate and the payoff date stay, and it is not a refinance because the existing loan is not replaced. Mentor''s planned Fri Dec 25 s1 row, the sphere and past-client row the week plan says must not be cut, and the right question for the week a year-end bonus lands. bot.seen clean at 16 percent with unrelated nearest captions; --terms zero on recast, re-amortiz, reamortiz, amortiz, lump sum and extra toward principal; --terms servicer found only the Dec 19 federal loss-mitigation rule, a different subject. The one sourced fact is the definition of a refinancing in CFPB''s published Regulation Z, 12 CFR 1026.20(a), that a refinancing occurs when an existing obligation is satisfied and replaced by a new obligation undertaken by the same consumer; stored copy retrieved 2026-12-23 06:47 UTC, disclosed in the market
+  note. No government source describes recasting a performing loan at all: consumerfinance.gov, hud.gov, fhfa.gov, va.gov, ftc.gov, fdic.gov, federalreserve.gov, occ.gov and treasury.gov were all searched and returned only lender and personal-finance pages, which the brief does not count, so the recast mechanic itself is stated definitionally and carries no figure, no fee amount, no percentage, no eligibility claim, no servicer or lender named and no claim about anyone''s loan. The graphic says on its face that not every loan or servicer allows it and that there is usually a fee. Lending topic on a story, and stories carry no caption, so the qualifier and the source ride the subhead per playbook section 5 and rule 13, never the explain field'
 time: auto
 approved: true
 design:
@@ -27,12 +12,29 @@ design:
   subhead: 'General information, not lending advice. Source: CFPB, Reg Z 1026.20.'
   term: Mortgage recast
   pos: noun · loan servicing
-  definition: A lump sum goes against the principal, then the servicer re-figures the payment over what's
-    left of the term.
-  why: 'CFPB defines a refinance as the old loan being satisfied and replaced. A recast doesn''t do that:
-    same loan, same rate, same payoff date.'
-  example: Not every loan or servicer allows it, and there is usually a fee. Ask yours before you send
-    the money.
+  definition: A lump sum goes against the principal, then the servicer re-figures the payment over what's left of the term.
+  why: 'CFPB defines a refinance as the old loan being satisfied and replaced. A recast doesn''t do that: same loan, same rate, same payoff date.'
+  example: Not every loan or servicer allows it, and there is usually a fee. Ask yours before you send the money.
   cta: DM 'BUYER' with your questions
 sources:
 - https://www.consumerfinance.gov/rules-policy/regulations/1026/20/
+status: {}
+media:
+  instagram: queue/2026-12-25/media/s1-instagram.jpg
+  facebook: queue/2026-12-25/media/s1-facebook.jpg
+schedule:
+  facebook: 2026-12-25T07:06-08:00
+  instagram: 2026-12-25T07:10-08:00
+rendered:
+  instagram:
+    theme: carbon
+    deco: rules
+    side: right
+    center: false
+    template: explainer
+  facebook:
+    theme: goldrush
+    deco: beam
+    side: left
+    center: false
+    template: explainer
