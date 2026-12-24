@@ -151,8 +151,8 @@ def ground(w, h, th, deco, variant, photo=None):
     im = ImageOps.fit(Image.open(f).convert("RGB"), (w, h), Image.LANCZOS).convert("RGBA")
     ramp = Image.new("L", (1, h))
     tall = h > w * 1.4
-    t1, t2 = (0.165, 0.27) if tall else (0.13, 0.235)     # solid behind the logo, then fades into the photo
-    b1, b2, top_a = (0.27, 0.50, 0.45) if tall else (0.36, 0.62, 0.0)
+    t1, t2 = (0.15, 0.225) if tall else (0.13, 0.235)     # solid behind the logo, then fades into the photo
+    b1, b2, top_a = (0.29, 0.56, 0.12) if tall else (0.36, 0.62, 0.0)
     clamp = lambda v: min(1.0, max(0.0, v))
     ramp.putdata([int(255 * max(0.9 * clamp((t2 - y / h) / (t2 - t1)),
                                 top_a + (0.94 - top_a) * clamp((y / h - b1) / (b2 - b1)) if y / h > b1 else top_a * clamp((y / h - t1) / 0.1)))
