@@ -1,0 +1,66 @@
+id: m1
+kind: post
+track: humor
+topic: 'Meme (logo only, original layout): What buyers do at an open house'
+time: '18:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: What buyers do at an open house
+  template_note: Finished meme graphic made Dec 24 2026 by bot/cards.py. Do not re-render.
+meme:
+  layout: pie
+  theme: ivory
+  title: What buyers do at an *open house*
+  rows:
+  - - Mentally placing the couch
+    - 72
+  - - Opening every closet
+    - 20
+  - - Asking about the roof
+    - 8
+captions:
+  default: 'What buyers do at an open house.
+
+
+    Totally scientific. I counted zero people.
+
+
+    Which slice are you?
+
+
+    Send this to the person who opens every closet.
+
+
+    #LongBeachRealEstate #SouthBayHomes #RealEstateHumor #HomeBuying #RealtorLife'
+  linkedin: 'What buyers do at an open house.
+
+
+    Totally scientific. I counted zero people.
+
+
+    Agents: what did I leave off the chart?
+
+
+    #RealEstate #RealEstateHumor #HomeBuying'
+status: {}
+media:
+  instagram: queue/2026-12-30/media/m1.jpg
+  facebook: queue/2026-12-30/media/m1.jpg
+  linkedin: queue/2026-12-30/media/m1.jpg
+rendered:
+  instagram:
+    template: meme
+    theme: ivory
+    side: left
+  facebook:
+    template: meme
+    theme: ivory
+    side: left
+  linkedin:
+    template: meme
+    theme: ivory
+    side: left

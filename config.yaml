@@ -33,7 +33,7 @@ platforms:
   # (the Instagram text). Nov 2-8: 36 rows, 5 total reach, 0 engagements.
   facebook:  { enabled: true }
   linkedin:  { enabled: true }
-  tiktok:    { enabled: false, mode: inbox }  # OFF (Memo, Nov 20 2026: skip TikTok). inbox = lands in your TikTok drafts, you tap Post
+  tiktok:    { enabled: true, mode: inbox }  # back ON (Memo, Dec 24 2026; off since Nov 20). inbox = lands in your TikTok drafts, you tap Post. Needs the TIKTOK_* secrets (SETUP.md step 5)
 
 # Memo, Dec 18 2026 ("do it"): LinkedIn test - the website link leaves the caption and goes
 # in the first comment, posted by the bot right after the post. LinkedIn shows posts with
@@ -50,6 +50,7 @@ crosspost:
   instagram: the_prestige_luxury_group
   facebook_page: true   # Memo, Dec 22 2026: The Prestige Luxury Group Facebook Page gets everything too
   linkedin_page: true   # Memo, Dec 24 2026: the Prestige LinkedIn company page too, via Buffer (needs BUFFER_API_KEY)
+  logo_only: true       # Memo, Dec 24 2026: Prestige pages get logo-first artwork, no headshot
   invite_until_connected: true
   max_age_hours: 6
 

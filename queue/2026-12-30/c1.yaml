@@ -59,6 +59,8 @@ media:
   instagram: queue/2026-12-30/media/c1-instagram.jpg
   linkedin: queue/2026-12-30/media/c1-linkedin.jpg
   facebook: queue/2026-12-30/media/c1-instagram.jpg
+  prestige:
+  - queue/2026-12-30/media/c1-prestige-1.jpg
 rendered:
   instagram:
     template: offer
@@ -73,3 +75,7 @@ rendered:
     theme: site
     side: left
 schedule: {}
+prestige_slides:
+- headline: Buying your *first home?*
+  body: 'Budget, loan, down payment help, keys. The whole order on one page: theprestige.luxe/first-time-home-buyers'
+  motif: key

@@ -23,6 +23,7 @@ jobs:
       - name: Download carousel slides
         run: python tools/fetch_media.py
       - name: Download Unsplash photos
+        env: { UNSPLASH_ACCESS_KEY: "${{ secrets.UNSPLASH_ACCESS_KEY }}" }
         run: python tools/fetch_photos.py
       - name: Check compliance
         run: python -m bot.validate

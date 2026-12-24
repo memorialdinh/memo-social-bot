@@ -69,6 +69,11 @@ media:
   - queue/2026-12-26/media/c2-4.jpg
   facebook: *id001
   linkedin: *id001
+  prestige:
+  - queue/2026-12-26/media/c2-prestige-1.jpg
+  - queue/2026-12-26/media/c2-prestige-2.jpg
+  - queue/2026-12-26/media/c2-prestige-3.jpg
+  - queue/2026-12-26/media/c2-prestige-4.jpg
 rendered:
   instagram:
     template: carousel
@@ -83,3 +88,19 @@ schedule:
   facebook: 2026-12-26T12:05-08:00
   instagram: 2026-12-26T12:05-08:00
   linkedin: 2026-12-26T12:05-08:00
+prestige_slides:
+- headline: 'FHA in LA & OC: *$1,283,100*'
+  body: The new one-unit limit for 2027.
+  motif: house
+  source: HUD.gov, FHA 2027 loan limits
+- headline: What changes *Jan 1, 2027*
+  body: Up from $1,249,125 in 2026. It applies to FHA case numbers assigned on or after Jan 1, 2027.
+  motif: paper
+  source: HUD.gov, FHA 2027 loan limits
+- headline: Buying *2 to 4 units?*
+  body: '2 units: $1,642,875. 3 units: $1,985,850. 4 units: $2,468,025.'
+  motif: building
+  source: HUD.gov, FHA 2027 loan limits
+- headline: A limit is *not an approval.*
+  body: Your lender decides what you qualify for. Comment RATES for your price range. Not a commitment to lend.
+  motif: chat

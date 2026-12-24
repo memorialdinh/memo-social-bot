@@ -834,10 +834,12 @@ def _layout(item: Item, platform: str, w: int, h: int, variant: int, video: bool
     # ── footer: medallion + next-step CTA + name ──
     footer_bottom = h - (300 if tall else 64)
     hs = 250 if tall else 196
-    med = medallion(pick_headshot(item, platform), hs, th)
-    col_w = inner - hs - 40
+    # Memo, Dec 24 2026: the Prestige pages are logo-first, no headshot
+    logo_only = platform == "prestige"
+    med = Image.new("RGBA", (hs, 10), (0, 0, 0, 0)) if logo_only else medallion(pick_headshot(item, platform), hs, th)
+    col_w = inner if logo_only else inner - hs - 40
     side_right = st["side_right"]
-    col_x = m if side_right else m + hs + 40
+    col_x = m if side_right or logo_only else m + hs + 40
     med_x = m + inner - hs if side_right else m
 
     lbl = caps("Your next step", font("body", "SemiBold", 19 if tall else 16), th.muted, 5)
@@ -1553,6 +1555,22 @@ def _stamp(item: Item, plat: str):
 
 
 def render_item(item: Item, force: bool = False) -> list[str]:
+    from .cards import prestige_media
+    extra = prestige_media(item, force)
+    return extra + _render_item(item, force)
+
+
+def _render_targets(item: Item) -> list[str]:
+    """His platforms, plus a logo-only version for the two Prestige pages (skipped when the
+    item has its own prestige_slides, or is a finished graphic nobody should re-render)."""
+    out = item.platforms()
+    if ((CFG.get("crosspost") or {}).get("logo_only") and "instagram" in out and not item.d.get("prestige_slides")
+            and not (item.d.get("design") or {}).get("template_note")):
+        out = out + ["prestige"]
+    return out
+
+
+def _render_item(item: Item, force: bool = False) -> list[str]:
     if item.is_carousel:
         # Slides come finished from Canva (tools/fetch_media.py downloads them); the
         # only thing made here is the reel version of them (bot/carousel_reel.py).
@@ -1562,7 +1580,7 @@ def render_item(item: Item, force: bool = False) -> list[str]:
     made = []
     changed = False
     mdir = item.path.parent / "media"
-    for i, plat in enumerate(item.platforms()):
+    for i, plat in enumerate(_render_targets(item)):
         existing = item.media_path(plat)
         if existing and existing.exists() and not force:
             if plat not in (item.d.get("rendered") or {}):

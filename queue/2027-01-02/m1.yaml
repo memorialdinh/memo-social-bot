@@ -1,0 +1,74 @@
+id: m1
+kind: post
+track: humor
+topic: 'Meme (logo only, original layout): One “quick trip” after closing'
+time: '18:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: One “quick trip” after closing
+  template_note: Finished meme graphic made Dec 24 2026 by bot/cards.py. Do not re-render.
+meme:
+  layout: receipt
+  title: One “quick trip” *after closing*
+  rows:
+  - - Doormat
+    - $24
+  - - Plunger (urgent)
+    - $18
+  - - 4 paint samples, all white
+    - $31
+  - - A different white
+    - $9
+  - - Plant (will not survive)
+    - $45
+  - - Tape measure No. 3
+    - $14
+  total:
+  - CAME IN FOR
+  - LIGHT BULBS
+captions:
+  default: 'One "quick trip" after closing.
+
+
+    Came in for light bulbs. Left without light bulbs.
+
+
+    What was the first thing you bought for your place?
+
+
+    Send this to a new homeowner. They need to feel seen.
+
+
+    #LongBeachRealEstate #SouthBayHomes #RealEstateHumor #HomeBuying #RealtorLife'
+  linkedin: 'One "quick trip" after closing.
+
+
+    Came in for light bulbs. Left without light bulbs.
+
+
+    Homeowners: what was your first unplanned purchase?
+
+
+    #RealEstate #RealEstateHumor #HomeBuying'
+status: {}
+media:
+  instagram: queue/2027-01-02/media/m1.jpg
+  facebook: queue/2027-01-02/media/m1.jpg
+  linkedin: queue/2027-01-02/media/m1.jpg
+rendered:
+  instagram:
+    template: meme
+    theme: noir
+    side: left
+  facebook:
+    template: meme
+    theme: noir
+    side: left
+  linkedin:
+    template: meme
+    theme: noir
+    side: left

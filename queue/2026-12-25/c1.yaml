@@ -66,6 +66,11 @@ media:
   - queue/2026-12-25/media/c1-4.jpg
   facebook: *id001
   linkedin: *id001
+  prestige:
+  - queue/2026-12-25/media/c1-prestige-1.jpg
+  - queue/2026-12-25/media/c1-prestige-2.jpg
+  - queue/2026-12-25/media/c1-prestige-3.jpg
+  - queue/2026-12-25/media/c1-prestige-4.jpg
 rendered:
   instagram:
     template: carousel
@@ -80,3 +85,18 @@ schedule:
   facebook: 2026-12-25T07:05-08:00
   instagram: 2026-12-25T07:05-08:00
   linkedin: 2026-12-25T07:05-08:00
+prestige_slides:
+- headline: 'Approved for Redondo: *49 homes + shops*'
+  body: On South PCH. Here’s what’s planned.
+  motif: building
+- headline: What’s *planned.*
+  body: A 4-story, 45-foot building at 401–417 S. PCH. 49 units, 8 of them affordable, and about 17,000 sq ft of commercial space.
+  motif: building
+  source: City of Redondo Beach, 2026
+- headline: Where it *stands.*
+  body: Planning Commission denied the Coastal Development Permit Dec 18, 2025. City Council approved it on appeal Feb 17, 2026. No construction date listed.
+  motif: paper
+  source: City of Redondo Beach, 2026
+- headline: Live *nearby?*
+  body: Follow Permit No. 2025-0074 on the City’s Major Development Projects page. Comment BUYER if you’re looking in Redondo.
+  motif: chat

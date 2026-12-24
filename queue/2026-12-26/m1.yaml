@@ -1,0 +1,73 @@
+id: m1
+kind: post
+track: humor
+topic: 'Meme (logo only, original layout): Listing words, translated.'
+time: '18:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Listing words, translated.
+  template_note: Finished meme graphic made Dec 24 2026 by bot/cards.py. Do not re-render.
+meme:
+  layout: translator
+  title: Listing words, *translated.*
+  rows:
+  - - Cozy
+    - You can cook from the couch.
+  - - Partial ocean view
+    - Stand on the toilet. *Lean.*
+  - - Tons of potential
+    - Bring a contractor. And snacks.
+  - - Charming
+    - No two doors close the same way.
+captions:
+  default: 'Listing words, translated.
+
+
+    Cozy: you can cook from the couch.
+
+    Partial ocean view: stand on the toilet and lean.
+
+
+    What''s the best one you''ve ever read? Drop it below.
+
+
+    Send this to whoever is reading listings at midnight.
+
+
+    #LongBeachRealEstate #SouthBayHomes #RealEstateHumor #HomeBuying #RealtorLife'
+  linkedin: 'Listing words, translated.
+
+
+    Every agent has a private dictionary. Add your favorite below.
+
+
+    What''s the best listing phrase you''ve ever had to decode?
+
+
+    #RealEstate #RealEstateHumor #HomeBuying'
+status: {}
+media:
+  instagram: queue/2026-12-26/media/m1.jpg
+  facebook: queue/2026-12-26/media/m1.jpg
+  linkedin: queue/2026-12-26/media/m1.jpg
+rendered:
+  instagram:
+    template: meme
+    theme: noir
+    side: left
+  facebook:
+    template: meme
+    theme: noir
+    side: left
+  linkedin:
+    template: meme
+    theme: noir
+    side: left
+schedule:
+  facebook: 2026-12-26T18:05-08:00
+  instagram: 2026-12-26T18:05-08:00
+  linkedin: 2026-12-26T18:05-08:00

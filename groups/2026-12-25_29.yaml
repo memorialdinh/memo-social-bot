@@ -1,0 +1,492 @@
+- day: '2026-12-25'
+  group: longbeach
+  slot: am
+  kind: carousel
+  theme: noir
+  slides:
+  - headline: Merry Christmas, *Long Beach.*
+    body: And happy Friday to everyone else.
+    motif: palm
+  - headline: What’s on *your table?*
+    body: Tamales, ham, takeout, cereal. No judgment.
+    motif: bowl
+  - headline: Who’s *cooking?*
+    body: And who’s just “supervising”?
+    motif: cup
+  - headline: Show us *the plate.*
+    body: Drop a photo in the comments.
+    motif: chat
+  caption: 'Merry Christmas to everyone celebrating, and happy Friday to everyone else. What’s on your table today? Photos welcome. #LongBeach'
+- day: '2026-12-25'
+  group: longbeach
+  slot: pm
+  kind: reel
+  theme: graphite
+  art: sunset
+  beats:
+  - One photo from *today.*
+  - The sunset.
+  - The food.
+  - The dog *in a sweater.*
+  - Post yours below.
+  caption: 'Post your best photo from today. Sunset, food, the dog in a sweater, all of it counts. #LongBeach #LBC'
+- day: '2026-12-26'
+  group: longbeach
+  slot: am
+  kind: carousel
+  theme: ivory
+  slides:
+  - headline: Walk-it-off *Saturday.*
+    body: Four Long Beach walks. You only get one.
+    motif: waves
+  - headline: Naples canals or *El Dorado Park?*
+    body: Water on both sides, or trees and trails.
+    motif: palm
+  - headline: Beach path or *Belmont Pier?*
+    body: Long and flat, or out over the water.
+    motif: pier
+  - headline: Which one *wins?*
+    body: Pick one. Defend it in the comments.
+    motif: chat
+  caption: 'Walk-it-off Saturday. Pick one: Naples canals, El Dorado Park, the beach path or Belmont Pier. Which one wins? #LongBeach'
+- day: '2026-12-26'
+  group: longbeach
+  slot: pm
+  kind: reel
+  theme: noir
+  art: taco
+  beats:
+  - Settle *this.*
+  - Best tacos in *Long Beach.*
+  - One pick only.
+  - No ties. *No “it depends.”*
+  - Name the spot below.
+  caption: 'Settle this: best tacos in Long Beach. One pick only. #LongBeachEats #LongBeach'
+- day: '2026-12-27'
+  group: longbeach
+  slot: am
+  kind: carousel
+  theme: porcelain
+  slides:
+  - headline: Long Beach *coffee check.*
+    body: Sunday is for the good cup.
+    motif: cup
+  - headline: Your *shop.*
+    body: The one you’d send a visitor to first.
+    motif: shop
+  - headline: Your *order.*
+    body: Exactly how you say it at the counter.
+    motif: cup
+  - headline: Shop + order. *Go.*
+    body: Drop both in the comments.
+    motif: chat
+  caption: 'Coffee check. Which local shop makes your favorite cup, and what do you order? #LongBeachCoffee #LongBeach'
+- day: '2026-12-27'
+  group: longbeach
+  slot: pm
+  kind: reel
+  theme: graphite
+  art: ship
+  beats:
+  - December 9, *1967.*
+  - The Queen Mary docks in *Long Beach.*
+  - She never left.
+  - Been aboard?
+  - Best story below. *Ghosts count.*
+  caption: 'Long Beach history: the Queen Mary docked here on December 9, 1967, and has been here ever since. Have you been aboard? Tell us your best story, ghosts included. Source: QueenMary.com #QueenMary #LongBeach'
+- day: '2026-12-28'
+  group: longbeach
+  slot: am
+  kind: carousel
+  theme: noir
+  slides:
+  - headline: Fireworks at *midnight.*
+    body: New Year’s Eve on the Long Beach waterfront.
+    motif: fireworks
+    source: Visit Long Beach
+  - headline: Where they *launch.*
+    body: The Queen Mary runs the show. Thursday, Dec 31, at midnight.
+    motif: ship
+    source: Visit Long Beach
+  - headline: Where to *watch.*
+    body: Anywhere with a view of the ship, including Shoreline Village and the lighthouse at ShoreLine Aquatic Park. Parking is limited.
+    motif: pier
+    source: Visit Long Beach
+  - headline: Where’s *your spot?*
+    body: Share it below. Check with the venue before you go, since plans can change.
+    motif: chat
+  caption: 'Planning New Year’s Eve? The Queen Mary fireworks go off over the waterfront at midnight on Thursday, Dec 31, and you can see them from shore. Where’s your favorite spot? Check with the venue before you head out, since plans can change. Source: Visit Long Beach #LongBeach #NYE'
+- day: '2026-12-28'
+  group: longbeach
+  slot: pm
+  kind: reel
+  theme: ivory
+  art: shop
+  beats:
+  - One free *evening.*
+  - 4th Street?
+  - 2nd Street?
+  - '*Bixby Knolls?*'
+  - Where are you going?
+  caption: '4th Street, 2nd Street or Bixby Knolls. You have one free evening. Where are you going? #LongBeach'
+- day: '2026-12-29'
+  group: longbeach
+  slot: am
+  kind: carousel
+  theme: graphite
+  slides:
+  - headline: Small business *shoutout.*
+    body: Long Beach only. Owners and fans welcome.
+    motif: shop
+  - headline: Own *one?*
+    body: Tell us what you do and where to find you.
+    motif: shop
+  - headline: Love *one?*
+    body: Shout it out and say what to order.
+    motif: cup
+  - headline: Your *turn.*
+    body: Name, street, and why it’s good.
+    motif: chat
+  caption: 'Small business shoutout. Own one in Long Beach? Tell us what you do and where to find you. Not an owner? Shout out one you love. #ShopLongBeach #LongBeach'
+- day: '2026-12-29'
+  group: longbeach
+  slot: pm
+  kind: reel
+  theme: noir
+  art: building
+  beats:
+  - Long Beach in *2027.*
+  - You can change *one thing.*
+  - What is it?
+  - Keep it respectful.
+  - Tell us *below.*
+  caption: 'What’s one thing you’d like to see change in Long Beach in 2027? Keep it respectful. Good ideas get better when people talk. #LongBeach'
+- day: '2026-12-25'
+  group: homebuyer
+  slot: am
+  kind: carousel
+  theme: ivory
+  slides:
+  - headline: No homework *today.*
+    body: Happy holidays from the group.
+    motif: house
+  - headline: Homeowners, *help us out.*
+    body: You’ve done this before. The rest of us are taking notes.
+    motif: key
+  - headline: What did nobody *tell you?*
+    body: The cost, the step or the question you wish you’d known about.
+    motif: paper
+  - headline: One tip. *One line.*
+    body: Leave it for the next buyer.
+    motif: chat
+  caption: 'Happy holidays! No homework today. If you own a home, what do you wish someone had told you before you bought it? #HomeBuyerEducation'
+- day: '2026-12-25'
+  group: homebuyer
+  slot: pm
+  kind: reel
+  theme: noir
+  art: key
+  beats:
+  - Finish the *sentence.*
+  - “I’ll know it’s
+  - the right home
+  - '*when...”*'
+  - Your answer below.
+  caption: 'Finish the sentence: “I’ll know it’s the right home when...” #HomeBuyerEducation'
+- day: '2026-12-26'
+  group: homebuyer
+  slot: am
+  kind: carousel
+  theme: noir
+  slides:
+  - headline: You need 20% down. *Myth.*
+    body: Many loans allow less. Here’s one.
+    motif: money
+  - headline: 'FHA: as low as *3.5%*'
+    body: With a credit score of 580 or higher. Some lenders ask for more.
+    motif: house
+    source: HUD, Mortgagee Letter 2010-29
+  - headline: The *trade-off.*
+    body: A smaller down payment usually means mortgage insurance and a higher monthly payment.
+    motif: paper
+  - headline: What have *you heard?*
+    body: Drop the down payment number people keep telling you. Education only. Not legal, tax or lending advice.
+    motif: chat
+  caption: 'Myth: you need 20% down. Many loans allow less. FHA goes as low as 3.5% down if you qualify with a credit score of 580 or higher, and some lenders ask for more. The trade-off is that a smaller down payment usually means mortgage insurance and a higher monthly payment. Source: HUD. Education only. Not legal, tax or lending advice. #HomeBuyerTips'
+- day: '2026-12-26'
+  group: homebuyer
+  slot: pm
+  kind: reel
+  theme: graphite
+  art: house
+  beats:
+  - Touring a home? *Don’t skip these.*
+  - Run the *shower.*
+  - Check your *cell signal.*
+  - Listen at *rush hour.*
+  - What would you add?
+  caption: 'Touring homes? Check three things people skip: water pressure, cell signal and street noise at rush hour. What would you add? #HomeBuyerTips'
+- day: '2026-12-27'
+  group: homebuyer
+  slot: am
+  kind: carousel
+  theme: porcelain
+  slides:
+  - headline: The cost people *forget.*
+    body: Closing costs are separate from your down payment.
+    motif: money
+  - headline: What’s *in them.*
+    body: They can include lender fees, escrow, title, prepaid taxes and insurance.
+    motif: paper
+  - headline: Three business *days.*
+    body: That’s how long a lender has to send your Loan Estimate after getting your application.
+    motif: paper
+    source: CFPB
+  - headline: Read it *line by line.*
+    body: Which line would you ask about first? Education only. Not legal, tax or lending advice.
+    motif: chat
+  caption: 'Closing costs catch people off guard. They’re separate from your down payment and can include lender fees, escrow, title, prepaid taxes and insurance. Your lender must send a Loan Estimate within three business days of getting your application. Read it line by line. Source: CFPB. Education only. Not legal, tax or lending advice. #HomeBuyerEducation'
+- day: '2026-12-27'
+  group: homebuyer
+  slot: pm
+  kind: reel
+  theme: noir
+  art: house
+  beats:
+  - Would you *rather...*
+  - Smaller home, *favorite area?*
+  - Or bigger home, *30 minutes away?*
+  - No wrong answer.
+  - Tell us *why.*
+  caption: 'Would you rather: smaller home in your favorite area, or bigger home 30 minutes away? Tell us why. #HomeBuyerEducation'
+- day: '2026-12-28'
+  group: homebuyer
+  slot: am
+  kind: carousel
+  theme: graphite
+  slides:
+  - headline: 'New for 2027: *$1,283,100*'
+    body: LA County’s conforming loan limit for a one-unit home.
+    motif: money
+    source: FHFA
+  - headline: Up *$33,975*
+    body: The 2026 limit was $1,249,125.
+    motif: building
+    source: FHFA
+  - headline: Go above it? *That’s “jumbo.”*
+    body: Jumbo loans often have different requirements. Ask your lender what changes.
+    motif: paper
+  - headline: Does this *change your plan?*
+    body: Yes, no, or still learning? Education only. Not legal, tax or lending advice.
+    motif: chat
+  caption: 'New for 2027: the conforming loan limit for a single-family home in Los Angeles County goes up to $1,283,100, from $1,249,125 in 2026. Loans above the limit are “jumbo” and often have different requirements. Source: FHFA. Education only. Not legal, tax or lending advice. #HomeBuyerEducation #LosAngelesCounty'
+- day: '2026-12-28'
+  group: homebuyer
+  slot: pm
+  kind: reel
+  theme: ivory
+  art: paper
+  beats:
+  - Escrow. *What is it?*
+  - A neutral *third party.*
+  - It holds the money *and the paperwork*
+  - until both sides *do their part.*
+  - What else is confusing?
+  caption: 'What is escrow? A neutral third party that holds the money and paperwork until both sides do what the contract says. What else have you heard that nobody explained? Education only. Not legal, tax or lending advice. #HomeBuyerEducation'
+- day: '2026-12-29'
+  group: homebuyer
+  slot: am
+  kind: carousel
+  theme: ivory
+  slides:
+  - headline: Help with your *down payment.*
+    body: 'A California program worth knowing: CalHFA MyHome.'
+    motif: house
+  - headline: Up to *3.5%*
+    body: With a CalHFA FHA loan. Up to 3% with a CalHFA conventional loan.
+    motif: money
+    source: CalHFA
+  - headline: A loan, *not a grant.*
+    body: Payments are deferred. You must be a first-time buyer, live there, meet income limits and take a homebuyer course.
+    motif: paper
+    source: CalHFA
+  - headline: Heard of *this one?*
+    body: Check calhfa.ca.gov for current terms. Education only. Not legal, tax or lending advice.
+    motif: chat
+  caption: 'Assistance worth knowing: CalHFA’s MyHome program offers a deferred-payment second loan toward down payment or closing costs, up to 3.5% with a CalHFA FHA loan or 3% with a CalHFA conventional loan. It’s a loan, not a grant. You must be a first-time buyer, live in the home, meet income limits and complete a homebuyer course. Check calhfa.ca.gov for current terms. Education only. Not legal, tax or lending advice. #DownPaymentAssistance'
+- day: '2026-12-29'
+  group: homebuyer
+  slot: pm
+  kind: reel
+  theme: graphite
+  art: key
+  beats:
+  - Buying a home in *2027?*
+  - '*Yes.*'
+  - '*Maybe.*'
+  - '*Just learning.*'
+  - Vote in the comments.
+  caption: 'Is buying a home on your list for 2027? Vote in the comments: yes, maybe, or just learning. #HomeBuyerEducation'
+- day: '2026-12-25'
+  group: southbay
+  slot: am
+  kind: carousel
+  theme: graphite
+  slides:
+  - headline: Merry Christmas, *South Bay.*
+    body: To everyone celebrating, from the sand to the Hill.
+    motif: waves
+  - headline: Beach *today?*
+    body: Toes in the sand on December 25 is allowed here.
+    motif: sunset
+  - headline: Which *one?*
+    body: Manhattan, Hermosa, Redondo, Torrance or El Segundo.
+    motif: pier
+  - headline: Make them *jealous.*
+    body: Post your photo for the rest of the country.
+    motif: chat
+  caption: 'Merry Christmas to everyone celebrating! Who’s hitting the beach today? Post a photo and make the rest of the country jealous. #SouthBay'
+- day: '2026-12-25'
+  group: southbay
+  slot: pm
+  kind: reel
+  theme: noir
+  art: sunset
+  beats:
+  - Sunset *thread.*
+  - Tonight’s sky.
+  - Your *photo.*
+  - Where you *took it.*
+  - Drop it below.
+  caption: 'Sunset thread. Share yours from tonight and tell us where you took it. #SouthBaySunset #SouthBay'
+- day: '2026-12-26'
+  group: southbay
+  slot: am
+  kind: carousel
+  theme: noir
+  slides:
+  - headline: 22 miles. *One bike path.*
+    body: The Marvin Braude Trail.
+    motif: bike
+    source: LA County Beaches & Harbors
+  - headline: Where it *ends.*
+    body: Torrance Beach. Ride south until the path runs out.
+    motif: waves
+    source: LA County Beaches & Harbors
+  - headline: All of it? *Or one stretch?*
+    body: Nobody’s checking your mileage.
+    motif: sunset
+  - headline: Best *stretch?*
+    body: Name your favorite part.
+    motif: chat
+  caption: 'The Marvin Braude Trail runs about 22 miles along the coast and ends at Torrance Beach. Ride all of it or just one stretch: which part is your favorite? Source: LA County Beaches & Harbors #SouthBay #TheStrand'
+- day: '2026-12-26'
+  group: southbay
+  slot: pm
+  kind: reel
+  theme: ivory
+  art: bowl
+  beats:
+  - Gardena and Torrance *know Japanese food.*
+  - Ramen?
+  - Sushi?
+  - '*Curry?*'
+  - Your spot + your order.
+  caption: 'Gardena and Torrance know Japanese food. What’s your go-to spot, and what do we order? #SouthBayEats'
+- day: '2026-12-27'
+  group: southbay
+  slot: am
+  kind: carousel
+  theme: ivory
+  slides:
+  - headline: Best breakfast in *the South Bay.*
+    body: Sunday rules apply.
+    motif: pan
+  - headline: One *place.*
+    body: Not your top three. One.
+    motif: shop
+  - headline: One *dish.*
+    body: What do we order?
+    motif: pan
+  - headline: '*Go.*'
+    body: Place + dish in the comments.
+    motif: chat
+  caption: 'Best breakfast in the South Bay. One place, one dish. Go. #SouthBayEats #SouthBay'
+- day: '2026-12-27'
+  group: southbay
+  slot: pm
+  kind: reel
+  theme: graphite
+  art: bird
+  beats:
+  - A wetland in the *middle of Torrance.*
+  - '*Madrona Marsh.*'
+  - It’s free.
+  - Open Tue to Sat, *10 to 5.*
+  - What other spot do people miss?
+  caption: 'Hidden gem time: Madrona Marsh in Torrance is one of the last seasonal wetlands in Southern California, right in the middle of the city. It’s free, and closed Sundays and Mondays, so plan for later in the week. What other quiet spot do people miss? Source: City of Torrance #Torrance #SouthBay'
+- day: '2026-12-28'
+  group: southbay
+  slot: am
+  kind: carousel
+  theme: silver
+  slides:
+  - headline: New Year’s Eve *in Hermosa.*
+    body: Thursday, December 31.
+    motif: fireworks
+  - headline: Jay Leno, *two shows.*
+    body: 7 PM and 10 PM at The Comedy & Magic Club. 18 and over.
+    motif: chat
+    source: thecomedyandmagicclub.com
+  - headline: Before you *go.*
+    body: Check the club’s site for tickets. Shows can change or sell out.
+    motif: paper
+  - headline: What else is *happening?*
+    body: Share your New Year’s Eve plans below.
+    motif: chat
+  caption: 'New Year’s Eve in Hermosa: Jay Leno is doing 7 PM and 10 PM shows at The Comedy & Magic Club on Thursday, Dec 31. Check the club’s site for tickets (18 and over). What else is happening that night? Share it below. #HermosaBeach #SouthBay'
+- day: '2026-12-28'
+  group: southbay
+  slot: pm
+  kind: reel
+  theme: noir
+  art: pier
+  beats:
+  - The pier *debate.*
+  - '*Manhattan?*'
+  - '*Hermosa?*'
+  - '*Redondo?*'
+  - Defend your answer.
+  caption: 'Pier debate: Manhattan, Hermosa or Redondo? Defend your answer. #SouthBay'
+- day: '2026-12-29'
+  group: southbay
+  slot: am
+  kind: carousel
+  theme: porcelain
+  slides:
+  - headline: Local business *roll call.*
+    body: South Bay owners, this one’s yours.
+    motif: shop
+  - headline: What do you *do?*
+    body: One line. Skip the pitch.
+    motif: chat
+  - headline: Which *city?*
+    body: So people know where to find you.
+    motif: building
+  - headline: Not an *owner?*
+    body: Tag a favorite instead.
+    motif: chat
+  caption: 'Local business roll call. Tell us what you do and which city you’re in, or tag a favorite. #ShopLocal #SouthBay'
+- day: '2026-12-29'
+  group: southbay
+  slot: pm
+  kind: reel
+  theme: graphite
+  art: chat
+  beats:
+  - January is *up to you.*
+  - More *events?*
+  - More *food?*
+  - City news? *Local deals?*
+  - Vote below.
+  caption: 'What do you want more of in this group: events, food, city news or local deals? Your answers decide January. #SouthBay'

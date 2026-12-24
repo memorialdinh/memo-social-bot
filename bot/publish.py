@@ -6,6 +6,7 @@
 from __future__ import annotations
 
 import argparse
+import copy
 import csv
 import os
 import traceback
@@ -118,6 +119,20 @@ def post_one(item: Item, plat: str, clients: dict) -> tuple[str, str]:
     return "skipped", f"unknown platform {plat}"
 
 
+def prestige_view(item: Item) -> Item:
+    """The item as the Prestige pages should see it: the logo-first artwork when there is one
+    (Memo, Dec 24 2026), otherwise the same artwork as his own pages."""
+    rels = item.d["media"].get("prestige")
+    if not rels or not all(p.exists() for p in item.media_paths("prestige")):
+        return item
+    v = copy.copy(item)
+    many = isinstance(rels, list) and len(rels) > 1
+    v.d = dict(item.d, carousel=many, reel_media=None,
+               media={"instagram": rels if many else (rels[0] if isinstance(rels, list) else rels)})
+    v.d["media"]["facebook"] = v.d["media"]["instagram"]
+    return v
+
+
 def prestige_fb_post(item: Item, prestige: Meta) -> tuple[str, str]:
     """Post one item to the Prestige Facebook Page. The queue often has no Facebook artwork
     (Memo's own Page only gets reels), so the Instagram artwork is used when it's missing."""
@@ -145,9 +160,9 @@ def crosspost(prestige: Meta, t) -> int:
     clients = {"meta": prestige, "linkedin": None, "tiktok": None}
     targets = []
     if prestige.ready_ig():
-        targets.append((PRESTIGE, lambda i: post_one(i, "instagram", clients)))
+        targets.append((PRESTIGE, lambda i: post_one(prestige_view(i), "instagram", clients)))
     if CFG["crosspost"].get("facebook_page") and prestige.ready_fb():
-        targets.append((PRESTIGE_FB, lambda i: prestige_fb_post(i, prestige)))
+        targets.append((PRESTIGE_FB, lambda i: prestige_fb_post(prestige_view(i), prestige)))
     for item in load_items(recent_days(1, 0)):
         st = item.d["status"].get("instagram") or {}
         if st.get("state") != "posted" or not st.get("at") or t - datetime.fromisoformat(st["at"]) > fresh:

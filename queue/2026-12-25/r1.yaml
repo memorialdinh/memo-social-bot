@@ -74,10 +74,13 @@ media:
   instagram: queue/2026-12-25/media/r1-instagram.mp4
   facebook: queue/2026-12-25/media/r1-facebook.mp4
   linkedin: queue/2026-12-25/media/r1-linkedin.mp4
+  tiktok: queue/2026-12-25/media/r1-tiktok.mp4
+  prestige: queue/2026-12-25/media/r1-prestige.mp4
 schedule:
   facebook: 2026-12-25T09:11-08:00
   instagram: 2026-12-25T09:11-08:00
   linkedin: 2026-12-25T09:07-08:00
+  tiktok: 2026-12-25T09:07-08:00
 rendered:
   instagram:
     theme: graphite
@@ -94,6 +97,18 @@ rendered:
   linkedin:
     theme: goldrush
     deco: frame
+    side: left
+    center: false
+    template: myth
+  tiktok:
+    theme: noir
+    deco: grid
+    side: left
+    center: false
+    template: myth
+  prestige:
+    theme: silver
+    deco: rules
     side: left
     center: false
     template: myth

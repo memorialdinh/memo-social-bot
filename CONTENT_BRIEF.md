@@ -15,6 +15,25 @@ largest deal ~$2.6M, 35+ agents mentored.
 - Buyer/seller CTAs point to theprestige.luxe or DMs. Agent CTAs point to joinmemo.netlify.app or DMs.
 - Agent-attraction content speaks to ALL licensed agents, not only Southern California agents (Memo, Nov 3 2026): Epique sponsorship works wherever an agent is licensed. Don't write "SoCal agents" in agent posts.
 
+## LOGO-FIRST, UNSPLASH + MEMES (Memo, Dec 24, 2026) — newest rules, they beat older ones below
+- **Prestige Instagram, Prestige Facebook Page and the three Facebook groups are logo-first.** Memo: "Try not to use too much of
+  a headshot, just a logo." His own pages keep the current look. The bot does this by itself for `r1`, `s1` and `p` items
+  (it renders a `prestige` version with no headshot).
+- **Every Canva carousel (`c1`, `c2`) must also carry `prestige_slides:`**, or the Prestige pages get the photo-of-Memo version.
+  Same facts and same order as the carousel, 4 entries, short: `{headline: "Up to *3.5%*", body: "...", source: "CalHFA", motif: money}`.
+  `*stars*` = gold. Body under 30 words. `source` on every slide with a fact. The disclaimer is added to the last slide automatically.
+  `motif` (line art): house, key, waves, sunset, pier, ship, cup, taco, bowl, pan, bike, fireworks, palm, bird, paper, money, shop, building, chat.
+- **Photos come from Unsplash and are always credited.** Add `photo: <key>` from `assets/photos.yaml` to a slide; "Photo: Name / Unsplash"
+  prints on the graphic, and the same credit goes in the caption. Only photos marked "Free to use under the Unsplash License", never
+  Unsplash+. To add one, add its id and photographer to that file. Never caption a photo as a city its photographer doesn't name.
+  Without the `UNSPLASH_ACCESS_KEY` secret the line art is used.
+- **Memes: `m1.yaml`.** When a day has `m1.yaml`, it IS that day's third feed item: write no `r1` that day, and leave `m1` alone.
+  Already made: Dec 26, 28, 30, Jan 2, 5, 8. Make new ones with `bot/cards.py meme()` (layouts: receipt, pie, bars, translator, thread, alerts).
+  Original jokes only, about the process and never about people or places.
+- **Facts (Memo, Dec 24: "make sure you post anything that's factual").** Every educational claim needs an official source opened that day,
+  named on the graphic and in the caption. If it can't be confirmed, it doesn't post. It's education, not advice, and says so.
+- **TikTok is back on** as drafts: `r1` goes to his TikTok inbox. Write `captions.tiktok` for every reel.
+
 ## LOGO + NAME (Memo, Dec 21, 2026) — overrides every older logo or footer rule, including the ones in the Canva carousel task
 - The only logo is the co-branded one: The Prestige Luxury Group | Epique Realty (`assets/logos/cobrand-*.png`). The gold ring is retired.
 - **The bot stamps the logo itself.** `tools/fetch_media.py` puts it on a black tab, top right, on every carousel slide it downloads, and `bot/render.py` puts it in the header of reels and stories. In Canva, place NO logo: leave the top-right area empty (about 560 x 150 px on a 1080-wide slide), with no text, face or key detail under it. Skip the old "place the ring" step and its logo checks; check the stamped slides in `queue/<day>/media/` after the Prepare run instead.

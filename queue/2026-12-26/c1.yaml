@@ -56,6 +56,8 @@ media:
   instagram: queue/2026-12-26/media/c1-instagram.jpg
   linkedin: queue/2026-12-26/media/c1-linkedin.jpg
   facebook: queue/2026-12-26/media/c1-instagram.jpg
+  prestige:
+  - queue/2026-12-26/media/c1-prestige-1.jpg
 rendered:
   instagram:
     template: offer
@@ -73,3 +75,7 @@ schedule:
   facebook: 2026-12-26T07:05-08:00
   instagram: 2026-12-26T07:05-08:00
   linkedin: 2026-12-26T07:05-08:00
+prestige_slides:
+- headline: 6 quick questions. *Your home buying plan.*
+  body: Where, how much, when and how you’ll pay. Free at theprestige.luxe/buyer-plan. We are not a lender.
+  motif: key

@@ -59,6 +59,8 @@ media:
   instagram: queue/2026-12-28/media/c1-instagram.jpg
   linkedin: queue/2026-12-28/media/c1-linkedin.jpg
   facebook: queue/2026-12-28/media/c1-instagram.jpg
+  prestige:
+  - queue/2026-12-28/media/c1-prestige-1.jpg
 rendered:
   instagram:
     template: offer
@@ -73,3 +75,7 @@ rendered:
     theme: site
     side: left
 schedule: {}
+prestige_slides:
+- headline: “Are you *pre-approved?*”
+  body: See where you stand first. No credit pull, no documents. theprestige.luxe/pre-approval. Not a pre-approval or a loan offer.
+  motif: paper

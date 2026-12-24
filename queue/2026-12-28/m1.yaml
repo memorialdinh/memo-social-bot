@@ -1,0 +1,68 @@
+id: m1
+kind: post
+track: humor
+topic: 'Meme (logo only, original layout): “I’m just looking.”'
+time: '18:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: “I’m just looking.”
+  template_note: Finished meme graphic made Dec 24 2026 by bot/cards.py. Do not re-render.
+meme:
+  layout: alerts
+  theme: silver
+  title: “I’m *just looking.*”
+  rows:
+  - - 2:14 AM
+    - You saved a 4-bedroom.
+  - - 2:16 AM
+    - You saved it again. *It was already saved.*
+  - - 2:31 AM
+    - You named the guest room.
+  - - 2:47 AM
+    - You’re arguing with the kitchen backsplash.
+captions:
+  default: '"I''m just looking."
+
+
+    You named the guest room.
+
+
+    Be honest: how many homes are in your saved list right now?
+
+
+    Send this to the friend who''s "just looking" at 2 AM.
+
+
+    #LongBeachRealEstate #SouthBayHomes #RealEstateHumor #HomeBuying #RealtorLife'
+  linkedin: '"I''m just looking."
+
+
+    You named the guest room. That''s not looking anymore.
+
+
+    What''s the latest you''ve ever scrolled listings?
+
+
+    #RealEstate #RealEstateHumor #HomeBuying'
+status: {}
+media:
+  instagram: queue/2026-12-28/media/m1.jpg
+  facebook: queue/2026-12-28/media/m1.jpg
+  linkedin: queue/2026-12-28/media/m1.jpg
+rendered:
+  instagram:
+    template: meme
+    theme: silver
+    side: left
+  facebook:
+    template: meme
+    theme: silver
+    side: left
+  linkedin:
+    template: meme
+    theme: silver
+    side: left

@@ -67,6 +67,11 @@ media:
   - queue/2026-12-25/media/c2-4.jpg
   facebook: *id001
   linkedin: *id001
+  prestige:
+  - queue/2026-12-25/media/c2-prestige-1.jpg
+  - queue/2026-12-25/media/c2-prestige-2.jpg
+  - queue/2026-12-25/media/c2-prestige-3.jpg
+  - queue/2026-12-25/media/c2-prestige-4.jpg
 rendered:
   instagram:
     template: carousel
@@ -81,3 +86,19 @@ schedule:
   facebook: 2026-12-25T12:05-08:00
   instagram: 2026-12-25T12:05-08:00
   linkedin: 2026-12-25T12:05-08:00
+prestige_slides:
+- headline: Baldwin Park has its *own rent rules.*
+  body: Buying a rental there? Read this first.
+  motif: house
+- headline: Built before *1995?*
+  body: The Rent Stabilization Ordinance covers most rental units built before Jan 1, 1995. Single-family homes and owner-occupied duplexes are among the exemptions.
+  motif: building
+  source: City of Baldwin Park, 2026
+- headline: 3.7% *max right now*
+  body: Increases follow CPI-U, capped at 5% per 12 months. Effective Aug 1, 2026 the max is 3.7%. On $2,000 rent, that’s up to $74.
+  motif: money
+  source: City of Baldwin Park, 2026
+- headline: Register by *March 31.*
+  body: Landlords register every year, and it isn’t complete until fees are paid. Comment INVEST with questions.
+  motif: paper
+  source: City of Baldwin Park, 2026

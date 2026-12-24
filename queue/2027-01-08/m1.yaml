@@ -1,0 +1,70 @@
+id: m1
+kind: post
+track: humor
+topic: 'Meme (logo only, original layout): Feelings during escrow'
+time: '18:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Feelings during escrow
+  template_note: Finished meme graphic made Dec 24 2026 by bot/cards.py. Do not re-render.
+meme:
+  layout: bars
+  theme: graphite
+  title: Feelings during *escrow*
+  rows:
+  - - Excited
+    - 70
+  - - Signing things
+    - 80
+  - - Signing the same thing again
+    - 90
+  - - “Which PDF?”
+    - 100
+  - - Reading the actual PDF
+    - 6
+captions:
+  default: 'Feelings during escrow, ranked.
+
+
+    "Which PDF?" is a full-time job.
+
+
+    What was your escrow mood?
+
+
+    Send this to someone who''s signing things this week.
+
+
+    #LongBeachRealEstate #SouthBayHomes #RealEstateHumor #HomeBuying #RealtorLife'
+  linkedin: 'Feelings during escrow, ranked.
+
+
+    "Which PDF?" is a full-time job.
+
+
+    What would you add to the chart?
+
+
+    #RealEstate #RealEstateHumor #HomeBuying'
+status: {}
+media:
+  instagram: queue/2027-01-08/media/m1.jpg
+  facebook: queue/2027-01-08/media/m1.jpg
+  linkedin: queue/2027-01-08/media/m1.jpg
+rendered:
+  instagram:
+    template: meme
+    theme: graphite
+    side: left
+  facebook:
+    template: meme
+    theme: graphite
+    side: left
+  linkedin:
+    template: meme
+    theme: graphite
+    side: left
