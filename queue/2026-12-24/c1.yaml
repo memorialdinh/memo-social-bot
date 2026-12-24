@@ -68,6 +68,10 @@ status:
     state: posted
     id: urn:li:share:7541884348829065216
     at: '2026-12-24T07:15:51-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1614375995082645_122107135803586667'
+    at: '2026-12-24T12:16:34-08:00'
 media:
   instagram: queue/2026-12-24/media/c1-instagram.jpg
   linkedin: queue/2026-12-24/media/c1-linkedin.jpg

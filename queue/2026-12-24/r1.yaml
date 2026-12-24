@@ -100,6 +100,10 @@ status:
     state: posted
     id: urn:li:ugcPost:7541914664729812992
     at: '2026-12-24T09:16:18-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1941771210604673'
+    at: '2026-12-24T12:18:05-08:00'
 media:
   instagram: queue/2026-12-24/media/r1-instagram.mp4
   facebook: queue/2026-12-24/media/r1-facebook.mp4
