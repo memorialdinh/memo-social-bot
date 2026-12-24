@@ -49,6 +49,7 @@ crosspost:
   enabled: true
   instagram: the_prestige_luxury_group
   facebook_page: true   # Memo, Dec 22 2026: The Prestige Luxury Group Facebook Page gets everything too
+  linkedin_page: true   # Memo, Dec 24 2026: the Prestige LinkedIn company page too, via Buffer (needs BUFFER_API_KEY)
   invite_until_connected: true
   max_age_hours: 6
 

@@ -11,7 +11,8 @@ import os
 import traceback
 from datetime import datetime, timedelta
 
-from .common import CFG, DATA, ROOT, Item, load_items, now, recent_days
+from .common import CFG, DATA, ROOT, ApiError, Item, load_items, now, recent_days
+from .platforms.buffer import Buffer
 from .platforms.linkedin import LinkedIn
 from .platforms.meta import Meta
 from .platforms.tiktok import TikTok
@@ -20,6 +21,7 @@ DONE = {"posted", "draft_sent", "skipped", "missed"}
 MAX_PER_RUN = 8
 PRESTIGE = "instagram_prestige"   # status key for the second Instagram
 PRESTIGE_FB = "facebook_prestige"  # status key for The Prestige Luxury Group Facebook Page
+PRESTIGE_LI = "linkedin_prestige"  # status key for the Prestige Luxury Group LinkedIn company page
 
 
 def public_url(rel: str) -> str:
@@ -174,6 +176,56 @@ def crosspost(prestige: Meta, t) -> int:
     return n
 
 
+def crosspost_linkedin_page(buf: Buffer, t) -> int:
+    """Memo, Dec 24 2026 ("i want everything to go automatically"): everything that posted to his
+    personal LinkedIn also goes to the Prestige Luxury Group company page, through Buffer.
+    The website link goes in the text (Buffer's free plan has no first comment).
+    Runs on its own: a failure here never touches the main post."""
+    n = 0
+    fresh = timedelta(hours=CFG["crosspost"]["max_age_hours"])
+    for item in load_items(recent_days(1, 0)):
+        st = item.d["status"].get("linkedin") or {}
+        if st.get("state") != "posted" or not st.get("at") or t - datetime.fromisoformat(st["at"]) > fresh:
+            continue
+        cp = item.d["status"].get(PRESTIGE_LI) or {}
+        if cp.get("state") in ("posted", "failed") or n >= MAX_PER_RUN:
+            continue
+        tries = int(cp.get("tries", 0))
+        try:
+            media = item.media_paths("linkedin") or item.media_paths("instagram")
+            if not media or not all(p.exists() for p in media):
+                raise RuntimeError("media missing")
+            video = media[0].suffix == ".mp4"
+            urls = [public_url(str(p.relative_to(ROOT))) for p in media]
+            if video and tries:   # GitHub doesn't label videos as video; try a host that does
+                urls = [u.replace("https://raw.githubusercontent.com/", "https://cdn.jsdelivr.net/gh/")
+                         .replace("/main/", "@main/", 1) for u in urls]
+            link, footer_text = item.linkedin_link_comment(), item.caption("linkedin")
+            head, sep, foot = footer_text.rpartition("\n\nMemo Dinh | DRE")
+            text = f"{head}\n\n{link}{sep}{foot}" if link and sep else footer_text
+            rid = buf.post(text, urls, video)
+            state, why = buf.check(rid)
+            if state == "error":
+                raise ApiError(f"LinkedIn page post failed in Buffer: {why}")
+        except Exception as e:
+            tries += 1
+            # A timeout may mean it did go out, so don't risk a duplicate.
+            final = tries >= 3 or "timed out" in str(e).lower()
+            err = f"{type(e).__name__}: {e}"[:400]
+            item.set_status(PRESTIGE_LI, state="failed" if final else "retry", tries=tries, error=err)
+            print(f"✗ {item.id} → {PRESTIGE_LI}: {err}")
+            if final:
+                log({"at": t.isoformat(timespec="seconds"), "day": item.day, "item": item.id, "kind": item.kind,
+                     "track": item.track, "platform": PRESTIGE_LI, "result": "failed", "remote_id": "", "detail": err})
+            continue
+        item.set_status(PRESTIGE_LI, state="posted", id=str(rid), confirmed=state == "sent")
+        log({"at": t.isoformat(timespec="seconds"), "day": item.day, "item": item.id, "kind": item.kind,
+             "track": item.track, "platform": PRESTIGE_LI, "result": "posted", "remote_id": rid, "detail": "cross-post via Buffer"})
+        print(f"✓ {item.id} → {PRESTIGE_LI}: {rid} ({state})")
+        n += 1
+    return n
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -256,6 +308,12 @@ def main():
             done += 1
     if cp.get("enabled") and not a.dry_run and (direct or prestige.ready_fb()):
         print(f"cross-posted to Prestige: {crosspost(prestige, t)}")
+    if cp.get("enabled") and cp.get("linkedin_page") and not a.dry_run:
+        buf = Buffer().connect()
+        if buf.problem:
+            print(f"Buffer (LinkedIn page) problem: {buf.problem}")
+        elif buf.ready():
+            print(f"cross-posted to LinkedIn page {buf.name}: {crosspost_linkedin_page(buf, t)}")
     print(f"done: {done} published this run")
 
 

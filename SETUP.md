@@ -69,6 +69,11 @@ Save ONE extra secret, `META_PRESTIGE_PAGE_TOKEN` (the never-expiring Page key f
 Group). The bot looks up the Page and the linked Instagram by itself and starts cross-posting on its
 next run. To stop the Facebook half, set `crosspost: facebook_page: false` in config.yaml.
 
+### Prestige LinkedIn company page (via Buffer, free)
+LinkedIn only gives company-page access to registered companies, so this goes through Buffer.
+Connect ONLY the Prestige Luxury Group company page in Buffer, create an API key in Buffer
+(Settings → API), and save it as the secret `BUFFER_API_KEY`. To stop it: `crosspost: linkedin_page: false`.
+
 ## Step 4 — LinkedIn (15 min, repeat the last step every ~60 days)
 
 1. Go to **linkedin.com/developers → Create app**. LinkedIn requires a Company Page to attach it to —
