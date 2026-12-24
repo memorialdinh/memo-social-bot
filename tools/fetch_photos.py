@@ -30,7 +30,9 @@ def main() -> int:
     lib = yaml.safe_load((ROOT / "assets" / "photos.yaml").read_text(encoding="utf-8")) or {}
     OUT.mkdir(parents=True, exist_ok=True)
     got = bad = 0
-    for name, p in lib.items():
+    # photos the group posts are waiting for come first
+    waiting = "".join(f.read_text(encoding="utf-8") for f in (ROOT / "groups").glob("*.yaml"))
+    for name, p in sorted(lib.items(), key=lambda kv: f"photo: {kv[0]}\n" not in waiting):
         out = OUT / f"{name}.jpg"
         if out.exists() or got >= MAX_PER_RUN:
             continue

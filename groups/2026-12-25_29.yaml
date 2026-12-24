@@ -7,6 +7,7 @@
   - headline: Merry Christmas, *Long Beach.*
     body: And happy Friday to everyone else.
     motif: palm
+    photo: palms
   - headline: What’s on *your table?*
     body: Tamales, ham, takeout, cereal. No judgment.
     motif: bowl
@@ -30,6 +31,7 @@
   - The dog *in a sweater.*
   - Post yours below.
   caption: 'Post your best photo from today. Sunset, food, the dog in a sweater, all of it counts. #LongBeach #LBC'
+  photo: lb_marina
 - day: '2026-12-26'
   group: longbeach
   slot: am
@@ -39,6 +41,7 @@
   - headline: Walk-it-off *Saturday.*
     body: Four Long Beach walks. You only get one.
     motif: waves
+    photo: lb_marina
   - headline: Naples canals or *El Dorado Park?*
     body: Water on both sides, or trees and trails.
     motif: palm
@@ -68,6 +71,7 @@
   - No ties. *No “it depends.”*
   - Name the spot below.
   caption: 'Settle this: best tacos in Long Beach. One pick only. #LongBeachEats #LongBeach'
+  photo: tacos
 - day: '2026-12-27'
   group: longbeach
   slot: am
@@ -77,6 +81,7 @@
   - headline: Long Beach *coffee check.*
     body: Sunday is for the good cup.
     motif: cup
+    photo: coffee
   - headline: Your *shop.*
     body: The one you’d send a visitor to first.
     motif: shop
@@ -100,6 +105,7 @@
   - Been aboard?
   - Best story below. *Ghosts count.*
   caption: 'Long Beach history: the Queen Mary docked here on December 9, 1967, and has been here ever since. Have you been aboard? Tell us your best story, ghosts included. Source: QueenMary.com #QueenMary #LongBeach'
+  photo: queenmary
 - day: '2026-12-28'
   group: longbeach
   slot: am
@@ -110,6 +116,7 @@
     body: New Year’s Eve on the Long Beach waterfront.
     motif: fireworks
     source: Visit Long Beach
+    photo: queenmary
   - headline: Where they *launch.*
     body: The Queen Mary runs the show. Thursday, Dec 31, at midnight.
     motif: ship
@@ -182,6 +189,7 @@
   - headline: No homework *today.*
     body: Happy holidays from the group.
     motif: house
+    photo: house_white
   - headline: Homeowners, *help us out.*
     body: You’ve done this before. The rest of us are taking notes.
     motif: key
@@ -205,6 +213,7 @@
   - '*when...”*'
   - Your answer below.
   caption: 'Finish the sentence: “I’ll know it’s the right home when...” #HomeBuyerEducation'
+  photo: keys
 - day: '2026-12-26'
   group: homebuyer
   slot: am
@@ -214,6 +223,7 @@
   - headline: You need 20% down. *Myth.*
     body: Many loans allow less. Here’s one.
     motif: money
+    photo: wallet
   - headline: 'FHA: as low as *3.5%*'
     body: With a credit score of 580 or higher. Some lenders ask for more.
     motif: house
@@ -244,6 +254,7 @@
   - Listen at *rush hour.*
   - What would you add?
   caption: 'Touring homes? Check three things people skip: water pressure, cell signal and street noise at rush hour. What would you add? #HomeBuyerTips'
+  photo: house_tan
 - day: '2026-12-27'
   group: homebuyer
   slot: am
@@ -253,6 +264,7 @@
   - headline: The cost people *forget.*
     body: Closing costs are separate from your down payment.
     motif: money
+    photo: signing
   - headline: What’s *in them.*
     body: They can include lender fees, escrow, title, prepaid taxes and insurance.
     motif: paper
@@ -277,6 +289,7 @@
   - No wrong answer.
   - Tell us *why.*
   caption: 'Would you rather: smaller home in your favorite area, or bigger home 30 minutes away? Tell us why. #HomeBuyerEducation'
+  photo: mini_houses
 - day: '2026-12-28'
   group: homebuyer
   slot: am
@@ -287,6 +300,7 @@
     body: LA County’s conforming loan limit for a one-unit home.
     motif: money
     source: FHFA
+    photo: house_tan
   - headline: Up *$33,975*
     body: The 2026 limit was $1,249,125.
     motif: building
@@ -317,6 +331,7 @@
   - until both sides *do their part.*
   - What else is confusing?
   caption: 'What is escrow? A neutral third party that holds the money and paperwork until both sides do what the contract says. What else have you heard that nobody explained? Education only. Not legal, tax or lending advice. #HomeBuyerEducation'
+  photo: signing
 - day: '2026-12-29'
   group: homebuyer
   slot: am
@@ -326,6 +341,7 @@
   - headline: Help with your *down payment.*
     body: 'A California program worth knowing: CalHFA MyHome.'
     motif: house
+    photo: keys_stairs
   - headline: Up to *3.5%*
     body: With a CalHFA FHA loan. Up to 3% with a CalHFA conventional loan.
     motif: money
@@ -357,6 +373,7 @@
 
 
     #HomeBuyerEducation'
+  photo: keys
 - day: '2026-12-25'
   group: southbay
   slot: am
@@ -366,6 +383,7 @@
   - headline: Merry Christmas, *South Bay.*
     body: To everyone celebrating, from the sand to the Hill.
     motif: waves
+    photo: hb_waves
   - headline: Beach *today?*
     body: Toes in the sand on December 25 is allowed here.
     motif: sunset
@@ -389,6 +407,7 @@
   - Where you *took it.*
   - Drop it below.
   caption: 'Sunset thread. Share yours from tonight and tell us where you took it. #SouthBaySunset #SouthBay'
+  photo: rb_sunset
 - day: '2026-12-26'
   group: southbay
   slot: am
@@ -399,6 +418,7 @@
     body: The Marvin Braude Trail.
     motif: bike
     source: LA County Beaches & Harbors
+    photo: mb_under
   - headline: Where it *ends.*
     body: Torrance Beach. Ride south until the path runs out.
     motif: waves
@@ -429,6 +449,7 @@
   - '*Curry?*'
   - Your spot + your order.
   caption: 'Gardena and Torrance know Japanese food. What’s your go-to spot, and what do we order? #SouthBayEats'
+  photo: ramen
 - day: '2026-12-27'
   group: southbay
   slot: am
@@ -438,6 +459,7 @@
   - headline: Best breakfast in *the South Bay.*
     body: Sunday rules apply.
     motif: pan
+    photo: pancakes
   - headline: One *place.*
     body: Not your top three. One.
     motif: shop
@@ -470,6 +492,7 @@
   - headline: New Year’s Eve *in Hermosa.*
     body: Thursday, December 31.
     motif: fireworks
+    photo: hb_waves
   - headline: Jay Leno, *two shows.*
     body: 7 PM and 10 PM at The Comedy & Magic Club. 18 and over.
     motif: chat
@@ -500,6 +523,7 @@
   - '*Redondo?*'
   - Defend your answer.
   caption: 'Pier debate: Manhattan, Hermosa or Redondo? Defend your answer. #SouthBay'
+  photo: mb_pier
 - day: '2026-12-29'
   group: southbay
   slot: am

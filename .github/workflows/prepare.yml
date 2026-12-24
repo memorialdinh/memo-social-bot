@@ -25,6 +25,8 @@ jobs:
       - name: Download Unsplash photos
         env: { UNSPLASH_ACCESS_KEY: "${{ secrets.UNSPLASH_ACCESS_KEY }}" }
         run: python tools/fetch_photos.py
+      - name: Redo group posts whose photo just arrived
+        run: for f in groups/*.yaml; do python tools/render_groups.py "$f" --new-photos; done
       - name: Check compliance
         run: python -m bot.validate
       - name: Render posts, stories and reels
@@ -37,5 +39,5 @@ jobs:
         run: |
           git config user.name "memo-social-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add -A queue docs data assets/photos
+          git add -A queue docs data assets/photos groups
           git diff --cached --quiet || (git commit -m "bot: prepare content" && git pull --rebase && git push)
