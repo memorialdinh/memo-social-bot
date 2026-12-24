@@ -1,0 +1,37 @@
+# Unsplash photo library for the bot (Memo, Dec 24 2026: use Unsplash photos and credit them).
+# Only photos marked "Free to use under the Unsplash License" - never Unsplash+ ones.
+# tools/fetch_photos.py downloads each one to assets/photos/<key>.jpg in the Prepare run.
+# The credit "Photo: <by> / Unsplash" is printed on every graphic automatically.
+# place: only what the photographer states. Leave it out when unknown, and never caption
+# a photo as a city it isn't confirmed to be.
+queenmary:   {id: rggfJ3tZrdQ, by: Bradley Pisney, place: Long Beach}
+lb_marina:   {id: HY2mqOwbGco, by: Ameer Basheer, place: Long Beach}
+lb_aerial:   {id: Gcv031AQUF0, by: Ameer Basheer}
+harbor:      {id: JrOkDyle2rM, by: Alan Jiang}
+dock:        {id: HaRnSW-jqVw, by: Alan Jiang}
+lighthouse:  {id: DBLRp1w6jq4, by: Katie Mukhina}
+skyline:     {id: RDpYzo5DfQA, by: Levan Badzgaradze}
+palms:       {id: vce8Snw_UJQ, by: Pouyan Nahed}
+mb_pier:     {id: X4Dv9ftAhvQ, by: Chris Saran, place: Manhattan Beach}
+mb_sunset:   {id: ZuLQbR3-BUk, by: Chris Saran, place: Manhattan Beach}
+mb_under:    {id: 6IBUKnACCIo, by: Fallon Michael, place: Manhattan Beach}
+rb_sunset:   {id: HZkGsjauVzs, by: Hester Qiang, place: Redondo Beach}
+hb_waves:    {id: mg3kg1q7vdY, by: Marion Michele, place: Hermosa Beach}
+keys:        {id: bqUZEAeWuok, by: Jakub Żerdzicki}
+keys_stairs: {id: V7Q94jc04wQ, by: Jakub Żerdzicki}
+mini_houses: {id: t0CRdNl_mTg, by: Jakub Żerdzicki}
+wallet:      {id: kGE6fLbfKys, by: Jakub Żerdzicki}
+signing:     {id: Qzq00OKwZ98, by: Stefan Vibes}
+house_white: {id: dAvFTeKneyk, by: ubeyonroad, place: Los Angeles}
+house_tan:   {id: nbf9DiDvLeU, by: ubeyonroad, place: Los Angeles}
+coffee:      {id: Ic8RmXGyfNc, by: Nathan Dumlao}
+tacos:       {id: _j4S4V2C8ew, by: Frankie Lopez}
+ramen:       {id: jOFGlU-vpY8, by: Max Oh}
+pancakes:    {id: 09FcOqmi8R0, by: Luke Pennystan}
+dog_startled: {id: -DBYgexx_TU, by: Amie Barron}
+dog_disguise: {id: wOHH-NUTvVc, by: Braydon Anderson}
+dog_window:  {id: qh1w4AqRfvk, by: Nikola Johnny Mirkovic}
+cat_ornery:  {id: SH1bb_6KQeg, by: Steven Van Elk}
+cat_grumpy:  {id: r4skTwMLWqQ, by: Alex 0101}
+cat_stare:   {id: bz_AvHqpPIA, by: Lukasz Szmigiel}
+squirrel:    {id: 3BJxYUPl7Jk, by: lucas Favre}

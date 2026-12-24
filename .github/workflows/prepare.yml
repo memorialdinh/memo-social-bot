@@ -3,7 +3,7 @@
 name: Prepare content
 on:
   push:
-    paths: ["queue/**/*.yaml", "config.yaml"]
+    paths: ["queue/**/*.yaml", "config.yaml", "assets/photos.yaml"]
   schedule:
     - cron: "17 3 * * *"        # ~8:17 PM Pacific
   workflow_dispatch:
@@ -22,6 +22,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Download carousel slides
         run: python tools/fetch_media.py
+      - name: Download Unsplash photos
+        run: python tools/fetch_photos.py
       - name: Check compliance
         run: python -m bot.validate
       - name: Render posts, stories and reels
@@ -34,5 +36,5 @@ jobs:
         run: |
           git config user.name "memo-social-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add -A queue docs data
+          git add -A queue docs data assets/photos
           git diff --cached --quiet || (git commit -m "bot: prepare content" && git pull --rebase && git push)
