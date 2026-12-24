@@ -1,0 +1,71 @@
+id: c1
+kind: post
+carousel: true
+track: agent_attraction
+topic: 'Free website offer (logo-first carousel): Shopping brokerages?'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Shopping brokerages?
+  template_note: Offer carousel made Dec 24 2026 by bot/cards.py. Takes the c1 slot. Do not re-render.
+captions:
+  default: 'Shopping brokerages?
+
+
+    Ask every one of them the same questions, including mine: split, cap, every fee, support, and what happens to your pending deals if you leave.
+
+
+    I put a side-by-side together so you can compare the published terms yourself.
+
+
+    What would you add to the list?
+
+
+    Send this to an agent whose agreement is coming up.
+
+
+    DM me ''MATH'' with questions.
+
+
+    #RealEstateAgents #RealtorTips #EpiqueRealty #RealEstateCareer #AgentLife'
+  linkedin: 'Shopping brokerages?
+
+
+    Ask each one the same questions: split, cap, every fee, support, and what happens to pending deals if you leave.
+
+
+    Takeaway: compare published terms side by side, then read the actual agreement before you sign.
+
+
+    What question do agents forget to ask?
+
+
+    #RealEstateAgents #Brokerage #RealEstateCareer'
+status: {}
+media:
+  instagram: &id001
+  - queue/2027-01-10/media/c1-1.jpg
+  - queue/2027-01-10/media/c1-2.jpg
+  - queue/2027-01-10/media/c1-3.jpg
+  facebook: *id001
+  linkedin: *id001
+rendered:
+  instagram:
+    template: offer
+    theme: silver
+    side: left
+  facebook:
+    template: offer
+    theme: silver
+    side: left
+  linkedin:
+    template: offer
+    theme: silver
+    side: left
+offer:
+  text: 'Free for agents: see the brokerages compared, side by side'
+  page: /compare

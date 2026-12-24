@@ -22,9 +22,6 @@ captions:
     Then we go look at homes that match your numbers.
 
 
-    Link in bio, or type in theprestige.luxe/buyer-plan
-
-
     Send this to the friend who keeps sending you listings.
 
 
@@ -79,3 +76,6 @@ prestige_slides:
 - headline: 6 quick questions. *Your home buying plan.*
   body: Where, how much, when and how you’ll pay. Free at theprestige.luxe/buyer-plan. We are not a lender.
   motif: key
+offer:
+  text: 'Free: 6 quick taps and you get your own home buying plan'
+  page: /buyplan

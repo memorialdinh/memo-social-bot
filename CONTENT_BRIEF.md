@@ -32,6 +32,13 @@ largest deal ~$2.6M, 35+ agents mentored.
   Original jokes only, about the process and never about people or places.
 - **Facts (Memo, Dec 24: "make sure you post anything that's factual").** Every educational claim needs an official source opened that day,
   named on the graphic and in the caption. If it can't be confirmed, it doesn't post. It's education, not advice, and says so.
+- **Every post sends people somewhere useful, and we can trace it** (Memo, Dec 24: "trace and track and post stuff to direct them to our website,
+  offer something enticing, and value to the consumers as well as agents"). The bot adds one free offer + its tracked link to every caption
+  (`bot/common.py → OFFERS`, rotates by day; Prestige pages get their own links). Don't write a link yourself. If another page fits the
+  topic better, set `offer: {text: "Free: ...", page: "/tax"}`. Pages: buyplan sellplan investplan plan myhome tax netsheet ready buy sell
+  market invest local laws homes; agents: keep team revshare stock benefits compare exp explained anystate. The line must describe what
+  the page really does. Teach something first; the offer comes after. The daily website email shows visits and leads per page and offer: put more of the winners in the plan.
+- **Offer carousels** hold the `c1` slot on Jan 1, 4, 7, 10, 13 and 16, 2027 (three for consumers, three for agents). Leave them alone.
 - **TikTok is back on** as drafts: `r1` goes to his TikTok inbox. Write `captions.tiktok` for every reel.
 
 ## LOGO + NAME (Memo, Dec 21, 2026) — overrides every older logo or footer rule, including the ones in the Canva carousel task

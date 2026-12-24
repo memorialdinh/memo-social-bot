@@ -1,0 +1,68 @@
+id: c1
+kind: post
+carousel: true
+track: market_update
+topic: 'Free website offer (logo-first carousel): What has your home done since you bought it?'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: What has your home done since you bought it?
+  template_note: Offer carousel made Dec 24 2026 by bot/cards.py. Takes the c1 slot. Do not re-render.
+captions:
+  default: 'What has your home done since you bought it?
+
+
+    Pick your city, the year you bought and what you paid. You''ll see how prices in your city have moved since.
+
+
+    No name. No email. Your numbers stay in your browser.
+
+
+    What year did you buy?
+
+
+    Send this to the neighbor who bought the same year you did.
+
+
+    #LongBeachHomes #SouthBayHomes #HomeEquity #LosAngelesRealEstate #HomeownerTips'
+  linkedin: 'What has your home done since you bought it?
+
+
+    Most homeowners check a value once a year, if that. This free tracker shows how prices in your city have moved since the year you bought.
+
+
+    Takeaway: it''s a city trend, not an appraisal, and it''s a better starting point than a guess.
+
+
+    What would you do with the answer?
+
+
+    #RealEstate #HomeEquity #Homeowners'
+status: {}
+media:
+  instagram: &id001
+  - queue/2027-01-01/media/c1-1.jpg
+  - queue/2027-01-01/media/c1-2.jpg
+  - queue/2027-01-01/media/c1-3.jpg
+  facebook: *id001
+  linkedin: *id001
+rendered:
+  instagram:
+    template: offer
+    theme: porcelain
+    side: left
+  facebook:
+    template: offer
+    theme: porcelain
+    side: left
+  linkedin:
+    template: offer
+    theme: porcelain
+    side: left
+offer:
+  text: 'Free: see how your city''s prices moved since you bought. No name needed'
+  page: /myhome

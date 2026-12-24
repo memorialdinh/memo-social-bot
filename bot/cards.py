@@ -19,7 +19,7 @@ import yaml
 from PIL import Image, ImageDraw, ImageOps
 
 from .common import ASSETS, CFG, ROOT
-from .render import (GOLD_FOIL, THEMES, WHITE, _rgb, background, caps, fit_text, foil_fill, font,
+from .render import (GOLD_FOIL, THEMES, WHITE, _rgb, background, caps, cta_button, fit_text, foil_fill, font,
                      hairline, logo_layer, rgba, shape, text_layer)
 
 T = {t.name: t for t in THEMES}
@@ -197,6 +197,8 @@ def slide(s: dict, theme: str, n: int, total: int, deco="glow", fine=None, size=
     if s.get("body"):
         parts.append((text_layer(s["body"], font("body", "Regular", 40), w - 2 * M, color=th.body, gold=th.accent,
                                  line_gap=1.32)[0], 14))
+    if s.get("button"):   # the free offer and where to get it
+        parts.append((cta_button(s["button"], w - 2 * M, th, True), 20))
     if s.get("source"):
         parts.append((text_layer("Source: " + s["source"], font("body", "Medium", 25), w - 2 * M, color=th.accent)[0], 0))
     th_ = sum(p.height + g for p, g in parts)

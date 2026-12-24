@@ -22,9 +22,6 @@ captions:
     I put the whole thing on one page, in plain English.
 
 
-    Link in bio, or type in theprestige.luxe/first-time-home-buyers
-
-
     Send this to the friend who thinks they can''t buy yet.
 
 
@@ -79,3 +76,6 @@ prestige_slides:
 - headline: Buying your *first home?*
   body: 'Budget, loan, down payment help, keys. The whole order on one page: theprestige.luxe/first-time-home-buyers'
   motif: key
+offer:
+  text: 'Free: first-time buyer guide, start to keys'
+  page: /buy

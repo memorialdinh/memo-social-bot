@@ -123,9 +123,10 @@ def prestige_view(item: Item) -> Item:
     """The item as the Prestige pages should see it: the logo-first artwork when there is one
     (Memo, Dec 24 2026), otherwise the same artwork as his own pages."""
     rels = item.d["media"].get("prestige")
-    if not rels or not all(p.exists() for p in item.media_paths("prestige")):
-        return item
     v = copy.copy(item)
+    v.link_codes = {"instagram": "pi", "facebook": "pf"}   # its own tracked links (Dec 24 2026)
+    if not rels or not all(p.exists() for p in item.media_paths("prestige")):
+        return v
     many = isinstance(rels, list) and len(rels) > 1
     v.d = dict(item.d, carousel=many, reel_media=None,
                media={"instagram": rels if many else (rels[0] if isinstance(rels, list) else rels)})

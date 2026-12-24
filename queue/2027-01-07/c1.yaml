@@ -1,0 +1,71 @@
+id: c1
+kind: post
+carousel: true
+track: seller_education
+topic: 'Free website offer (logo-first carousel): Same price. Different tax.'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Same price. Different tax.
+  template_note: Offer carousel made Dec 24 2026 by bot/cards.py. Takes the c1 slot. Do not re-render.
+captions:
+  default: 'Same price. Different tax.
+
+
+    Transfer tax can change at the city line, and in the City of LA there''s Measure ULA on top for higher-priced sales.
+
+
+    Pick your city, add a price and see the estimate, with the official rates listed.
+
+
+    Did you know your city could charge its own?
+
+
+    Send this to whoever''s selling this year.
+
+
+    DM me ''SELLER'' for my selling checklist.
+
+
+    #LosAngelesRealEstate #HomeSellers #RedondoBeach #CulverCity #SellingYourHome'
+  linkedin: 'Same price. Different tax.
+
+
+    Transfer tax can change at the city line, which means two similar sales a few blocks apart can net differently.
+
+
+    Takeaway: check the city rate before setting a net number with a seller, not after the offer.
+
+
+    Which closing cost surprises sellers most in your experience?
+
+
+    #RealEstate #HomeSelling #LosAngeles'
+status: {}
+media:
+  instagram: &id001
+  - queue/2027-01-07/media/c1-1.jpg
+  - queue/2027-01-07/media/c1-2.jpg
+  - queue/2027-01-07/media/c1-3.jpg
+  facebook: *id001
+  linkedin: *id001
+rendered:
+  instagram:
+    template: offer
+    theme: ivory
+    side: left
+  facebook:
+    template: offer
+    theme: ivory
+    side: left
+  linkedin:
+    template: offer
+    theme: ivory
+    side: left
+offer:
+  text: 'Free: see what transfer tax would cost in your city'
+  page: /tax

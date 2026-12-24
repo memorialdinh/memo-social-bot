@@ -160,12 +160,36 @@ class Item:
     # Dec 24 2026 (Memo: build the lead infrastructure): each topic links to the page that turns that reader
     # into a lead, not the homepage. Every path is a redirect in theprestige-site netlify-site/public/_redirects.
     # Topics not listed (humor, motivation, community) keep the homepage link.
-    TRACK_PAGE = {"buyer_education": "/buyplan", "seller_education": "/sellplan", "market_update": "/myhome",
-                  "coming_soon": "/myhome", "investment": "/investplan", "local_spotlight": "/homes",
-                  "laws_and_updates": "/laws"}
-    LEAD_LINE = {"/buyplan": "Get your free home buying plan", "/sellplan": "Get your home value and selling plan",
-                 "/myhome": "See how your city's prices moved since you bought", "/investplan": "Get your free investor plan",
-                 "/homes": "Save a home search and get matches", "/laws": "Plain-English guides, with sources"}
+    # Dec 24 2026 (Memo: "offer something enticing, and value to the consumers as well as agents"): the free thing each
+    # post offers, and the page that delivers it. Rotates by day, so the same offer doesn't repeat back to back. Every line must
+    # describe what the page really does. An item can set its own with  offer: {text: "...", page: "/tax"}.
+    OFFERS = {
+        "buyer_education": [("Free: 6 quick taps and you get your own home buying plan", "/buyplan"),
+                            ("Free: see where you stand on pre-approval. No credit pull, no documents", "/ready")],
+        "seller_education": [("Free: see what you'd walk away with after commission, closing costs and payoff", "/netsheet"),
+                             ("Free: get a home value range and a selling plan", "/sellplan"),
+                             ("Free: see what transfer tax would cost in your city", "/tax")],
+        "market_update": [("Free: see how your city's prices moved since you bought. No name needed", "/myhome")],
+        "coming_soon": [("Free: see how your city's prices moved since you bought. No name needed", "/myhome"),
+                        ("Free: save your search and get homes that match", "/homes")],
+        "investment": [("Free: get an investor plan and deal alerts for your numbers", "/investplan")],
+        "local_spotlight": [("Free: local events calendar, with links to each official page", "/local"),
+                            ("Free: save your search and get homes that match", "/homes")],
+        "laws_and_updates": [("Free: plain-English guides, with sources", "/laws")],
+        "humor": [("Free: your next move, planned in 60 seconds", "/plan")],
+        "motivation": [("Free: your next move, planned in 60 seconds", "/plan")],
+        "agent_attraction": [("Free for agents: run your own take-home numbers, before and after cap", "/keep"),
+                             ("Free for agents: see the brokerages compared, side by side", "/compare"),
+                             ("Free for agents: try the RevShare calculator. Example math, not a promise of income", "/revshare"),
+                             ("Free for agents: see the benefits list", "/benefits")],
+    }
+
+    def offer(self) -> tuple[str, str]:
+        o = self.d.get("offer")
+        if o:
+            return str(o["text"]).rstrip("."), str(o["page"])
+        lst = self.OFFERS.get(self.track) or []
+        return lst[self.day.toordinal() % len(lst)] if lst else ("", "")
 
     def _with_site(self, text: str, platform: str = "") -> str:
         """Put Memo's site in every caption — the agent site on recruiting posts,
@@ -178,8 +202,12 @@ class Item:
         if platform == "linkedin" and CFG.get("linkedin_link_in_comment"):
             return text  # the link goes in the first comment instead (linkedin_link_comment)
         code = self.SHORT.get(platform)
-        page = "" if self.track == "agent_attraction" else self.TRACK_PAGE.get(self.track, "")
+        # link_codes: the Prestige pages get their own codes (pi / pf) so their visitors and leads are told apart
+        code = getattr(self, "link_codes", {}).get(platform, code)
+        text_, page = self.offer()
         link = f"→ https://{site}/{code}{page}" if code else f"→ https://{site}"
+        if text_ and code:
+            link = f"{text_}:\n{link}"
         lines = text.split("\n")
         for i, line in enumerate(lines):
             if line.strip().startswith("#"):
@@ -197,9 +225,8 @@ class Item:
             return str(self.d["linkedin_comment"])
         agent = self.track == "agent_attraction"
         site = CFG["brand"]["agent_site" if agent else "website"]
-        page = "" if agent else self.TRACK_PAGE.get(self.track, "")
-        lead = ("See what you'd keep at Epique" if agent
-                else self.LEAD_LINE.get(page, "More local market info and free home tools"))
+        lead, page = self.offer()
+        lead = lead or ("See what you'd keep at Epique" if agent else "More local market info and free home tools")
         return f"{lead} → https://{site}/li{page}"
 
     def save(self):

@@ -22,9 +22,6 @@ captions:
     Need a lender? I can introduce you to a few, and you pick who you like.
 
 
-    Link in bio, or type in theprestige.luxe/pre-approval
-
-
     Send this to someone planning to buy in 2027.
 
 
@@ -79,3 +76,6 @@ prestige_slides:
 - headline: “Are you *pre-approved?*”
   body: See where you stand first. No credit pull, no documents. theprestige.luxe/pre-approval. Not a pre-approval or a loan offer.
   motif: paper
+offer:
+  text: 'Free: see where you stand on pre-approval. No credit pull, no documents'
+  page: /ready

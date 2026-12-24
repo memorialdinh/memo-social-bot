@@ -1,0 +1,71 @@
+id: c1
+kind: post
+carousel: true
+track: investment
+topic: 'Free website offer (logo-first carousel): Stop scrolling deals that don’t fit.'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Stop scrolling deals that don’t fit.
+  template_note: Offer carousel made Dec 24 2026 by bot/cards.py. Takes the c1 slot. Do not re-render.
+captions:
+  default: 'Stop scrolling deals that don''t fit.
+
+
+    Rental, 2 to 4 units, fixer or ADU? Pick your strategy, area, budget and financing, and get a personal investor plan on your screen.
+
+
+    Then deal alerts filtered to what fits.
+
+
+    What''s your strategy this year?
+
+
+    Send this to the friend who keeps saying "we should buy a fourplex".
+
+
+    DM me ''INVEST'' for the worksheet.
+
+
+    #RealEstateInvesting #LongBeachRealEstate #RentalProperty #ADU #LosAngelesRealEstate'
+  linkedin: 'Stop scrolling deals that don''t fit.
+
+
+    Most investors start with listings. Starting with strategy, budget and financing cuts the list to what you''d actually buy.
+
+
+    Takeaway: write the buy box first, then look.
+
+
+    What''s in your buy box for 2027?
+
+
+    #RealEstateInvesting #RentalProperty #RealEstate'
+status: {}
+media:
+  instagram: &id001
+  - queue/2027-01-13/media/c1-1.jpg
+  - queue/2027-01-13/media/c1-2.jpg
+  - queue/2027-01-13/media/c1-3.jpg
+  facebook: *id001
+  linkedin: *id001
+rendered:
+  instagram:
+    template: offer
+    theme: graphite
+    side: left
+  facebook:
+    template: offer
+    theme: graphite
+    side: left
+  linkedin:
+    template: offer
+    theme: graphite
+    side: left
+offer:
+  text: 'Free: get an investor plan and deal alerts for your numbers'
+  page: /investplan

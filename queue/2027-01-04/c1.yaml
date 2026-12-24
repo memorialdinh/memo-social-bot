@@ -1,0 +1,71 @@
+id: c1
+kind: post
+carousel: true
+track: agent_attraction
+topic: 'Free website offer (logo-first carousel): Agents: what did you actually keep last year?'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: 'Agents: what did you actually keep last year?'
+  template_note: Offer carousel made Dec 24 2026 by bot/cards.py. Takes the c1 slot. Do not re-render.
+captions:
+  default: 'Agents: what did you actually keep last year?
+
+
+    Not your GCI. What was left after your split, your cap and your fees.
+
+
+    Put in your sides, average price and current split. You''ll see your yearly cost now next to Epique''s.
+
+
+    If the math isn''t better, don''t move.
+
+
+    Send this to an agent who''s doing their taxes this month.
+
+
+    DM me ''MATH'' if you want to go through it together.
+
+
+    #RealEstateAgents #RealtorLife #EpiqueRealty #AgentLife #RealEstateCareer'
+  linkedin: 'Agents: what did you actually keep last year?
+
+
+    GCI is the number we share. What''s left after split, cap and fees is the number that matters.
+
+
+    Takeaway: run your own production through a comparison before you renew or move anywhere. If it isn''t better, stay.
+
+
+    What fee surprised you most in 2026?
+
+
+    #RealEstateAgents #RealEstateCareer #Brokerage'
+status: {}
+media:
+  instagram: &id001
+  - queue/2027-01-04/media/c1-1.jpg
+  - queue/2027-01-04/media/c1-2.jpg
+  - queue/2027-01-04/media/c1-3.jpg
+  facebook: *id001
+  linkedin: *id001
+rendered:
+  instagram:
+    template: offer
+    theme: noir
+    side: left
+  facebook:
+    template: offer
+    theme: noir
+    side: left
+  linkedin:
+    template: offer
+    theme: noir
+    side: left
+offer:
+  text: 'Free for agents: run your own take-home numbers, before and after cap'
+  page: /keep
