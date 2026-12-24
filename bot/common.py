@@ -157,6 +157,16 @@ class Item:
     # redirect to the homepage with utm tags (netlify _redirects on both sites).
     SHORT = {"facebook": "fb", "instagram": "ig", "linkedin": "li", "tiktok": "tt"}
 
+    # Dec 24 2026 (Memo: build the lead infrastructure): each topic links to the page that turns that reader
+    # into a lead, not the homepage. Every path is a redirect in theprestige-site netlify-site/public/_redirects.
+    # Topics not listed (humor, motivation, community) keep the homepage link.
+    TRACK_PAGE = {"buyer_education": "/buyplan", "seller_education": "/sellplan", "market_update": "/myhome",
+                  "coming_soon": "/myhome", "investment": "/investplan", "local_spotlight": "/homes",
+                  "laws_and_updates": "/laws"}
+    LEAD_LINE = {"/buyplan": "Get your free home buying plan", "/sellplan": "Get your home value and selling plan",
+                 "/myhome": "See how your city's prices moved since you bought", "/investplan": "Get your free investor plan",
+                 "/homes": "Save a home search and get matches", "/laws": "Plain-English guides, with sources"}
+
     def _with_site(self, text: str, platform: str = "") -> str:
         """Put Memo's site in every caption — the agent site on recruiting posts,
         the client site on everything else. Goes above the hashtags, since a link
@@ -168,7 +178,8 @@ class Item:
         if platform == "linkedin" and CFG.get("linkedin_link_in_comment"):
             return text  # the link goes in the first comment instead (linkedin_link_comment)
         code = self.SHORT.get(platform)
-        link = f"→ https://{site}/{code}" if code else f"→ https://{site}"
+        page = "" if self.track == "agent_attraction" else self.TRACK_PAGE.get(self.track, "")
+        link = f"→ https://{site}/{code}{page}" if code else f"→ https://{site}"
         lines = text.split("\n")
         for i, line in enumerate(lines):
             if line.strip().startswith("#"):
@@ -186,9 +197,10 @@ class Item:
             return str(self.d["linkedin_comment"])
         agent = self.track == "agent_attraction"
         site = CFG["brand"]["agent_site" if agent else "website"]
+        page = "" if agent else self.TRACK_PAGE.get(self.track, "")
         lead = ("See what you'd keep at Epique" if agent
-                else "More local market info and free home tools")
-        return f"{lead} → https://{site}/li"
+                else self.LEAD_LINE.get(page, "More local market info and free home tools"))
+        return f"{lead} → https://{site}/li{page}"
 
     def save(self):
         with open(self.path, "w", encoding="utf-8") as f:
