@@ -69,7 +69,27 @@ captions:
 sources:
 - https://www.hud.gov/sites/dfiles/OCHCO/documents/92564-CN.pdf
 - https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18112403894636502'
+    at: '2026-12-25T09:16:12-08:00'
+  facebook:
+    state: posted
+    id: '1527319149343951'
+    at: '2026-12-25T09:16:24-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7542277103795208192
+    at: '2026-12-25T09:16:30-08:00'
+  instagram_prestige:
+    state: posted
+    id: '17918831913589869'
+    at: '2026-12-25T09:17:06-08:00'
+  facebook_prestige:
+    state: posted
+    id: '30861176910138871'
+    at: '2026-12-25T09:17:18-08:00'
 media:
   instagram: queue/2026-12-25/media/r1-instagram.mp4
   facebook: queue/2026-12-25/media/r1-facebook.mp4
