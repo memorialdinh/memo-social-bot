@@ -58,7 +58,27 @@ captions:
 
 
     #RealEstateInvesting #LosAngelesCounty #RentStabilization'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17897889147447810'
+    at: '2026-12-25T12:16:15-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1220229327671165'
+    at: '2026-12-25T12:16:25-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7542322396565811200
+    at: '2026-12-25T12:16:29-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18206744266382155'
+    at: '2026-12-25T12:17:25-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1614375995082645_122107499295586667'
+    at: '2026-12-25T12:17:36-08:00'
 media:
   instagram: &id001
   - queue/2026-12-25/media/c2-1.jpg
