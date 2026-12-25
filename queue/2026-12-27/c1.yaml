@@ -1,0 +1,90 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c1
+kind: post
+carousel: true
+track: seller_education
+topic: 'Canva carousel seller disclosure of a death on the property: California''s 3-year rule (Civil Code 1710.2, no liability for not disclosing an occupant''s death more than 3 years before the offer), no protection for misrepresenting a direct buyer question, rule does not change physical-condition disclosure (TDS, Civil Code 1102, 1-4 units); source CA DRE Disclosures in Real Property Transactions'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: DO YOU HAVE TO DISCLOSE A DEATH?
+  template_note: Canva carousel, 4 slides
+  canva_link: https://www.canva.com/d/KQinX1myrwtb9E7
+sources:
+- https://www.dre.ca.gov/files/pdf/re6.pdf
+captions:
+  default: 'Do you have to disclose a death? California has a 3-year rule.
+
+
+    If an occupant''s death on the property happened more than 3 years before the offer, state law doesn''t require the seller to disclose it (Civil Code 1710.2).
+
+
+    But if a buyer asks directly about deaths on the property, that rule doesn''t protect a misrepresentation. Answer honestly.
+
+
+    And it''s narrow. It doesn''t change the duty to disclose the home''s physical condition on the Transfer Disclosure Statement for 1-4 unit homes. Talk to your attorney about your situation.
+
+
+    Send this to whoever''s selling this year.
+
+
+    Source: California DRE, Disclosures in Real Property Transactions (Civil Code 1710.2, 1102)
+
+
+    Selling in 2027? Comment SELLER.
+
+
+    #CaliforniaRealEstate #SellingYourHome #LongBeachRealEstate #SouthBayHomes #HomeSellerTips'
+  linkedin: 'Do California sellers have to disclose a death on the property? There''s a specific rule, and two limits on it.
+
+
+    Per the California DRE''s guide to real property disclosures, Civil Code 1710.2 says an owner or agent isn''t liable for failing to disclose an occupant''s death on the property if it happened more than 3 years before the offer. The limits: the statute doesn''t protect anyone who misrepresents the answer to a buyer''s direct question, and it doesn''t change the duty to disclose the property''s physical condition (the Transfer Disclosure Statement under Civil Code 1102 for 1-4 unit homes).
+
+
+    Takeaway: when a buyer asks directly, a truthful answer is the only safe one. Sellers with a specific situation should talk to their attorney.
+
+
+    How do you handle sensitive disclosure questions with clients?
+
+
+    Source: California DRE, Disclosures in Real Property Transactions
+
+
+    #RealEstate #CaliforniaRealEstate #Disclosures'
+media_src:
+- https://export-download.canva.com/aRGA0/DAHewSaRGA0/-1/0/0001-7b6f4fcaedb247a49f6e21678ce5ce56.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261224%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261224T205042Z&X-Amz-Expires=81243&X-Amz-Signature=38012d09dcbde0b5a0b5eb68d3f3adbb444bdc28e33ca49b186b21efd8334ea4&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2025%20Dec%202026%2019%3A24%3A45%20GMT
+- https://export-download.canva.com/aRGA0/DAHewSaRGA0/-1/0/0002-7b6f4fcaedb247a49f6e21678ce5ce56.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T091629Z&X-Amz-Expires=37851&X-Amz-Signature=c8c8c6680cc7608a8479ea854c66190cabbf9bb0004f1f9f7d44a455b7767661&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2025%20Dec%202026%2019%3A47%3A20%20GMT
+- https://export-download.canva.com/aRGA0/DAHewSaRGA0/-1/0/0003-7b6f4fcaedb247a49f6e21678ce5ce56.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T034546Z&X-Amz-Expires=57977&X-Amz-Signature=bcce6d36afd6723cf4b307c332886fdde10c9fd8877491a942895449eaed9567&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2025%20Dec%202026%2019%3A52%3A03%20GMT
+- https://export-download.canva.com/aRGA0/DAHewSaRGA0/-1/0/0004-7b6f4fcaedb247a49f6e21678ce5ce56.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261224%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261224T232014Z&X-Amz-Expires=73949&X-Amz-Signature=617bf0b61be1adb355464b8c8ba81c7f0759491cc90a4594467de4fdcfe1b436&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2025%20Dec%202026%2019%3A52%3A43%20GMT
+status: {}
+media: {}
+rendered:
+  instagram:
+    template: carousel
+    theme: canva
+  facebook:
+    template: carousel
+    theme: canva
+  linkedin:
+    template: carousel
+    theme: canva
+prestige_slides:
+- headline: Disclose a *death?*
+  body: California has a 3-year rule. Here is how it works when you sell.
+  motif: house
+- headline: The *3-year* line
+  body: If an occupant's death on the property happened more than 3 years before the offer, state law doesn't require the seller to disclose it.
+  source: CA DRE, Civil Code 1710.2
+  motif: paper
+- headline: Never dodge a *direct question*
+  body: If a buyer asks directly, the 3-year rule doesn't protect a misrepresentation. Answer honestly.
+  source: CA DRE, Civil Code 1710.2
+  motif: chat
+- headline: The rule is *narrow*
+  body: It doesn't change the duty to disclose physical condition (TDS, 1-4 units). Ask your attorney. Comment SELLER.
+  source: CA DRE, Civil Code 1102
+  motif: key
