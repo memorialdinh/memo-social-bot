@@ -18,7 +18,23 @@ design:
   cta: DM 'BUYER' with your questions
 sources:
 - https://www.consumerfinance.gov/rules-policy/regulations/1026/20/
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18175230475473618'
+    at: '2026-12-25T07:16:38-08:00'
+  facebook:
+    state: posted
+    id: '998391793093814'
+    at: '2026-12-25T07:16:42-08:00'
+  instagram_prestige:
+    state: posted
+    id: '17956457058057718'
+    at: '2026-12-25T07:18:05-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1817146166037516'
+    at: '2026-12-25T07:18:11-08:00'
 media:
   instagram: queue/2026-12-25/media/s1-instagram.jpg
   facebook: queue/2026-12-25/media/s1-facebook.jpg
