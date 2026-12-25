@@ -1,4 +1,3 @@
-# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
 id: c2
 kind: post
 carousel: true
@@ -63,13 +62,20 @@ captions:
 
 
     #RealEstateInvesting #OrangeCounty #ShortTermRentals'
-media_src:
-- https://export-download.canva.com/0bT28/DAHewQ0bT28/-1/0/0001-a5e4699bf8fa40f0bf5b1c3078fbc45c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T031603Z&X-Amz-Expires=57335&X-Amz-Signature=ee31a1825e050559e5fff065f254726e559c6209204f8b52ac1c68c6163f7216&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2025%20Dec%202026%2019%3A11%3A38%20GMT
-- https://export-download.canva.com/0bT28/DAHewQ0bT28/-1/0/0002-a5e4699bf8fa40f0bf5b1c3078fbc45c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T011254Z&X-Amz-Expires=64546&X-Amz-Signature=c066206b822b548217efad3ffe44f303cd6c9883f5e11d150de75e3d0b1f81b3&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2025%20Dec%202026%2019%3A08%3A40%20GMT
-- https://export-download.canva.com/0bT28/DAHewQ0bT28/-1/0/0003-a5e4699bf8fa40f0bf5b1c3078fbc45c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T130540Z&X-Amz-Expires=24564&X-Amz-Signature=84fb218c6da0ed85889407bde11c7a0e36de8a4bedf5ae3295e5181f33ab9548&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2025%20Dec%202026%2019%3A55%3A04%20GMT
-- https://export-download.canva.com/0bT28/DAHewQ0bT28/-1/0/0004-a5e4699bf8fa40f0bf5b1c3078fbc45c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T074058Z&X-Amz-Expires=42522&X-Amz-Signature=99321516b50b46bd2a8f214c739381a50a2fe116289236e0db46edfa5afb4f73&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2025%20Dec%202026%2019%3A29%3A40%20GMT
 status: {}
-media: {}
+media:
+  instagram: &id001
+  - queue/2026-12-27/media/c2-1.jpg
+  - queue/2026-12-27/media/c2-2.jpg
+  - queue/2026-12-27/media/c2-3.jpg
+  - queue/2026-12-27/media/c2-4.jpg
+  facebook: *id001
+  linkedin: *id001
+  prestige:
+  - queue/2026-12-27/media/c2-prestige-1.jpg
+  - queue/2026-12-27/media/c2-prestige-2.jpg
+  - queue/2026-12-27/media/c2-prestige-3.jpg
+  - queue/2026-12-27/media/c2-prestige-4.jpg
 rendered:
   instagram:
     template: carousel
@@ -97,3 +103,7 @@ prestige_slides:
   body: Home Improvement Program for income-qualified owners below 80% AMI. Waitlist open. Comment VALUE.
   source: City of Fountain Valley, 2026
   motif: building
+schedule:
+  facebook: 2026-12-27T12:05-08:00
+  instagram: 2026-12-27T12:05-08:00
+  linkedin: 2026-12-27T12:05-08:00
