@@ -1,7 +1,9 @@
 id: s1
 kind: story
 track: investment
-topic: "Explainer story on the comparable rent schedule, Fannie Mae Form 1007 and Freddie Mac Form 1000: the appraiser's own opinion of monthly market rent for the subject property, developed from rented comparables and attached to the appraisal, which is the rent figure that sits in the loan file rather than the rent a seller says they collect. Mentor's planned Sat Dec 26 s1 row and the week's only investor row. Checked three ways tonight per playbook rule 1: bot.seen clean (nearest 19 percent, the Nov 27 appraisal-versus-assessed-value post, the Nov 30 CFPB quiet-days post and the Nov 5 market-crash stat, all read and all a different subject); --terms zero on 'rent schedule', '1007' and 'market rent'; --terms 'rental income' found only the Nov 30 Lakewood ADU city-rules post, which is about ADU size and permits and claims nothing about appraisal, judged fresh by hand. Two official sources read today: HUD Mortgagee Letter 2023-17 (Oct 16 2023), which names Form 1007 / Freddie Mac Form 1000 as where an opinion of market rent is reported as an attachment to the appraisal and states FHA's own requirement that a borrower with no history of rental income needs an appraisal showing fair market rent on that form, returned as a stored copy retrieved 2026-12-24 19:00 UTC; and the form itself on sf.freddiemac.com, titled Single-Family Comparable Rent Schedule, Freddie Mac Form 1000 / Fannie Mae Form 1007 (8/88), which carries the Final Reconciliation of Market Rent section, stored copy retrieved 2026-12-23 20:13 UTC. Both disclosed in the market note because the brief asks for a same-day fetch. Per the week plan row: no dollar figure, no percentage (HUD's 75 percent rental-income rule was read and deliberately left out), no lease or rent amount, no lender, servicer, appraiser or appraisal company named, and no claim about what any lender will count. The one rule stated is FHA's own, named as FHA's. Does not touch Dec 26 c1 (the buyer-plan website offer) or c2 (the FHA 2027 loan limits), and the FHA mention here is a documentation rule, not a limit or a dollar amount. Lending topic on a caption-less story, so the qualifier and the source ride the subhead per playbook section 5 and rule 13, never the explain field"
+topic: 'Explainer story on the comparable rent schedule, Fannie Mae Form 1007 and Freddie Mac Form 1000: the appraiser''s own opinion of monthly market rent for the subject property, developed from rented comparables and attached to the appraisal, which is the rent figure that sits in the loan file rather than the rent a seller says they collect. Mentor''s planned Sat Dec 26 s1 row and the week''s only investor row. Checked three ways tonight per playbook rule 1: bot.seen clean (nearest 19 percent, the Nov 27 appraisal-versus-assessed-value post, the Nov 30 CFPB quiet-days post and the Nov 5 market-crash stat, all read and all a different subject); --terms zero on ''rent schedule'', ''1007'' and ''market rent''; --terms ''rental income'' found only the Nov 30 Lakewood ADU city-rules post, which is about ADU size and permits and claims nothing about appraisal, judged fresh by hand. Two official sources read today: HUD Mortgagee Letter 2023-17 (Oct 16 2023), which names Form 1007 / Freddie
+  Mac Form 1000 as where an opinion of market rent is reported as an attachment to the appraisal and states FHA''s own requirement that a borrower with no history of rental income needs an appraisal showing fair market rent on that form, returned as a stored copy retrieved 2026-12-24 19:00 UTC; and the form itself on sf.freddiemac.com, titled Single-Family Comparable Rent Schedule, Freddie Mac Form 1000 / Fannie Mae Form 1007 (8/88), which carries the Final Reconciliation of Market Rent section, stored copy retrieved 2026-12-23 20:13 UTC. Both disclosed in the market note because the brief asks for a same-day fetch. Per the week plan row: no dollar figure, no percentage (HUD''s 75 percent rental-income rule was read and deliberately left out), no lease or rent amount, no lender, servicer, appraiser or appraisal company named, and no claim about what any lender will count. The one rule stated is FHA''s own, named as FHA''s. Does not touch Dec 26 c1 (the buyer-plan website offer) or c2 (the
+  FHA 2027 loan limits), and the FHA mention here is a documentation rule, not a limit or a dollar amount. Lending topic on a caption-less story, so the qualifier and the source ride the subhead per playbook section 5 and rule 13, never the explain field'
 time: auto
 approved: true
 design:
@@ -13,9 +15,35 @@ design:
   pos: noun · Form 1007 / Freddie Mac Form 1000
   definition: The appraiser's own opinion of monthly market rent for the property, built from rented comparables and attached to the appraisal.
   why: That is the rent figure sitting in the loan file, not the rent a seller tells you they collect.
-  example: "FHA's own rule: a borrower with no rental history needs an appraisal showing fair market rent on that form."
+  example: 'FHA''s own rule: a borrower with no rental history needs an appraisal showing fair market rent on that form.'
   cta: DM 'INVEST' with your questions
 sources:
 - https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-17hsgml.pdf
 - https://sf.freddiemac.com/docs/pdf/forms/1000.pdf
 status: {}
+media:
+  instagram: queue/2026-12-26/media/s1-instagram.jpg
+  facebook: queue/2026-12-26/media/s1-facebook.jpg
+  prestige: queue/2026-12-26/media/s1-prestige.jpg
+schedule:
+  facebook: 2026-12-26T07:05-08:00
+  instagram: 2026-12-26T07:07-08:00
+rendered:
+  instagram:
+    theme: ivory
+    deco: grid
+    side: left
+    center: false
+    template: explainer
+  facebook:
+    theme: aurum
+    deco: dots
+    side: right
+    center: false
+    template: explainer
+  prestige:
+    theme: noir
+    deco: beam
+    side: left
+    center: false
+    template: explainer
