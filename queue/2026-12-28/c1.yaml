@@ -71,7 +71,10 @@ rendered:
     template: offer
     theme: site
     side: left
-schedule: {}
+schedule:
+  facebook: 2026-12-28T07:05-08:00
+  instagram: 2026-12-28T07:05-08:00
+  linkedin: 2026-12-28T07:05-08:00
 prestige_slides:
 - headline: “Are you *pre-approved?*”
   body: See where you stand first. No credit pull, no documents. theprestige.luxe/pre-approval. Not a pre-approval or a loan offer.
