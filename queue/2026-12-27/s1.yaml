@@ -1,0 +1,21 @@
+id: s1
+kind: story
+track: community
+topic: 'Explainer story on California''s revocable transfer on death deed: a recorded deed naming who receives the home at the owner''s death without probate for that property, which while the owner is alive transfers no title and triggers no documentary transfer tax, must be recorded within 60 days of signing, and is not revoked by a will. Mentor''s planned Sun Dec 27 s1 row and the week''s inheritor and trustee row, which the plan says must not be cut. Checked both ways tonight per playbook rule 1: bot.seen clean (nearest 13 percent, the Dec 4 supplemental tax post, the Nov 6 market-pages post and the Nov 11 termite quiz, all read and all unrelated); --terms zero on ''transfer on death'', ''TOD deed'', ''revocable transfer'' and ''beneficiary''; --terms ''probate'' found only the Nov 10 four-calls-after-inheriting post and the Oct 23 inherited-house post, both about what to do after a death rather than the deed an owner records before one, judged fresh by hand; --terms ''deed'' found the Oct 29 co-buyer vesting reel (how you take title, on the burned list), the Oct 29 Facebook version of it and the Nov 26 where-are-your-four-documents reel, all read, so this story deliberately says nothing about vesting, joint tenancy or survivorship. Two official sources, both reached search-first, neither a live read tonight and both disclosed in the market note: California Board of Equalization Letter to Assessors 2016/006 (stored copy retrieved 2026-11-08 09:33 UTC), which states the 60-day recording requirement, that recording conveys no right, title or interest while the transferor is alive and needs no documentary transfer tax or preliminary change of ownership report (Prob. Code 5656), that a will cannot revoke the deed and the beneficiary''s consent is not needed, and that the change in ownership occurs on the date of death; and the California Courts self-help page on wills, estates and advance care planning (stored copy retrieved 2026-12-11 07:03 UTC), which describes the deed as a form that is notarized and recorded with the County Recorder naming who receives the property, with the beneficiaries recording an Affidavit of Death of Transferor afterwards. The Los Angeles County Registrar-Recorder''s RTDD rejection information sheet (Rev 1/18/2022) corroborates the 60-day rule and cites Prob. Code 5626(a). leginfo.legislature.ca.gov was tried search-first for Prob. Code 5626 and failed at the site again, so no statute text is quoted and the section numbers appear only as the sources'' own citations. Per the week-plan row: no fee figure, no probate timeline, no claim about what a court will do, no attorney, title or escrow company named, and nothing about how anyone should hold title. Legal topic on a caption-less story, so the qualifier and the source ride the subhead per playbook section 5 and rule 13, never the explain field. Does not repeat Dec 27 c1, which is a seller''s duty to disclose a death that happened on the property (Civil Code 1710.2): a different instrument, duty and audience, and this story carries no death-on-the-property framing.'
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: HOMEOWNER 101
+  headline: Your will does *not* revoke this deed.
+  subhead: 'General info only, not legal advice. Source: CA BOE LTA 2016/006.'
+  term: Revocable transfer on death deed
+  pos: noun · California Probate Code
+  definition: A recorded deed naming who receives your home when you die, with no probate for that property.
+  why: 'While you are alive it moves nothing: no transfer of title, no documentary transfer tax.'
+  example: Record it within 60 days of signing. A will will not undo it; a recorded revocation will.
+  cta: DM 'SELLER' with your questions
+sources:
+- https://boe.ca.gov/proptaxes/pdf/lta16006.pdf
+- https://selfhelp.courts.ca.gov/wills-estates-probate/legal-documents
+- https://www.lavote.gov/docs/rrcc/documents/RTDD_Rejection.pdf
