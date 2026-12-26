@@ -20,7 +20,23 @@ design:
 sources:
 - https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-17hsgml.pdf
 - https://sf.freddiemac.com/docs/pdf/forms/1000.pdf
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17936794299165912'
+    at: '2026-12-26T07:15:54-08:00'
+  facebook:
+    state: posted
+    id: '1138496539222204'
+    at: '2026-12-26T07:15:59-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18042799631892965'
+    at: '2026-12-26T07:16:22-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1211843977858956'
+    at: '2026-12-26T07:16:27-08:00'
 media:
   instagram: queue/2026-12-26/media/s1-instagram.jpg
   facebook: queue/2026-12-26/media/s1-facebook.jpg

@@ -48,7 +48,27 @@ captions:
 
 
     #RealEstate #HomeBuying #LosAngelesRealEstate'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18138836308882563'
+    at: '2026-12-26T07:15:41-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1221045310922900'
+    at: '2026-12-26T07:15:45-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:share:7542609107430719489
+    at: '2026-12-26T07:15:46-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18116226950275667'
+    at: '2026-12-26T07:16:10-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1614375995082645_122107760643586667'
+    at: '2026-12-26T07:16:15-08:00'
 media:
   instagram: queue/2026-12-26/media/c1-instagram.jpg
   linkedin: queue/2026-12-26/media/c1-linkedin.jpg
