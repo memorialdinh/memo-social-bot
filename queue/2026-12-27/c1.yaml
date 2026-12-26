@@ -86,19 +86,33 @@ prestige_slides:
   body: If an occupant's death on the property happened more than 3 years before the offer, state law doesn't require the seller to disclose it.
   source: CA DRE, Civil Code 1710.2
   motif: paper
+  compare:
+    left:
+    - Death more than 3 years before the offer
+    - Not required
+    right:
+    - Within 3 years
+    - Disclose it
 - headline: Never dodge a *direct question*
   body: If a buyer asks directly, the 3-year rule doesn't protect a misrepresentation. Answer honestly.
   source: CA DRE, Civil Code 1710.2
   motif: chat
+  checks:
+  - - Buyer asks you directly?
+    - Answer honestly, even past 3 years.
+  - - Not sure what counts?
+    - Ask your attorney before you list.
 - headline: The rule is *narrow*
   body: It doesn't change the duty to disclose physical condition (TDS, 1-4 units). Ask your attorney. Comment SELLER.
   source: CA DRE, Civil Code 1102
   motif: key
+  button: theprestige.luxe/sellplan
+  note: Free seller plan.
 schedule:
   facebook: 2026-12-27T07:05-08:00
   instagram: 2026-12-27T07:05-08:00
   linkedin: 2026-12-27T07:05-08:00
 prestige_look:
-  cover: goldblock
-  inside: card
-  theme: goldrush
+  cover: story
+  inside: story
+  theme: story

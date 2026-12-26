@@ -95,18 +95,23 @@ prestige_slides:
   source: CA Judicial Council, 2026
   motif: paper
 - headline: HOA must *approve* if...
-  body: You agree in writing to certain conditions, including its rules, a licensed contractor, permits and paying the costs.
   source: CA Judicial Council, 2026
   motif: key
+  steps:
+  - You agree to the HOA's conditions in writing.
+  - You use a licensed contractor and get permits.
+  - You pay the costs.
 - headline: Read your *CC&Rs*
   body: Cities and counties approve these permits with no hearing. Historic-register homes excluded. Comment VALUE.
   source: CA Judicial Council, 2026
   motif: building
+  button: theprestige.luxe/laws
+  note: 'Free: 2027 law updates.'
 schedule:
   facebook: 2026-12-28T12:05-08:00
   instagram: 2026-12-28T12:05-08:00
   linkedin: 2026-12-28T12:05-08:00
 prestige_look:
-  cover: split
-  inside: card
-  theme: noir
+  cover: story
+  inside: story
+  theme: story

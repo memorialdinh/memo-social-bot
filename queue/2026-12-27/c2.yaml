@@ -95,19 +95,30 @@ prestige_slides:
   body: Ordinance No. 1591 (Oct 18, 2022) bans short-term rentals citywide, with no exemptions.
   source: City of Fountain Valley, 2026
   motif: paper
+  rows:
+  - - Rentals of 30 days or less
+    - Banned
 - headline: Up to *$5,000* fines
-  body: $1,500 first, $3,000 second, $5,000 third and later violations.
   source: City of Fountain Valley, 2026
   motif: money
+  rows:
+  - - First violation
+    - $1,500
+  - - Second
+    - $3,000
+  - - Third and later
+    - $5,000
 - headline: Grants up to *$20,000*
   body: Home Improvement Program for income-qualified owners below 80% AMI. Waitlist open. Comment VALUE.
   source: City of Fountain Valley, 2026
   motif: building
+  button: theprestige.luxe/local
+  note: Free local guide.
 schedule:
   facebook: 2026-12-27T12:05-08:00
   instagram: 2026-12-27T12:05-08:00
   linkedin: 2026-12-27T12:05-08:00
 prestige_look:
-  cover: banner
-  inside: centered
-  theme: graphite
+  cover: story
+  inside: story
+  theme: story

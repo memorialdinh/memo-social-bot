@@ -23,6 +23,18 @@ largest deal ~$2.6M, 35+ agents mentored.
   Same facts and same order as the carousel, 4 entries, short: `{headline: "Up to *3.5%*", body: "...", source: "CalHFA", motif: money}`.
   `*stars*` = gold. Body under 30 words. `source` on every slide with a fact. The disclaimer is added to the last slide automatically.
   `motif` (line art): house, key, waves, sunset, pier, ship, cup, taco, bowl, pan, bike, fireworks, palm, bird, paper, money, shop, building, chat.
+- **Prestige slides are designed, not just worded (Memo, Dec 26, 2026: "design different variation of post all the time",
+  and he approved the cash offer carousel look in `queue/2026-12-29` and `2026-12-31`).** `bot/prestige_looks.py` renders
+  them in the "story" look (headline on top, black and cream slides, a visual on every slide) about 2 posts in 3, and in one of
+  9 other layouts otherwise, never repeating the last 5. **Give every slide after the cover ONE visual** from the facts:
+  - `compare: {left: ["As-is listing", "$850K"], right: ["Cash offer", "$765K", "10% less"]}`: two things side by side
+  - `rows: [["List it as-is", "$786K"], ["Take the cash", "$761K"]]` + `callout: ["The real gap: about $25,000", "Is it worth it? Sometimes."]`
+  - `steps: ["You sign with Company A.", "Company A passes your contract to Buyer B.", "..."]`: a process, 3–4 steps
+  - `checks: [["Who is closing?", "And with whose money."], ...]`: questions to ask or a checklist, 3–4 rows
+  - Cover only: `bubble: "Hi! I'll buy your house. All cash."` when a text, email or offer people get is the hook.
+  - Last slide: `button: "theprestige.luxe/<page>"` + `note: "Free. No name needed."`, the same page as the caption's offer.
+  Any number on a visual needs a source on that slide or is labeled as an example. Keep `headline` 2 short lines with the
+  second-line payoff in `*gold*`. A slide with no visual field still works (headline + body), but use one wherever the facts allow.
 - **Photos come from Unsplash and are always credited.** Add `photo: <key>` from `assets/photos.yaml` to a slide; "Photo: Name / Unsplash"
   prints on the graphic, and the same credit goes in the caption. Only photos marked "Free to use under the Unsplash License", never
   Unsplash+. To add one, add its id and photographer to that file. Never caption a photo as a city its photographer doesn't name.

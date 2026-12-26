@@ -86,7 +86,14 @@ def choose(item_key: str, slides: list[dict], has_photo: bool, seed: int) -> dic
     for h in hist:
         if h.get("key") == item_key:
             return h
-    recent = hist[-5:]
+    rich = any(k in sl for sl in slides for k in ("compare", "rows", "steps", "checks", "bubble"))
+    story_recent = sum(1 for h in hist[-2:] if h.get("cover") == "story")
+    if rich or story_recent < 2:
+        look = {"key": item_key, "cover": "story", "inside": "story", "theme": "story", "day": date.today().isoformat()}
+        hist.append(look)
+        HISTORY.write_text(json.dumps(hist[-60:], indent=1))
+        return look
+    recent = [h for h in hist if h.get("cover") != "story"][-5:]
     used_c = [h["cover"] for h in recent]
     used_i = [h["inside"] for h in hist[-2:]]
     used_t = [h["theme"] for h in hist[-2:]]
@@ -453,6 +460,8 @@ INSIDE_FN = {"step": inside_step, "card": inside_card, "centered": inside_center
 def render(slides: list[dict], look: dict, themes: dict, id_line: str, fine: str, legacy_slide) -> list[Image.Image]:
     """All slides of one carousel in the chosen look. `legacy_slide` is cards.slide (the classic look)."""
     from .cards import photo_info
+    if look["cover"] == "story":
+        return render_story(slides, id_line, fine)
     out = []
     total = len(slides)
     for n, s in enumerate(slides, 1):
@@ -474,4 +483,238 @@ def render(slides: list[dict], look: dict, themes: dict, id_line: str, fine: str
         else:
             fn(im, s, th, ctx)
         out.append(im)
+    return out
+
+
+# ═════════════════════════════════════════════════════════════
+# "Story" look (Memo approved this design on Dec 26 2026, from the cash offer carousels in
+# queue/2026-12-29 and 2026-12-31): headline at the TOP with a gold second line, slides that
+# alternate black and cream, and a visual on every slide built from the slide's own data:
+#   compare: {left: [label, value], right: [label, value, tag]}   two price bars
+#   rows:    [[label, value], ...]  + callout: [title, sub]        big number rows
+#   steps:   [text, ...]                                          numbered cards
+#   checks:  [[question, sub], ...]                               checkbox list
+#   bubble:  "text message"   (cover)                             a phone-text prop on the photo
+#   button:  "theprestige.luxe/offer" + note: "Free. No name needed."   (last slide)
+# A slide with none of these is a clean headline + body slide.
+# ═════════════════════════════════════════════════════════════
+CREAM, INK, GOLD_T, GOLD_BOX, CARD = "#f2eee5", "#0b0b0b", "#c6a66b", "#e2c287", "#ffffff"
+
+
+class _G:
+    """Colors for one story slide ground."""
+    def __init__(self, kind):
+        self.kind = kind
+        dark = kind != "cream"
+        self.light = not dark
+        self.fg = "#f6f4f0" if dark else "#101010"
+        self.body = "#e4e0d8" if dark else "#2a2824"
+        self.muted = "#8b887f" if dark else "#6b675f"
+        self.accent = GOLD_T if dark else "#a8874c"
+        self.bg = INK if dark else CREAM
+
+
+def _s_header(im, g, n, total):
+    lg = logo(44, g.light)
+    im.alpha_composite(lg, (64, 52))
+    if n:
+        c = text_layer(f"{n}/{total}", font("head", "Medium", 28), 120, color=g.fg if g.kind != "cream" else "#3a3833")[0]
+        im.alpha_composite(c, (W - 64 - 60, 60))
+    return 52 + lg.height + 50
+
+
+def _s_footer(im, g, id_line, credit, fine):
+    y = H - 46
+    lines = [(id_line, g.body)] + ([(credit, g.muted)] if credit else [])
+    if fine:
+        lines = [(fine, g.muted)] + lines
+    for t, col in reversed(lines):
+        ti, _ = text_layer(t, font("body", "Regular", 20), W - 128, color=col, line_gap=1.22)
+        y -= ti.height + 2
+        im.alpha_composite(ti, (64, y))
+    return y - 30
+
+
+def _s_head(text, g, size=92, width=W - 128, lines=4):
+    return fit_text(text, "head", "Bold", width, lines, size, 54, line_gap=1.0, color=g.fg, gold=g.accent)
+
+
+def _box(w, h, fill, radius=10, outline=None, dash=False):
+    return shape(w, h, lambda d, k: d.rounded_rectangle((0, 0, w * k - 1, h * k - 1), radius=radius * k,
+                                                        fill=_rgb(fill) + (255,), outline=outline and _rgb(outline) + (255,),
+                                                        width=2 * k if outline else 0))
+
+
+def _s_compare(s, g, y, bottom):
+    (ll, lv), right = s["compare"]["left"], s["compare"]["right"]
+    rl, rv = right[0], right[1]
+    tag = right[2] if len(right) > 2 else ""
+    num = lambda v: float(re.sub(r"[^\d.]", "", v) or 1) * (1000 if v.strip().upper().endswith("K") else 1)
+    a, b = num(lv), num(rv)
+    bw, gap = (W - 128 - 30) // 2, 30
+    hmax = min(560, bottom - y - 40)
+    out = Image.new("RGBA", (W - 128, hmax + 10), (0, 0, 0, 0))
+    for i, (lab, val, v, fill, fg) in enumerate([(ll, lv, a, "#101010", "#f6f4f0"), (rl, rv, b, GOLD_T, "#101010")]):
+        hh = int(hmax * (v / max(a, b)) * (0.92 if i == 1 else 1)) if i == 1 else hmax
+        hh = max(hh, 220)
+        x = i * (bw + gap)
+        bar = _box(bw, hh, fill, 6)
+        lt = text_layer(lab, font("body", "Medium", 28), bw - 48, color=fg, line_gap=1.15)[0]
+        vt = fit_text(val, "head", "Bold", bw - 48, 2, 62, 40, color=fg, gold=fg)
+        hh = max(hh, lt.height + vt.height + 70)
+        bar = _box(bw, hh, fill, 6)
+        bar.alpha_composite(lt, (24, 24))
+        bar.alpha_composite(vt, (24, 34 + lt.height))
+        out.alpha_composite(bar, (x, hmax - hh + 10))
+        if i == 1 and tag:
+            t = text_layer(tag, font("body", "Medium", 26), bw, color="#101010" if g.light else g.fg, align="center")[0]
+            ImageDraw.Draw(out).rectangle((x, hmax - hh - 50, x + bw - 1, hmax - hh), outline=_rgb(g.accent) + (255,), width=2)
+            out.alpha_composite(t, (x, hmax - hh - 44))
+    return out
+
+
+def _s_rows(s, g, width=W - 128):
+    parts = [(hairline(width, rgba(g.accent, 160), 2), 30)]
+    for lab, val in s["rows"]:
+        row = Image.new("RGBA", (width, 150), (0, 0, 0, 0))
+        row.alpha_composite(text_layer(lab, font("body", "Regular", 34), 360, color=g.body, line_gap=1.2)[0], (0, 40))
+        f = font("head", "Bold", 108)
+        v = text_layer(val, f, width - 380, color=g.fg)[0]
+        bb = v.getbbox() or (0, 0, v.width, v.height)
+        row.alpha_composite(v, (width - bb[2], 10))
+        parts += [(row, 8), (hairline(width, rgba(g.accent, 70), 1), 22)]
+    if s.get("callout"):
+        title, *sub = s["callout"] if isinstance(s["callout"], list) else [s["callout"]]
+        t = text_layer(title, font("head", "Bold", 44), width - 60, color="#101010")[0]
+        st = text_layer(sub[0], font("body", "Regular", 28), width - 60, color="#2a2824")[0] if sub else None
+        bh = t.height + (st.height + 8 if st else 0) + 50
+        box = _box(width, bh, GOLD_BOX, 10)
+        box.alpha_composite(t, (30, 24))
+        if st:
+            box.alpha_composite(st, (30, 30 + t.height))
+        parts.append((box, 0))
+    return parts
+
+
+def _s_steps(s, g, width=W - 128):
+    parts = []
+    styles = [(CARD, "#101010"), ("#101010", "#f6f4f0"), (GOLD_T, "#101010")]
+    for i, txt in enumerate(s["steps"]):
+        bg, fg = styles[i % 3]
+        t = text_layer(txt, font("body", "Medium", 34), width - 150, color=fg, line_gap=1.25)[0]
+        bh = max(t.height + 70, 140)
+        card = _box(width, bh, bg, 6, outline="#2a2824" if bg == "#101010" and not g.light else None)
+        n = text_layer(str(i + 1), font("head", "Bold", 80), 80, color=fg)[0]
+        card.alpha_composite(n, (34, (bh - 96) // 2))
+        card.alpha_composite(t, (130, (bh - t.height) // 2 + 4))
+        parts.append((card, 18))
+    return parts
+
+
+def _s_checks(s, g, width=W - 128):
+    parts = [(hairline(width, rgba(g.accent, 120), 2), 26)]
+    for q, *sub in s["checks"]:
+        row = Image.new("RGBA", (width, 130), (0, 0, 0, 0))
+        ImageDraw.Draw(row).rounded_rectangle((0, 12, 44, 56), radius=6, outline=_rgb(g.accent) + (255,), width=3)
+        row.alpha_composite(text_layer(q, font("head", "SemiBold", 40), width - 80, color=g.fg)[0], (76, 0))
+        if sub:
+            row.alpha_composite(text_layer(sub[0], font("body", "Regular", 28), width - 80, color=g.body)[0], (76, 56))
+        parts += [(row, 6), (hairline(width, rgba(g.accent, 60), 1), 22)]
+    return parts
+
+
+def _s_button(s, g, width=W - 128):
+    t = text_layer(s["button"], font("head", "Bold", 44), width - 140, color="#101010")[0]
+    box = _box(width, 120, GOLD_BOX, 8)
+    box.alpha_composite(t, (40, (120 - t.height) // 2 + 4))
+    ar = text_layer("→", font("head", "Bold", 48), 60, color="#101010")[0]
+    box.alpha_composite(ar, (width - 80, (120 - ar.height) // 2 + 2))
+    parts = [(box, 22)]
+    if s.get("note"):
+        parts.append((text_layer(s["note"], font("body", "Regular", 32), width, color=g.body)[0], 0))
+    return parts
+
+
+def _s_bubble(text):
+    t = text_layer(text, font("body", "Medium", 44), 600, color="#101010", line_gap=1.18)[0]
+    lab = text_layer("Unknown number · now", font("body", "Regular", 24), 600, color="#6b675f")[0]
+    w, h = 700, t.height + lab.height + 70
+    b = _box(w, h, "#ffffff", 34)
+    b.alpha_composite(lab, (40, 26))
+    b.alpha_composite(t, (40, 32 + lab.height + 8))
+    return b.rotate(4, resample=Image.BICUBIC, expand=True)
+
+
+def _photo_ground(f):
+    from PIL import ImageOps
+    im = ImageOps.fit(Image.open(f).convert("RGB"), (W, H), Image.LANCZOS).convert("RGBA")
+    ramp = Image.new("L", (1, H))
+    ramp.putdata([int(255 * (0.55 if y < H * 0.12 else min(0.93, 0.18 + 0.85 * max(0, (y / H - 0.30)) / 0.45)))
+                  for y in range(H)])
+    im.paste(Image.new("RGBA", (W, H), (11, 11, 11, 255)), (0, 0), ramp.resize((W, H)))
+    return im
+
+
+def story_slide(s, n, total, ground, id_line, fine, credit=None, photo=None):
+    g = _G(ground)
+    im = _photo_ground(photo) if ground == "photo" and photo else Image.new("RGBA", (W, H), _rgb(g.bg) + (255,))
+    y0 = _s_header(im, g, n, total)
+    y1 = _s_footer(im, g, id_line, credit, fine)
+    width = W - 128
+    first, last = n <= 1, n == total
+    if first:
+        # cover: optional text-message prop, big headline at the bottom, small swipe line
+        if s.get("bubble"):
+            im.alpha_composite(_s_bubble(s["bubble"]), (30, y0 + 10))
+        elif ground != "photo":
+            # no photo, no prop: the slide's line art, large, in the open top half
+            from .cards import motif
+            ms = 460
+            im.alpha_composite(motif(s.get("motif", "house"), ms, g.accent, 6), (W - 64 - ms, y0 + 40))
+        parts = [(_s_head(s["headline"], g, 124, width, 5), 22)]
+        if s.get("body"):
+            parts.append((text_layer(s["body"], font("body", "Medium", 30), width, color=g.fg)[0], 0))
+        stack(im, parts, 64, y1 - height(parts))
+        return im
+    parts = [(_s_head(s["headline"], g, 92 if not last else 104, width), 40)]
+    if s.get("compare"):
+        parts.append((_s_compare(s, g, y0 + parts[0][0].height + 40, y1 - 160), 26))
+    elif s.get("rows"):
+        parts += _s_rows(s, g)
+    elif s.get("steps"):
+        parts += _s_steps(s, g)
+    elif s.get("checks"):
+        parts += _s_checks(s, g)
+    if s.get("body"):
+        parts.append((text_layer(s["body"], font("body", "Regular", 36 if not last else 38), width,
+                                 color=g.body, gold=g.accent, line_gap=1.3)[0], 18))
+    if s.get("button"):
+        parts += _s_button(s, g)
+    if s.get("source"):
+        parts.append((text_layer("Source: " + s["source"], font("body", "Medium", 24), width, color=g.accent)[0], 0))
+    # on a photo the text sits low, over the dark part of the fade
+    y_end = stack(im, parts, 64, max(y0, y1 - height(parts)) if ground == "photo" else y0)
+    # no visual given: fill the open space with the slide's line art so it never looks empty
+    if ground != "photo" and not any(k in s for k in ("compare", "rows", "steps", "checks")):
+        free = y1 - y_end
+        if free > 320:
+            from .cards import motif
+            ms = min(free - 100, 420)
+            mo = motif(s.get("motif", "house"), ms, g.accent, 5)
+            im.alpha_composite(mo, (W - 64 - ms, y_end + (free - ms) // 2 + 20))
+    return im
+
+
+def render_story(slides, id_line, fine):
+    from .cards import photo_info
+    total = len(slides)
+    out = []
+    for n, s in enumerate(slides, 1):
+        f, info = photo_info(s.get("photo"))
+        credit = (f'{"Stock photo" if info.get("stock") else "Photo"}: {info.get("by", "")} / Unsplash') if f else None
+        if n == 1 or (n == total and f):
+            ground = "photo" if f else "dark"
+        else:
+            ground = "cream" if n % 2 == 0 else "dark"
+        out.append(story_slide(s, n if total > 1 else 0, total, ground, id_line, fine if n == total else None, credit, f))
     return out
