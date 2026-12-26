@@ -2,7 +2,7 @@ id: c1
 kind: post
 carousel: true
 track: agent_attraction
-topic: 'Free website offer (logo-first carousel): Shopping brokerages?'
+topic: 'Free website offer (logo-first carousel): Shopping brokerages? Ask us too.'
 time: 07:05
 approved: true
 platforms:
@@ -10,16 +10,19 @@ platforms:
 - facebook
 - linkedin
 design:
-  headline: Shopping brokerages?
-  template_note: Offer carousel made Dec 24 2026 by bot/cards.py. Takes the c1 slot. Do not re-render.
+  headline: Shopping brokerages? Ask us too.
+  template_note: Offer carousel redesigned Dec 26 2026, approved by Memo. Takes the c1 slot. Do not re-render.
 captions:
-  default: 'Shopping brokerages?
+  default: 'Shopping brokerages? Ask us too.
 
 
-    Ask every one of them the same questions, including mine: split, cap, every fee, support, and what happens to your pending deals if you leave.
+    Same questions for everyone: What''s the split? The cap? Every fee? Who answers when a deal gets hard? What happens to my pending deals if I leave?
 
 
-    I put a side-by-side together so you can compare the published terms yourself.
+    Get the answers in writing before you sign.
+
+
+    I put the published terms side by side, with sources, so you can check them yourself.
 
 
     What would you add to the list?
@@ -32,10 +35,10 @@ captions:
 
 
     #RealEstateAgents #RealtorTips #EpiqueRealty #RealEstateCareer #AgentLife'
-  linkedin: 'Shopping brokerages?
+  linkedin: 'Shopping brokerages? Ask every one the same five questions, mine included.
 
 
-    Ask each one the same questions: split, cap, every fee, support, and what happens to pending deals if you leave.
+    Split. Cap. Every fee. Support. What happens to pending deals if you leave.
 
 
     Takeaway: compare published terms side by side, then read the actual agreement before you sign.
@@ -47,24 +50,38 @@ captions:
     #RealEstateAgents #Brokerage #RealEstateCareer'
 status: {}
 media:
-  instagram: &id001
+  instagram:
   - queue/2027-01-10/media/c1-1.jpg
   - queue/2027-01-10/media/c1-2.jpg
   - queue/2027-01-10/media/c1-3.jpg
-  facebook: *id001
-  linkedin: *id001
+  - queue/2027-01-10/media/c1-4.jpg
+  facebook:
+  - queue/2027-01-10/media/c1-1.jpg
+  - queue/2027-01-10/media/c1-2.jpg
+  - queue/2027-01-10/media/c1-3.jpg
+  - queue/2027-01-10/media/c1-4.jpg
+  linkedin:
+  - queue/2027-01-10/media/c1-1.jpg
+  - queue/2027-01-10/media/c1-2.jpg
+  - queue/2027-01-10/media/c1-3.jpg
+  - queue/2027-01-10/media/c1-4.jpg
+  prestige:
+  - queue/2027-01-10/media/c1-1.jpg
+  - queue/2027-01-10/media/c1-2.jpg
+  - queue/2027-01-10/media/c1-3.jpg
+  - queue/2027-01-10/media/c1-4.jpg
 rendered:
   instagram:
     template: offer
-    theme: silver
+    theme: ivory
     side: left
   facebook:
     template: offer
-    theme: silver
+    theme: ivory
     side: left
   linkedin:
     template: offer
-    theme: silver
+    theme: ivory
     side: left
 offer:
   text: 'Free for agents: see the brokerages compared, side by side'

@@ -2,7 +2,7 @@ id: c1
 kind: post
 carousel: true
 track: agent_attraction
-topic: 'Free website offer (logo-first carousel): Agents: what did you actually keep last year?'
+topic: 'Free website offer (logo-first carousel): Agents: what did you really keep?'
 time: 07:05
 approved: true
 platforms:
@@ -10,49 +10,69 @@ platforms:
 - facebook
 - linkedin
 design:
-  headline: 'Agents: what did you actually keep last year?'
-  template_note: Offer carousel made Dec 24 2026 by bot/cards.py. Takes the c1 slot. Do not re-render.
+  headline: 'Agents: what did you really keep?'
+  template_note: Offer carousel redesigned Dec 26 2026, approved by Memo. Takes the c1 slot. Do not re-render.
 captions:
-  default: 'Agents: what did you actually keep last year?
+  default: 'Agents: what did you really keep last year?
 
 
-    Not your GCI. What was left after your split, your cap and your fees.
+    Not your GCI. What was left after your split, your cap and every fee.
 
 
-    Put in your sides, average price and current split. You''ll see your yearly cost now next to Epique''s.
+    Put in your sides, average price and current split, and see your yearly cost now next to Epique''s.
 
 
-    If the math isn''t better, don''t move.
+    If it''s not better, don''t move.
 
 
-    Send this to an agent who''s doing their taxes this month.
+    Send this to an agent who''s getting ready for taxes.
 
 
-    DM me ''MATH'' if you want to go through it together.
+    DM me ''MATH'' and we''ll go through it together.
+
+
+    Source: Epique Independent Contractor Agreement
 
 
     #RealEstateAgents #RealtorLife #EpiqueRealty #AgentLife #RealEstateCareer'
-  linkedin: 'Agents: what did you actually keep last year?
+  linkedin: 'Agents: what did you really keep in 2026?
 
 
-    GCI is the number we share. What''s left after split, cap and fees is the number that matters.
+    GCI is the number we share. What''s left after split, cap and fees is the one that matters.
 
 
-    Takeaway: run your own production through a comparison before you renew or move anywhere. If it isn''t better, stay.
+    Takeaway: run your own production before you renew or move anywhere. If it''s not better, stay.
 
 
-    What fee surprised you most in 2026?
+    Which fee surprised you most last year?
+
+
+    Source: Epique Independent Contractor Agreement
 
 
     #RealEstateAgents #RealEstateCareer #Brokerage'
 status: {}
 media:
-  instagram: &id001
+  instagram:
+  - queue/2027-01-04/media/c1-me-1.jpg
+  - queue/2027-01-04/media/c1-me-2.jpg
+  - queue/2027-01-04/media/c1-me-3.jpg
+  - queue/2027-01-04/media/c1-me-4.jpg
+  facebook:
+  - queue/2027-01-04/media/c1-me-1.jpg
+  - queue/2027-01-04/media/c1-me-2.jpg
+  - queue/2027-01-04/media/c1-me-3.jpg
+  - queue/2027-01-04/media/c1-me-4.jpg
+  linkedin:
+  - queue/2027-01-04/media/c1-me-1.jpg
+  - queue/2027-01-04/media/c1-me-2.jpg
+  - queue/2027-01-04/media/c1-me-3.jpg
+  - queue/2027-01-04/media/c1-me-4.jpg
+  prestige:
   - queue/2027-01-04/media/c1-1.jpg
   - queue/2027-01-04/media/c1-2.jpg
   - queue/2027-01-04/media/c1-3.jpg
-  facebook: *id001
-  linkedin: *id001
+  - queue/2027-01-04/media/c1-4.jpg
 rendered:
   instagram:
     template: offer

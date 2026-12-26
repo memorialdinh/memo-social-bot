@@ -2,7 +2,7 @@ id: c1
 kind: post
 carousel: true
 track: agent_attraction
-topic: 'Free website offer (logo-first carousel): Changing brokerages? Do this first.'
+topic: 'Free website offer (logo-first carousel): Don''t send this. Not yet.'
 time: 07:05
 approved: true
 platforms:
@@ -10,32 +10,32 @@ platforms:
 - facebook
 - linkedin
 design:
-  headline: Changing brokerages? Do this first.
-  template_note: Offer carousel made Dec 24 2026 by bot/cards.py. Takes the c1 slot. Do not re-render.
+  headline: Don't send this. Not yet.
+  template_note: Offer carousel redesigned Dec 26 2026, approved by Memo. Takes the c1 slot. Do not re-render.
 captions:
-  default: 'Changing brokerages? Do this first.
+  default: 'Don''t send that text to your broker. Not yet.
 
 
-    Read your current agreement. Look for notice requirements and how your pending deals and active listings are handled when you leave.
+    Read your current agreement first. How much notice do you owe? Who gets paid on your pending deals? Do your listings stay or move with you?
 
 
-    Then run your numbers, read the new agreement and transfer your license. I put all seven steps in order, for any state.
+    Then go in order: run your numbers, read the new agreement, transfer your license. All seven steps are in one free checklist. License transfer rules vary by state.
 
 
     What held you back last time?
 
 
-    Send this to an agent who''s been "thinking about it".
+    Send this to the agent who''s been "thinking about it".
 
 
     DM me ''MATH'' with questions.
 
 
     #RealEstateAgents #RealtorTips #EpiqueRealty #RealEstateCareer #AgentLife'
-  linkedin: 'Changing brokerages? Read your current agreement first.
+  linkedin: 'Thinking about changing brokerages? Don''t tell your broker yet. Read your agreement first.
 
 
-    Notice requirements and the handling of pending deals and active listings catch agents off guard.
+    Notice, pending deals and active listings are the three parts that can catch agents off guard.
 
 
     Takeaway: numbers, then agreements, then license transfer. In that order.
@@ -47,24 +47,38 @@ captions:
     #RealEstateAgents #RealEstateCareer #Brokerage'
 status: {}
 media:
-  instagram: &id001
+  instagram:
+  - queue/2027-01-16/media/c1-me-1.jpg
+  - queue/2027-01-16/media/c1-me-2.jpg
+  - queue/2027-01-16/media/c1-me-3.jpg
+  - queue/2027-01-16/media/c1-me-4.jpg
+  facebook:
+  - queue/2027-01-16/media/c1-me-1.jpg
+  - queue/2027-01-16/media/c1-me-2.jpg
+  - queue/2027-01-16/media/c1-me-3.jpg
+  - queue/2027-01-16/media/c1-me-4.jpg
+  linkedin:
+  - queue/2027-01-16/media/c1-me-1.jpg
+  - queue/2027-01-16/media/c1-me-2.jpg
+  - queue/2027-01-16/media/c1-me-3.jpg
+  - queue/2027-01-16/media/c1-me-4.jpg
+  prestige:
   - queue/2027-01-16/media/c1-1.jpg
   - queue/2027-01-16/media/c1-2.jpg
   - queue/2027-01-16/media/c1-3.jpg
-  facebook: *id001
-  linkedin: *id001
+  - queue/2027-01-16/media/c1-4.jpg
 rendered:
   instagram:
     template: offer
-    theme: ivory
+    theme: noir
     side: left
   facebook:
     template: offer
-    theme: ivory
+    theme: noir
     side: left
   linkedin:
     template: offer
-    theme: ivory
+    theme: noir
     side: left
 offer:
   text: 'Free for agents: the seven steps to switch, from any state'
