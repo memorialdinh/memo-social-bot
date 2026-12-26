@@ -64,13 +64,21 @@ captions:
     #RealEstateInvesting #OrangeCounty #ShortTermRentals'
 status: {}
 media:
-  instagram: &id001
-  - queue/2026-12-27/media/c2-1.jpg
-  - queue/2026-12-27/media/c2-2.jpg
-  - queue/2026-12-27/media/c2-3.jpg
-  - queue/2026-12-27/media/c2-4.jpg
-  facebook: *id001
-  linkedin: *id001
+  instagram:
+  - queue/2026-12-27/media/c2-bold-1.jpg
+  - queue/2026-12-27/media/c2-bold-2.jpg
+  - queue/2026-12-27/media/c2-bold-3.jpg
+  - queue/2026-12-27/media/c2-bold-4.jpg
+  facebook:
+  - queue/2026-12-27/media/c2-bold-1.jpg
+  - queue/2026-12-27/media/c2-bold-2.jpg
+  - queue/2026-12-27/media/c2-bold-3.jpg
+  - queue/2026-12-27/media/c2-bold-4.jpg
+  linkedin:
+  - queue/2026-12-27/media/c2-bold-1.jpg
+  - queue/2026-12-27/media/c2-bold-2.jpg
+  - queue/2026-12-27/media/c2-bold-3.jpg
+  - queue/2026-12-27/media/c2-bold-4.jpg
   prestige:
   - queue/2026-12-27/media/c2-prestige-1.jpg
   - queue/2026-12-27/media/c2-prestige-2.jpg
@@ -78,19 +86,24 @@ media:
   - queue/2026-12-27/media/c2-prestige-4.jpg
 rendered:
   instagram:
-    template: carousel
-    theme: canva
+    template: bold_headshot
+    theme: noir
   facebook:
-    template: carousel
-    theme: canva
+    template: bold_headshot
+    theme: noir
   linkedin:
-    template: carousel
-    theme: canva
+    template: bold_headshot
+    theme: noir
 prestige_slides:
 - headline: 'Fountain Valley: *no short-term rentals*'
   body: The City says it has never permitted them. The rules in plain words.
   source: City of Fountain Valley
   motif: house
+  paper:
+    title: Rental listing
+    label: 'Stay:'
+    value: 2 nights, whole home
+  stamp: BANNED
 - headline: 30 days *or less*
   body: Ordinance No. 1591 (Oct 18, 2022) bans short-term rentals citywide, with no exemptions.
   source: City of Fountain Valley, 2026
@@ -122,3 +135,12 @@ prestige_look:
   cover: story
   inside: story
   theme: story
+media_canva:
+  instagram: &id001
+  - queue/2026-12-27/media/c2-1.jpg
+  - queue/2026-12-27/media/c2-2.jpg
+  - queue/2026-12-27/media/c2-3.jpg
+  - queue/2026-12-27/media/c2-4.jpg
+  facebook: *id001
+  linkedin: *id001
+own_drawn: true

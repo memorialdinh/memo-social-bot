@@ -53,16 +53,21 @@ captions:
 status: {}
 media:
   instagram:
-  - queue/2026-12-31/media/c1-1.jpg
+  - queue/2026-12-31/media/c1-me-1.jpg
   - queue/2026-12-31/media/c1-2.jpg
   - queue/2026-12-31/media/c1-3.jpg
   - queue/2026-12-31/media/c1-4.jpg
   facebook:
-  - queue/2026-12-31/media/c1-1.jpg
+  - queue/2026-12-31/media/c1-me-1.jpg
   - queue/2026-12-31/media/c1-2.jpg
   - queue/2026-12-31/media/c1-3.jpg
   - queue/2026-12-31/media/c1-4.jpg
   linkedin:
+  - queue/2026-12-31/media/c1-me-1.jpg
+  - queue/2026-12-31/media/c1-2.jpg
+  - queue/2026-12-31/media/c1-3.jpg
+  - queue/2026-12-31/media/c1-4.jpg
+  prestige:
   - queue/2026-12-31/media/c1-1.jpg
   - queue/2026-12-31/media/c1-2.jpg
   - queue/2026-12-31/media/c1-3.jpg

@@ -1557,6 +1557,11 @@ def _stamp(item: Item, plat: str):
 def render_item(item: Item, force: bool = False) -> list[str]:
     from .cards import prestige_media
     extra = prestige_media(item, force)
+    try:                                        # Dec 26 2026: the bold look on his own pages, some days, some with his headshot
+        from .bold import own_media
+        extra += own_media(item)
+    except Exception as e:
+        print(f"kept the Canva slides for {item.day}/{item.id}: {e}")
     return extra + _render_item(item, force)
 
 

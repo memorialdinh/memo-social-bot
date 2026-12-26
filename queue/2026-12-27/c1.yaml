@@ -82,6 +82,13 @@ prestige_slides:
 - headline: Disclose a *death?*
   body: California has a 3-year rule. Here is how it works when you sell.
   motif: house
+  paper:
+    title: Seller disclosure
+    rows:
+    - - Death on the property?
+      - Yes / No
+    - - Within 3 years?
+      - Yes / No
 - headline: The *3-year* line
   body: If an occupant's death on the property happened more than 3 years before the offer, state law doesn't require the seller to disclose it.
   source: CA DRE, Civil Code 1710.2

@@ -363,6 +363,15 @@ def prestige_media(item, force=False) -> list[str]:
     have = item.media_paths("prestige")
     if have and all(p.exists() for p in have) and not force:
         return []
+    # Memo, Dec 26 2026 (12:23 PM): "Going forward I want this design" on the Prestige pages: the bold look, every time.
+    try:
+        from . import bold
+        item.d["media"]["prestige"] = bold.draw(item, "prestige", False)
+        item.d["prestige_look"] = {"cover": "bold"}
+        item.save()
+        return item.d["media"]["prestige"]
+    except Exception as e:                      # no Chrome here: use the older looks so the page still gets its own artwork
+        print(f"bold look unavailable for {item.day}/{item.id}: {e}")
     # Memo, Dec 26 2026: "Design different variation of post all the time". A different cover
     # and inside layout per post, never repeating the last few (bot/prestige_looks.py).
     from . import prestige_looks as looks

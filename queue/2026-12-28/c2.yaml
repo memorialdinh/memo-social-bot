@@ -86,10 +86,15 @@ rendered:
     template: carousel
     theme: canva
 prestige_slides:
-- headline: HOA window rules *get limited*
-  body: 'New law alert: California SB 908 takes effect Jan 1, 2027.'
+- headline: HOA said no to windows? *New law Jan 1.*
+  body: California SB 908 limits those rules.
   source: CA Governor's Office; CA Judicial Council
   motif: house
+  paper:
+    title: HOA notice
+    label: 'Your request:'
+    value: New windows
+  stamp: DENIED
 - headline: Starting *Jan 1, 2027*
   body: SB 908 (Ch. 787) voids HOA rules that effectively block a window replacement or add requirements on Energy Code-compliant windows.
   source: CA Judicial Council, 2026

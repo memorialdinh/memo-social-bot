@@ -15,9 +15,28 @@ largest deal ~$2.6M, 35+ agents mentored.
 - Buyer/seller CTAs point to theprestige.luxe or DMs. Agent CTAs point to joinmemo.netlify.app or DMs.
 - Agent-attraction content speaks to ALL licensed agents, not only Southern California agents (Memo, Nov 3 2026): Epique sponsorship works wherever an agent is licensed. Don't write "SoCal agents" in agent posts.
 
-## LOGO-FIRST, UNSPLASH + MEMES (Memo, Dec 24, 2026) — newest rules, they beat older ones below
+## ONE LOOK EVERYWHERE (Memo, Dec 26, 2026: "going forward I want this design and graphics") — newest rules, they beat everything below
+- **The look:** black, cream and gold slides, one huge headline, and a real object on the cover (a letter with a red stamp, a text message,
+  a contract, a checklist). `bot/bold.py` draws it from `prestige_slides`. Nobody draws it by hand.
+- **Where it goes:** both Prestige pages get it on every carousel, logo only. His own pages (Memotherealtor Facebook and Instagram, his LinkedIn)
+  get it on about half the carousels, Canva photo carousels on the rest. The bot puts his headshot on about half of the own-page ones, never on Prestige.
+- **Which slot skips Canva:** run `python -m bot.bold --slot YYYY-MM-DD`. It prints `c1` or `c2`. For THAT slot write the YAML with `prestige_slides`
+  (4 slides) and captions, set `carousel: true`, and make NO Canva design and no `media_src`. The bot draws both versions. The other slots stay Canva
+  and still need `prestige_slides`. `own_look: bold` or `own_look: canva` overrides the slot; `headshot: true/false` overrides the headshot.
+- **Every cover needs ONE object**, chosen from the facts:
+  - `paper: {title: "HOA notice", label: "Your request:", value: "New windows"}` + `stamp: "DENIED"` (stamp is one short word)
+  - `paper: {title: "Where do you stand?", checks: ["Income", "Credit", "Down payment"]}` (3-5 short lines)
+  - `paper: {title: "Seller disclosure", rows: [["Within 3 years?", "Yes / No"]]}`; add `mark: "and/or assignee"` to highlight one phrase
+  - `bubble: {text: "Hi! I'll buy your house. All cash.", from: "Unknown number"}`
+  - `sign: "OPEN SUN"` for a yard sign, or `photo: <key>` when a photo truly fits
+  Never a real company's name, letterhead, seal or a government form copied. The bot prints "Illustration." under it.
+- **Cover headline:** 3-8 words, a question or a problem the reader has, payoff in `*gold*`. "HOA said no to windows? *New law Jan 1.*" beats "HOA window rules get limited".
+- Slides 2-4 use `compare`, `rows` + `callout`, `steps`, `checks`, `button` + `note`, as described below.
+- To redraw after changing words: `python -m bot.bold --redo YYYY-MM-DD c1`.
+
+## LOGO-FIRST, UNSPLASH + MEMES (Memo, Dec 24, 2026)
 - **Prestige Instagram, Prestige Facebook Page and the three Facebook groups are logo-first.** Memo: "Try not to use too much of
-  a headshot, just a logo." His own pages keep the current look. The bot does this by itself for `r1`, `s1` and `p` items
+  a headshot, just a logo." His own pages: see ONE LOOK above. The bot does this by itself for `r1`, `s1` and `p` items
   (it renders a `prestige` version with no headshot).
 - **Every Canva carousel (`c1`, `c2`) must also carry `prestige_slides:`**, or the Prestige pages get the photo-of-Memo version.
   Same facts and same order as the carousel, 4 entries, short: `{headline: "Up to *3.5%*", body: "...", source: "CalHFA", motif: money}`.
@@ -25,8 +44,7 @@ largest deal ~$2.6M, 35+ agents mentored.
   `motif` (line art): house, key, waves, sunset, pier, ship, cup, taco, bowl, pan, bike, fireworks, palm, bird, paper, money, shop, building, chat.
 - **Prestige slides are designed, not just worded (Memo, Dec 26, 2026: "design different variation of post all the time",
   and he approved the cash offer carousel look in `queue/2026-12-29` and `2026-12-31`).** `bot/prestige_looks.py` renders
-  them in the "story" look (headline on top, black and cream slides, a visual on every slide) about 2 posts in 3, and in one of
-  9 other layouts otherwise, never repeating the last 5. **Give every slide after the cover ONE visual** from the facts:
+  the older layouts and is now only the backup if `bot/bold.py` can't run. **Give every slide after the cover ONE visual** from the facts:
   - `compare: {left: ["As-is listing", "$850K"], right: ["Cash offer", "$765K", "10% less"]}`: two things side by side
   - `rows: [["List it as-is", "$786K"], ["Take the cash", "$761K"]]` + `callout: ["The real gap: about $25,000", "Is it worth it? Sometimes."]`
   - `steps: ["You sign with Company A.", "Company A passes your contract to Buyer B.", "..."]`: a process, 3–4 steps

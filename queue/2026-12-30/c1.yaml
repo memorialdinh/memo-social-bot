@@ -76,6 +76,13 @@ prestige_slides:
 - headline: Buying your *first home?*
   body: 'Budget, loan, down payment help, keys. The whole order on one page: theprestige.luxe/first-time-home-buyers'
   motif: key
+  paper:
+    title: First home checklist
+    checks:
+    - Budget
+    - Pre-approval
+    - Down payment help
+    - Buyer agreement
 offer:
   text: 'Free: first-time buyer guide, start to keys'
   page: /buy
