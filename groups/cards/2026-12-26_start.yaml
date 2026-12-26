@@ -1,0 +1,101 @@
+# The six posts that set the look. Memo approved them Dec 26 2026. day = when it went or goes out on Facebook.
+# ALREADY on Facebook: the Dec 26 three are published, the Jan 1 three are scheduled. Never post or repeat them.
+- day: '2026-12-26'
+  group: longbeach
+  layout: update
+  tag: What’s being built in Long Beach
+  title: The Belmont|pool is under|construction.
+  big: 50 meters
+  body: 'Going in: an outdoor competition pool and a recreation pool.'
+  more: 'Latest update (November): crews are installing wells to pump out groundwater. The City expects it open before the 2028 Games.'
+  question: Did you swim at the old one?
+  source: 'Sources: belmontpool.com, longbeach.gov.'
+- day: '2026-12-26'
+  group: southbay
+  layout: sign
+  photo: rb_street
+  tag: South Bay road watch
+  place: Redondo Beach
+  title: Artesia Blvd|night work
+  facts:
+  - l: When
+    v: 8 PM to 6 AM
+  - l: City’s target finish
+    v: January 2027
+  more: The rail bridge at Artesia is being painted. One lane each way stays open overnight, and all lanes reopen by 6 AM.
+  question: What’s your way around it?
+  source: 'Source: redondo.org.'
+- day: '2026-12-26'
+  group: homebuyer
+  layout: numbers
+  tag: Home buyer market check
+  title: More supply.|Higher rates.
+  sub: Los Angeles County, latest numbers
+  cells:
+  - l: 30-year rate, U.S. average
+    v: 7.21%
+    n: 'Dec 24. A year ago: 6.18%'
+  - l: Median house price
+    v: $931K
+    n: November. Down 1.2% in a year
+  - l: Supply of homes for sale
+    v: 4.8 mo
+    n: 'A year ago: 3.8 months'
+  - l: Typical time to sell
+    v: 32 days
+    n: 'A year ago: 33 days'
+  more: 'What it means: fewer homes are selling than a year ago, but borrowing costs more. Compare at least three lenders.'
+  question: ''
+  source: 'Sources: Freddie Mac; C.A.R., existing single-family homes.'
+- day: '2027-01-01'
+  group: longbeach
+  layout: events
+  photo: lb_sunset
+  tag: 'Long Beach: The City by the Sea'
+  title: January in|Long Beach
+  events:
+  - d: JAN 7
+    t: Animé Los Angeles
+    p: Through Jan 10, Convention Center
+  - d: JAN 16
+    t: 39th annual MLK Parade
+    p: 10 AM, MLK Jr. Ave and Anaheim St.|Celebration noon to 5 PM, MLK Jr. Park
+  - d: JAN 23
+    t: Ali Wong, live
+    p: Convention & Entertainment Center
+  question: Which one are you going to?
+  source: 'Sources: longbeach.gov, lbentertainmentcenter.com.'
+- day: '2027-01-01'
+  group: southbay
+  layout: events
+  photo: mb_pier
+  tag: South Bay Los Angeles Community
+  title: South Bay|this month
+  events:
+  - d: JAN 2
+    t: Guided tidepool walk
+    p: Free, 11:30 AM to 1 PM|Cabrillo Marine Aquarium, San Pedro
+  - d: JAN 8
+    t: Tribute to Dr. King
+    p: 6 PM, Carson Event Center
+  - d: JAN 12
+    t: U.S. women’s soccer vs. Panama
+    p: 7 PM, Dignity Health Sports Park, Carson
+  question: What did we miss? Add it below.
+  source: 'Sources: Cabrillo Marine Aquarium, City of Carson, Dignity Health Sports Park.'
+- day: '2027-01-01'
+  group: homebuyer
+  layout: compare
+  tag: New for buyers in 2027
+  title: The loan limit|goes up Jan 1.
+  sub: Borrow more than this and it’s a jumbo loan, with the lender’s own rules.
+  cells:
+  - l: '2026'
+    v: $1,249,125
+    n: ''
+  - l: '2027'
+    v: $1,283,100
+    n: $33,975 more
+  more: 'One-unit homes in Los Angeles and Orange counties. Riverside and San Bernardino: $855,400. It caps the loan, not the price of the home.'
+  question: Question about loan types? Ask it below.
+  source: 'Source: FHFA, Nov 24, 2026.'
