@@ -1,0 +1,85 @@
+id: c1
+kind: post
+carousel: true
+track: seller_education
+topic: 'Free website offer (logo-first carousel): Your buyer may not be your buyer.'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Your buyer may not be your buyer.
+  template_note: Offer carousel for the cash offer calculator, made Dec 26 2026. Takes the c1 slot. Do not re-render.
+captions:
+  default: 'Your buyer may not be your buyer.
+
+
+    Is the company making the cash offer really the one buying?
+
+
+    Sometimes, yes. Other companies sign a contract with you, then pass it to another buyer for a fee. That can be fine if you know about it up front.
+
+
+    Before you sign, ask who is closing, how long they have to back out, who holds the deposit, and which escrow company it is.
+
+
+    Send this to a parent or neighbor who''s getting cash offers in the mail.
+
+
+    DM me ''SELLER'' and I''ll walk you through your options.
+
+
+    Source: California Department of Real Estate, foreclosure alternatives guide (escrow warning)
+
+    Photo: Paul Hanaoka / Unsplash
+
+
+    #LakewoodCA #LongBeachRealEstate #HomeSellers #CashOffer #RealEstateTips'
+  linkedin: 'Is the cash buyer really the buyer?
+
+
+    In a wholesale deal, the company that signs with the homeowner plans to assign the contract to someone else for a fee. That''s worth knowing before you sign, not after.
+
+
+    Takeaway: before signing, ask who is closing, look for "and/or assignee," check the inspection period, and use an independent escrow. The California Department of Real Estate warns homeowners about signing papers for cash without a third-party escrow holder.
+
+
+    Agents: how do you explain assignments to sellers?
+
+
+    #RealEstate #HomeSellers #CaliforniaRealEstate'
+status: {}
+media:
+  instagram:
+  - queue/2026-12-31/media/c1-1.jpg
+  - queue/2026-12-31/media/c1-2.jpg
+  - queue/2026-12-31/media/c1-3.jpg
+  - queue/2026-12-31/media/c1-4.jpg
+  facebook:
+  - queue/2026-12-31/media/c1-1.jpg
+  - queue/2026-12-31/media/c1-2.jpg
+  - queue/2026-12-31/media/c1-3.jpg
+  - queue/2026-12-31/media/c1-4.jpg
+  linkedin:
+  - queue/2026-12-31/media/c1-1.jpg
+  - queue/2026-12-31/media/c1-2.jpg
+  - queue/2026-12-31/media/c1-3.jpg
+  - queue/2026-12-31/media/c1-4.jpg
+rendered:
+  instagram:
+    template: offer
+    theme: graphite
+    side: left
+  facebook:
+    template: offer
+    theme: graphite
+    side: left
+  linkedin:
+    template: offer
+    theme: graphite
+    side: left
+offer:
+  text: 'Free: put a cash offer next to an as-is listing and see what you''d keep. No name needed'
+  page: /offer

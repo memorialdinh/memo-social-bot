@@ -1,0 +1,91 @@
+id: c1
+kind: post
+carousel: true
+track: seller_education
+topic: 'Free website offer (logo-first carousel): This text could cost you $25,000.'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: This text could cost you $25,000.
+  template_note: Offer carousel for the cash offer calculator, made Dec 26 2026. Takes the c1 slot. Do not re-render.
+captions:
+  default: 'This text could cost you $25,000.
+
+
+    "Hi! I''ll buy your house. All cash." Sound familiar?
+
+
+    A UC San Diego study found cash buyers paid about 10% less, on average, than buyers with a mortgage. Yours could be more or less.
+
+
+    On an $850,000 home, that works out to about $25,000 less in your pocket, even after paying commission on the listing. That''s an example, not a quote.
+
+
+    Sometimes speed is worth it. Know the number before you say yes: what you''d keep after costs, cash next to an as-is listing.
+
+
+    Send this to the homeowner who keeps getting "I''ll buy your house" texts.
+
+
+    DM me ''VALUE'' to find out what yours could sell for. I''m an agent, not the cash buyer.
+
+
+    Source: UC San Diego Rady School of Management, 2024
+
+    Photo: Jeffrey Clayton / Unsplash
+
+
+    #LongBeachHomes #SouthBayRealEstate #HomeSellers #CashOffer #SellYourHome'
+  linkedin: 'A cash offer has a price. Most sellers never see it.
+
+
+    UC San Diego researchers found cash buyers paid about 10% less, on average, than buyers with a mortgage. The gap varies by home and by area, and sometimes certainty is worth it.
+
+
+    Takeaway: compare net to net, not price to price. Commission, closing costs, payoff and time all change the answer.
+
+
+    What would make you take less for a faster close?
+
+
+    Source: UC San Diego Rady School of Management, 2024
+
+
+    #RealEstate #HomeSellers #HousingMarket'
+status: {}
+media:
+  instagram:
+  - queue/2026-12-29/media/c1-1.jpg
+  - queue/2026-12-29/media/c1-2.jpg
+  - queue/2026-12-29/media/c1-3.jpg
+  - queue/2026-12-29/media/c1-4.jpg
+  facebook:
+  - queue/2026-12-29/media/c1-1.jpg
+  - queue/2026-12-29/media/c1-2.jpg
+  - queue/2026-12-29/media/c1-3.jpg
+  - queue/2026-12-29/media/c1-4.jpg
+  linkedin:
+  - queue/2026-12-29/media/c1-1.jpg
+  - queue/2026-12-29/media/c1-2.jpg
+  - queue/2026-12-29/media/c1-3.jpg
+  - queue/2026-12-29/media/c1-4.jpg
+rendered:
+  instagram:
+    template: offer
+    theme: ivory
+    side: left
+  facebook:
+    template: offer
+    theme: ivory
+    side: left
+  linkedin:
+    template: offer
+    theme: ivory
+    side: left
+offer:
+  text: 'Free: put a cash offer next to an as-is listing and see what you''d keep. No name needed'
+  page: /offer
