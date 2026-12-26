@@ -82,3 +82,7 @@ prestige_slides:
 offer:
   text: 'Free: see where you stand on pre-approval. No credit pull, no documents'
   page: /ready
+prestige_look:
+  cover: editorial
+  inside: step
+  theme: porcelain

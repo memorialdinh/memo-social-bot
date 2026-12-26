@@ -98,3 +98,7 @@ schedule:
   facebook: 2026-12-27T07:05-08:00
   instagram: 2026-12-27T07:05-08:00
   linkedin: 2026-12-27T07:05-08:00
+prestige_look:
+  cover: goldblock
+  inside: card
+  theme: goldrush

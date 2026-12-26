@@ -1,0 +1,30 @@
+[
+ {
+  "key": "2026-12-27/c1",
+  "cover": "goldblock",
+  "inside": "card",
+  "theme": "goldrush",
+  "day": "2026-12-26"
+ },
+ {
+  "key": "2026-12-27/c2",
+  "cover": "banner",
+  "inside": "centered",
+  "theme": "graphite",
+  "day": "2026-12-26"
+ },
+ {
+  "key": "2026-12-28/c1",
+  "cover": "editorial",
+  "inside": "step",
+  "theme": "porcelain",
+  "day": "2026-12-26"
+ },
+ {
+  "key": "2026-12-28/c2",
+  "cover": "split",
+  "inside": "card",
+  "theme": "noir",
+  "day": "2026-12-26"
+ }
+]

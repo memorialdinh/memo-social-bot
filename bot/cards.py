@@ -363,10 +363,15 @@ def prestige_media(item, force=False) -> list[str]:
     have = item.media_paths("prestige")
     if have and all(p.exists() for p in have) and not force:
         return []
-    theme = ("noir", "ivory", "graphite", "porcelain", "silver")[(item.day.toordinal() + len(item.id) + ord(item.id[-1])) % 5]
+    # Memo, Dec 26 2026: "Design different variation of post all the time". A different cover
+    # and inside layout per post, never repeating the last few (bot/prestige_looks.py).
+    from . import prestige_looks as looks
+    seed = item.day.toordinal() * 7 + len(item.id) + ord(item.id[-1])
+    look = item.d.get("prestige_look") or looks.choose(f"{item.day}/{item.id}", slides,
+                                                       any(photo_info(s.get("photo"))[0] for s in slides), seed)
+    item.d["prestige_look"] = {k: look[k] for k in ("cover", "inside", "theme")}
     rels = []
-    for n, s in enumerate(slides, 1):
-        im = slide(s, theme, n if len(slides) > 1 else 0, len(slides), fine=FINE if n == len(slides) else None)
+    for n, im in enumerate(looks.render(slides, look, T, ID_LINE, FINE, slide), 1):
         rels.append(save(im, item.path.parent / "media" / f"{item.id}-prestige-{n}.jpg"))
     item.d["media"]["prestige"] = rels
     item.save()
