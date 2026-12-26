@@ -1,0 +1,21 @@
+name: Bold look test
+on: { push: { branches: ["test/bold-cloud"] } }
+permissions: { contents: read }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: |
+          python - <<'P'
+          from bot import bold
+          from bot.common import load_items
+          for i in load_items():
+              if str(i.day)=="2026-12-28" and i.id=="c2":
+                  print(bold.draw(i,"cloudtest",True))
+          P
+      - uses: actions/upload-artifact@v4
+        with: { name: slides, path: "queue/2026-12-28/media/c2-cloudtest-*.jpg" }
