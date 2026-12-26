@@ -1,4 +1,4 @@
-# Waiting for Memo's OK (Dec 26, 2026). Not scheduled yet. Announces the weekend list box on events.html.
+# Memo approved Dec 26, 2026 (with QR codes): Wed Dec 30, 9 AM, both groups. Announces the weekend list box on events.html.
 - day: '2026-12-30'
   group: longbeach
   layout: chat
@@ -6,8 +6,9 @@
   tag: "Long Beach: The City by the Sea"
   bubbles: ["What are we doing this weekend?", "idk, what do you want to do?", "idk, you pick"]
   title: "There’s a|list for that."
-  more: "What’s on in Long Beach and nearby, in one free email every Thursday. No more group chat standoffs."
+  more: "What’s on in Long Beach and nearby. One free email every Thursday."
   button: theprestige.luxe/gl/weekend
+  qr: https://theprestige.luxe/gl/weekend
   question: ''
   source: ''
   caption: |-
@@ -15,7 +16,7 @@
 
     So here’s a shortcut: one free email every Thursday with what’s happening that weekend in Long Beach and nearby. Dates, times and a link to each event’s official page.
 
-    Get the list: https://theprestige.luxe/gl/weekend
+    Get the list (or scan the code): https://theprestige.luxe/gl/weekend
 
     Now settle it: who’s the planner in your group, and who always says “you pick”?
 
@@ -33,8 +34,9 @@
   events:
   - {d: SAT 10 AM, t: Madrona Marsh nature walk, p: "Jan 2, Torrance. Free, no sign-up."}
   - {d: SUN 9 AM, t: Hawthorne Farmers Market, p: "Jan 3, Betty Ainsworth Sports Center"}
-  more: "Want more like this? Get one free email every Thursday with what’s on in the South Bay and nearby."
+  more: "Want more like this? One free email every Thursday."
   button: theprestige.luxe/gs/weekend
+  qr: https://theprestige.luxe/gs/weekend
   question: ''
   source: 'Sources: Friends of Madrona Marsh, City of Hawthorne.'
   caption: |-
@@ -44,7 +46,7 @@
 
     🍓 Sunday, Jan 3, 9 AM to 2 PM: Hawthorne Farmers Market, Betty Ainsworth Sports Center parking lot.
 
-    Want a list like this every week? It’s one free email on Thursdays: https://theprestige.luxe/gs/weekend
+    Want a list like this every week? It’s one free email on Thursdays. Scan the code or tap: https://theprestige.luxe/gs/weekend
 
     What’s your go-to South Bay weekend spot? Drop it below so the rest of us can try it.
 
