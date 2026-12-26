@@ -1,9 +1,7 @@
-# ALREADY SCHEDULED on Facebook by hand (Memo approved Dec 26 2026). Cash offer calculator, one per group.
-# These TAKE the Jan 2, 2027 morning (am) slot in all three groups: write no am post for Jan 2 in any group, and
-# don't repeat these questions. Images were made with bot/bold.py; nothing here needs rendering.
-status: scheduled
-posts: []
-scheduled:
-- {day: '2027-01-02', time: '11:00', group: longbeach, slot: am, headline: 'Get this in the mail?', question: "What's the wildest line you've seen in a we-buy-houses letter?", link: 'https://theprestige.luxe/gl/offer'}
-- {day: '2027-01-02', time: '11:30', group: homebuyer, slot: am, headline: 'Selling one to buy the next?', question: 'Would you sell first or buy first?', link: 'https://theprestige.luxe/gh/offer'}
-- {day: '2027-01-02', time: '12:00', group: southbay, slot: am, headline: '$761K fast or $786K later?', question: 'Comment FAST or LATER', link: 'https://theprestige.luxe/gs/offer'}
+# ALREADY SCHEDULED on Facebook (Memo approved Dec 26 2026): cash offer calculator, one post per group.
+# These TAKE the Jan 2, 2027 morning (am) slot in all three groups. Write no am post for Jan 2 in any group,
+# and don't repeat these questions. Images are already made, so the list below is empty on purpose.
+#   11:00 longbeach  "Get this in the mail?"              What's the wildest line you've seen in a "we buy houses" letter?   /gl/offer
+#   11:30 homebuyer  "Selling one to buy the next?"       Would you sell first or buy first?                               /gh/offer
+#   12:00 southbay   "$761K fast or $786K later?"         Comment FAST or LATER.                                           /gs/offer
+[]
