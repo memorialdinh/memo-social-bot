@@ -8,6 +8,8 @@ source, caption, optional photo (a key in assets/photos.yaml; the credit prints 
   update   body: one bold line; more: 1-3 sentences; big: optional short fact in the box ("50 meters")
   sign     place: city; facts: [{l: When, v: "8 PM to 6 AM"}] (2); more: 1-2 sentences   needs photo
   numbers  sub: one line; cells: [{l, v, n}] (4); more: "What it means: ..."
+  chat     bubbles: [text, ...] (max 3, left/right by turn); title; more: 1-2 sentences; button: short link   needs photo
+  plan     events: [{d: "SAT 10 AM", t: name, p: place}] (2); more: 1-2 sentences; button: short link   needs photo
   compare  sub: one line; cells: [{l, v, n}] (2, second is the new one); more: 1-3 sentences
 The script stops with an error if text runs into the footer. Still look at every picture."""
 import html, sys
@@ -38,7 +40,7 @@ def foot(p, logo, col):
 def page(p):
     k = LOOK[p["group"]]; lay = p["layout"]; q = f'<p class="q" style="color:{{}}">{e(p["question"])}</p>'
     pic = f"url({A}photos/{p['photo']}.jpg)" if p.get("photo") else ""
-    if lay in ("events", "sign") and not pic: raise SystemExit(f'{p["day"]} {p["group"]}: {lay} needs a photo')
+    if lay in ("events", "sign", "chat", "plan") and not pic: raise SystemExit(f'{p["day"]} {p["group"]}: {lay} needs a photo')
     cells = lambda bg, col, lab: "".join(f'<div class="c" style="background:{bg};color:{col}"><i style="color:{lab}">{e(c["l"])}</i><b>{e(c["v"])}</b><p>{e(c.get("n"))}</p></div>' for c in p["cells"])
     if lay == "events":
         ev = "".join('<div class="ev"><div class="d" style="background:{};color:{}"><small>{}</small>{}</div><div><b>{}</b><p>{}</p></div></div>'.format(k["a"], k["on"], *e(x["d"]).split(" ", 1), e(x["t"]), e(x["p"])) for x in p["events"][:3])
@@ -47,6 +49,13 @@ def page(p):
         y = k["hi"] if p["group"] != "longbeach" else "#ffc81f"
         fx = "".join(f'<div style="flex:1"><p style="font:600 28px IN;color:{y}">{e(f["l"])}</p><p style="font:700 54px/1.05 SG;letter-spacing:-.03em;margin-top:8px">{e(f["v"])}</p></div>' for f in p["facts"])
         return f'<div class="ph" style="height:1350px;background:#101010"></div><div class="ph" style="height:760px;background-image:{pic}"></div><div class="tag" style="background:#101010;color:{y}">{e(p["tag"])}</div><div class="main" style="top:200px;background:{y};color:#101010;border:9px solid #101010;outline:9px solid {y};border-radius:26px;padding:44px 48px 48px"><p style="font:700 36px SG">{e(p["place"]).upper()}</p><h1 style="font-size:128px;margin-top:12px">{e(p["title"])}</h1></div><div class="main" style="top:800px;color:#fff"><div style="display:flex;gap:40px">{fx}</div><p class="m" style="margin-top:30px">{e(p["more"])}</p>{q.format(y)}</div>' + foot(p, "white", "#c9c6c0")
+    btn = lambda b, c: f'<div style="display:inline-block;margin-top:30px;background:{b};color:{c};border-radius:99px;padding:22px 40px;font:700 38px SG;letter-spacing:-.02em">{e(p["button"])}</div>'
+    if lay == "chat":
+        bub = "".join(f'<div style="display:flex;justify-content:{"flex-end" if i % 2 else "flex-start"};margin-bottom:22px"><div style="max-width:760px;background:{k["a"] if i % 2 else "#fff"};color:{"#101010"};border-radius:44px;border-bottom-{"right" if i % 2 else "left"}-radius:10px;padding:28px 40px 32px;font:600 46px/1.18 IN;letter-spacing:-.02em;box-shadow:0 14px 40px #0006">{e(t)}</div></div>' for i, t in enumerate(p["bubbles"][:3]))
+        return f'<div class="ph" style="height:700px;background-image:linear-gradient(#0003,#0003),{pic}"></div><div class="tag" style="background:{k["chip"]};color:#101010">{e(p["tag"])}</div><div class="main" style="top:176px">{bub}</div><div style="position:absolute;left:0;right:0;top:690px;bottom:0;background:{k["pale"]}"></div><div class="main" style="top:734px;color:{k["ink"]}"><h1 style="font-size:124px;margin-left:-4px">{e(p["title"])}</h1><p class="m" style="margin-top:26px">{e(p["more"])}</p>{btn("#101010", "#fff")}</div>' + foot(p, "black", k["ink"])
+    if lay == "plan":
+        ev = "".join('<div style="display:flex;gap:36px;align-items:center;padding:26px 0;border-top:2px solid #ffffff40"><div style="width:196px;flex:none;color:{};font:700 60px/.95 SG;letter-spacing:-.04em">{}<small style="display:block;font:600 32px IN;letter-spacing:0;color:#fff;margin-top:10px">{}</small></div><div><b style="display:block;font:700 46px/1.08 SG;letter-spacing:-.025em">{}</b><p style="font:500 31px/1.3 IN;margin-top:8px;opacity:.9">{}</p></div></div>'.format(k["hi"], *e(x["d"]).split(" ", 1), e(x["t"]), e(x["p"])) for x in p["events"][:2])
+        return f'<div class="ph" style="height:1350px;background:{k["dark"]}"></div><div class="ph" style="height:460px;background-image:linear-gradient(#0002,#0000 50%,{k["dark"]}),{pic}"></div><div class="tag" style="background:{k["chip"]};color:#101010">{e(p["tag"])}</div><div class="main" style="top:300px;color:#fff"><h1 style="font-size:142px;margin:0 0 34px -4px">{e(p["title"])}</h1>{ev}<p class="m" style="border-top:2px solid #ffffff40;padding-top:26px;margin-top:0">{e(p["more"])}</p>{btn(k["hi"], "#101010")}</div>' + foot(p, "white", "#fff")
     dark = lay in ("update", "numbers"); bg = k["dark"] if dark else k["pale"]; ink = k["dink"] if dark else k["ink"]
     logo = "white" if ink == "#fff" else "black"; size = 140 if lay == "update" else 122
     body = f'<h1 style="font-size:{size}px;margin-left:-4px">{e(p["title"])}</h1>'
