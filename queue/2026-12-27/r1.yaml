@@ -1,7 +1,8 @@
 id: r1
 kind: reel
 track: agent_attraction
-topic: 'Spotlight 15 how Memo preps a newer agent for a first price-reduction conversation with a seller: pulling the record before the call (showings, written feedback, comparable homes closed since the listing went live, with dates), opening with what buyers did rather than with a recommendation, the seller choosing between three options (hold, change the price, wait), and the next step put in writing the same day. The Sunday Spotlight per playbook rule 8 and Mentor''s planned Sun Dec 27 r1 row. Memo''s own practice only: no Epique program, perk, benefit, tool or figure named, no income language, nothing that runs down another brokerage, and nothing implying a price cut is what any particular home needs (the seller picks among three options, one of which is hold). No fetch needed because no external fact is claimed, which keeps the day inside playbook rule 9 with s1 as the one source-dependent item. Checked both ways tonight: bot.seen clean (nearest 21 percent is the Dec 23 Spotlight 14 listing-appointment debrief, read in full and a different subject and moment, 18 percent the Nov 29 three-siblings-one-house post and 18 percent the Nov 11 homeowner-call post, both read and both client-facing); --terms found ''price reduction|reduce the price|price cut'' only in the Nov 15 Cypress price-cut-share stat (a data row, no coaching) and ''overpric'' only in the Oct 24 seller post ''Overpricing isn''t a timing problem. It''s a money problem.'', which is the seller-facing pricing lesson, so this reel deliberately does not re-teach why a home sits above the comps and stays on the agent''s side of the conversation; ''lower the price'' zero. Steered off Spotlight 14 as well: that was the debrief after a listing appointment, this is a live conversation during a listing. Does not touch Dec 27 c1 (seller disclosure of a death on the property) or c2 (Fountain Valley short-term rental rules).'
+topic: 'Spotlight 15 how Memo preps a newer agent for a first price-reduction conversation with a seller: pulling the record before the call (showings, written feedback, comparable homes closed since the listing went live, with dates), opening with what buyers did rather than with a recommendation, the seller choosing between three options (hold, change the price, wait), and the next step put in writing the same day. The Sunday Spotlight per playbook rule 8 and Mentor''s planned Sun Dec 27 r1 row. Memo''s own practice only: no Epique program, perk, benefit, tool or figure named, no income language, nothing that runs down another brokerage, and nothing implying a price cut is what any particular home needs (the seller picks among three options, one of which is hold). No fetch needed because no external fact is claimed, which keeps the day inside playbook rule 9 with s1 as the one source-dependent item. Checked both ways tonight: bot.seen clean (nearest 21 percent is the Dec 23 Spotlight 14
+  listing-appointment debrief, read in full and a different subject and moment, 18 percent the Nov 29 three-siblings-one-house post and 18 percent the Nov 11 homeowner-call post, both read and both client-facing); --terms found ''price reduction|reduce the price|price cut'' only in the Nov 15 Cypress price-cut-share stat (a data row, no coaching) and ''overpric'' only in the Oct 24 seller post ''Overpricing isn''t a timing problem. It''s a money problem.'', which is the seller-facing pricing lesson, so this reel deliberately does not re-teach why a home sits above the comps and stays on the agent''s side of the conversation; ''lower the price'' zero. Steered off Spotlight 14 as well: that was the debrief after a listing appointment, this is a live conversation during a listing. Does not touch Dec 27 c1 (seller disclosure of a death on the property) or c2 (Fountain Valley short-term rental rules).'
 time: auto
 approved: true
 design:
@@ -81,3 +82,46 @@ captions:
     #RealEstate #Leadership #RealEstateAgents'
   tiktok: 'the price call isn''t a bad news call. here''s how i prep an agent for it. #realestateagent #newagent #realestatecareer #realestatetips'
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-27/media/r1-instagram.mp4
+  facebook: queue/2026-12-27/media/r1-facebook.mp4
+  linkedin: queue/2026-12-27/media/r1-linkedin.mp4
+  tiktok: queue/2026-12-27/media/r1-tiktok.mp4
+  prestige: queue/2026-12-27/media/r1-prestige.mp4
+schedule:
+  facebook: 2026-12-27T09:11-08:00
+  instagram: 2026-12-27T09:02-08:00
+  linkedin: 2026-12-27T09:03-08:00
+  tiktok: 2026-12-27T09:07-08:00
+rendered:
+  instagram:
+    theme: graphite
+    deco: monogram
+    side: left
+    center: false
+    template: spotlight
+  facebook:
+    theme: noir
+    deco: corners
+    side: left
+    center: false
+    template: spotlight
+  linkedin:
+    theme: ivory
+    deco: arcs
+    side: left
+    center: false
+    template: spotlight
+  tiktok:
+    theme: porcelain
+    deco: monogram
+    side: left
+    center: false
+    template: spotlight
+  prestige:
+    theme: goldrush
+    deco: halo
+    side: left
+    center: false
+    template: spotlight
