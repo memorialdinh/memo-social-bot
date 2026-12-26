@@ -3,7 +3,7 @@
   python3 tools/group_cards.py groups/cards/<file>.yaml      -> groups/cards/media/<day>-<group>.jpg + captions in the YAML
 
 YAML: a list of posts: day, group (longbeach|southbay|homebuyer), layout, tag, title (use | for a line break), question,
-source, caption, optional photo (a key in assets/photos.yaml; the credit prints by itself), plus the layout's fields:
+source, caption, optional out (file name instead of the group, for a page version), optional photo (a key in assets/photos.yaml; the credit prints by itself), plus the layout's fields:
   events   events: [{d: "JAN 16", t: name, p: "10 AM, place"}] (max 3)   needs photo
   update   body: one bold line; more: 1-3 sentences; big: optional short fact in the box ("50 meters")
   sign     place: city; facts: [{l: When, v: "8 PM to 6 AM"}] (2); more: 1-2 sentences   needs photo
@@ -78,7 +78,7 @@ def main(f):
     from playwright.sync_api import sync_playwright
     ps = yaml.safe_load(Path(f).read_text()); out = ROOT / "groups/cards/media"; out.mkdir(parents=True, exist_ok=True)
     docs = ["<!doctype html><meta charset=utf-8>" + CSS + "<body>" + page(p) for p in ps]
-    outs = [out / f'{p["day"]}-{p["group"]}.jpg' for p in ps]; bold.shoot(docs, outs); bad = 0
+    outs = [out / f'{p["day"]}-{p.get("out") or p["group"]}.jpg' for p in ps]; bold.shoot(docs, outs); bad = 0
     with sync_playwright() as w:
         try: b = w.chromium.launch()
         except Exception: b = w.chromium.launch(channel="chrome")

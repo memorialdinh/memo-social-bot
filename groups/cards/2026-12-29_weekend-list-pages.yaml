@@ -1,0 +1,145 @@
+# Memo, Dec 26 2026: "Add them into my personal and prestige page as well". Personal Facebook profile + Prestige Facebook Page.
+# Long Beach version Tue Dec 29 noon, South Bay version Wed Dec 30 noon.
+- day: '2026-12-29'
+  group: longbeach
+  layout: chat
+  photo: lb_palms
+  tag: Long Beach weekends
+  bubbles: &id001
+  - What are we doing this weekend?
+  - idk, what do you want to do?
+  - idk, you pick
+  title: There’s a|list for that.
+  more: What’s on in Long Beach and nearby. One free email every Thursday.
+  button: theprestige.luxe/mp/weekend
+  qr: https://theprestige.luxe/mp/weekend
+  question: ''
+  source: ''
+  caption: 'We’ve all been in this group chat. 😅
+
+
+    So here’s a shortcut: one free email every Thursday with what’s happening that weekend in Long Beach and nearby. Dates, times and a link to each event’s official page.
+
+
+    Get the list (or scan the code): https://theprestige.luxe/mp/weekend
+
+
+    Now settle it: who’s the planner in your group, and who always says “you pick”?
+
+
+    One email a week. Unsubscribe anytime. Sent by Memo Dinh, REALTOR®, DRE #02066757, The Prestige Luxury Group | Epique Realty. Event details can change, so check before you go.
+
+
+    Photo: Jeanine Lum / Unsplash
+
+
+    #LongBeach #LBC #LongBeachEvents'
+  out: personal-longbeach
+- day: '2026-12-30'
+  group: southbay
+  layout: plan
+  photo: torrance_beach
+  tag: South Bay weekends
+  title: Your weekend,|sorted.
+  events: &id002
+  - d: SAT 10 AM
+    t: Madrona Marsh nature walk
+    p: Jan 2, Torrance. Free, no sign-up.
+  - d: SUN 9 AM
+    t: Hawthorne Farmers Market
+    p: Jan 3, Betty Ainsworth Sports Center
+  more: Want more like this? One free email every Thursday.
+  button: theprestige.luxe/mp/weekend
+  qr: https://theprestige.luxe/mp/weekend
+  question: ''
+  source: 'Sources: Friends of Madrona Marsh, City of Hawthorne.'
+  caption: 'Two easy plans for the first weekend of 2027:
+
+
+    🌿 Saturday, Jan 2, 10 AM to noon: free nature walk at Madrona Marsh, 3201 Plaza Del Amo, Torrance. No sign-up needed. Rain can cancel it, so call (310) 782-3989 if the weather looks iffy.
+
+
+    🍓 Sunday, Jan 3, 9 AM to 2 PM: Hawthorne Farmers Market, Betty Ainsworth Sports Center parking lot.
+
+
+    Want a list like this every week? It’s one free email on Thursdays. Scan the code or tap: https://theprestige.luxe/mp/weekend
+
+
+    What’s your go-to South Bay weekend spot? Drop it below so the rest of us can try it.
+
+
+    One email a week. Unsubscribe anytime. Sent by Memo Dinh, REALTOR®, DRE #02066757, The Prestige Luxury Group | Epique Realty. Details can change, so check before you go.
+
+
+    Photo: Andrea Yoder / Unsplash
+
+
+    #SouthBay #Torrance #Hawthorne'
+  out: personal-southbay
+- day: '2026-12-29'
+  group: longbeach
+  layout: chat
+  photo: lb_palms
+  tag: Long Beach weekends
+  bubbles: *id001
+  title: There’s a|list for that.
+  more: What’s on in Long Beach and nearby. One free email every Thursday.
+  button: theprestige.luxe/pf/weekend
+  qr: https://theprestige.luxe/pf/weekend
+  question: ''
+  source: ''
+  caption: 'We’ve all been in this group chat. 😅
+
+
+    So here’s a shortcut: one free email every Thursday with what’s happening that weekend in Long Beach and nearby. Dates, times and a link to each event’s official page.
+
+
+    Get the list (or scan the code): https://theprestige.luxe/pf/weekend
+
+
+    Now settle it: who’s the planner in your group, and who always says “you pick”?
+
+
+    One email a week. Unsubscribe anytime. Sent by Memo Dinh, REALTOR®, DRE #02066757, The Prestige Luxury Group | Epique Realty. Event details can change, so check before you go.
+
+
+    Photo: Jeanine Lum / Unsplash
+
+
+    #LongBeach #LBC #LongBeachEvents'
+  out: prestige-longbeach
+- day: '2026-12-30'
+  group: southbay
+  layout: plan
+  photo: torrance_beach
+  tag: South Bay weekends
+  title: Your weekend,|sorted.
+  events: *id002
+  more: Want more like this? One free email every Thursday.
+  button: theprestige.luxe/pf/weekend
+  qr: https://theprestige.luxe/pf/weekend
+  question: ''
+  source: 'Sources: Friends of Madrona Marsh, City of Hawthorne.'
+  caption: 'Two easy plans for the first weekend of 2027:
+
+
+    🌿 Saturday, Jan 2, 10 AM to noon: free nature walk at Madrona Marsh, 3201 Plaza Del Amo, Torrance. No sign-up needed. Rain can cancel it, so call (310) 782-3989 if the weather looks iffy.
+
+
+    🍓 Sunday, Jan 3, 9 AM to 2 PM: Hawthorne Farmers Market, Betty Ainsworth Sports Center parking lot.
+
+
+    Want a list like this every week? It’s one free email on Thursdays. Scan the code or tap: https://theprestige.luxe/pf/weekend
+
+
+    What’s your go-to South Bay weekend spot? Drop it below so the rest of us can try it.
+
+
+    One email a week. Unsubscribe anytime. Sent by Memo Dinh, REALTOR®, DRE #02066757, The Prestige Luxury Group | Epique Realty. Details can change, so check before you go.
+
+
+    Photo: Andrea Yoder / Unsplash
+
+
+    #SouthBay #Torrance #Hawthorne'
+  out: prestige-southbay
