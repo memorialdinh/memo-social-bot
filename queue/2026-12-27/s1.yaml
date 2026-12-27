@@ -22,7 +22,23 @@ sources:
 - https://boe.ca.gov/proptaxes/pdf/lta16006.pdf
 - https://selfhelp.courts.ca.gov/wills-estates-probate/legal-documents
 - https://www.lavote.gov/docs/rrcc/documents/RTDD_Rejection.pdf
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18151440535594898'
+    at: '2026-12-27T07:17:07-08:00'
+  facebook:
+    state: posted
+    id: '1150475701084692'
+    at: '2026-12-27T07:17:12-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18154822978539050'
+    at: '2026-12-27T07:18:18-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1202017082261166'
+    at: '2026-12-27T07:18:24-08:00'
 media:
   instagram: queue/2026-12-27/media/s1-instagram.jpg
   facebook: queue/2026-12-27/media/s1-facebook.jpg
