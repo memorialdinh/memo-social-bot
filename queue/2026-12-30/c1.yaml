@@ -71,7 +71,10 @@ rendered:
     template: offer
     theme: site
     side: left
-schedule: {}
+schedule:
+  facebook: 2026-12-30T07:05-08:00
+  instagram: 2026-12-30T07:05-08:00
+  linkedin: 2026-12-30T07:05-08:00
 prestige_slides:
 - headline: Buying your *first home?*
   body: 'Budget, loan, down payment help, keys. The whole order on one page: theprestige.luxe/first-time-home-buyers'
