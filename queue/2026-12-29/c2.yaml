@@ -1,4 +1,3 @@
-# Canva carousel slot (Memo, Nov 25/27 2026; c2 law/city item). Drawn in the bold look this time (Canva quota cooldown).
 id: c2
 kind: post
 carousel: true
@@ -62,7 +61,27 @@ captions:
 
     #RealEstateInvesting #CaliforniaRealEstate #RentalProperty'
 status: {}
-media: {}
+media:
+  prestige:
+  - queue/2026-12-29/media/c2-prestige-1.jpg
+  - queue/2026-12-29/media/c2-prestige-2.jpg
+  - queue/2026-12-29/media/c2-prestige-3.jpg
+  - queue/2026-12-29/media/c2-prestige-4.jpg
+  instagram:
+  - queue/2026-12-29/media/c2-bold-1.jpg
+  - queue/2026-12-29/media/c2-bold-2.jpg
+  - queue/2026-12-29/media/c2-bold-3.jpg
+  - queue/2026-12-29/media/c2-bold-4.jpg
+  facebook:
+  - queue/2026-12-29/media/c2-bold-1.jpg
+  - queue/2026-12-29/media/c2-bold-2.jpg
+  - queue/2026-12-29/media/c2-bold-3.jpg
+  - queue/2026-12-29/media/c2-bold-4.jpg
+  linkedin:
+  - queue/2026-12-29/media/c2-bold-1.jpg
+  - queue/2026-12-29/media/c2-bold-2.jpg
+  - queue/2026-12-29/media/c2-bold-3.jpg
+  - queue/2026-12-29/media/c2-bold-4.jpg
 own_look: bold
 offer:
   text: 'Free: plain-English guides, with sources'
@@ -109,3 +128,20 @@ prestige_slides:
     - Required with the request.
   button: theprestige.luxe/laws
   note: Info as of Dec 2026. Exceptions apply. Talk to your attorney.
+schedule:
+  facebook: 2026-12-29T12:05-08:00
+  instagram: 2026-12-29T12:05-08:00
+  linkedin: 2026-12-29T12:05-08:00
+prestige_look:
+  cover: bold
+rendered:
+  instagram:
+    template: bold
+    theme: noir
+  facebook:
+    template: bold
+    theme: noir
+  linkedin:
+    template: bold
+    theme: noir
+own_drawn: true
