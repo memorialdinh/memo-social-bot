@@ -1,0 +1,82 @@
+id: c2
+kind: post
+carousel: true
+track: community
+topic: 'Free website offer (logo-first carousel): Client moving to SoCal?'
+time: '12:05'
+approved: false
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Client moving to SoCal?
+  template_note: Lead push carousel made Dec 26 2026. Waiting for Memo. Do not re-render.
+captions:
+  default: 'Agents: got a client moving to Southern California?
+
+
+    Send them to someone who''ll treat them like you would.
+
+
+    I''m in the Los Angeles and Long Beach area, and I help buyers, sellers and investors across LA County, the South Bay and Orange County. We agree on terms in writing, broker to broker, before anything starts. You get updates the whole way.
+
+
+    When they need an agent back home, that''s you.
+
+
+    Where are you licensed? Drop your city below so other agents can find you too.
+
+
+    #RealEstateReferrals #RealtorNetwork #MovingToCalifornia #Relocation #SoCalRealtor'
+  linkedin: 'Agents outside Southern California: who do you call when a client is moving here?
+
+
+    A referral puts your name on someone else''s work. So ask two things first: how often will I hear from you, and what are the terms in writing?
+
+
+    Takeaway: put the referral agreement in place between brokerages before the introduction, not after.
+
+
+    I cover LA County, Long Beach, the South Bay and Orange County. Where are you licensed? Comment your market so agents can find each other.
+
+
+    #RealEstate #RealtorReferral #Relocation'
+status: {}
+media:
+  instagram:
+  - queue/2027-01-04/media/c2-me-1.jpg
+  - queue/2027-01-04/media/c2-2.jpg
+  - queue/2027-01-04/media/c2-3.jpg
+  - queue/2027-01-04/media/c2-4.jpg
+  facebook:
+  - queue/2027-01-04/media/c2-me-1.jpg
+  - queue/2027-01-04/media/c2-2.jpg
+  - queue/2027-01-04/media/c2-3.jpg
+  - queue/2027-01-04/media/c2-4.jpg
+  linkedin:
+  - queue/2027-01-04/media/c2-me-1.jpg
+  - queue/2027-01-04/media/c2-2.jpg
+  - queue/2027-01-04/media/c2-3.jpg
+  - queue/2027-01-04/media/c2-4.jpg
+  prestige:
+  - queue/2027-01-04/media/c2-1.jpg
+  - queue/2027-01-04/media/c2-2.jpg
+  - queue/2027-01-04/media/c2-3.jpg
+  - queue/2027-01-04/media/c2-4.jpg
+rendered:
+  instagram:
+    template: offer
+    theme: noir
+    side: left
+  facebook:
+    template: offer
+    theme: noir
+    side: left
+  linkedin:
+    template: offer
+    theme: noir
+    side: left
+offer:
+  text: 'For licensed agents: send a client who is moving to Southern California'
+  page: /referrals

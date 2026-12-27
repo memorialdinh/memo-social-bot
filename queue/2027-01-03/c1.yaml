@@ -1,0 +1,85 @@
+id: c1
+kind: post
+carousel: true
+track: buyer_education
+topic: 'Free website offer (logo-first carousel): You saw it Sunday. It was gone.'
+time: 07:05
+approved: false
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: You saw it Sunday. It was gone.
+  template_note: Lead push carousel made Dec 26 2026. Waiting for Memo. Do not re-render.
+captions:
+  default: 'You saw it Sunday. By then it was pending.
+
+
+    Most buyers who miss a home didn''t do anything wrong. They were just looking when they had time.
+
+
+    Buying in 2027? Set your areas, price and beds once. Homes that match come to your email, so you''re not scrolling at midnight.
+
+
+    And get your lender letter early. It''s hard to write an offer without one.
+
+
+    Tag the friend who keeps sending you homes that are already sold.
+
+
+    DM me ''HOMES'' and tell me your area.
+
+
+    #LongBeachRealEstate #SouthBayHomes #HomeBuyers #HouseHunting #OrangeCountyHomes'
+  linkedin: 'Buyers don''t only lose homes on price. Sometimes they lose them on timing.
+
+
+    A search that''s too wide, a lender letter that isn''t ready, and checking listings only on weekends can all cost you the one you wanted.
+
+
+    Takeaway: narrow the search, get lender-ready first, and let new listings come to you.
+
+
+    What slowed you down the most when you bought?
+
+
+    #RealEstate #HomeBuyers #HousingMarket'
+status: {}
+media:
+  instagram:
+  - queue/2027-01-03/media/c1-me-1.jpg
+  - queue/2027-01-03/media/c1-2.jpg
+  - queue/2027-01-03/media/c1-3.jpg
+  - queue/2027-01-03/media/c1-4.jpg
+  facebook:
+  - queue/2027-01-03/media/c1-me-1.jpg
+  - queue/2027-01-03/media/c1-2.jpg
+  - queue/2027-01-03/media/c1-3.jpg
+  - queue/2027-01-03/media/c1-4.jpg
+  linkedin:
+  - queue/2027-01-03/media/c1-me-1.jpg
+  - queue/2027-01-03/media/c1-2.jpg
+  - queue/2027-01-03/media/c1-3.jpg
+  - queue/2027-01-03/media/c1-4.jpg
+  prestige:
+  - queue/2027-01-03/media/c1-1.jpg
+  - queue/2027-01-03/media/c1-2.jpg
+  - queue/2027-01-03/media/c1-3.jpg
+  - queue/2027-01-03/media/c1-4.jpg
+rendered:
+  instagram:
+    template: offer
+    theme: noir
+    side: left
+  facebook:
+    template: offer
+    theme: noir
+    side: left
+  linkedin:
+    template: offer
+    theme: noir
+    side: left
+offer:
+  text: 'Free: save your search and get homes that match'
+  page: /homes

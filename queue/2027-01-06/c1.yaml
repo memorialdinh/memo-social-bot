@@ -1,0 +1,88 @@
+id: c1
+kind: post
+carousel: true
+track: seller_education
+topic: 'Free website offer (logo-first carousel): The price isn''t your number.'
+time: 07:05
+approved: false
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: The price isn't your number.
+  template_note: Lead push carousel made Dec 26 2026. Waiting for Memo. Do not re-render.
+captions:
+  default: 'The sale price isn''t your number. What you keep is.
+
+
+    Your loan payoff, commission, escrow, title and transfer tax all come out before the money reaches you.
+
+
+    Know that number before you list and you can plan your next home, compare offers the right way, or decide to wait.
+
+
+    Commission is negotiable and agreed in writing. The tool fills in common costs, and you can change every one.
+
+
+    Save this if 2027 might be your year to sell.
+
+
+    DM me ''NET'' and I''ll go through it with you.
+
+
+    An estimate, not a closing statement.
+
+
+    #HomeSellers #LongBeachHomes #LakewoodCA #TorranceRealEstate #SellYourHome'
+  linkedin: 'Two offers. The higher one can leave the seller with less.
+
+
+    Credits, repairs, commission and closing costs all change the final number, and so does how long it takes to close.
+
+
+    Takeaway: compare offers net to net, not price to price, and run the number before the home goes on the market.
+
+
+    What cost surprised you most when you sold?
+
+
+    #RealEstate #HomeSellers #RealEstateTips'
+status: {}
+media:
+  instagram:
+  - queue/2027-01-06/media/c1-me-1.jpg
+  - queue/2027-01-06/media/c1-2.jpg
+  - queue/2027-01-06/media/c1-3.jpg
+  - queue/2027-01-06/media/c1-4.jpg
+  facebook:
+  - queue/2027-01-06/media/c1-me-1.jpg
+  - queue/2027-01-06/media/c1-2.jpg
+  - queue/2027-01-06/media/c1-3.jpg
+  - queue/2027-01-06/media/c1-4.jpg
+  linkedin:
+  - queue/2027-01-06/media/c1-me-1.jpg
+  - queue/2027-01-06/media/c1-2.jpg
+  - queue/2027-01-06/media/c1-3.jpg
+  - queue/2027-01-06/media/c1-4.jpg
+  prestige:
+  - queue/2027-01-06/media/c1-1.jpg
+  - queue/2027-01-06/media/c1-2.jpg
+  - queue/2027-01-06/media/c1-3.jpg
+  - queue/2027-01-06/media/c1-4.jpg
+rendered:
+  instagram:
+    template: offer
+    theme: noir
+    side: left
+  facebook:
+    template: offer
+    theme: noir
+    side: left
+  linkedin:
+    template: offer
+    theme: noir
+    side: left
+offer:
+  text: 'Free: see what you''d walk away with after commission, closing costs and payoff'
+  page: /netsheet
