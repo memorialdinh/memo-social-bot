@@ -26,10 +26,17 @@ PRESTIGE_LI = "linkedin_prestige"  # status key for the Prestige Luxury Group Li
 
 
 def public_url(rel: str) -> str:
-    """Instagram fetches images by URL; the repo is public so raw GitHub works."""
+    """Backup link only (works while the repo is public). Pictures normally go through
+    Meta.host_image, so the repo can be private."""
     repo = os.environ.get("GITHUB_REPOSITORY", "OWNER/REPO")
     branch = os.environ.get("GITHUB_REF_NAME", "main")
     return f"https://raw.githubusercontent.com/{repo}/{branch}/{rel}"
+
+
+def backup_urls(paths) -> list[str] | None:
+    if os.environ.get("REPO_PRIVATE") == "true":
+        return None
+    return [public_url(str(p.relative_to(ROOT))) for p in paths]
 
 
 def log(row: dict):
@@ -65,7 +72,7 @@ def post_carousel(item: Item, plat: str, clients: dict) -> tuple[str, str]:
     if plat == "instagram":
         if not m.ready_ig():
             return "waiting", "instagram keys not set"
-        return "posted", m.ig_carousel([public_url(str(p.relative_to(ROOT))) for p in slides], cap)
+        return "posted", m.ig_carousel(slides, cap, backup_urls(slides))
     if plat == "facebook":
         if not m.ready_fb():
             return "waiting", "facebook keys not set"
@@ -84,17 +91,16 @@ def post_one(item: Item, plat: str, clients: dict) -> tuple[str, str]:
     if not media or not media.exists():
         raise RuntimeError("media missing — render step hasn't run")
     cap = item.caption(plat)
-    rel = str(media.relative_to(ROOT))
     m, li, tt = clients["meta"], clients["linkedin"], clients["tiktok"]
 
     if plat == "instagram":
         if not m.ready_ig():
             return "waiting", "instagram keys not set"
         if item.kind == "story":
-            return "posted", m.ig_image(public_url(rel), "", story=True)
+            return "posted", m.ig_image(media, "", story=True, fallback_url=(backup_urls([media]) or [None])[0])
         if media.suffix == ".mp4":
             return "posted", m.ig_reel(media, cap)
-        return "posted", m.ig_image(public_url(rel), cap)
+        return "posted", m.ig_image(media, cap, fallback_url=(backup_urls([media]) or [None])[0])
 
     if plat == "facebook":
         if not m.ready_fb():

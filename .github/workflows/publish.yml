@@ -24,6 +24,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Publish due posts
         env:
+          REPO_PRIVATE: ${{ github.event.repository.private }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_IG_ID: ${{ secrets.META_IG_ID }}

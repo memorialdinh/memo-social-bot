@@ -128,22 +128,67 @@ class Meta:
                 print(f"  collab invite to @{self.collab} refused, posting without it: {str(e)[:200]}")
         return self.post(f"{self.ig_id}/media", data=data)
 
-    def ig_image(self, image_url: str, caption: str, story: bool = False) -> str:
-        data = {"image_url": image_url}
-        if story:
-            data["media_type"] = "STORIES"
-        else:
-            data["caption"] = caption
-        c = (self.post(f"{self.ig_id}/media", data=data) if story else self._ig_create(data))["id"]
-        return self._ig_publish(c)
+    def host_image(self, img: Path) -> tuple[str, str]:
+        """Instagram only takes photos by link. Upload the file to our own Facebook Page as an
+        UNPUBLISHED temporary photo (nobody sees it) and return (photo id, its link), so this
+        repo doesn't have to be public."""
+        with open(img, "rb") as f:
+            pid = self.post(f"{self.page_id}/photos", data={"published": "false", "temporary": "true"},
+                            files={"source": (img.name, f, "image/jpeg")})["id"]
+        images = self.get(pid, fields="images").get("images") or []
+        if not images:
+            raise ApiError("Facebook returned no link for the uploaded photo")
+        return pid, max(images, key=lambda i: i.get("width", 0) * i.get("height", 0))["source"]
 
-    def ig_carousel(self, image_urls: list[str], caption: str) -> str:
-        """2-10 JPEG slides, fetched by Instagram from public URLs."""
-        children = []
-        for url in image_urls[:10]:
-            c = self.post(f"{self.ig_id}/media", data={"image_url": url, "is_carousel_item": "true"})["id"]
+    def unhost(self, pid: str):
+        """Best effort: temporary photos also expire on their own."""
+        try:
+            self._call("DELETE", pid)
+        except Exception as e:  # noqa: BLE001
+            print(f"  couldn't remove temporary photo {pid}: {str(e)[:120]}")
+
+    def _ig_container(self, img: Path, make, fallback_url: str | None, hosted: list) -> str:
+        """Make a ready-to-publish container from a local picture. Nothing is live yet at this
+        point, so trying the fallback link can never double-post."""
+        try:
+            pid, url = self.host_image(img)
+            hosted.append(pid)
+            c = make(url)["id"]
             self._ig_wait(c)
-            children.append(c)
+            return c
+        except Exception as e:  # noqa: BLE001
+            if not fallback_url:
+                raise
+            print(f"  private picture upload failed, using the public link: {str(e)[:200]}")
+        c = make(fallback_url)["id"]
+        self._ig_wait(c)
+        return c
+
+    def ig_image(self, img: Path, caption: str, story: bool = False, fallback_url: str | None = None) -> str:
+        hosted: list[str] = []
+        if story:
+            make = lambda u: self.post(f"{self.ig_id}/media", data={"image_url": u, "media_type": "STORIES"})
+        else:
+            make = lambda u: self._ig_create({"image_url": u, "caption": caption})
+        try:
+            return self._ig_publish(self._ig_container(img, make, fallback_url, hosted))
+        finally:
+            for pid in hosted:
+                self.unhost(pid)
+
+    def ig_carousel(self, imgs: list[Path], caption: str, fallback_urls: list[str] | None = None) -> str:
+        """2-10 JPEG slides."""
+        hosted: list[str] = []
+        make = lambda u: self.post(f"{self.ig_id}/media", data={"image_url": u, "is_carousel_item": "true"})
+        try:
+            children = [self._ig_container(p, make, fallback_urls[i] if fallback_urls else None, hosted)
+                        for i, p in enumerate(imgs[:10])]
+            return self._ig_carousel_publish(children, caption)
+        finally:
+            for pid in hosted:
+                self.unhost(pid)
+
+    def _ig_carousel_publish(self, children: list[str], caption: str) -> str:
         c = self._ig_create({"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption})["id"]
         return self._ig_publish(c)
 
