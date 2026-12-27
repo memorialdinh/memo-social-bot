@@ -4,14 +4,14 @@ carousel: true
 track: buyer_education
 topic: 'Free website offer (logo-first carousel): You saw it Sunday. It was gone.'
 time: 07:05
-approved: false
+approved: true
 platforms:
 - instagram
 - facebook
 - linkedin
 design:
   headline: You saw it Sunday. It was gone.
-  template_note: Lead push carousel made Dec 26 2026. Waiting for Memo. Do not re-render.
+  template_note: Lead push carousel made Dec 26 2026. Approved by Memo Dec 26 2026. Do not re-render.
 captions:
   default: 'You saw it Sunday. By then it was pending.
 

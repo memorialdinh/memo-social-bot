@@ -4,14 +4,14 @@ carousel: true
 track: community
 topic: 'Free website offer (logo-first carousel): Client moving to SoCal?'
 time: '12:05'
-approved: false
+approved: true
 platforms:
 - instagram
 - facebook
 - linkedin
 design:
   headline: Client moving to SoCal?
-  template_note: Lead push carousel made Dec 26 2026. Waiting for Memo. Do not re-render.
+  template_note: Lead push carousel made Dec 26 2026. Approved by Memo Dec 26 2026. Do not re-render.
 captions:
   default: 'Agents: got a client moving to Southern California?
 

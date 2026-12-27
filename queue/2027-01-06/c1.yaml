@@ -4,14 +4,14 @@ carousel: true
 track: seller_education
 topic: 'Free website offer (logo-first carousel): The price isn''t your number.'
 time: 07:05
-approved: false
+approved: true
 platforms:
 - instagram
 - facebook
 - linkedin
 design:
   headline: The price isn't your number.
-  template_note: Lead push carousel made Dec 26 2026. Waiting for Memo. Do not re-render.
+  template_note: Lead push carousel made Dec 26 2026. Approved by Memo Dec 26 2026. Do not re-render.
 captions:
   default: 'The sale price isn''t your number. What you keep is.
 
