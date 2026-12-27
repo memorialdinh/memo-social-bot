@@ -263,8 +263,12 @@ Run through `bot.seen`, a `--terms` scan **and** a bare-subject-noun scan on Dec
 
 - **What a "certificate of trust" is** — the short document a trustee gives escrow in place of the
   whole trust. *(the Sun `s1` no-fetch swap)*
-- **A listing agreement's protection period** — why an expired listing can still owe a commission on a
-  buyer the agent introduced. *(`--terms 'protection period|safety clause'` zero)*
+- ~~**A listing agreement's protection period**~~ — **STRUCK Dec 26, 2026 by Scribe: BURNED.**
+  `queue/2026-11-15/r1.yaml` teaches it as item 4 of its caption, verbatim. The Dec 20 `--terms` scan
+  returned zero because **`data/posts.csv` truncates every caption at 140 characters**, so neither
+  `bot.seen` mode can see a topic taught in a post's body. Clear candidates by grepping the queue YAML
+  too (`grep -rniE '<subject>' queue/ --include='*.yaml' -l`). See `knowledge/market-notes/2026-12-28.md`;
+  **Mentor: the other four banked rows were cleared by that same scan and need re-checking.**
 - Whether you can tour a home listed "coming soon" before it goes active.
 - The letter that arrives after closing offering to sell you a certified copy of your grant deed for a
   fee, and what the county recorder actually does. *(**never state a fee amount**)*
