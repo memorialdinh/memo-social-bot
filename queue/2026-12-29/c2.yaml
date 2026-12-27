@@ -1,0 +1,111 @@
+# Canva carousel slot (Memo, Nov 25/27 2026; c2 law/city item). Drawn in the bold look this time (Canva quota cooldown).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva-slot carousel drawn in the bold look (kind C city rules): Bell Gardens (LA County) Rent Stabilization Ord. No. 925, effective Oct 12 2022: standard yearly cap 50% of CPI change or 4%, whichever is less, City-approved exceptions; rental unit registration by Sept 30, $156/unit, $78 Section 8/subsidized with proof, late fees after grace period; below-80%-FMR owners up to 3% more with City approval and completed Rental Registry'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Bell Gardens rent raises? Half of CPI, max 4%.
+  template_note: 'Bold look on all pages (own_look: bold) because Canva design generation was on a credit cooldown Dec 27 2026. Bot draws it from prestige_slides.'
+sources:
+- https://bellgardens.org/rentstabilization
+- https://www.bellgardens.org/government/city-departments/community-development/faqs
+captions:
+  default: 'Bell Gardens rent raises? Half of CPI, max 4%.
+
+
+    Bell Gardens has its own rent cap: Ordinance No. 925, in effect since Oct 12, 2022. The standard yearly increase is 50% of the change in the CPI or 4%, whichever is less. Some City-approved exceptions can allow more.
+
+
+    Landlords: every rental unit, including mobile home park spaces, has to be registered by Sept 30 each year. The City lists a $156 fee per unit, or $78 for Section 8 and subsidized units with proof. The fee is waived for owner-occupied properties with four or fewer units. Late fees apply after the grace period.
+
+
+    Rent under 80% of Fair Market Rent? The City allows up to 3% more, but only with its approval first and a completed Rental Registry.
+
+
+    Did you know Bell Gardens had its own cap?
+
+
+    Talk to your attorney about your situation. Rules can change, so check with the City before you raise rent.
+
+
+    Send this to your friend who owns a rental in Bell Gardens.
+
+
+    Source: City of Bell Gardens, Rent Stabilization pages
+
+
+    Own a rental? Comment INVEST.
+
+
+    #BellGardens #LACountyRealEstate #CaliforniaLandlord #RentalProperty #SoutheastLA'
+  linkedin: 'Bell Gardens runs its own rent cap (Ord. No. 925).
+
+
+    Under Ordinance No. 925 (in effect since Oct 12, 2022), the standard yearly increase is 50% of the change in the CPI or 4%, whichever is less, with some City-approved exceptions. Every rental unit, including mobile home park spaces, must be registered by Sept 30 each year ($156 per unit standard; $78 for Section 8 and subsidized units with proof; waived for owner-occupied properties with four or fewer units). Owners whose rent is below 80% of Fair Market Rent can request up to 3% more, with City approval and a completed Rental Registry.
+
+
+    Takeaway for investors: in cities with local rules, underwrite rent growth to the local cap and budget for registration, not just the state limit. Confirm current figures with the City and your attorney.
+
+
+    How do local rent rules change the way you underwrite a purchase?
+
+
+    Source: City of Bell Gardens, Rent Stabilization pages
+
+
+    #RealEstateInvesting #CaliforniaRealEstate #RentalProperty'
+status: {}
+media: {}
+own_look: bold
+offer:
+  text: 'Free: plain-English guides, with sources'
+  page: /laws
+prestige_slides:
+- headline: Bell Gardens rent raises? *Half of CPI, max 4%.*
+  body: Local cap, Ord. No. 925. Limited exceptions apply.
+  source: City of Bell Gardens, accessed Dec 2026
+  motif: building
+  paper:
+    title: Bell Gardens landlords
+    checks:
+    - Yearly rent cap
+    - Register by Sept 30
+    - Below-market requests
+- headline: The formula, *in plain words*
+  body: Ord. No. 925, in effect since Oct 12, 2022.
+  source: City of Bell Gardens, accessed Dec 2026
+  motif: paper
+  callout:
+  - 'Standard cap: 50% of the CPI change or 4%, whichever is less'
+  - Some City-approved exceptions allow more.
+- headline: Register *by Sept 30*
+  body: Every rental unit, incl. mobile home park spaces. Late fees after the grace period.
+  source: City of Bell Gardens, accessed Dec 2026
+  motif: money
+  rows:
+  - - Standard fee, per unit
+    - $156
+  - - Section 8 / subsidized, with proof
+    - $78
+  - - Owner lives there, 4 or fewer units
+    - Waived
+- headline: Rent below market? *Ask first.*
+  body: Send this to your friend who owns a rental in Bell Gardens. Comment INVEST.
+  source: City of Bell Gardens, accessed Dec 2026
+  motif: key
+  checks:
+  - - Under 80% of Fair Market Rent?
+    - Up to 3% more.
+  - - City approval first
+    - Community Development Dept.
+  - - Completed Rental Registry
+    - Required with the request.
+  button: theprestige.luxe/laws
+  note: Info as of Dec 2026. Exceptions apply. Talk to your attorney.
