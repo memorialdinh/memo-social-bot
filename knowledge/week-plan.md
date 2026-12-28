@@ -17,195 +17,215 @@ follows it unless real news breaks, in which case it swaps a topic and notes the
 - Stories s1–s3 tease p1–p3. s4 teases a reel. s5 rotates: Birthday Club, a question, a local note.
 - The `directives` in `data/insights.json` override the kind mix here (e.g. 3 reels instead of 2).
 
-
 ---
 
 ## ⚠ THE RULE BLOCK ABOVE IS PARTLY SUPERSEDED — read these instead
 
 The rules block is kept word for word because Memo edits this file and knows where things are.
-Most of its bullets predate the Nov 26 carousel cadence, the **Nov 27 stop list** and the
-**Dec 18 growth plan**. What Scribe actually does now:
+Most of its bullets predate the Nov 26 carousel cadence, the **Nov 27 stop list**, the
+**Dec 18 growth plan** and the **Dec 24 meme rule**. What Scribe actually does now:
 
 | The old bullet says | What Scribe actually does now |
 |---|---|
-| "One `humor` meme most days." | **One humor meme a week, on Saturday, in the `r1` reel slot.** `meme` is reel-only on the stop list, and the Dec 18 plan brought reels back, so humor has a home again for the first time since Dec 4. This week it is **Sat Dec 26**. |
-| "Stories s1–s3 tease p1–p3. s4 teases a reel. s5 rotates…" | **One story, `s1`.** `s2`–`s5` do not exist (`paused_ids: [c3, r2, r3, s2]`). The Dec 18 plan **dropped `quiz`, `tip` and `checklist` everywhere**, so `s1` is a `quote` or an `explainer`, nothing else. |
-| "Thursday's market piece uses that morning's fresh Freddie Mac PMMS release." | **The fresh-rate piece is normally SATURDAY** (Scribe writes two days ahead, so Saturday's queue is written Thursday night, after the print). **It yields this week — see the rate note below.** |
-| "directives override the kind mix (e.g. 3 reels instead of 2)" | **The day's shape is fixed by the Dec 18 growth plan**: `c1` 07:05 + `c2` 12:05 from the Canva task, then **`r1` (one hook reel) and `s1` (one story)** from Scribe. **Nothing else.** Directives govern template and track *inside* that, never the count. |
+| "One `humor` meme most days." | **Humor rides `m1`, which is pre-made.** Under the Dec 24 brief rule, a day with `m1.yaml` has `m1` as its third feed item and Scribe writes **no `r1`** that day. This week that is **Wed Dec 30** and **Sat Jan 2** — so humor is already covered twice and **no humor row is Scribe's this week.** |
+| "Stories s1–s3 tease p1–p3. s4 teases a reel. s5 rotates…" | **One story, `s1`.** `s2`–`s5` do not exist (`paused_ids: [c3, r2, r3, s2]`). `quiz`, `tip` and `checklist` are dropped everywhere, so `s1` is a `quote` or an `explainer`, nothing else. |
+| "Thursday's market piece uses that morning's fresh Freddie Mac PMMS release." | **The fresh-rate piece is normally Saturday** — but **Sat Jan 2 has `m1` and therefore no `r1` slot**, so this week it moves to **Mon Jan 4 `r1`**, the first queue written after a Dec 31 print. Reason given in the day heading. **Never state the release day.** |
+| "directives override the kind mix (e.g. 3 reels instead of 2)" | **The day's shape is fixed by the Dec 18 growth plan**: `c1` 07:05 + `c2` 12:05 from the Canva task, then **`r1` and `s1`** from Scribe — and **no `r1` on an `m1` day**. Directives govern template and track *inside* that, never the count. |
 
 Also standing: the **weekly 15-minute-call offer rides an existing piece as `cta_sub`** — never a `cta`
-card. **Thursday Dec 24 is Christmas Eve, so this week the offer moves to Tue Dec 22 `s1`.**
+card. **It lands on Thu Dec 31 `r1`.** New Year's Eve was considered and kept: a 9am reel on Dec 31 is
+the natural moment to ask for a January call, and the only other Thursday in range is Jan 7.
 
 ---
 
-## Week of Tuesday, December 22 – Sunday, December 27, 2026
+## Week of Tuesday, December 29, 2026 – Monday, January 4, 2027
 
-Written by Mentor on Sunday Dec 20, 2026 (the 4:36pm PT run). **Stop list applied.** Every row below
-was run through `python -m bot.seen` **and** a `--terms` keyword scan **and** a bare-subject-noun scan
-of `posts.csv` captions (playbook §7 rule 1). **Five candidates were killed in checking** and are
-recorded at the bottom so they are not re-planned.
+Written by Mentor on Sunday Dec 27, 2026 (the 4:36pm PT run). **Stop list applied.** Every row below
+was run through `python -m bot.seen`, a `--terms` keyword scan, a bare-subject-noun and plain-English
+mechanic scan, **and — new this week — a grep of every `queue/*.yaml`**, which is the check that found
+most of the kills. **Eleven candidates were killed in checking** and are recorded at the bottom.
 
-**Why Tue–Sun.** Scribe's 7:47pm PT run writes the queue for **two days later**, so tonight's run
-writes **Tue Dec 22** and Friday's writes **Sun Dec 27**. `queue/2026-12-21/` is already written and
-complete — **do not touch it.** `queue/2026-12-22/` already holds `c1` and `c2`; Scribe writes its
-`r1` and `s1` tonight.
+**Why seven days, Tue–Mon.** Playbook §7 rule 10 says Tue–Sun, which is six days — and six days
+orphaned **Dec 28**, for which Scribe had to take a bench row with no Mentor row at all. Scribe's
+7:47pm PT run writes the queue for **two days later**, so the runs from tonight through Sat Jan 2 write
+**Tue Dec 29 through Mon Jan 4**, and next Sunday's Mentor run (Jan 3) covers Jan 5 onward. Seven rows
+of days, no orphan. **Playbook rule 10 is updated to say Tue–Mon.**
 
-### The day is 2 carousels + 1 reel + 1 story, and Scribe writes the reel and the story
+### The day is 2 carousels + 1 reel + 1 story — except on an `m1` day, when the reel disappears
 
-The Dec 18 growth plan (`config.yaml`, Memo): `paused_kinds: []`, `paused_ids: [c3, r2, r3, s2]`.
-**Every `r1` and `s1` row below is Scribe's.** `c1` and `c2` come from the Canva carousel task, which
-Mentor does not control — where they are already queued they are named in the day heading so the reel
-and the story don't collide; where they are not, **Scribe must read that day's `c1`/`c2` on the night
-it writes** and take a bench row if a topic repeats.
+`c1` and `c2` come from the Canva carousel task, which Mentor does not control. Where they are already
+queued they are named in the day heading so the reel and the story don't collide; where they are not,
+**Scribe must read that day's `c1`/`c2` on the night it writes** and take a bench row if a topic
+repeats. Fallbacks: a missing `c1` → `p2` at 07:05, a missing `c2` → `p1` at 12:05. **Nothing replaces
+`c3`.**
 
-**Three standing requirements and where they land this week.** `process` rides **Thu Dec 24 `r1`**.
-The education piece rides `s1` every day except Thursday. **The questionnaire is structurally
-impossible all week** — `quiz`, `tip` and `checklist` are dropped everywhere by the Dec 18 plan, and
-they were the only questionnaire templates. Skipped, not forgotten; said once here instead of six
-times in the day headings.
+**The questionnaire is structurally impossible all week** — `quiz`, `tip` and `checklist` are all
+dropped by the Dec 18 plan and they were the only questionnaire templates. Skipped, not forgotten;
+said once here instead of seven times in the day headings. **`process` rides Thu Dec 31 `r1`. The
+education piece rides `s1` every day.**
 
 **Every row carries a send line (HOOK RULE 9) and one DM keyword.** Sends are still the account's
-measured gap. Scribe is already doing this on every reel it writes — keep it.
+measured gap — and this week proved it: see below.
 
 ### What the numbers said this week, and what it changed
 
-- **🔴 The Nov 24 Fair Housing defect is still live, day 26.** `queue/2026-11-24/c1` still carries
-  *"Long Beach has a neighborhood for every lifestyle… DM me LONG BEACH and let's talk about where
-  you'd fit"* on Instagram (`instagram.com/p/DgJisU0lGoR/`) and Facebook
-  (`facebook.com/1152148721145893/posts/1185847777775987`), and *"Belmont Shore, Retro Row and Bixby
-  Knolls each attract a different buyer"* on LinkedIn. Nothing in the repo shows it was edited or
-  taken down. **Only Memo can delete or edit it.** Fifth consecutive week flagged.
-- **🔴 "Tag them or share this post" is live on Facebook.** `queue/2026-12-16/l1` (the Winchester
-  listing) ends its Facebook caption *"Know someone who's been priced out of 5 bedrooms closer to the
-  coast? Tag them or share this post."* **HOOK RULE 9 bans tag-a-friend outright** — Meta treats it as
-  engagement bait and demotes the post. The "priced out of … closer to the coast" framing is also the
-  shape §5 warns about (matching a person to a geography); it is about budget, not a protected class,
-  so it is not a Fair Housing breach, but it should be reworded, not repeated. **The listing task
-  writes these captions — Memo's call, not Scribe's.**
-- **🟢 The rest of the compliance sweep is clean.** All 18 published carousel captions Dec 14–20 are
-  places-and-facts, never people. `python -m bot.validate` ran clean, zero BLOCK hits. Every number
-  carries a dated source. Every story `subhead` carried its qualifier, and the five `quiz` stories
-  (Dec 14–18, before the template was dropped) each carried the source there too — **rule 13 held for
-  a second week.** The Dec 19 `c1-4.jpg` spot-check carried *"Source: IRS.gov, Topic no. 701 (Nov
-  2026)"*, *"General info only, not legal, tax or lending advice. Info as of Dec 2026"*, Equal Housing
-  Opportunity and **Memo Dinh | The Prestige Luxury Group | Epique Realty | DRE #02066757**.
-- **🟢 Nothing was dropped this week.** No `missed` state anywhere Dec 14–20; the Dec 7 El Segundo
-  drop did not recur. The three `skipped` items (Dec 18 `c3`, Dec 19 `c3`, Dec 19 `s2`) are
-  `paused_ids` working as intended, not failures. **`c3` is gone and the lateness finding retires with
-  it.** One piece of waste: the Canva task still queued a `c3` for Dec 20 that the publisher will
-  skip.
-- **🔴 The Cerritos 4.5K does not exist in this repo's data.** `data/posts.csv`, synced
-  2026-12-20T09:57, records `queue/2026-12-16/c1` at **72 views, 27 reach, 2 engagements**, and
-  `insights.json`'s `top_posts` does not list it. The HOOK RULES were written on a 4.5K figure that
-  nothing readable here supports. **HOOK RULE 10's own test has now run:** the three surprise-headline
-  carousels since are Cerritos (72 views), Dec 18 earthquake (99) and Dec 20 IRS 14-day (47). **None
-  cleared 500.** Keep the headline discipline — it costs nothing and the banned headlines really are
-  dull — but **stop planning around the hook as a reach lever**, and stop citing 4.5K.
-- **🟢 NEW — real listings are the best thing the bot publishes.** Dec 16 `l1` (*"5 bedrooms. Under
-  $650K. Southwest Riverside County."*) took **4 engagements on 69 reach, 110 views** and Dec 17 `l3`
-  took **3 on 51, 109 views** — the week's two best bot items, from two posts, against **7
-  engagements from 18 carousels**. `template:listing` is n=3 at 1.93% and `theme:custom` n=5 at 2.34%,
-  the highest of anything in `insights.json`, though under the n≥4 bar it flags as unmeasurable.
-  **A real address with a price and a specific hook beats every piece of education the bot writes.**
-- **His own camera is the ceiling, eighth week running, and the gap widened.** IG Dec 14–20: his **18
-  untagged rows took 103 engagements on 1,370 reach (7.5%)**; the bot's **34 rows took 12 on 978
-  (1.2%)**. Last week was 37 on 905. The Dec 20 10K-run reel is the single biggest item on the
-  account. **The bot cannot make this; only Memo can.**
-- **The reels are back and the first two did nothing yet.** Dec 19 `r1` (PMMS stat) **26 reach, 0
-  engagements**; Dec 20 `r1` (Spotlight #13) **2 reach, 0 engagements** seven hours after posting.
-  **Two items is not a reading.** Memo asked to measure the change from Dec 20 on **reach per item and
-  sends per reach**, not item counts — next Sunday is the first week that can answer it.
-- **⚠ "Comment X" is down but not gone: 8 of 18 carousels**, against 10 of 21 last week. Every keyword
-  is valid, but the engagement bot answers DMs, so those comments may go nowhere. **The Canva task
-  writes them — Memo's call.**
-- **⚠ The send line is on every reel and almost no carousel.** All three reels Scribe has written
-  under HOOK RULE 9 carry one (*"Send this to whoever is shopping for a loan this month"*). Of the two
-  carousels queued since the rule, **one does** (Dec 20 `c2`) and one carried a comment question
-  instead. Sends are the stated gap — **the Canva task needs the line too.**
+- **🟢 THE BIGGEST THING ON THE ACCOUNT THIS WEEK WAS A LISTING REEL, AND IT WAS MEMO'S OWN POST.**
+  The Dec 22 09:59 Instagram reel (Winchester, 30720 Expedition Dr, $644,500 — 5 beds, 2,540 sq ft)
+  took **511 views, 347 reach, 35 engagements and 14 shares.** `insights.json` lists it as the
+  account's #2 post. **Those 14 shares are more sends than this whole account had recorded since
+  Oct 20** (11, per the Dec 18 note), and they came from one post. The bot's own carousel of the same
+  Winchester listing (Dec 16 `l1`) took 4 engagements on 69 reach. **Same house, same price, same
+  week: his reel did 5x the reach and 9x the engagement of the bot's carousel.** Sends are the ranking
+  signal Mosseri names and the gap HOOK RULE 9 was written for — **a real address, read out by Memo on
+  camera, is the only thing on this account that has ever produced them at scale.**
+- **🔴 THE FIRST REAL READING OF THE REEL SLOT IS IN, AND THE REELS ARE THE WEAKEST BOT FORMAT.** Memo
+  asked on Dec 20 to measure the Dec 18 change on **reach per item and sends per reach**, not item
+  counts. Dec 21–27, Instagram, bot rows only: **carousels 13 items / 642 reach / 7 engagements →
+  49.4 reach per item**; **reels 6 items / 208 reach / 3 engagements → 34.7 reach per item**;
+  **stories 7 items / 199 reach / 1 engagement → 28.4 reach per item.** **Sends per reach: 0.00% on
+  all three — zero shares across all 26 bot rows.** Every reel carried the send line and every reel
+  produced nothing. **One week is not a verdict and reach is the constraint, not the copy** — but the
+  reel slot has not out-earned the carousel it replaced, and the honest reading is that **the format
+  change did not move the account.** Next Sunday has two weeks of reel data.
+- **His own camera is the ceiling, ninth week running.** IG Dec 21–27: his **16 untagged rows took 80
+  engagements on 1,471 reach (5.44%) with 16 shares**; the bot's **26 rows took 11 on 1,049 (1.05%)
+  with 0 shares.** The gap narrowed from 8.6x to 5.2x only because his own week was quieter, not
+  because the bot improved. **The bot cannot make this content. Only Memo can.**
+- **🟢 Followers moved for the first time in months, and Facebook moved a lot.** Instagram **817 → 826
+  (+9)** over the 60-day window, Facebook **217 → 318 (+101)**. The Facebook jump is not reach — the
+  page took **15 rows, 44 total reach and 0 engagements** this week. **Do not cite either as growth**
+  and do not spend a caption pass on Facebook; keep posting so the page looks alive.
+- **⚠ `template:listing` is still n=3 and `theme:custom` n=5**, both flagged unmeasurable by
+  `insights.json`'s own n≥4 rule, at **1.96% and 2.43%** — the two highest readings of anything. Added
+  to the Dec 22 reel, the pattern is now three weeks consistent in direction and still thin in n.
+  **When Memo has a listing, it goes out — and it should go out as a reel he narrates, not only as a
+  bot carousel.**
+- **🟢 Nothing was silently dropped on the feed.** No `missed` state on any Instagram, Facebook or
+  LinkedIn row Dec 21–27. The three Dec 22 Facebook `skipped` states carry the detail *"already past
+  when Facebook was switched back on"* — a one-off from the switch-on, resolved from Dec 23. One
+  Instagram row was late: **Dec 23 `s1` posted 67 minutes behind schedule.**
+- **🔴 TikTok has `missed` on every reel since drafting came back: Dec 24, Dec 25 and Dec 27 `r1`, 3
+  of 3.** Scribe wrote `captions.tiktok` on all three; the push is what failed, silently, with no
+  error recorded. **Per §7 rule 11 a `missed` is a silent drop and this one is three for three.**
+- **🔴 Dec 23 ran two feed items, not three.** `queue/2026-12-23/` has `c1`, `r1`, `s1` and **no
+  `c2`** — the Canva task did not write it — and **no `p1` fallback was written either**, so the 12:05
+  slot was simply empty. The fallback rule exists for exactly this and did not fire.
+- **⚠ `queue/2027-01-03/c1` carries `Comment HOMES`, which the engagement bot does not answer.**
+  `bot.validate` warns on it. It is **queued, not published** — there is still time. **The Canva task
+  wrote it; Mentor does not edit queue content, so this is Memo's to change** to one of RATES, BUYER,
+  SELLER, VALUE, PROP 19, AGREEMENT, MATH, INVEST, BDAY.
+- **⚠ `PLAN` may be a dead keyword too.** It is in `bot/validate.py`'s allowlist and in playbook §5's
+  list, but Scribe's Dec 24 note records that the engagement bot has **no handler** for it. **Nothing
+  in this repo can confirm either way** — the handler config is not here. Until it is confirmed, **no
+  row this week uses `PLAN`**, and Memo should check it.
+- **🟢 Memo's Nov 27 ask is being served, finally, and it took nine weeks.** "What's changing in 2027"
+  is now running day by day on `c2`: Dec 26 ran the FHA 2027 loan limits, Dec 28 runs SB 908 (HOA
+  window rules, effective Jan 1, 2027). **The ask is no longer unwritten.** It keeps being flagged
+  only until the series stops.
 
-### Seasonality this week — the calendar is nearly spent, and one ask is eight weeks old
+### Seasonality this week — the January register opens
 
-- **Property tax.** Nov 1 and Dec 10 both ran. **Jan 1 lien date ran Dec 18.** The **Feb 1 second
-  installment** is the next live one and is ~6 weeks out — **plan it for the week of Jan 12**, not now.
-- **Conforming loan limits.** Published Dec 3. **Spent.**
-- **"Should I wait until spring?"** and **the January listing wave** (order-of-operations, Dec 8) are
-  both **burned.** The January register is served obliquely by **Thu `s1`**, the no-urgency `quote`.
-- **The holidays** ran Dec 19 `s2` (the travel walk-around). This week the holiday register rides
-  **Thu's quote** and **Fri `s1`** (a recast is a year-end-bonus question).
-- **🔴 Memo's Nov 27 ask — "what's changing in 2027, and bills passed but not law" — is eight weeks
-  unwritten.** It needs a carousel, not a story, and **Jan 1, 2027 is the effective date for most
-  California chaptered bills.** `c2` is the laws slot every day. **The week of Dec 28 should open with
-  a Jan-1-2027 effective-date roundup on `c2`.** Flagged here because the Canva task, not Scribe, owns
-  that slot.
+- **Property tax.** Nov 1, Dec 10 and the Jan 1 lien date all ran. The **Feb 1 second installment** is
+  the next live one — **plan it for the week of Jan 12**, not now.
+- **The January listing wave, "should I wait until spring", conforming loan limits and the
+  order-of-operations post are all burned.** The January register is served this week by **Fri `r1`**
+  (insurance renewals), **Sat `s1`** (homeowner protection) and **Mon `s1`** (what a buydown is), not
+  by a new-year-energy row. **No resolution framing anywhere** — it is not his register (§2).
+- **New Year's Day falls on Friday.** Keep Fri short and human. `c1` that day is already the
+  market_update offer carousel (city appreciation since 2016), so **Fri's rows stay off price history,
+  appreciation and anything that reads as a market call.**
+- **`data/market/ca_cities.json` is still spent for new rows.** Every cut of it has run inside 120
+  days. **No city or county market number this week.** It comes back when C.A.R.'s December report
+  lands in mid-January. The `stat` directive is met with a rate print instead (Mon `r1`).
 
-### Two source-dependent rows, marked ⚠, on different days
+### Four source-dependent rows, marked ⚠, one per day, on four different days
 
-- **Sun Dec 27 `s1`** — the California revocable transfer on death deed. **Search first, never type a
-  host** (CA Courts self-help, or leginfo for Prob. Code §5600 et seq.). **No fee figure, no form
-  number stated without the page, nothing that reads as advice on how anyone should hold title.**
-  **No-fetch swap named in the row.**
-- **Tue Dec 22 `r1`** — the FHA 203(k) Limited repair cap. **Search first, never type the host**
-  (HUD's own 203(k) page, or the 4000.1 handbook). **Do not state the figure without the page**, and
-  put it with its as-of date in the `stat_label`. **No-fetch swap named in the row.**
-- **The other ten rows need no fetch at all** — all definitional.
-- **`data/market/ca_cities.json` is effectively spent for new rows.** It regenerated 2026-12-18 with
-  Realtor.com through **Nov 2026** and ZHVI/ZORI through **Nov 30, 2026**, but every cut of it has now
-  run inside 120 days: active listings, price-cut share, ZHVI moves, asking rent, median year built
-  and the SoCal county medians. **Do not plan a city or county number this week** — see Killed in
-  checking. It comes back when C.A.R.'s December report lands in mid-January.
+Tue, Fri and Sun need **no fetch at all**. **Search first, never type a host** (§7 rule 14) — a link
+handed back by a `WebFetch` is not search-first. **Every ⚠ row below names its no-fetch swap, and
+every swap has been checked the same three ways.**
 
 ---
 
-### Tue Dec 22 — first-time buyers. **Carries the 15-minute offer (moved off Christmas Eve).**
+### Tue Dec 29 — agents and buyers. **The Wednesday Spotlight moves here.**
 
-Already queued: `c1` = no automatic 3-day right to cancel a purchase; `c2` = SB 1296, the rental pet
-policy law. **Nothing below touches cancellation rights, contingency removal or rental pet rules.**
-
-| # | kind | track | angle |
-|---|---|---|---|
-| r1 | reel | buyer_education | `stat` ⚠: **the FHA 203(k) Limited loan — one number worth keeping.** A buyer can roll a capped amount of repair cost into the purchase loan itself instead of finding cash after closing. **The cap, and the as-of date, come from HUD's own page read that day and go in the `stat_label`, not only the caption** (§5). **Search first, never type the host.** **Spends the `stat` directive** — the first week since Nov 29 one is structurally possible, because the reel slot came back. **No rate, no payment example, no lender named, no claim that any buyer or property will qualify** — eligibility and the consultant/contractor rules live with the lender. Serves the 1950s–60s housing stock he actually sells. Send line: "Send this to whoever keeps walking out of houses that need work." CTA `BUYER`. **No-fetch swap:** `myth` — **an expired listing can still owe a commission** (the protection period in a listing agreement, and why the date on the paperwork is not the end of it). Banked and checked both ways Dec 20, `--terms 'protection period|safety clause'` zero; seller track, **no figure, no percentage, no claim about any particular agreement**.
-| s1 | story | buyer_education | `explainer`: **the preliminary title report** — the document that arrives early in escrow listing what is recorded against the property (easements, liens, CC&Rs, mortgages), and that its **exceptions** section is the part worth reading, because those are the things title insurance will *not* cover. **The day's education piece and the day's client-facing row: keep its own `BUYER` keyword and add `cta_sub: tidycal.com/memorialdinh/15-minute-call`** — Thu Dec 24 is Christmas Eve, so the weekly offer moves here. **No fee figure, no company named, no claim about any particular property.** `subhead`: "General information, not legal advice. Read your own report." No fetch. |
-
-### Wed Dec 23 — agents and move-up sellers.
+Already queued: `c1` = the cash offer that comes in about 10% under an as-is listing; `c2` = Bell
+Gardens rent cap, Ord. No. 925. **Nothing below touches cash offers, as-is sales, rent caps or
+anything a landlord does.** **Wed Dec 30 has `m1` and therefore no `r1` slot, so the Wednesday
+Spotlight (§7 rule 8) runs today instead** — the series keeps two a week and does not lose one to the
+meme calendar.
 
 | # | kind | track | angle |
 |---|---|---|---|
-| r1 | reel | agent_attraction | `spotlight` **#14: how Memo debriefs a listing appointment with a newer agent afterwards** — what gets reviewed, what the agent writes down, and what changes before the next one. **Memo's own cadence only; name no Epique program, perk, benefit, tool or figure.** **No income language, no "you'll earn", "subject to plan terms" on anything plan-related, never run down another brokerage.** The Wednesday Spotlight, carried over from last week's bench where it was checked. CTA `MATH`. Send line: "Send this to the agent who has their first listing appointment this month." Log to `spotlight-log.csv`. |
-| s1 | story | seller_education | `explainer`: **an escrow holdback** — when a repair can't be finished before closing, a sum is held from the seller's proceeds and released once the work is done and verified, on terms written into the escrow instructions. **The day's education piece and the week's only move-up-seller row — it must not be cut.** **No dollar figure, no percentage, no timeline, and no claim that any lender or escrow company will agree to one.** `subhead`: "General information, not legal advice. Terms are negotiated." CTA `SELLER`. No fetch. Checked both ways Dec 20: `bot.seen` clean, `--terms 'holdback|hold back'` zero. |
+| r1 | reel | agent_attraction | `spotlight` **#16: how Memo reads a newer agent's first written offer before it goes out** — the order he reads it in, what he checks against the listing's own published terms, and what gets fixed before it is sent. **Deliberately structural, not conversational:** #14 (the Dec 23 debrief row) and #15 (the Dec 27 price call) were both coaching-through-a-conversation rows, and a third in a row would make the series one note. This one is about a document. **Memo's own practice only; name no Epique program, perk, benefit, tool or figure**, which is also what keeps this row fetch-free. **No income language, "subject to plan terms" on anything plan-related, never run down another brokerage, and nothing implying any particular offer should be written any particular way.** Checked all three ways Dec 27: `bot.seen` clean, `--terms 'review.{0,20}offer before\|check the offer\|writing an offer\|before you submit'` zero in captions and four unrelated queue hits read in full (Nov 22 Mello-Roos, Nov 21 house-hacking, Nov 15 price-cut share, Dec 10 Agoura Hills). CTA `MATH`. Send line: "Send this to the agent writing their first offer this month." Log to `spotlight-log.csv`. No fetch. |
+| s1 | story | buyer_education | `explainer`: **a lis pendens** — a notice recorded against a property stating that a lawsuit claims an interest in it, which is why it turns up in a title search, and which **does not by itself decide anything about who owns what.** The day's education piece. ⚠ **Steer:** Dec 22 `s1` taught the preliminary title report and its exceptions section seven days ago — **the hook must be the recorded notice itself, not the report it shows up on**, and the report gets at most a passing clause, never a re-teach (the Dec 24 `r1` precedent). **No fee figure, no form number, no timeline, no claim about what any court will do, and nothing that reads as advice to anyone in a dispute.** `subhead`: "General information, not legal advice. Ask your own attorney." Checked all three ways Dec 27: zero on `lis pendens` and on `notice of pending action\|pending lawsuit on title` in captions **and across every queue YAML.** CTA `BUYER`. No fetch. |
 
-### Thu Dec 24 — Christmas Eve. **The `process` requirement lands here; `s1` carries the week's one `quote`.**
+### Wed Dec 30 — investors. **`m1` is the third feed item, so there is no `r1` and no Spotlight.**
 
-| # | kind | track | angle |
-|---|---|---|---|
-| r1 | reel | buyer_education | `process`: **what the title company actually does between an accepted offer and closing day** — the search, the preliminary report, clearing the exceptions, the payoff demands, then recording. **Restores the daily `process` requirement, the one Memo asked for on Oct 28 that has had no home since Dec 4.** Serves buyers and sellers both. Definitional and ordered, **no figure, no fee, no company named, no timeline promised.** Lifted from last week's bench, where it was checked; re-checked Dec 20 (`--terms 'title company|escrow officer'` zero). CTA `BUYER`. Send line: "Save this for the week after your offer is accepted" — a save prompt is the right second-best here (HOOK RULE 9). No fetch. |
-| s1 | story | motivation | `quote` — **the week's one, now that reels are back** (§7 rule 5 reverts from two to one). The clarity register: **"Clarity is not a feeling. It is a number you can repeat out loud."** **No hype, no "manifest", no "grind", no urgency, no deadline, no promise about anyone's outcome.** Deliberately different from Dec 17's *"a decision you can explain is one you can live with"* (that one is about explaining a choice; this one is about having the number first) and from Dec 10's readiness line. `subhead` keeps it to one plain line. No fetch. |
-
-### Fri Dec 25 — Christmas Day. Keep it short and human.
+Already queued: `c1` = the order of buying a first home; `c2` = why an online estimate is not a value;
+`m1` = the pre-made meme. **Scribe writes `s1` only.** Nothing below touches first-home order of
+operations or home-value estimates.
 
 | # | kind | track | angle |
 |---|---|---|---|
-| r1 | reel | buyer_education | `myth`: **a home inspection is not pass/fail.** It is a report on condition, not a verdict — no one issues a passing grade, the inspector does not price repairs, and what the buyer does with the findings is a negotiation, not an outcome the report decides. **Adjacent but distinct from Oct 26's 48-page-report post, which was about the report's length — the hook must not be about page count.** `--terms 'pass or fail'` returned zero. **No figure, no cost, no inspector or company named, no claim about what any inspection will find.** CTA `BUYER`. Send line: "Send this to whoever has an inspection on the calendar." No fetch. |
-| s1 | story | community | `explainer`: **a mortgage recast** — paying a lump sum against principal and asking the servicer to re-amortise the remaining balance over the remaining term, which lowers the payment without changing the rate and without refinancing. **The sphere / past-client row — it must not be cut**, and the right question for the week a year-end bonus lands. **Not every loan or servicer allows it and there is usually a fee; say both.** **No fee figure, no servicer named, no claim about anyone's loan.** `subhead`: "General information, not lending advice. Ask your servicer." CTA `BUYER`. No fetch. Checked both ways Dec 20: `--terms 'recast'` zero. |
+| s1 | story | investment | `explainer` ⚠: **the due-on-sale clause, and why deeding a rental into an LLC does not move the loan** — the deed and the note are two different things, most notes let the lender call the balance due if title transfers, and the federal exceptions that stop a lender doing it are a specific list that a plain transfer to an LLC is not on. **The week's only investor row — it must not be cut.** **One source, search first, never type the host** (Garn-St Germain, 12 U.S.C. §1701j-3, via a federal source; CFPB's own explanation of the clause is the second-best route). **No figure, no rate, no claim about what any particular lender will do, no attorney or lender named, and nothing that reads as advice on how anyone should hold title.** `subhead`: "General information, not legal or lending advice. Ask your lender and your attorney." Checked all three ways Dec 27: zero on `due.on.sale\|transfer to an LLC\|title in an LLC` in captions **and across every queue YAML.** **No-fetch swap:** `explainer` on **what a "certificate of trust" is** — the short document a trustee gives escrow in place of the whole trust, proving authority without exposing the terms. Banked, and **re-checked clean today against the queue YAML as well** (see Banked, below). CTA `INVEST` either way. |
 
-### Sat Dec 26 — humor returns, and the investor row. **The fresh-rate piece yields — see below.**
+### Thu Dec 31 — buyers and trustees. **`process` lands here, and so does the 15-minute offer.**
 
-| # | kind | track | angle |
-|---|---|---|---|
-| r1 | reel | humor | `meme`: **the lender who needs one more document the week of closing, and then one more after that.** **Already written and rendered at `queue/2026-12-05/r2.yaml` and never published — reuse it rather than rewriting.** First humor slot since Dec 4; `insights.json` has `track:humor` at the best save rate of any track the bot writes (0.05%). Memo is the one gently roasted, the joke is about the process, **and Fair Housing applies to it exactly as to a listing.** No fake stat as a punchline. |
-| s1 | story | investment | `explainer`: **a lender's rent schedule (Form 1007)** — the appraiser's opinion of market rent for the subject property, which is what an underwriter uses when rental income is counted toward qualifying, not the rent the seller says they collect. **The week's only investor row.** Banked and checked by Mentor on Dec 13, re-checked both ways Dec 20 (`--terms 'rent schedule\|1007'` zero). **No figure, no percentage, no claim about what any lender will count.** `subhead`: "General information, not lending advice." CTA `INVEST`. No fetch. |
-
-**The fresh-rate row yields this week, named here per §7 rule 9.** Dec 19 `r1` already ran the newest
-PMMS print (7.15%, as of Dec 17, 2026) as a `stat` reel and Dec 21 `r1` ran a second `stat` reel on the
-C.A.R. November report. A third rate row inside eight days is the same row again, and Saturday's queue
-is written **Christmas Eve night**, when a holiday-week print may not have advanced at all. **Scribe:
-do not rerun the PMMS number this week.** It comes back Sat Jan 2.
-
-### Sun Dec 27 — agents and the inheritor row.
+Already queued: `c1` = whether the company making the cash offer is really the buyer (contract
+assignment). **`c2` is not yet written — Scribe must read it on the night it writes**; if it is still
+missing, the fallback is `p1` at 12:05 (stop list: prefer `myth`, `stat`, `compare`, `process` — take
+a bench row, never `spotlight`, `quote`, `cta`, `explainer`). Nothing below touches cash offers or
+assignment.
 
 | # | kind | track | angle |
 |---|---|---|---|
-| r1 | reel | agent_attraction | `spotlight` **#15: how Memo coaches a newer agent through a first price-reduction conversation with a seller** — what gets prepared before the call, what the agent says first, and what the seller is actually being asked to decide. **Memo's own practice only; name no Epique program, perk, benefit, tool or figure.** Same guardrails as #14: **no income language, "subject to plan terms" on anything plan-related, never run down another brokerage, and never imply a price cut is what any particular home needs.** Checked both ways Dec 20 (`--terms 'price reduction\|reduce the price'` zero). CTA `MATH`. Send line: "Send this to the agent dreading that call." Log to `spotlight-log.csv`. |
-| s1 | story | community | `explainer` ⚠: **the California revocable transfer on death deed** — a recorded deed that passes a home to a named beneficiary on death without probate, that the owner can revoke at any time while alive, and that does nothing about a loan or a lien on the property. **The week's inheritor / trustee row — it must not be cut.** Gentle and procedural per §3, **not a pitch, and not advice on how anyone should hold title.** **One source, search first, never type the host** (California Courts self-help, or leginfo for Prob. Code §5600 et seq.). **No fee figure, no form number stated without the page, no timeline, no claim about what a court will do.** `subhead`: "General information, not legal advice. Ask your own attorney." **No-fetch swap:** `explainer` on **what a "certificate of trust" is** — the short document a trustee gives escrow in place of the whole trust, proving authority without exposing the terms. Checked both ways Dec 20 and clean; `subhead`: "General information, not legal advice." CTA `SELLER` either way. |
+| r1 | reel | buyer_education | `process` ⚠: **how taking over a seller's existing loan actually runs, step by step** — the buyer applies to the **servicer**, not to a new lender; the servicer underwrites the buyer against the existing note's terms; the gap between the remaining balance and the purchase price has to be covered from somewhere; and only certain government-backed loan types allow it at all. **This is the day's `process` requirement, the one Memo asked for on Oct 28.** **The day's client-facing row: keep its own `BUYER` keyword and add `cta_sub: tidycal.com/memorialdinh/15-minute-call`** — the weekly offer. **One source, search first, never type the host** (HUD or VA on which loans are assumable and on servicer approval). **No rate, no payment comparison, no figure, no lender or servicer named, no claim that any buyer or property will qualify, and no suggestion that an assumption is cheaper than a new loan** — that is a rate claim. Checked all three ways Dec 27: zero on `assumable\|loan assumption\|assume the loan` in captions **and across every queue YAML — the cleanest candidate of the eleven checked.** Send line: "Send this to whoever is shopping for a loan right now." **No-fetch swap:** `myth` on **a HELOC on the home you already own** (moved up from Sun `s1`; see that row for the steer). |
+| s1 | story | community | `explainer`: **what a "certificate of trust" is** — the short document a trustee hands escrow in place of the whole trust, which proves who has authority to sign without exposing the trust's terms to a buyer. **The week's inheritor / trustee row — it must not be cut.** Gentle and procedural per §3, not a pitch. **Banked since Dec 20 and re-checked today against every queue YAML as well as captions — zero hits anywhere**, which is how Scribe asked for the bench to be re-cleared. ⚠ **Steer:** Dec 27 `s1` ran the revocable transfer on death deed and Nov 13 `p1` ran what a successor trustee can sign before a court signs off. **This row is about the document escrow asks for, not about probate, not about a court, and it says nothing about vesting, joint tenancy or survivorship.** **No fee figure, no form number, no timeline, no claim about what any escrow or title company will accept.** `subhead`: "General information, not legal advice. Ask your own attorney." CTA `SELLER`. No fetch. |
+
+### Fri Jan 1 — New Year's Day. Sphere and past clients. Keep it short and human.
+
+Already queued: `c1` = the market_update offer carousel (how much the typical home in his cities is up
+since 2016). **`c2` is not yet written — Scribe must read it on the night it writes**; fallback `p1`
+at 12:05. **Nothing below touches appreciation, price history or anything that reads as a forecast**,
+and **no resolution or new-year-energy framing anywhere** (§2).
+
+| # | kind | track | angle |
+|---|---|---|---|
+| r1 | reel | community | `myth`: **your homeowners policy covers what it costs to rebuild the house, not what you paid for it.** The two numbers are different and move independently — the policy is written around the cost of materials and labour to rebuild, the purchase price includes the land, and a policy bought years ago can sit below today's rebuild cost. **The sphere / past-client row — January is when renewal declarations arrive, which is the whole reason it is here.** **Steer:** Dec 18 `c1` ran earthquake insurance and the CEA, Dec 14 `c3` ran flooding and what a standard policy leaves out, Dec 15 `s2` ran the home protection contract, and Nov 26 `r2` ran where-are-your-documents. **This row names no peril, is not about what is excluded, and is not about where the paperwork lives** — it is about one number on the declarations page. **No figure, no percentage, no insurer named, no claim about anyone's policy or what any insurer will pay**, and the reader is told to read their own declarations page and ask their own agent. Checked all three ways Dec 27: zero on `replacement cost\|dwelling coverage\|rebuild cost\|coverage A` in captions, and all six queue hits read in full (Dec 18 earthquake, Dec 14 flooding, Dec 8 ×2 rent law, Nov 18 closing documents, Nov 26 documents, Dec 16 reserve study) — **none teaches this mechanic.** CTA `VALUE`. Send line: "Send this to whoever just got their renewal in the mail." No fetch. |
+| s1 | story | motivation | `quote` — **the week's one** (§7 rule 5). The clarity register: **"The question you're embarrassed to ask is usually the cheapest one."** **Deliberately in a register none of the twelve prior quotes used.** Scribe's Dec 24 queue sweep found the number-and-readiness register has run six times in eight weeks (Oct 26, Nov 3 ×2, Nov 26, Dec 3, Dec 13), Dec 17 was about explaining a decision and Dec 24 was closing day being the shortest day — **this one is about asking, and it is the only one that is about the reader's embarrassment rather than their numbers.** **No hype, no "manifest", no "grind", no urgency, no deadline, no resolution framing of any kind, no promise about anyone's outcome, and no figure.** `subhead` keeps it to one plain line. No fetch. |
+
+### Sat Jan 2 — homeowners. **`m1` is the third feed item, so there is no `r1` and no humor row.**
+
+Already queued: `m1` = the pre-made meme. **`c1` and `c2` are not yet written — Scribe must read them
+on the night it writes**; if both are still missing, the fallbacks are `p2` at 07:05 and `p1` at 12:05
+and the day still has three feed items with `m1`. **Scribe writes `s1` either way.**
+
+| # | kind | track | angle |
+|---|---|---|---|
+| s1 | story | community | `explainer` ⚠: **California's automatic homestead exemption and what it protects** — a share of the equity in a person's own home that is protected from a general creditor's forced sale, which applies without filing anything, and which is **not** a property tax break. **One source, search first, never type the host** (California Courts self-help, or leginfo for Code Civ. Proc. §704.710 et seq.). **Do not state the amount without the page** — the figure is indexed and changes, so if the page cannot be read search-first, take the swap rather than quote a number from memory. ⚠ **Steer, and this is the important one:** the **Homeowners' Exemption** (the property tax reduction) is on the burned list and is a *different thing with almost the same name.* **The row must say so in one line** and must not be written as a tax row. **No fee figure, no claim about what any creditor or court will do, no bankruptcy advice, and nothing that reads as advice to anyone in financial trouble** — if the register starts drifting toward hardship, cut the row and take the swap. `subhead`: "General information, not legal advice. Ask your own attorney." Checked all three ways Dec 27: zero on `homestead` in captions **and across every queue YAML.** **No-fetch swap:** `explainer` on **whether you can tour a home listed "coming soon" before it goes active** — banked, and re-checked clean today against the queue YAML (its one hit, Oct 26 `r1`, is "see it before you list", unrelated). CTA `VALUE` either way. |
+
+### Sun Jan 3 — agents and move-up sellers.
+
+Already queued: `c1` = set your search once so matching homes come to you (and it carries the
+**invalid `HOMES` keyword** — flagged above, Memo's to fix). **`c2` is not yet written — Scribe must
+read it on the night it writes**; fallback `p1` at 12:05. **Nothing below touches saved searches,
+property alerts or how buyers find homes.**
+
+| # | kind | track | angle |
+|---|---|---|---|
+| r1 | reel | agent_attraction | `spotlight` **#17: how Memo has a newer agent answer "how's the market?" with a dated number instead of an opinion** — where the number comes from, that it is said with its period attached, and what the agent does when they don't have one. The Sunday Spotlight per §7 rule 8. **This is a sourcing-discipline row, not a market row: the reel itself states no market figure**, which is deliberate — it is about the habit, and it keeps the day fetch-free. **Memo's own practice only; name no Epique program, perk, benefit, tool or figure. No income language, "subject to plan terms" on anything plan-related, never run down another brokerage.** **And no prediction, no "the market is", no characterisation of where anything is heading** — a reel about not guessing cannot guess. Checked all three ways Dec 27: zero on `how.s the market` in captions **and across every queue YAML**; `--terms 'role.?play\|rehears'` found Dec 27 `r1` (the price call, read in full) and Nov 22 `r1`, so this row stays off call-coaching entirely. CTA `MATH`. Send line: "Send this to the agent who freezes when someone asks at a party." Log to `spotlight-log.csv`. No fetch. |
+| s1 | story | seller_education | `explainer`: **a HELOC on the home you already own** — a revolving line secured by the equity in the house, drawn and repaid during a draw period, typically at a variable rate, and underwritten with the existing first loan in the picture. **The week's only move-up-seller row — it must not be cut.** ⚠ **Steer, and it matters:** Nov 1 `r2` ran *"a sale contingency, a rent-back, or carrying both"* and Nov 12 `p1` ran rent-back versus moving twice, so **sell-first-or-buy-first is burned.** The hook is **the instrument**, never the sequencing — no "buy before you sell", no sale contingency, no rent-back, no bridge comparison. **No figure, no rate, no percentage, no lender named, no claim about what any lender will approve, and no suggestion that borrowing against a home is the right move for anyone.** `subhead`: "General information, not lending advice. Ask your lender." Checked all three ways Dec 27: zero on `bridge loan\|bridge financing\|HELOC` in captions **and across every queue YAML.** CTA `SELLER`. No fetch. |
+
+### Mon Jan 4 — the rate print and buyers. **Both carousels are agent rows, so `r1` and `s1` are not.**
+
+Already queued: `c1` = agents, what you kept after your split and cap; `c2` = agents, referring a
+client to Memo in Southern California. **Both are agent-attraction**, which is why **neither Scribe row
+today is** — the day would otherwise be four agent pieces aimed at one of six audiences.
+
+| # | kind | track | angle |
+|---|---|---|---|
+| r1 | reel | market_update | `stat` ⚠: **the current Freddie Mac PMMS weekly average for the 30-year fixed, with its as-of date.** **This spends the `stat` directive.** It is here and not on Saturday because **Sat Jan 2 has `m1` and therefore no `r1` slot**, and because this queue is written Sat Jan 2 night — the first one written after a Dec 31 print. **Search first, never type the host.** **The as-of date goes in the `stat_label`, not only the caption** (§5) — a story or graphic carrying a bare figure has no date anywhere. **If the print has not advanced past the Dec 17 number that Dec 19 `r1` already ran, do not rerun it** — take the swap. **No prediction, no "rates will", no comparison to a forecast, no payment example, no lender named, and no suggestion about when anyone should act.** Three rate rows have run in the last 16 days (Dec 19 PMMS, Dec 21 C.A.R. November), so this is the first in 14 days and inside §7 rule 6. Send line: "Send this to whoever asks you about rates every week." CTA `RATES`. **No-fetch swap, and also the swap if the print has not moved:** `myth` on **whether you can tour a home listed "coming soon"** (banked and re-checked clean today) — switch the track to `buyer_education` with CTA `BUYER` if it is taken. |
+| s1 | story | buyer_education | `explainer`: **a temporary rate buydown** — a sum paid up front, often by a seller as a credit, that lowers the buyer's payment for the first year or two before it steps back to the note rate, with the note rate itself unchanged the whole time. **The day's education piece and the day's only buyer row.** ⚠ **Steer:** Oct 25 `p2` and Oct 31 `r2` both name "a rate buydown" in passing as one negotiable item among several, but **neither teaches the mechanic** — judged fresh by hand after reading both in full, which is the §6 standard for a dilution hit. **The row must not be about negotiating credits** (Dec 15 ran seller concession caps by loan type — burned) — it is about what the money does to the payment and that the note rate never changes. **No figure, no rate, no percentage, no payment example, no lender named, no claim about what any seller will agree to, and no suggestion that a buydown is better than a lower price** — that is a comparison that needs numbers. `subhead`: "General information, not lending advice. Ask your lender." Checked all three ways Dec 27: zero on `buydown\|buy.down\|2-1 buy` in captions, two queue hits read in full. CTA `BUYER`. No fetch. |
 
 ---
 
@@ -216,93 +236,110 @@ a day never gets planned blind, in rough priority order:
 
 | # | kind | track | angle |
 |---|---|---|---|
-| c2 | post | laws_and_updates | **🔴 The Jan 1, 2027 effective-date roundup — Memo's Nov 27 ask, eight weeks unwritten.** Which California chaptered bills take effect Jan 1, 2027, what each changes, who it affects, and what to do now; plus any bill that has passed one house and is **not law yet**, with its exact status in plain words. **Every bill number and status from `leginfo.legislature.ca.gov` the same day, search-first. Never call a pending bill a law and never predict whether it passes.** This should open the week of Dec 28. |
-| c1 | post | local_spotlight | **Origin-story carousel, one city, never twice** (HOOK RULE 4). Unused and nearest to his service areas: **Lomita, Hermosa Beach, Manhattan Beach, Norwalk, Downey, Bellflower, Paramount, La Palma, Hawaiian Gardens.** Every fact from the city's own site, read that day. **Places and history only, never who lives there.** |
-| c1 | post | buyer_education | **The California automatic homestead exemption and what it protects.** Banked. **One source** — CA Courts or leginfo, search first — and **do not state the amount without the page.** Keep it to what it protects, not what anyone should do. |
-| c1 | post | buyer_education | **What a "cloud on title" is and how it surfaces before closing.** Banked Dec 13; `bot.seen` scored 60% against the unrelated Nov 21 Closing Disclosure post and `--terms 'cloud on title\|title defect'` returned zero — **judged fresh by hand.** ⚠ Note it now overlaps **Tue `s1`** (the preliminary title report) — run it only if a fortnight has passed. |
-| c1 | post | local_spotlight | **What a probate referee is and does in a California probate sale.** `bot.seen` scored it 50% against four unrelated captions (the 3⅓% withholding post, the termite quiz, a sales-pace post) and **`--terms 'probate referee'` returned zero** — a textbook dilution false positive (§6). **Judged fresh by hand and banked, not planned.** Needs one official source. |
+| c2 | post | laws_and_updates | **Keep the Jan 1, 2027 effective-date series running.** Dec 26 ran the FHA 2027 loan limits and Dec 28 runs SB 908 (HOA windows). **Which other California chaptered bills take effect Jan 1, 2027**, what each changes and who it affects — plus any bill that has passed one house and is **not law yet**, with its exact status in plain words. **Every bill number and status from `leginfo.legislature.ca.gov` the same day, search-first. Never call a pending bill a law and never predict whether it passes.** Note: leginfo has failed at the site on four consecutive Scribe nights, so **have a kind-C city-rules row ready as the swap.** |
+| c1 | post | local_spotlight | **Origin-story carousel, one city, never twice** (HOOK RULE 4). Unused and nearest to his service areas: **Lomita, Hermosa Beach, Manhattan Beach, Norwalk, Downey, Bellflower, Paramount, La Palma, Hawaiian Gardens.** Every fact from the city's own site, read that day. **Places and history only, never who lives there.** `track:local_spotlight` is still the best-performing subject the bot touches (n=22, 1.62%, and the highest save rate of any track). |
+| c1 | post | buyer_education | **What a probate referee is and does in a California probate sale.** Re-checked today all three ways: zero on `probate referee` in captions **and across every queue YAML.** `--plan`'s 50% threshold fires on it against unrelated captions — a textbook dilution false positive (§6). **Judged fresh by hand.** Needs one official source. |
+| c1 | post | buyer_education | **What a "cloud on title" is and how it surfaces before closing.** Banked Dec 13. ⚠ **Now overlaps Tue Dec 29 `s1`** (a lis pendens is one kind of cloud) **and** Dec 22 `s1` (the preliminary title report) — **do not run it before mid-January**, and when it runs, it must not re-teach either. |
+| c1 | post | seller_education | **What a seller's "disclosure package" is and why it arrives as a stack.** ⚠ Unchecked — Dec 23 `s1` (escrow holdback), Dec 27 `c1` (death disclosure, Civil Code 1710.2) and the burned Transfer Disclosure Statement row all sit next to it. **Needs the full three-way check before anyone plans it.** |
 
 ---
 
 ## Audience balance across the week (playbook §3 and §7 rule 2)
 
-Twelve rows: six reels and six stories.
+Twelve rows: five reels and seven stories. **Two `m1` days cost the week two reel slots** — that is why
+there are five reels and not seven.
 
 | Audience | Rows |
 |---|---|
-| First-time buyers | Tue `r1`, Tue `s1`, Thu `r1`, Fri `r1` — **4** |
-| Move-up sellers | Wed `s1` — **1**, and it may not be cut |
-| Investors | Sat `s1` — **1** |
-| Inheritors / trustees | Sun `s1` — **1**, and it may not be cut |
-| **Agents** | Wed `r1`, Sun `r1` — **2**, back from **zero** after three weeks |
-| Sphere / past clients | Fri `s1` — **1**, and it may not be cut |
-| Motivation (serves everyone) | Thu `s1` — **1** |
+| First-time buyers | Tue `s1`, Thu `r1`, Mon `s1` — **3** |
+| Move-up sellers | Sun `s1` — **1**, and it may not be cut |
+| Investors | Wed `s1` — **1**, and it may not be cut |
+| Inheritors / trustees | Thu `s1` — **1**, and it may not be cut |
+| **Agents** | Tue `r1`, Sun `r1` — **2** |
+| Sphere / past clients | Fri `r1`, Sat `s1` — **2** |
+| Motivation (serves everyone) | Fri `s1` — **1** |
+| Everyone (the rate print) | Mon `r1` — **1** |
 
-**Agents go from zero to two** — the Spotlight series restarted Dec 20 at #13 after freezing at #12 on
-Dec 2, and the reel slot is what made it possible. **Sellers drop from two to one** to pay for it;
-Thu `r1` serves them too even though it is tracked as buyer education. **No audience is at zero this
-week, the first time since Dec 6.** Buyers at four is deliberate: they are the only audience the dropped
-`quiz` template was serving daily, and **market-data rows are exhausted this week** — every city and
-county cut in `ca_cities.json` has run inside 120 days (see Killed in checking), so there is no
-`market_update` row to give them to.
+**No audience is at zero**, second week running. **Move-up sellers are at one and that is the weak
+spot** — Dec 30 `c2` (home value) and Dec 31 `c1` (cash-offer assignment) both serve them from the
+carousel slots, which is the only reason one Scribe row is defensible. **Sphere / past clients go from
+one to two** on purpose: Memo's own camera reaches them better than the bot does, and January
+(insurance renewals, equity questions) is when they actually have a question. **Buyers drop from four
+to three** to pay for it. **Agents hold at two** — Memo's Oct 28 instruction, and `track:agent_attraction`
+is still the weakest track with n≥20 (n=34, 0.27%, zero saves, zero shares); Mentor does not overrule
+the instruction, but it is reported every week.
 
 ## Directives applied, and which choice each one drove
 
-| Directive (`data/insights.json`, updated Dec 20) | Where it lands |
+| Directive (`data/insights.json`, updated Dec 27) | Where it lands |
 |---|---|
-| "The `stat` template gets shared most. Use it at least once today." | **Tue `r1`** — the FHA 203(k) Limited cap. First week since Nov 29 a `stat` is structurally possible on a Scribe row, because the reel slot came back. **It is not a market-data row on purpose**: every city and county cut in `ca_cities.json` has run inside 120 days. |
-| "Local Spotlight gets saved the most. Write at least one piece built to be saved — a checklist, a number worth keeping, or a comparison." | `checklist` is dropped everywhere by the Dec 18 plan. Met instead with **Thu `r1`** (an ordered process worth saving, carrying an explicit save prompt) and **Sat `s1`** (a form name worth keeping). **The local-spotlight track itself rides `c1`**, where it is the best-performing track the bot touches, and the carousel bench carries an origin-story row. |
-| "Write an extra Untagged piece and one fewer Birthday Club piece." | **The Untagged half is an artifact** — 241 of the scored rows are Memo's own camera, which the bot cannot write (playbook §6). The Birthday Club half is applied: **no Birthday Club row this week.** |
-| "Stop using the `cta` template for now — it runs at 0.0%." | **No `cta` template anywhere.** The weekly 15-minute offer rides **Tue `s1`** as `cta_sub`. |
-| Tip: "Best-performing look: graphite (2.7%). Weakest: slate (0.2%)." | **Not applied, deliberately.** `design.theme` is never set — the renderer's no-repeat rule is worth more than a theme reading on an account this reach-starved. |
+| "The `stat` template gets shared most. Use it at least once today." | **Mon Jan 4 `r1`** — the fresh PMMS print. It is a rate row and not a market-data row because **every city and county cut in `ca_cities.json` has run inside 120 days.** `template:stat` is n=38 at 3.17% with a 2.63% share rate, the highest share rate of any template, which is the one thing that speaks to the send gap. |
+| "Local Spotlight gets saved the most (0.12% of reach). Write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison." | `checklist` is dropped everywhere by the Dec 18 plan, so it cannot be met as written. Met instead with **Thu `r1`** (an ordered process worth saving, carrying an explicit save prompt) and **Mon `s1`** (a mechanic worth keeping). **The local-spotlight track itself rides `c1`**, where it is the best subject the bot touches, and the carousel bench carries an origin-story row to keep it fed. |
+| "Write an extra Untagged piece and one fewer Birthday Club piece." | **The Untagged half is an artifact** — 221 of the scored rows are Memo's own camera, which the bot cannot write. The Birthday Club half is applied: **no Birthday Club row this week.** |
+| "Stop using the `cta` template for now — it runs at 0.0% against `stat` at 3.2%." | **No `cta` template anywhere.** The weekly 15-minute offer rides **Thu Dec 31 `r1`** as `cta_sub`. |
+| Tip: "Best-performing look: graphite (3.0%). Weakest: goldrush (0.1%)." | **Not applied, deliberately** — and note that Dec 24 `s1` rendered in `goldrush`. `design.theme` is never set: the renderer's no-repeat rule is worth more than a theme reading on an account this reach-starved, where `graphite`'s 3.0% rests on one Facebook row with a single share. |
+| Tip: "Not enough data yet to judge `template:listing` (fewer than 4 posts)." | **Applied as far as Mentor can:** the plan says in the Dec 22 finding that a listing goes out whenever Memo has one, and that it should go out **as a reel he narrates.** The bot cannot originate listings. |
 
 ## Banked and checked fresh — use these when a ⚠ item can't be sourced
 
-Run through `bot.seen`, a `--terms` scan **and** a bare-subject-noun scan on Dec 20, 2026, all clean.
-**No source needed unless marked.**
+Re-run on Dec 27, 2026 through `bot.seen`, a `--terms` scan, a bare-subject-noun scan **and a grep of
+every `queue/*.yaml`** — which is what Scribe asked for in the Dec 28 market note after the caption
+truncation was found. **All four remaining bench rows came back clean; one was spent this week.**
 
 - **What a "certificate of trust" is** — the short document a trustee gives escrow in place of the
-  whole trust. *(the Sun `s1` no-fetch swap)*
-- ~~**A listing agreement's protection period**~~ — **STRUCK Dec 26, 2026 by Scribe: BURNED.**
-  `queue/2026-11-15/r1.yaml` teaches it as item 4 of its caption, verbatim. The Dec 20 `--terms` scan
-  returned zero because **`data/posts.csv` truncates every caption at 140 characters**, so neither
-  `bot.seen` mode can see a topic taught in a post's body. Clear candidates by grepping the queue YAML
-  too (`grep -rniE '<subject>' queue/ --include='*.yaml' -l`). See `knowledge/market-notes/2026-12-28.md`;
-  **Mentor: the other four banked rows were cleared by that same scan and need re-checking.**
-- Whether you can tour a home listed "coming soon" before it goes active.
-- The letter that arrives after closing offering to sell you a certified copy of your grant deed for a
-  fee, and what the county recorder actually does. *(**never state a fee amount**)*
+  whole trust. **Clean. Planned as Thu Dec 31 `s1` and as Wed's no-fetch swap.**
+- **Whether you can tour a home listed "coming soon" before it goes active.** **Clean** — its one queue
+  hit (Oct 26 `r1`, *"see it before you list"*) is unrelated. The Sat and Mon no-fetch swap.
+- ~~**The deed-copy solicitation letter**~~ — **SPENT**, Dec 28 `s1`.
+- ~~**A listing agreement's protection period**~~ — **STRUCK Dec 26 by Scribe: burned.** Taught as item
+  4 of `queue/2026-11-15/r1.yaml`'s caption, which `posts.csv` could not show because **it truncates
+  every caption at 140 characters.** This is the finding that changed the method.
 
 **Needs one source — and search first, never a typed URL:**
-- The California automatic homestead exemption and what it protects. *(also on the carousel bench)*
-- What a probate referee is and does in a California probate sale.
+- The California automatic homestead exemption and what it protects. **Clean.** Planned Sat Jan 2 `s1`
+  — and it is **not** the Homeowners' Exemption, which is burned.
+- What a probate referee is and does in a California probate sale. **Clean.** On the carousel bench.
 
-**Killed in checking this week — do not re-plan these:**
-- **Prorations at closing.** Nov 27 `r1` ran *"A property tax bill covers a stretch of time, not a
-  moment. So when a house changes hands…"* — that **is** the proration teaching, 23 days ago.
-  `--terms 'prorat'` returned **zero**, because the caption never uses the word. **Burned — and the
-  reason §7 rule 1 now says to scan the mechanic in plain words, not only the term of art.**
-- **Who pays the buyer's agent / the buyer representation agreement.** Nov 5 ran a quiz on exactly
-  that. **Burned.**
-- **City-by-city active listings year over year.** Nov 13 ran *"Active listings, September 2026 against
-  September 2025: Cypress up…"* across the same cities. A November version is the same row with a new
-  number, six weeks later. **Burned** — and it is why Tue `r1` is the rent-measure gap instead.
-- **"A cash offer always wins."** Nov 7 ran cash-offer-or-list and Nov 29 ran *"the highest offer isn't
-  always the best offer."* **Burned.**
-- **Asking rent against the Census median rent.** Nov 12 ran *"In September 2026, typical asking rent
-  across the cities I work…"* and Nov 11 ran Long Beach and Lakewood rent growth. `--plan`'s compound
-  flag caught `asking-rent` against Nov 12 and **it was right.** This was on the bench since Dec 13 —
-  **struck.**
-- **The typical year a home was built, by city.** Nov 17 ran *"The typical home in Lakewood was built
-  in 1957."* `bot.seen` scored it 31%; the bare-term scan `built in 19` found it instantly. **Burned.**
-- **Riverside and San Bernardino County medians year over year.** Nov 4 ran *"Two counties that share
-  a border. One year. Opposite directions."* **Burned.**
-- **The Loan Estimate form.** Nov 25 ran *"Two lenders, two quotes… get your Loan Estimates the same
-  day"* and Nov 30 ran the three-day CFPB window. **Burned.**
+**Killed in checking this week — eleven, do not re-plan these:**
 
-## Spotlight subjects — #13 published Dec 20, #14 and #15 planned
+**The queue grep caught nine of the eleven that `posts.csv` could not see.**
 
-The series restarted Dec 20 after freezing at #12 on Dec 2. **#14 is Wed Dec 23, #15 is Sun Dec 27.**
+- **The escrow / impound account.** `--terms` returned **zero** in captions, and the topic ran **eight
+  days ago** — `queue/2026-12-19/s1.yaml` is an explainer on exactly it, and `queue/2026-11-17/s2.yaml`
+  before that. **Stories carry no caption at all**, so no caption scan can ever see one. **Burned.**
+- **A tenant estoppel certificate.** Taught directly in `queue/2026-11-28/c1.yaml`. **Burned.**
+- **A rate lock and a float-down.** Oct 29 `r1`, *"A rate lock isn't a promise. It's a deadline."* **Burned.**
+- **A back-up offer.** Nov 14 `r2`, *"You're not out. You're just not first."* **Burned.**
+- **Mortgage insurance ending without paying off the loan.** Nov 22 `p1` ran the exact teaching.
+  **Burned.**
+- **How a counter-offer works.** Nov 4 `p2`, *"A counter-offer is not a negotiation step. It's a reset."*
+  **Burned.**
+- **An HOA reserve study.** Dec 16 `s1` and Oct 28 `r3`. **Burned.**
+- **Verifying wire instructions by phone.** Taught as a step in Nov 11 `r1` **and** Nov 28 `c2`. A
+  standalone row is the same lesson a third time. **Burned.**
+- **Letters Testamentary / an executor's authority.** Nov 13 `p1` (what a successor trustee or executor
+  can sign) and Nov 29 `r2` (*"Authority first"*) both teach it. **Burned.**
+- **FIRPTA withholding on a foreign seller.** Zero hits on `FIRPTA` anywhere — **and killed anyway.**
+  Dec 2 `c1` ran California's own 3⅓% FTB withholding with Form 593, 31 days ago. Different statute,
+  agency and form; **the same plain-English mechanic** (escrow holds back a share of the price and
+  sends it in). **This is exactly the Dec 20 lesson — scan the mechanic, not the term of art — applied
+  before publication instead of after.** Burned-adjacent; do not plan it before February.
+- **Buy-before-you-sell as a framing.** Nov 1 `r2` and Nov 12 `p1`. **Burned** — which is why Sun `s1`
+  is the instrument and not the sequence.
+
+**🔴 And one that needs Memo or next week's Mentor to settle: "what a quitclaim deed does" is on the
+burned list below, and nothing in this repo supports it.** `grep -rniE 'quitclaim|quit claim'` across
+**every** `.yaml`, `.csv` and `.md` in the repo returns **zero hits outside this file's own burned
+list** — it appears in no caption, no queue item and no topic-log row. It was planned as Fri Jan 1
+`r1` and **pulled anyway**, because the one blind spot the three-way check still has is the body of
+Memo's own pre-bot captions, which `posts.csv` truncates at 140 characters and which no queue YAML
+covers. **Either it was published before this bot existed and the burned entry is right, or the entry
+is an error and a good topic is sitting idle.** Memo is the only one who can say which.
+
+## Spotlight subjects — #15 published Dec 27, #16 and #17 planned
+
+The series restarted Dec 20 at #13. **#16 is Tue Dec 29** (moved off Wednesday, which has `m1` and so
+has no reel slot) **and #17 is Sun Jan 3.**
 
 **Burned, do not repeat within 30 days:** the AI toolkit, the brokerage comparison calculator, the
 RevShare calculator, the team calculator, lead and marketing programs and the technology fee, stock
@@ -310,50 +347,63 @@ awards / Double Stock Award / Power Award / declining caps / 401(k), Power Coach
 Mentorship, CliqueOffers, Power Academy, transaction and compliance support, Power Summit, the cap and
 fees after cap, agent benefits and health insurance, the first 30 days with Memo's team (#9), Power
 Wednesday (#10), Arbres and the tree-per-sale programme, the four questions worth asking any brokerage
-(#11), the weekly accountability check-in (#12), and **what Memo does when a deal falls apart (#13,
-Dec 20)**.
+(#11), the weekly accountability check-in (#12), what Memo does when a deal falls apart (#13, Dec 20),
+**the listing-appointment debrief (#14, Dec 23)** and **prepping the first price-reduction call (#15,
+Dec 27)**.
+
+**⚠ Three of the last four Spotlights have been "how Memo coaches an agent through a conversation."**
+#14 was a debrief, #15 was a call, and #17 is an answer someone gives at a party. **#16 is deliberately
+structural — a document, not a conversation — to break the pattern**, and the next run should keep
+alternating. A series that is one shape stops being a series.
 
 **Left unused:** local meetups and culture; how Memo decides which new lead an agent calls back first
-(checked clean Dec 20, banked for #16); and **the Epique Asian Network** — which is real and fresh, and
-is **held back again on purpose.** It needs an official Epique page read the same day, it must describe
-a professional network for agents and say **nothing about anyone's national origin**, and it must never
-imply what languages Memo speaks. With a Fair Housing defect still live from Nov 24, this is still not
-the week to write the one Spotlight whose subject touches a protected class. **Keep it benched until
-Memo says otherwise.**
+(checked clean Dec 20, still banked); what Memo has an agent track for 30 days before changing
+anything (adjacent to #12 — needs checking); and **the Epique Asian Network** — which is real and
+fresh, and is **held back again on purpose.** It needs an official Epique page read the same day, it
+must describe a professional network for agents and say **nothing about anyone's national origin**, and
+it must never imply what languages Memo speaks. With a Fair Housing defect still live from Nov 24,
+this is still not the week to write the one Spotlight whose subject touches a protected class. **Keep
+it benched until Memo says otherwise.**
 
 ## Burned — already covered, do not plan
 
 On top of the list in CONTENT_BRIEF: price per square foot, "is the price negotiable", "price vs terms
 vs timing on an offer", "should I wait until spring", HOA dues, rate locks, how co-buyers hold title,
-what a quitclaim deed does, price bands and search filters, escrow week by week, the seller net sheet,
-earnest money, discount points, the Homeowners' Exemption, special assessments, the sell-first myth,
-the five numbers before a rental offer, 30-year vs 15-year, the Nov 1 property tax installment **and
-the Dec 10 delinquency date**, what a seller sees when an offer lands, the November calendar, owner's
-vs lender's title insurance, days on market and what resets it, median days on market across Long
-Beach's ZIPs, median days on market by SoCal county, escalation clause vs a higher offer, the appraisal
-coming in under the purchase price, the seller credit vs price reduction, contingent vs pending, months
-of supply by SoCal county, the Long Beach two-year ZHVI move, the Long Beach price-cut share as a
-single-city row, the eight-city price-cut share, the median price per square foot, what a lender
-verifies, cap rate vs cash-on-cash, what happens if the buyer backs out after contingencies are
-removed, the seller rent-back after closing, the Transfer Disclosure Statement line-by-line read,
-"as-is" and the duty to disclose, mortgage insurance and the 20-percent myth, owned vs leased solar,
-online estimates vs closed sales, the first 72 hours after acceptance, the Closing Disclosure read, the
-five things not to do between acceptance and keys, who pays for the termite report, the appraisal
-contingency, **prorations at closing, the buyer representation agreement, city-by-city active listings
-year over year, the cash-offer myth and the Loan Estimate form** — and everything in
-`queue/2026-11-02/` through `queue/2026-12-22/`, which now also includes the year-end house file,
-Spotlight #12 and #13, the January listing order of operations, the DSCR loan, rate shopping and credit
-inquiries, the December clarity quote, the supplemental property tax bill, close of escrow vs
-recording, the Dec 3 / Dec 10 / Dec 17 PMMS prints, the one-more-document meme (**written, skipped,
-unpublished — still reusable, and it runs Sat Dec 26**), partition actions among heirs, who to call
-first when a house is inherited, the 1031 clocks, the VA funding fee, the LA County documentary
-transfer tax, home acquisition debt and the mortgage interest deduction, the pre-1978 lead disclosure,
-the escrow-account analysis in January, the gift of equity, occupancy on a duplex loan, the notice to
-perform, the step-up in basis, the inherited loan and successor in interest, the pre-rain walk-around,
-defensible space, the flood-zone check, earthquake insurance and the CEA, Form 1099-S, the CFPB
-servicing rule, the IRS under-15-day rental rule, repairs vs improvements on a rental, seller
-concession caps by loan type, the escrow/impound account, the successor trustee, the median sale price,
-the $1M-plus share of California sales, the Jan 1 lien date, "back on market", the home protection
-contract, the HOA reserve study, the estate-sale company, the holiday travel walk-around, and the
-city-rules carousels for Redondo Beach, El Segundo, Cypress, Cerritos, Agoura Hills, Aliso Viejo,
-Alhambra, Anaheim, Arcadia, Brea, Artesia, Buena Park, Avalon and Costa Mesa.
+what a quitclaim deed does *(see the flag above — unsupported by anything readable in this repo)*,
+price bands and search filters, escrow week by week, the seller net sheet, earnest money, discount
+points, the Homeowners' Exemption, special assessments, the sell-first myth, the five numbers before a
+rental offer, 30-year vs 15-year, the Nov 1 property tax installment **and the Dec 10 delinquency
+date**, what a seller sees when an offer lands, the November calendar, owner's vs lender's title
+insurance, days on market and what resets it, median days on market across Long Beach's ZIPs, median
+days on market by SoCal county, escalation clause vs a higher offer, the appraisal coming in under the
+purchase price, the seller credit vs price reduction, contingent vs pending, months of supply by SoCal
+county, the Long Beach two-year ZHVI move, the Long Beach price-cut share as a single-city row, the
+eight-city price-cut share, the median price per square foot, what a lender verifies, cap rate vs
+cash-on-cash, what happens if the buyer backs out after contingencies are removed, the seller rent-back
+after closing, the Transfer Disclosure Statement line-by-line read, "as-is" and the duty to disclose,
+mortgage insurance and the 20-percent myth, owned vs leased solar, online estimates vs closed sales,
+the first 72 hours after acceptance, the Closing Disclosure read, the five things not to do between
+acceptance and keys, who pays for the termite report, the appraisal contingency, prorations at closing,
+the buyer representation agreement, city-by-city active listings year over year, the cash-offer myth,
+the Loan Estimate form, **the escrow/impound account, the tenant estoppel certificate, the back-up
+offer, the counter-offer reset, the HOA reserve study, verifying wire instructions by phone, an
+executor's authority, FIRPTA, and buy-before-you-sell as a framing** — and everything in
+`queue/2026-11-02/` through `queue/2026-12-28/`, which now also includes the year-end house file,
+Spotlight #12 through #15, the January listing order of operations, the DSCR loan, rate shopping and
+credit inquiries, the December clarity quote, the supplemental property tax bill, close of escrow vs
+recording, the Dec 3 / Dec 10 / Dec 17 PMMS prints, the one-more-document meme (**published Dec 26 as
+`m1`**), partition actions among heirs, who to call first when a house is inherited, the 1031 clocks,
+the VA funding fee, the LA County documentary transfer tax, home acquisition debt and the mortgage
+interest deduction, the pre-1978 lead disclosure, the escrow-account analysis in January, the gift of
+equity, occupancy on a duplex loan, the notice to perform, the step-up in basis, the inherited loan and
+successor in interest, the pre-rain walk-around, defensible space, the flood-zone check, earthquake
+insurance and the CEA, Form 1099-S, the CFPB servicing rule, the IRS under-15-day rental rule, repairs
+vs improvements on a rental, seller concession caps by loan type, the successor trustee, the median
+sale price, the $1M-plus share of California sales, the Jan 1 lien date, "back on market", the home
+protection contract, the estate-sale company, the holiday travel walk-around, **the preliminary title
+report, the escrow holdback, the FHA 203(k) Limited cap, what the title company does before closing,
+the home-inspection pass/fail myth, the mortgage recast, the comparable rent schedule (Form 1007), the
+revocable transfer on death deed, the death-on-the-property disclosure, the FHA 2027 loan limits, SB
+908 and the deed-copy solicitation letter**, and the city-rules carousels for Redondo Beach, El
+Segundo, Cypress, Cerritos, Agoura Hills, Aliso Viejo, Alhambra, Anaheim, Arcadia, Brea, Artesia,
+Buena Park, Avalon, Costa Mesa, Dana Point, Baldwin Park, Fountain Valley and Bell Gardens.
