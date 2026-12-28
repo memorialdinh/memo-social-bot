@@ -21,7 +21,23 @@ design:
 sources:
 - https://lavote.gov/Documents/notice-to-homeowners-mail-solicitation-alert.pdf
 - https://tularecounty.ca.gov/assessor/forms-and-notices/private-solicitations/
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18140363521819910'
+    at: '2026-12-28T08:16:08-08:00'
+  facebook:
+    state: posted
+    id: '1667183251878157'
+    at: '2026-12-28T08:16:13-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18671194726058795'
+    at: '2026-12-28T08:16:48-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1650357289623628'
+    at: '2026-12-28T08:16:53-08:00'
 media:
   instagram: queue/2026-12-28/media/s1-instagram.jpg
   facebook: queue/2026-12-28/media/s1-facebook.jpg
