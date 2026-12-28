@@ -1,0 +1,20 @@
+id: s1
+kind: story
+track: buyer_education
+topic: 'Explainer story on a lis pendens, also titled a notice of pending action: the notice recorded with the County Recorder stating that a court case affecting title to or the right of possession of a specific property has been filed, and the point that it reports a claim rather than deciding one. The day''s education piece and Mentor''s planned Tue Dec 29 s1 row. Steered per the week plan: Dec 22 s1 taught the preliminary title report and its exceptions section, so the hook here is the RECORDED NOTICE itself and the report is not taught at all, not even in passing; Dec 24 r1 (what the title company does between accepted offer and closing, which mentions clearing clouds off the record) is the second adjacency and this story does not re-teach the search, the report, clearing, payoff demands or recording order. No fee figure, no form number, no timeline, no claim about what any court will do, nothing about how a notice is removed or expunged, and nothing that reads as advice to anyone in a dispute. Checked all four ways Dec 27: bot.seen clean (nearest 18 percent, the Dec 26 Christmas meme, the Dec 24 Dana Point rental permit and the Dec 22 net-proceeds post, all unrelated); --terms zero on lis pendens / notice of pending action / pending lawsuit / title search across posts.csv; queue grep on lis pendens, pendens, notice of pending and pending lawsuit or action returned NOTHING across every queue YAML, and the wider grep on title search, cloud on title and clouds on title found Dec 24 r1, Nov 2 r1 (what a lender verifies) and Oct 28 r2 (a 30-day escrow week by week), all three read in full and none of them naming a recorded notice of a pending case. Two official sources read search-first tonight, both California Superior Court forms, both returned as stored copies and disclosed in the market note: San Bernardino Superior Court SB-0023A (Rev. 01-2023), titled NOTICE OF PENDING ACTION, addressed to the County Recorder and stating that an action concerning real property or affecting the title or the right of possession of real property was filed; and San Diego Superior Court SDSC CIV-050 (Rev. 6/12), titled NOTICE OF PENDENCY OF ACTION, carrying the same real-property language. Code of Civil Procedure 405.20 was tried search-first and leginfo returned nothing usable for the fifth straight night, so no statute text is quoted and no section number appears; the DRE reference book escrow chapter and the Department of Insurance title insurance consumer guide were both read and neither mentions the notice, which is recorded in the note. The form revision dates and both form numbers are deliberately kept OFF the graphic per the week-plan row; the claim on the graphic is definitional only. Caption-less story, so the qualifier and the source ride the subhead per playbook section 5 and rule 13, never the explain field. Does not touch Dec 29 c1 (the cash offer about 10 percent under an as-is listing) or c2 (Bell Gardens rent cap), and nothing here concerns a landlord, a tenant or a rent increase.'
+time: auto
+approved: true
+design:
+  template: explainer
+  kicker: REAL ESTATE 101
+  headline: A lawsuit can be recorded *against a house*.
+  subhead: 'General information, not legal advice. Ask your own attorney. Source: CA Superior Court forms.'
+  term: Lis pendens
+  pos: noun · also titled a notice of pending action
+  definition: A notice recorded with the County Recorder that a case affecting title or possession of a property was filed.
+  why: Recorded means it sits in that property's public record, where anyone reading the record will see it.
+  example: It reports that a claim was filed. It does not decide the claim.
+  cta: DM 'BUYER' with your questions
+sources:
+- https://sanbernardino.courts.ca.gov/system/files/sb-0023a.pdf
+- https://www.sdcourt.ca.gov/sites/default/files/sdcourt/generalinformation/forms/civilforms/civ050.pdf
