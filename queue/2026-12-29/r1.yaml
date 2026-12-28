@@ -1,7 +1,9 @@
 id: r1
 kind: reel
 track: agent_attraction
-topic: 'Spotlight 16 how Memo reads a newer agent''s first written offer before it is sent: the order he reads it in (the top of the page first, then the terms one at a time against what the listing itself published, then every blank, then the agent explaining it back in their own words). Mentor''s planned Tue Dec 29 r1 row, carrying the Wednesday Spotlight because Wed Dec 30 has m1 and therefore no reel slot (playbook rule 8). Deliberately a DOCUMENT row and not a conversation row: 14 (Dec 23 listing-appointment debrief) and 15 (Dec 27 price call) were both coaching-through-a-conversation, and playbook rule 8 says to vary the shape. Memo''s own practice only, so no Epique program, perk, benefit, tool or figure is named, which is also what keeps the row fetch-free and leaves s1 as the day''s one source-dependent item (playbook rule 9). No income language, nothing that runs down another brokerage, and nothing implying any particular offer should be written any particular way: the reel is about reading the document, never about what belongs in it. Checked all four ways Dec 27: bot.seen clean (nearest 24 percent the Dec 1 VA funding fee caption, 22 percent the Dec 27 Spotlight 15 price call and 22 percent the Dec 23 Spotlight 14 debrief, all read in full and all different subjects); --terms zero on written offer / before you submit / review the offer / purchase agreement; queue grep on written offer, review the offer, offer before and before it goes out returned nothing at all, and the wider grep on proof of funds, offer package, submits the offer and first offer found only Nov 14 r2 (how a backup offer works), Dec 23 c1 (no automatic 3-day right to cancel) and Dec 15 c3 (seller concession caps by loan type), all read in full and all client-facing offer mechanics rather than an agent''s review routine. Does not touch Dec 29 c1 (the cash offer that comes in about 10 percent under an as-is listing) or c2 (Bell Gardens rent cap Ord. No. 925): neither cash offers, as-is sales, rent caps nor anything a landlord does appears here.'
+topic: 'Spotlight 16 how Memo reads a newer agent''s first written offer before it is sent: the order he reads it in (the top of the page first, then the terms one at a time against what the listing itself published, then every blank, then the agent explaining it back in their own words). Mentor''s planned Tue Dec 29 r1 row, carrying the Wednesday Spotlight because Wed Dec 30 has m1 and therefore no reel slot (playbook rule 8). Deliberately a DOCUMENT row and not a conversation row: 14 (Dec 23 listing-appointment debrief) and 15 (Dec 27 price call) were both coaching-through-a-conversation, and playbook rule 8 says to vary the shape. Memo''s own practice only, so no Epique program, perk, benefit, tool or figure is named, which is also what keeps the row fetch-free and leaves s1 as the day''s one source-dependent item (playbook rule 9). No income language, nothing that runs down another brokerage, and nothing implying any particular offer should be written any particular way: the reel is
+  about reading the document, never about what belongs in it. Checked all four ways Dec 27: bot.seen clean (nearest 24 percent the Dec 1 VA funding fee caption, 22 percent the Dec 27 Spotlight 15 price call and 22 percent the Dec 23 Spotlight 14 debrief, all read in full and all different subjects); --terms zero on written offer / before you submit / review the offer / purchase agreement; queue grep on written offer, review the offer, offer before and before it goes out returned nothing at all, and the wider grep on proof of funds, offer package, submits the offer and first offer found only Nov 14 r2 (how a backup offer works), Dec 23 c1 (no automatic 3-day right to cancel) and Dec 15 c3 (seller concession caps by loan type), all read in full and all client-facing offer mechanics rather than an agent''s review routine. Does not touch Dec 29 c1 (the cash offer that comes in about 10 percent under an as-is listing) or c2 (Bell Gardens rent cap Ord. No. 925): neither cash offers, as-is sales,
+  rent caps nor anything a landlord does appears here.'
 time: auto
 approved: true
 design:
@@ -17,47 +19,107 @@ design:
   - Then you explain it back to me in your own words.
   cta: DM 'MATH' for my review order
 captions:
-  default: |-
-    Your first written offer? I read it first.
+  default: 'Your first written offer? I read it first.
+
 
     Not to take it over. To make sure it says what you think it says.
 
+
     Here is the order I read it in.
+
 
     The top of the page first. Names spelled right, the right address, the dates, the signatures. Boring, and it is where most of the problems live.
 
+
     Then the terms, one at a time, against what the listing itself published. If the listing says something, the offer has to know about it.
+
 
     Then every blank. A blank either gets filled in or gets struck. Nothing goes out half-written.
 
+
     Last, you explain it back to me in your own words. If you cannot explain a line out loud, you cannot hold it on a call with the other agent.
+
 
     None of this is about writing a clever offer. It is about sending a document that matches what your client actually agreed to.
 
+
     Send this to the agent writing their first offer this month.
 
-    DM 'MATH' and I'll send you the order I read them in.
 
-    #RealEstateAgents #NewAgent #RealEstateCareer #AgentLife
-  linkedin: |-
-    A newer agent's first written offer is a document before it is a negotiation, and almost nobody is taught to read it as one.
+    DM ''MATH'' and I''ll send you the order I read them in.
+
+
+    #RealEstateAgents #NewAgent #RealEstateCareer #AgentLife'
+  linkedin: 'A newer agent''s first written offer is a document before it is a negotiation, and almost nobody is taught to read it as one.
+
 
     Here is the order I use.
 
+
     The top of the page first: names, address, dates, signatures. It is the dullest part of the form and it is where most of the errors are.
+
 
     Then the terms, one at a time, against what the listing itself published. An offer written without reading what the other side already put in writing is an offer that has to be explained twice.
 
+
     Then every blank. Filled in or struck through. Nothing leaves half-written.
+
 
     Last, the agent explains it back to me in their own words. A term you cannot say out loud is a term you cannot hold on a call.
 
+
     Takeaway: reviewing the document is a teachable habit, and it is separate from any view about what an offer should contain. That part belongs to the client.
+
 
     This is my own practice rather than a program, and it travels wherever an agent is licensed.
 
-    For the team leaders here: who reads a newer agent's first offer on your team, and when?
 
-    #RealEstate #RealEstateAgents #Leadership
+    For the team leaders here: who reads a newer agent''s first offer on your team, and when?
+
+
+    #RealEstate #RealEstateAgents #Leadership'
   tiktok: 'your first written offer? i read it first. here is the order. #realestateagent #newagent #realestatecareer #realestatetips'
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-29/media/r1-instagram.mp4
+  facebook: queue/2026-12-29/media/r1-facebook.mp4
+  linkedin: queue/2026-12-29/media/r1-linkedin.mp4
+  tiktok: queue/2026-12-29/media/r1-tiktok.mp4
+  prestige: queue/2026-12-29/media/r1-prestige.mp4
+schedule:
+  facebook: 2026-12-29T09:08-08:00
+  instagram: 2026-12-29T09:08-08:00
+  linkedin: 2026-12-29T09:04-08:00
+  tiktok: 2026-12-29T09:10-08:00
+rendered:
+  instagram:
+    theme: silver
+    deco: halo
+    side: left
+    center: false
+    template: spotlight
+  facebook:
+    theme: carbon
+    deco: grid
+    side: left
+    center: false
+    template: spotlight
+  linkedin:
+    theme: slate
+    deco: glow
+    side: left
+    center: false
+    template: spotlight
+  tiktok:
+    theme: graphite
+    deco: frame
+    side: left
+    center: false
+    template: spotlight
+  prestige:
+    theme: porcelain
+    deco: dots
+    side: left
+    center: false
+    template: spotlight
