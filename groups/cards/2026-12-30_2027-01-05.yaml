@@ -1,4 +1,4 @@
-# 16 posts for Dec 30 to Jan 5. Facts rechecked Dec 28 2026. Memo OK'd scheduling in chat Dec 28 2026. STATUS: all 16 scheduled in the Facebook groups on Dec 28, 2026 (Long Beach 11:00 AM, Home Buyer 11:30 AM, South Bay 12:00 PM). Do not schedule again.
+# 16 posts for Dec 30 to Jan 5. Facts rechecked Dec 28 2026. Memo OK'd scheduling in chat Dec 28 2026. STATUS: all 16 scheduled in the Facebook groups on Dec 28, 2026 (Long Beach 11:00 AM, Home Buyer 11:30 AM, South Bay 12:00 PM). Do not schedule again. NEW LOOK (tools/group_posters.py, media/new-look) drawn Dec 28, waiting for Memo to OK it; Facebook still holds the first pictures.
 - day: '2026-12-30'
   group: homebuyer
   layout: compare
@@ -36,6 +36,13 @@
 
 
     #HomeBuyerEducation #MortgageRates'
+  poster:
+    title: 15 or 30?
+    bg: '#3ddc97'
+    ink: '#101010'
+    extra: <div style="position:absolute;left:0;top:480px;width:540px;height:660px;background:#101010;color:#fff;padding:64px 0 0 60px"><p style="font:700 48px M">30 years</p><p style="font:900 176px/.95 M;font-stretch:75%;letter-spacing:-.03em;margin-top:150px">$4,077</p><p style="font:600 42px M;margin-top:14px">a month at 7.21%</p></div><div style="position:absolute;left:540px;top:480px;width:540px;height:660px;background:#fff;color:#101010;padding:64px 0 0 48px"><p style="font:700 48px M">15 years</p><p style="font:900 176px/.95 M;font-stretch:75%;letter-spacing:-.03em;margin-top:150px">$5,256</p><p style="font:600 42px M;margin-top:14px">a month at 6.59%</p></div>
+    max: 330
+    fine: 'Example: $600,000 loan, principal and interest only. U.S. average rates, Dec 24.'
 - day: '2026-12-31'
   group: longbeach
   layout: update
@@ -67,6 +74,12 @@
 
 
     #LongBeach #LBC'
+  poster:
+    title: Done with|the tree?
+    line: Drop it off free through Jan 8.
+    art: tree
+    bg: '#ff5a3c'
+    ink: '#101010'
 - day: '2026-12-31'
   group: homebuyer
   layout: chat
@@ -105,6 +118,13 @@
 
 
     #HomeBuyerEducation #ScamAlert'
+  poster:
+    title: Stop.|Call first.
+    line: Use the number you saved, not the one in the text.
+    art: text
+    bg: '#d3200f'
+    at: bottom
+    max: 290
 - day: '2026-12-31'
   group: southbay
   layout: numbers
@@ -145,6 +165,18 @@
 
 
     #SouthBay #SouthBayLA'
+  poster:
+    title: Last call|for trees.
+    bg: '#0b3d2a'
+    max: 300
+    rows:
+    - - Jan 9
+      - Manhattan Beach, Lawndale, Hawthorne
+    - - Jan 15
+      - Carson, Redondo Beach
+    - - Jan 22
+      - Gardena
+    fine: Curbside pickup on your regular trash day.
 - day: '2027-01-02'
   group: longbeach
   layout: sign
@@ -181,6 +213,18 @@
 
 
     #LongBeach #ElDoradoPark'
+  poster:
+    title: Parking|lot work
+    art: sign
+    bg: '#8fd3f4'
+    ink: '#101010'
+    y: 348
+    center: true
+    max: 184
+    w: 520
+    foot: '#fff'
+    extra: ''
+    over: El Dorado Nature Center, through January
 - day: '2027-01-02'
   group: homebuyer
   layout: update
@@ -208,6 +252,12 @@
 
 
     #HomeBuyerEducation #PropertyTax'
+  poster:
+    title: Surprise.|Another bill.
+    line: New owners can get a second property tax bill.
+    art: bill
+    bg: '#ffc400'
+    ink: '#101010'
 - day: '2027-01-02'
   group: southbay
   layout: sign
@@ -250,6 +300,11 @@
 
 
     #SouthBay #LAX'
+  poster:
+    title: Flying out|Jan 8?
+    line: The Sepulveda loop to eastbound Century closes that weekend.
+    photo: es_street
+    at: bottom
 - day: '2027-01-03'
   group: longbeach
   layout: update
@@ -278,6 +333,14 @@
 
 
     #LongBeach #NorthLongBeach'
+  poster:
+    title: New slide.|Fall 2027.
+    line: Houghton Park is getting a playground.
+    art: slide
+    bg: '#ff5a3c'
+    ink: '#101010'
+    foot: '#fff'
+    fine: Finish date depends on weather.
 - day: '2027-01-03'
   group: homebuyer
   layout: numbers
@@ -314,6 +377,13 @@
 
 
     #HomeBuyerEducation #SoCalHomes'
+  poster:
+    title: Same month.|Four prices.
+    extra: <div style="position:absolute;left:0;top:560px;width:896px;height:148px;background:#0e3b2e;color:#fff;padding-left:60px;white-space:nowrap;display:flex;align-items:center;font:900 104px/1 M;font-stretch:75%;letter-spacing:-.02em">$1.4M</div><div style="position:absolute;left:922px;top:608px;font:600 38px M;color:#101010">Orange</div><div style="position:absolute;left:0;top:722px;width:596px;height:148px;background:#17694f;color:#fff;padding-left:60px;white-space:nowrap;display:flex;align-items:center;font:900 104px/1 M;font-stretch:75%;letter-spacing:-.02em">$931K</div><div style="position:absolute;left:622px;top:770px;font:600 38px M;color:#101010">Los Angeles</div><div style="position:absolute;left:0;top:884px;width:397px;height:148px;background:#1f9a70;color:#fff;padding-left:60px;white-space:nowrap;display:flex;align-items:center;font:900 104px/1 M;font-stretch:75%;letter-spacing:-.02em">$620K</div><div style="position:absolute;left:423px;top:932px;font:600 38px M;color:#101010">Riverside</div><div style="position:absolute;left:0;top:1046px;width:319px;height:148px;background:#101010;color:#fff;padding-left:60px;white-space:nowrap;display:flex;align-items:center;font:900 104px/1 M;font-stretch:75%;letter-spacing:-.02em">$499K</div><div style="position:absolute;left:345px;top:1094px;font:600 38px M;color:#101010">San Bernardino</div>
+    bg: '#d9f5e6'
+    ink: '#101010'
+    max: 250
+    fine: Median price by county, existing single-family homes, Nov 2026.
 - day: '2027-01-03'
   group: southbay
   layout: update
@@ -346,6 +416,13 @@
 
 
     #Torrance #SouthBay'
+  poster:
+    title: $1 trolley.
+    line: Torrance, weekends, starting Jan 10.
+    art: trolley
+    bg: '#7cc8ff'
+    ink: '#101010'
+    max: 330
 - day: '2027-01-04'
   group: longbeach
   layout: events
@@ -388,6 +465,19 @@
 
 
     #LongBeach #KingTides'
+  poster:
+    title: January|by the sea.
+    photo: lb_canal
+    shade: linear-gradient(#0004,#0009 30%,#000c 75%)
+    max: 250
+    at: bottom
+    rows:
+    - - 14–16
+      - Abilities Expo
+    - - 21–22
+      - King Tides
+    - - 30–31
+      - Festival of Human Abilities
 - day: '2027-01-04'
   group: homebuyer
   layout: compare
@@ -425,6 +515,13 @@
 
 
     #HomeBuyerEducation #PMI'
+  poster:
+    title: 80%
+    art: ring
+    line: Pay your loan down to 80% of the home’s original value and you can ask to drop PMI.
+    bg: '#0e3b2e'
+    max: 560
+    fine: Conventional loans. Good payment history and other conditions apply.
 - day: '2027-01-04'
   group: southbay
   layout: events
@@ -467,6 +564,19 @@
 
 
     #SouthBay #HermosaBeach'
+  poster:
+    title: Save these.
+    photo: rb_shore
+    shade: linear-gradient(#0000 25%,#0006 50%,#000b 80%)
+    max: 260
+    at: bottom
+    rows:
+    - - Jan 9
+      - Free shredding, Redondo Beach residents
+    - - Jan 9
+      - Winter Reads ends, El Segundo
+    - - Jan 23
+      - School beach volleyball, Hermosa
 - day: '2027-01-05'
   group: longbeach
   layout: compare
@@ -501,6 +611,13 @@
 
 
     #LongBeach #DelAmoBlvd'
+  poster:
+    title: Bikes get|a lane.
+    line: On two stretches of Del Amo Blvd, one car lane each way becomes a bike lane.
+    art: road
+    bg: '#fff'
+    ink: '#101010'
+    max: 280
 - day: '2027-01-05'
   group: homebuyer
   layout: update
@@ -528,6 +645,13 @@
 
 
     #HomeBuyerEducation #NewLaws2027'
+  poster:
+    title: Check|your mail.
+    line: 'New law: you get a notice when a deed is recorded in your name.'
+    art: mailbox
+    bg: '#3ddc97'
+    ink: '#101010'
+    max: 270
 - day: '2027-01-05'
   group: southbay
   layout: update
@@ -556,3 +680,9 @@
 
 
     #HermosaBeach #SouthBay'
+  poster:
+    title: The pier|needs work.
+    line: Hermosa Beach. Start date not confirmed.
+    art: pier
+    bg: '#1e78b4'
+    foot: '#fff'
