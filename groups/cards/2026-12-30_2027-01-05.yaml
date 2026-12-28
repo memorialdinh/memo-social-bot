@@ -1,0 +1,558 @@
+# 16 posts for Dec 30 to Jan 5. Facts rechecked Dec 28 2026. Memo OK'd scheduling in chat Dec 28 2026. STATUS: not scheduled yet.
+- day: '2026-12-30'
+  group: homebuyer
+  layout: compare
+  tag: Home buyer math
+  title: 15 or 30?|Do the math.
+  sub: 'Example only: a $600,000 loan, principal and interest'
+  cells:
+  - l: 30 years at 7.21%
+    v: $4,077
+    n: a month
+  - l: 15 years at 6.59%
+    v: $5,256
+    n: a month
+  more: Taxes, insurance and any mortgage insurance are extra. Rates are U.S. averages for Dec 24. Yours will be different.
+  question: Which would you choose?
+  source: 'Source: Freddie Mac.'
+  caption: 'A shorter loan has a lower rate and a bigger payment. Here’s what that looks like.
+
+
+    Freddie Mac’s Dec 24 averages: 7.21% for 30 years, 6.59% for 15.
+
+
+    Example only, on a $600,000 loan: about $4,077 a month over 30 years, or $5,256 over 15. That’s before taxes, insurance and any mortgage insurance.
+
+
+    Which would you choose, and why?
+
+
+    Free pre-approval check, no credit pull: https://theprestige.luxe/gh/ready
+
+
+    Source: Freddie Mac
+
+    Education only. Not legal, tax or lending advice.
+
+
+    #HomeBuyerEducation #MortgageRates'
+- day: '2026-12-31'
+  group: longbeach
+  layout: update
+  tag: Long Beach city services
+  title: Done with|the tree?
+  big: Free drop-off
+  body: 13 City sites through Friday, Jan 8.
+  more: 'Homes with City trash service also get one curbside pickup: Saturday, Jan 9. Have it out by 6 AM.'
+  question: Is yours down yet?
+  source: 'Source: longbeach.gov.'
+  caption: 'Tree starting to drop needles? Long Beach will recycle it for free.
+
+
+    🌲 Drop it off at 13 City sites through Friday, Jan 8, including Bixby, Stearns, Scherer and Houghton parks.
+
+
+    🚛 Homes with City trash service also get one curbside pickup: Saturday, Jan 9. Have it out by 6 AM.
+
+
+    And if Friday is your trash day, pickup moves to Saturday this week.
+
+
+    Is your tree already down, or are you holding out?
+
+
+    Source: City of Long Beach
+
+    General info only; details can change.
+
+
+    #LongBeach #LBC'
+- day: '2026-12-31'
+  group: homebuyer
+  layout: chat
+  tag: Scam alert for buyers
+  title: Stop.|Call first.
+  photo: rb_homes
+  bubbles:
+  - Hi, it’s escrow. Our wire instructions changed.
+  - Changed? Since when?
+  - Please send it today.
+  more: Use the number you saved, not the one in the message.
+  button: 'Report it: ic3.gov'
+  question: ''
+  source: 'Source: CFPB.'
+  caption: 'This text can cost a buyer their whole down payment.
+
+
+    Days before closing, scammers pose as your agent or escrow officer and send “new” wire instructions.
+
+
+    Save both numbers early. If anything changes, call those, not the ones in the message.
+
+
+    Already sent it? Call your bank right away, then report it to the FBI at ic3.gov.
+
+
+    Have you ever gotten a message like this?
+
+
+    Source: CFPB
+
+    Education only. Not legal, tax or lending advice.
+
+
+    Photo: Paul Hanaoka / Unsplash
+
+
+    #HomeBuyerEducation #ScamAlert'
+- day: '2026-12-31'
+  group: southbay
+  layout: numbers
+  tag: South Bay city services
+  title: Tree pickup|ends soon.
+  sub: Last day for curbside pickup
+  cells:
+  - l: Manhattan Beach
+    v: Jan 9
+  - l: Lawndale, Hawthorne
+    v: Jan 9
+  - l: Carson, Redondo Beach
+    v: Jan 15
+  - l: Gardena
+    v: Jan 22
+  more: Use your regular trash day. Take off the lights, ornaments and stand.
+  question: Real tree or fake one this year?
+  source: 'Source: LA County Public Works (CleanLA).'
+  caption: 'Don’t miss the truck. Here’s the last day for curbside tree pickup around the South Bay:
+
+
+    🌲 Jan 9: Manhattan Beach, Lawndale, Hawthorne
+
+    🌲 Jan 15: Carson, Redondo Beach
+
+    🌲 Jan 22: Gardena
+
+
+    Put it out on your regular trash day with the lights, ornaments and stand off. Flocked tree, or a city that isn’t listed? Check with your trash hauler.
+
+
+    Real tree or fake one this year?
+
+
+    Source: LA County Public Works (CleanLA)
+
+    General info only; details can change.
+
+
+    #SouthBay #SouthBayLA'
+- day: '2027-01-02'
+  group: longbeach
+  layout: sign
+  tag: Long Beach road watch
+  title: Parking|lot work
+  photo: lb_aerial
+  place: El Dorado Nature Center
+  facts:
+  - l: Where
+    v: Gate 1, Spring St.
+  - l: City expects
+    v: Through January
+  more: Main lot closed? Park by the archery range across the street and walk up to half a mile.
+  question: Which trail do you like best?
+  source: 'Source: longbeach.gov.'
+  caption: 'Heading to the El Dorado Nature Center? Allow a few extra minutes.
+
+
+    Gate 1 on Spring Street is under construction, and the City expects that through January. If the main lot is closed, park by the archery range across the street and walk up to half a mile.
+
+
+    A new parking payment system is expected in spring 2027. Fees haven’t been announced.
+
+
+    Which trail do you like best?
+
+
+    Source: City of Long Beach
+
+    General info only; details can change.
+
+
+    Photo: Arthur Reeder / Unsplash
+
+
+    #LongBeach #ElDoradoPark'
+- day: '2027-01-02'
+  group: homebuyer
+  layout: update
+  tag: New homeowner surprise
+  title: You bought it.|Here comes|another bill.
+  body: It’s called a supplemental property tax bill.
+  more: In LA County it usually comes three months to a year after you buy. Your lender generally won’t pay it from your impound account, so keep some savings back.
+  question: 'Owners: how long did yours take?'
+  source: 'Source: LA County Property Tax Portal.'
+  caption: 'Lender pays your property tax, so you’re covered? Not always.
+
+
+    After a sale, the county reassesses the home. If the new value is higher, you get a supplemental tax bill for the difference. In LA County it usually comes three months to a year after you buy, and generally isn’t paid from your impound account.
+
+
+    So keep some savings back, and open county mail.
+
+
+    Owners: how long did yours take to arrive?
+
+
+    Source: LA County Property Tax Portal
+
+    Education only. Not legal, tax or lending advice.
+
+
+    #HomeBuyerEducation #PropertyTax'
+- day: '2027-01-02'
+  group: southbay
+  layout: sign
+  tag: South Bay road watch
+  title: Weekend|closures
+  photo: es_street
+  place: Sepulveda Blvd at LAX
+  facts:
+  - l: Loop to eastbound Century
+    v: Jan 8 to 10
+  - l: Sepulveda, tentative
+    v: Jan 29, Feb 5
+  more: Southbound is planned first, then northbound a week later, between 96th Street and Century.
+  question: What’s your backup route?
+  source: 'Source: elsegundo.gov.'
+  caption: 'Flying out or picking someone up this month? Mark these weekends.
+
+
+    🚧 Jan 8: the loop from southbound Sepulveda to eastbound Century closes Friday and is set to reopen Sunday.
+
+
+    🚧 Jan 29 (tentative): southbound Sepulveda closes from 96th Street to Century.
+
+
+    🚧 Feb 5 (tentative): northbound Sepulveda’s turn.
+
+
+    It’s part of the LAX roadway project. Check for detours before you leave.
+
+
+    What’s your backup route to the airport?
+
+
+    Source: City of El Segundo
+
+    General info only; details can change.
+
+
+    Photo: Chase Yi / Unsplash
+
+
+    #SouthBay #LAX'
+- day: '2027-01-03'
+  group: longbeach
+  layout: update
+  tag: What’s being built in Long Beach
+  title: Houghton Park|is getting a new|playground.
+  big: Fall 2027
+  body: Slides, swings, a climbing tower and a stage.
+  more: The City broke ground December 4. The finish date depends on weather.
+  question: What would you add to your park?
+  source: 'Source: longbeach.gov.'
+  caption: 'Something new is on the way at Houghton Park.
+
+
+    The City broke ground on a new playground December 4. Plans show slides, a net climbing tower, swings, musical pieces, a nature area and a dance stage.
+
+
+    The City expects to finish in fall 2027, weather permitting. A separate gathering area with shade and tables could start in spring.
+
+
+    What would you add to your own neighborhood park?
+
+
+    Source: City of Long Beach
+
+    General info only; details can change.
+
+
+    #LongBeach #NorthLongBeach'
+- day: '2027-01-03'
+  group: homebuyer
+  layout: numbers
+  tag: Home buyer market check
+  title: Four counties,|four prices
+  sub: Median price, existing single-family homes, November
+  cells:
+  - l: Orange County
+    v: $1.4M
+  - l: Los Angeles County
+    v: $931K
+  - l: Riverside County
+    v: $620K
+  - l: San Bernardino County
+    v: $499K
+  more: 'What it means: compare the whole monthly cost, not only the price.'
+  question: Which county is on your list?
+  source: 'Source: C.A.R.'
+  caption: 'Same month, same kind of home, very different prices.
+
+
+    November medians: $1.4 million in Orange County, about $931,000 in LA, $620,000 in Riverside and $499,000 in San Bernardino.
+
+
+    Before you compare prices, add in the commute, insurance, HOA dues and taxes too.
+
+
+    Which county is on your list?
+
+
+    Source: California Association of REALTORS®
+
+    Education only. Not legal, tax or lending advice.
+
+
+    #HomeBuyerEducation #SoCalHomes'
+- day: '2027-01-03'
+  group: southbay
+  layout: update
+  tag: New in Torrance
+  title: The Red Car|is back, on|rubber wheels.
+  big: $1 a ride
+  body: 'First day: Sunday, Jan 10.'
+  more: Weekends, 10 AM to 8 PM. Every 15 minutes between Downtown Torrance, Del Amo Fashion Center and more. Cards only, no cash.
+  question: Where are you getting off first?
+  source: 'Source: Torrance Transit.'
+  caption: 'Torrance is getting a weekend trolley, inspired by the old Pacific Electric Red Car.
+
+
+    🚋 First day: Sunday, Jan 10
+
+    🕙 Saturdays and Sundays, 10 AM to 8 PM, every 15 minutes
+
+    💳 $1. Pay with a TAP card or tap-to-pay card, no cash
+
+
+    It links Downtown Torrance, Wilson Park, Madrona Marsh, Del Amo Fashion Center and the transit center. Some bus times change that day too.
+
+
+    Where are you getting off first?
+
+
+    Source: Torrance Transit
+
+    General info only; details can change.
+
+
+    #Torrance #SouthBay'
+- day: '2027-01-04'
+  group: longbeach
+  layout: events
+  tag: 'Long Beach: The City by the Sea'
+  title: Later|this month
+  photo: lb_canal
+  events:
+  - d: JAN 14
+    t: Abilities Expo
+    p: Through Jan 16, Convention Center
+  - d: JAN 21
+    t: King Tides
+    p: Jan 21 and 22. Take a photo for science
+  - d: JAN 30
+    t: Festival of Human Abilities
+    p: Jan 30 and 31, Aquarium of the Pacific
+  question: Where do you watch the tide?
+  source: 'Sources: aquariumofpacific.org, lbentertainmentcenter.com.'
+  caption: 'Three more for your January calendar:
+
+
+    ♿ Jan 14 to 16: Abilities Expo at the Convention Center
+
+
+    🌊 Jan 21 and 22: King Tides. Photograph the high water for a free community science project. Stay well back from the waves.
+
+
+    🎭 Jan 30 and 31: Festival of Human Abilities, Aquarium of the Pacific, 9 AM to 5 PM. Included with admission.
+
+
+    Where do you watch the tide come in?
+
+
+    Sources: Aquarium of the Pacific, Convention Center
+
+    General info only; details can change.
+
+
+    Photo: Daniel Stiel / Unsplash
+
+
+    #LongBeach #KingTides'
+- day: '2027-01-04'
+  group: homebuyer
+  layout: compare
+  tag: Home buyer basics
+  title: PMI doesn’t|last forever.
+  sub: Your loan balance, compared with the home’s original value
+  cells:
+  - l: At
+    v: 80%
+    n: You can ask, in writing
+  - l: At
+    v: 78%
+    n: It should end on its own
+  more: For conventional loans, if you’re current on payments. Other conditions apply. FHA and VA loans have different rules.
+  question: Have you had yours removed?
+  source: 'Source: CFPB.'
+  caption: 'Less than 20% down on a conventional loan often means private mortgage insurance, or PMI. It can come off.
+
+
+    At 80% of the home’s original value, you can ask your servicer in writing to cancel it. You’ll need good payment history, no second mortgage and maybe an appraisal.
+
+
+    At 78% on your payment schedule, it should end on its own if you’re current.
+
+
+    FHA and VA loans have different rules.
+
+
+    Has anyone here had theirs removed?
+
+
+    Source: CFPB
+
+    Education only. Not legal, tax or lending advice.
+
+
+    #HomeBuyerEducation #PMI'
+- day: '2027-01-04'
+  group: southbay
+  layout: events
+  tag: South Bay Los Angeles Community
+  title: Mark your|calendar
+  photo: rb_shore
+  events:
+  - d: JAN 9
+    t: Winter Reads ends
+    p: El Segundo Public Library
+  - d: JAN 9
+    t: Free document shredding
+    p: 8 AM to noon, Redondo Beach residents
+  - d: JAN 23
+    t: School beach volleyball
+    p: Jan 23 and 24, Hermosa Beach Pier
+  question: What else is coming up?
+  source: 'Sources: elsegundo.gov, redondo.org, hermosabeach.gov.'
+  caption: 'A few South Bay dates worth saving:
+
+
+    📚 Jan 9: last day of Winter Reads, El Segundo Public Library.
+
+
+    🗂️ Jan 9: free document shredding for Redondo Beach residents, 8 AM to noon, Performing Arts Center parking lot. Bring proof of residency. Limit 5 boxes.
+
+
+    🏐 Jan 23 and 24: Interscholastic Beach Volleyball, 8 AM to 5 PM, Hermosa Beach Pier.
+
+
+    What else is coming up near you?
+
+
+    Sources: Cities of El Segundo, Redondo Beach and Hermosa Beach
+
+    General info only; details can change.
+
+
+    Photo: ON MY BLUE JEANS / Unsplash
+
+
+    #SouthBay #HermosaBeach'
+- day: '2027-01-05'
+  group: longbeach
+  layout: compare
+  tag: Long Beach road watch
+  title: Del Amo Blvd|is changing.
+  sub: The outside lane in each direction, on two stretches
+  cells:
+  - l: Now
+    v: Cars
+    n: Regular traffic lane
+  - l: Planned
+    v: Bikes
+    n: Separated bike lane
+  more: Long Beach Blvd to Atlantic, and Orange to Cherry. The City’s schedule runs through summer 2027, weather permitting.
+  question: Do you drive it, bike it or take the bus?
+  source: 'Source: longbeach.gov.'
+  caption: 'Use Del Amo Boulevard? Here’s the plan.
+
+
+    On two stretches, Long Beach Blvd to Atlantic and Orange to Cherry, the outside car lane in each direction becomes a separated bike lane. The City also plans new pavement, sidewalks, crosswalks and median trees.
+
+
+    A small amount of street parking near some corners goes away for good. The City’s schedule runs through summer 2027, weather permitting.
+
+
+    Do you drive it, bike it or take the bus?
+
+
+    Source: City of Long Beach
+
+    General info only; details can change.
+
+
+    #LongBeach #DelAmoBlvd'
+- day: '2027-01-05'
+  group: homebuyer
+  layout: update
+  tag: New law in 2027
+  title: Your county|will write|to you.
+  body: When a deed or home loan is recorded in your name, you get a notice by mail.
+  more: It should be mailed within 30 days. Didn’t sign anything? Contact your county recorder right away. The law is SB 255.
+  question: Had you heard about this one?
+  source: 'Source: California DFPI.'
+  caption: 'New this year: mail worth opening.
+
+
+    As of Jan 1, 2027, a state law called SB 255 says every California county recorder must run a fraud notice program. When a deed or home loan is recorded in your name, the county mails you a notice within 30 days.
+
+
+    Just closed? Expect one. Didn’t sign anything? Contact your county recorder right away.
+
+
+    Had you heard about this law?
+
+
+    Source: California DFPI
+
+    Education only. Not legal, tax or lending advice.
+
+
+    #HomeBuyerEducation #NewLaws2027'
+- day: '2027-01-05'
+  group: southbay
+  layout: update
+  tag: What’s being fixed in the South Bay
+  title: Hermosa pier|repairs are|planned.
+  big: 65 working days
+  body: Mostly replacing and strengthening concrete deck panels.
+  more: Contractor bids were due Nov 12. We haven’t seen a confirmed start date yet.
+  question: Favorite memory on the pier?
+  source: 'Source: hermosabeach.gov.'
+  caption: 'The Hermosa Beach Pier has some work coming.
+
+
+    The City asked contractors to bid on high-priority repairs, mostly replacing and strengthening concrete deck panels. Bids were due Nov 12, and the job is planned for 65 working days.
+
+
+    We haven’t seen a confirmed start date, so check hermosabeach.gov before planning around it.
+
+
+    Sunset walks, fishing, first dates: what’s your favorite memory out there?
+
+
+    Source: City of Hermosa Beach
+
+    General info only; details can change.
+
+
+    #HermosaBeach #SouthBay'
