@@ -45,6 +45,7 @@ from __future__ import annotations
 import argparse
 import csv
 import re
+from pathlib import Path
 import sys
 from datetime import timedelta
 
@@ -220,9 +221,24 @@ def term_hits(pattern: str, rows: list[dict]) -> list[tuple]:
     return _dedupe([_row(1.0, "term", r, set()) for r in rows if rx.search(r["caption"] or "")])[:6]
 
 
-def plan_topics() -> list[str]:
+def _week_plan():
+    """The week plan moved to the PRIVATE repo memo-social-brain (writer/week-plan.md) on Dec 29, 2026.
+    Look for a clone of it next to this repo (or at $MEMO_BRAIN); the public file is only a "MOVED" note."""
+    import os
+    for base in filter(None, [os.environ.get("MEMO_BRAIN"), ROOT.parent / "memo-social-brain", Path.home() / "memo-social-brain"]):
+        p = Path(base) / "writer" / "week-plan.md"
+        if p.exists():
+            return p
     p = ROOT / "knowledge" / "week-plan.md"
-    if not p.exists():
+    if p.exists() and not p.read_text(encoding="utf-8").startswith("MOVED"):
+        return p
+    print("! week plan not found: clone memorialdinh/memo-social-brain next to this repo (writer/week-plan.md)", file=sys.stderr)
+    return None
+
+
+def plan_topics() -> list[str]:
+    p = _week_plan()
+    if not p:
         return []
     out = []
     for line in p.read_text(encoding="utf-8").splitlines():
