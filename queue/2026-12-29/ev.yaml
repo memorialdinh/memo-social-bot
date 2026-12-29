@@ -65,3 +65,26 @@ media:
   facebook: queue/2026-12-29/media/ev-me.jpg
   linkedin: queue/2026-12-29/media/ev-me.jpg
   prestige: queue/2026-12-29/media/ev-pr.jpg
+schedule:
+  facebook: 2026-12-29T14:05-08:00
+  instagram: 2026-12-29T14:05-08:00
+  linkedin: 2026-12-29T14:05-08:00
+rendered:
+  instagram:
+    theme: slate
+    deco: frame
+    side: right
+    center: false
+    template: tip
+  facebook:
+    theme: graphite
+    deco: arcs
+    side: left
+    center: false
+    template: tip
+  linkedin:
+    theme: aurum
+    deco: halo
+    side: right
+    center: false
+    template: tip
