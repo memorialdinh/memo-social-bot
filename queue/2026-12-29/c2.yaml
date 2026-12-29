@@ -60,7 +60,27 @@ captions:
 
 
     #RealEstateInvesting #CaliforniaRealEstate #RentalProperty'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18169316548500669'
+    at: '2026-12-29T12:16:23-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1224410207253077'
+    at: '2026-12-29T12:16:32-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7543771977023680512
+    at: '2026-12-29T12:16:36-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18121544176830942'
+    at: '2026-12-29T12:17:35-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1614375995082645_122108943417586667'
+    at: '2026-12-29T12:17:42-08:00'
 media:
   prestige:
   - queue/2026-12-29/media/c2-prestige-1.jpg
