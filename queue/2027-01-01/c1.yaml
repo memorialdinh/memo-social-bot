@@ -88,3 +88,7 @@ rendered:
 offer:
   text: 'Free: see how your city''s prices moved since you bought. No name needed'
   page: /myhome
+schedule:
+  facebook: 2027-01-01T07:05-08:00
+  instagram: 2027-01-01T07:05-08:00
+  linkedin: 2027-01-01T07:05-08:00
