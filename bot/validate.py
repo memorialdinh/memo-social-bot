@@ -8,7 +8,7 @@ from __future__ import annotations
 import re
 import sys
 
-from .common import CFG, KINDS, load_items, recent_days
+from .common import CFG, KINDS, ROOT, load_items, recent_days
 
 LIMITS = {"instagram": 2200, "facebook": 60000, "linkedin": 3000, "tiktok": 2200}
 HASHTAG_LIMIT = {"instagram": 5}  # IG cap since Dec 2025; publisher trims extras
@@ -221,8 +221,30 @@ def duplicates() -> dict:
     return dups
 
 
+PRIVATE = ["CONTENT_BRIEF.md", "knowledge/playbook.md", "knowledge/week-plan.md", "knowledge/timing-notes.md", "knowledge/buyer-math.md"]
+
+
+def private_leaks() -> list[str]:
+    """Memo, Dec 29 2026: nobody (or any AI) may copy his strategy. These files live in the PRIVATE repo
+    memorialdinh/memo-social-brain (writer/); here they must stay short "MOVED" notes."""
+    out = []
+    for rel in PRIVATE:
+        f = ROOT / rel
+        if f.exists() and not f.read_text(encoding="utf-8", errors="replace").startswith("MOVED"):
+            out.append(f"{rel} holds real content in this PUBLIC repo: move it to memo-social-brain writer/ and restore the MOVED note")
+    notes = ROOT / "knowledge" / "market-notes"
+    if notes.exists():
+        extra = [x.name for x in notes.iterdir() if x.name != "README.md"]
+        if extra:
+            out.append(f"knowledge/market-notes/ has {len(extra)} note(s) in this PUBLIC repo: move them to memo-social-brain writer/market-notes/")
+    return out
+
+
 def main():
     bad = 0
+    for e in private_leaks():
+        print(f"✗ PRIVATE: {e}")
+        bad += 1
     dups = duplicates()
     for it in load_items(recent_days(0, 7)):
         errs, warns = check(it)
