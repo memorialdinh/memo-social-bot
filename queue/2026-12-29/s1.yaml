@@ -21,7 +21,23 @@ design:
 sources:
 - https://sanbernardino.courts.ca.gov/system/files/sb-0023a.pdf
 - https://www.sdcourt.ca.gov/sites/default/files/sdcourt/generalinformation/forms/civilforms/civ050.pdf
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18037225277882989'
+    at: '2026-12-29T07:16:14-08:00'
+  facebook:
+    state: posted
+    id: '1939987643658015'
+    at: '2026-12-29T07:16:17-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18448820863176216'
+    at: '2026-12-29T07:17:01-08:00'
+  facebook_prestige:
+    state: posted
+    id: '925465103957142'
+    at: '2026-12-29T07:17:05-08:00'
 media:
   instagram: queue/2026-12-29/media/s1-instagram.jpg
   facebook: queue/2026-12-29/media/s1-facebook.jpg
