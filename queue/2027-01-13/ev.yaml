@@ -10,7 +10,7 @@ platforms:
 - linkedin
 aff_tag: '06'
 design:
-  headline: 'Memo story: they said six months, I did it in three'
+  headline: They said six months. I did it in three.
   template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
 captions:
   default: '"They said six months. I did it in three." 💪
