@@ -2,16 +2,16 @@ id: s1
 kind: story
 track: investment
 topic: 'Explainer story on the due-on-sale clause and why deeding a rental into an LLC does not move the loan: the deed and the note are two separate documents, the note''s clause lets the lender declare the secured balance due and payable at its option if the property or an interest in it transfers without the lender''s prior written consent, and the federal list of transfers where the lender may not use the clause is a specific short list that a plain transfer to an LLC is not on. Mentor''s planned Wed Dec 30 s1 row and the week''s only investor row, which the week plan says must not be cut. Scribe writes s1 ONLY tonight: m1 (the "What buyers do at an open house" meme, 18:05) is the day''s third feed item under the Dec 24 brief rule, so there is no r1 and no Spotlight, and c1 (the theprestige.luxe/first-time-home-buyers website offer graphic, 07:05) and c2 (the "That estimate has never been inside." home-value offer carousel, 12:05) were both read in full before writing: neither touches
-  entities, title transfer or the note, so there is no collision. Checked all four ways per playbook rule 1: bot.seen clean, nothing over 50 percent on either phrasing, nearest 31 percent the Nov 3 lender-versus-owner title insurance post, 23 percent the Nov 3 escalation clause post and 22 percent the Dec 22 net-proceeds post, all read in full and all a different subject; --terms zero on due.on.sale, Garn, acceleration clause and "into an LLC|to an LLC|in an LLC" across all 605 captions; and the queue grep on the same terms across every queue YAML returned only two false positives read in full and dismissed (Dec 3 c1, which names LLCs of natural persons only inside the California security-deposit limit, and Dec 9 c1, where the match is the string inside the hashtag #SignalHillCA). Two official federal sources read tonight, search-first, no host typed: 12 U.S.C. 1701j-3 on govinfo.gov for the statutory definition of a due-on-sale clause and for subsection (d)''s list of transfers
-  on which a lender may not exercise the option, and the OCC''s 12 CFR part 191, Preemption of State Due-On-Sale Laws, on govinfo.gov as corroboration, which carries the same definition at 191.2(b) and the same list at 191.5(b)(1) and names no transfer to a corporation, partnership or limited liability company anywhere in it. Both disclosed in the market note. Per the week-plan row: no figure, no rate, no claim about what any particular lender will do or has done, no lender, servicer, attorney or title company named, nothing about how anyone should hold title, and nothing that reads as advice to any one owner. The statute''s own framing is kept exactly, that the clause is an OPTION the lender may exercise rather than anything automatic, and the scope limit is respected by saying nothing about which properties the exception list reaches (the statute confines subsection (d) to residential property of fewer than five dwelling units and the regulation adds borrower occupancy, neither of
-  which is claimed on the graphic). Lending and legal topic on a caption-less story, so the qualifier rides the subhead and the citation rides the pos line per playbook section 5 and rule 13, never the example field. Directive note: the "stat" directive cannot be spent on a one-item day whose only slot is an explainer story, and the "myth" stop directive is honoured because no myth row was written'
+  entities, title transfer or the note, so there is no collision. Checked all four ways per playbook rule 1: bot.seen clean, nothing over 50 percent on either phrasing, nearest 31 percent the Nov 3 lender-versus-owner title insurance post, 23 percent the Nov 3 escalation clause post and 22 percent the Dec 22 net-proceeds post, all read in full and all a different subject; --terms zero on due.on.sale, Garn, acceleration clause and "into an LLC|to an LLC|in an LLC" across all 605 captions; and the queue grep on the same terms across every queue YAML returned only two false positives read in full and dismissed (Dec 3 c1, which names LLCs of natural persons only inside the California security-deposit limit, and Dec 9 c1, where the match is the string inside the hashtag #SignalHillCA). Two official federal sources read tonight, search-first, no host typed: 12 U.S.C. 1701j-3 on govinfo.gov for the statutory definition of a due-on-sale clause and for subsection (d)''s list of transfers on which
+  a lender may not exercise the option, and the OCC''s 12 CFR part 191, Preemption of State Due-On-Sale Laws, on govinfo.gov as corroboration, which carries the same definition at 191.2(b) and the same list at 191.5(b)(1) and names no transfer to a corporation, partnership or limited liability company anywhere in it. Both disclosed in the market note. Per the week-plan row: no figure, no rate, no claim about what any particular lender will do or has done, no lender, servicer, attorney or title company named, nothing about how anyone should hold title, and nothing that reads as advice to any one owner. The statute''s own framing is kept exactly, that the clause is an OPTION the lender may exercise rather than anything automatic, and the scope limit is respected by saying nothing about which properties the exception list reaches (the statute confines subsection (d) to residential property of fewer than five dwelling units and the regulation adds borrower occupancy, neither of which is claimed
+  on the graphic). Lending and legal topic on a caption-less story, so the qualifier rides the subhead and the citation rides the pos line per playbook section 5 and rule 13, never the example field. Directive note: the "stat" directive cannot be spent on a one-item day whose only slot is an explainer story, and the "myth" stop directive is honoured because no myth row was written'
 time: auto
 approved: true
 design:
   template: explainer
   kicker: INVESTOR 101
   headline: Your rental's deed moved. *Your loan didn't.*
-  subhead: 'General information, not legal or lending advice. Ask your lender and your attorney.'
+  subhead: General information, not legal or lending advice. Ask your lender and your attorney.
   term: Due-on-sale clause
   pos: noun · 12 U.S.C. 1701j-3
   definition: A contract provision that lets the lender, at its option, declare the secured balance immediately due and payable if the property transfers without its prior written consent.
@@ -21,3 +21,30 @@ design:
 sources:
 - https://www.govinfo.gov/content/pkg/USCODE-2024-title12/html/USCODE-2024-title12-chap13-sec1701j-3.htm
 - https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol1/pdf/CFR-2023-title12-vol1-part191.pdf
+status: {}
+media:
+  instagram: queue/2026-12-30/media/s1-instagram.jpg
+  facebook: queue/2026-12-30/media/s1-facebook.jpg
+  prestige: queue/2026-12-30/media/s1-prestige.jpg
+schedule:
+  facebook: 2026-12-30T07:05-08:00
+  instagram: 2026-12-30T07:07-08:00
+rendered:
+  instagram:
+    theme: porcelain
+    deco: arcs
+    side: left
+    center: false
+    template: explainer
+  facebook:
+    theme: carbon
+    deco: arcs
+    side: right
+    center: false
+    template: explainer
+  prestige:
+    theme: silver
+    deco: corners
+    side: right
+    center: false
+    template: explainer
