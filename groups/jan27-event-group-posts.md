@@ -15,10 +15,10 @@ Agents, quick one: does your cap ever go down? I'm walking through a declining-c
 
 Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
 
-## 2027-01-04 (3/10): Meet your host: Jay Ngo
+## 2027-01-04 (3/10): The split: 85/15, $149 tech fee, declining cap
 Picture: queue/2027-01-04/media/ev-pr.jpg
 
-Jay Ngo from Epique's Executive Advisory Board is doing a live Q&A for agents at a free lunch on Jan 27 in Redondo Beach. Bring your questions about the model: https://www.eventbrite.com/e/2005488768894?aff=fg03
+Do you know what you paid your brokerage in 2026? Free lunch on Jan 27 in Redondo Beach where we compare it side by side: 85/15 split, $149/mo tech fee, declining cap. All agents welcome: https://www.eventbrite.com/e/2005488768894?aff=fg03
 
 Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
 
@@ -29,10 +29,10 @@ Free lunch for agents on Wed, Jan 27 in Redondo Beach. We'll compare what you'd 
 
 Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
 
-## 2027-01-10 (5/10): Meet your host: Steve Cheng
+## 2027-01-10 (5/10): What you'll walk out with: a 2027 plan
 Picture: queue/2027-01-10/media/ev-pr.jpg
 
-Our State & Managing Broker, Steve Cheng, is covering how broker support works in California at a free agent lunch on Jan 27 in Redondo Beach. All welcome: https://www.eventbrite.com/e/2005488768894?aff=fg05
+Want to leave January with a real 2027 plan? Free lunch-and-learn for agents on Jan 27 in Redondo Beach: your numbers side by side, the full model, and a private 1:1 if you want one: https://www.eventbrite.com/e/2005488768894?aff=fg05
 
 Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
 

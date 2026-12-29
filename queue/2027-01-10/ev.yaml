@@ -1,7 +1,7 @@
 id: ev
 kind: post
 track: agent_attraction
-topic: 'Jan 27 event (5/10): Meet your host: Steve Cheng'
+topic: 'Jan 27 event (5/10): What you''ll walk out with: a 2027 plan'
 time: '14:05'
 approved: true
 platforms:
@@ -10,13 +10,17 @@ platforms:
 - linkedin
 aff_tag: '05'
 design:
-  headline: 'Meet your host: Steve Cheng'
+  headline: 'What you''ll walk out with: a 2027 plan'
   template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
 captions:
-  default: 'Meet your host: Steve Cheng. 🤝
+  default: 'Walk out with a 2027 plan. 📋
 
 
-    Steve is our State & Managing Broker. He''ll show how support works in California, from the person who runs it.
+    1. Your numbers side by side
+
+    2. The full model: split, cap, revenue share, stock
+
+    3. A private 1:1 after, if you want one
 
 
     Jan 27 · Redondo Beach · Free lunch: https://www.eventbrite.com/e/2005488768894?aff={aff}
@@ -26,26 +30,30 @@ captions:
 
 
     #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
-  facebook: 'Who do you call when a deal gets stuck? On Jan 27, meet him.
+  facebook: 'Four hours. One free lunch. A real plan for 2027.
 
 
-    Steve Cheng, State & Managing Broker, covers broker support in California at our free lunch-and-learn in Redondo Beach.
+    On Jan 27 you''ll see your numbers side by side, the full Epique model, and you can grab a private 1:1 after.
 
 
-    https://www.eventbrite.com/e/2005488768894?aff={aff}
+    Hilton Garden Inn, Redondo Beach: https://www.eventbrite.com/e/2005488768894?aff={aff}
 
 
     Preview the model: joinmemo.netlify.app
 
 
     #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
-  linkedin: 'Support is only as good as the broker behind it.
+  linkedin: 'What agents leave our January 27 event with:
 
 
-    Steve Cheng, Epique''s State & Managing Broker, joins our January 27 lunch-and-learn to cover compliance, transaction review and how agents get help when a deal gets stuck.
+    1. Their numbers, side by side with what they keep today
+
+    2. The full model: split, declining cap, revenue share and stock
+
+    3. A private 1:1 if they want one
 
 
-    What matters most to you in broker support?
+    Free lunch-and-learn in Redondo Beach. What''s your biggest goal for 2027?
 
 
     #RealEstate #RealEstateAgents #Brokerage #EpiqueRealty #LosAngeles'
