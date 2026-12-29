@@ -8,7 +8,7 @@ Hi everyone. Hosting a free lunch-and-learn for agents on Wed, Jan 27 (11 AM to 
 
 See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_group&utm_medium=social&utm_campaign=jan27-event&utm_content=fg01
 
-#RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
+#realestateagent #realtorlife #realtorsofinstagram #realestateagents #losangelesrealtor
 
 Memorial Dinh | CA DRE #02066757. Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
@@ -19,7 +19,7 @@ Agents, quick one: does your cap ever go down? I'm walking through a declining-c
 
 See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_group&utm_medium=social&utm_campaign=jan27-event&utm_content=fg02
 
-#RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
+#realtor #realestatecoach #realtorlife #realestatebusiness #socalrealtor
 
 Memorial Dinh | CA DRE #02066757. Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
@@ -30,7 +30,7 @@ Do you know what you paid your brokerage in 2026? Free lunch on Jan 27 in Redond
 
 See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_group&utm_medium=social&utm_campaign=jan27-event&utm_content=fg03
 
-#RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
+#realestateagent #realtorsofinstagram #brokerlife #realestatemarketing #losangelesrealtor
 
 Memorial Dinh | CA DRE #02066757. Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
@@ -41,7 +41,7 @@ Free lunch for agents on Wed, Jan 27 in Redondo Beach. We'll compare what you'd 
 
 See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_group&utm_medium=social&utm_campaign=jan27-event&utm_content=fg04
 
-#RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
+#realtorlife #realestateagents #realestatecoach #agentlife #southbayrealtor
 
 Memorial Dinh | CA DRE #02066757. Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
@@ -52,7 +52,7 @@ Want to leave January with a real 2027 plan? Free lunch-and-learn for agents on 
 
 See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_group&utm_medium=social&utm_campaign=jan27-event&utm_content=fg05
 
-#RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
+#realtor #realestatebusiness #realtorsofinstagram #realestatelife #losangelesrealtor
 
 Memorial Dinh | CA DRE #02066757. Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
@@ -63,7 +63,7 @@ Agents who were told "don't expect a deal for six months": this one's for you. F
 
 See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_group&utm_medium=social&utm_campaign=jan27-event&utm_content=fg06
 
-#RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
+#realestateagent #realtorlife #realtorsofinstagram #realestateagents #losangelesrealtor
 
 Memorial Dinh | CA DRE #02066757. Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
@@ -74,7 +74,7 @@ Whether you're newer, a top producer, a team leader or a broker, there's somethi
 
 See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_group&utm_medium=social&utm_campaign=jan27-event&utm_content=fg07
 
-#RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
+#realtor #realestatecoach #realtorlife #realestatebusiness #socalrealtor
 
 Memorial Dinh | CA DRE #02066757. Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
@@ -85,7 +85,7 @@ Bring a colleague to our free agent lunch on Jan 27 in Redondo Beach. There's a 
 
 See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_group&utm_medium=social&utm_campaign=jan27-event&utm_content=fg08
 
-#RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
+#realestateagent #realtorsofinstagram #brokerlife #realestatemarketing #losangelesrealtor
 
 Memorial Dinh | CA DRE #02066757. Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
@@ -96,7 +96,7 @@ Picture: queue/2027-01-22/media/ev-pr.jpg
 
 See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_group&utm_medium=social&utm_campaign=jan27-event&utm_content=fg09
 
-#RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
+#realtorlife #realestateagents #realestatecoach #agentlife #southbayrealtor
 
 Memorial Dinh | CA DRE #02066757. Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
@@ -107,6 +107,6 @@ Final call: free agent lunch-and-learn this Wednesday, Jan 27, 11 to 3 at the Hi
 
 See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_group&utm_medium=social&utm_campaign=jan27-event&utm_content=fg10
 
-#RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
+#realtor #realestatebusiness #realtorsofinstagram #realestatelife #losangelesrealtor
 
 Memorial Dinh | CA DRE #02066757. Revenue share and stock awards not guaranteed. Benefits vary by area and may change.

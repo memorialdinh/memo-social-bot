@@ -92,9 +92,14 @@ def post_one(item: Item, plat: str, clients: dict) -> tuple[str, str]:
             return "waiting", "instagram keys not set"
         if item.kind == "story":
             return "posted", m.ig_image(public_url(rel), "", story=True)
-        if media.suffix == ".mp4":
-            return "posted", m.ig_reel(media, cap)
-        return "posted", m.ig_image(public_url(rel), cap)
+        # Dec 28 2026 (Memo: add collaborators): a post can invite its own Instagram collaborators.
+        m.item_collabs = list(item.d.get("ig_collaborators") or [])
+        try:
+            if media.suffix == ".mp4":
+                return "posted", m.ig_reel(media, cap)
+            return "posted", m.ig_image(public_url(rel), cap)
+        finally:
+            m.item_collabs = []
 
     if plat == "facebook":
         if not m.ready_fb():

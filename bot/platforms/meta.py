@@ -23,6 +23,7 @@ class Meta:
         self.page_id = env(f"{prefix}_PAGE_ID")
         self.ig_id = env(f"{prefix}_IG_ID")
         self.collab = collab
+        self.item_collabs: list[str] = []   # per-post invites (item ig_collaborators), Dec 28 2026
         self.lookup_error = None
 
     def find_ids(self) -> "Meta":
@@ -121,11 +122,13 @@ class Meta:
     def _ig_create(self, data: dict) -> dict:
         """Make a post container, inviting the collab account when one is set. If Instagram
         refuses the invite, the post still goes out without it."""
-        if self.collab:
+        names = ([self.collab] if self.collab else []) + [n.lstrip("@") for n in self.item_collabs if n]
+        names = list(dict.fromkeys(names))[:3]   # Instagram allows up to 3 collaborators
+        if names:
             try:
-                return self.post(f"{self.ig_id}/media", data={**data, "collaborators": json.dumps([self.collab])})
+                return self.post(f"{self.ig_id}/media", data={**data, "collaborators": json.dumps(names)})
             except ApiError as e:
-                print(f"  collab invite to @{self.collab} refused, posting without it: {str(e)[:200]}")
+                print(f"  collab invite to {names} refused, posting without it: {str(e)[:200]}")
         return self.post(f"{self.ig_id}/media", data=data)
 
     def ig_image(self, image_url: str, caption: str, story: bool = False) -> str:
