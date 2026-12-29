@@ -47,7 +47,7 @@ CSS = f"""@font-face{{font-family:SG;src:url({A}fonts/SpaceGrotesk.ttf);font-wei
 h1{{font:700 130px/.96 SG;letter-spacing:-.045em;text-wrap:balance;overflow-wrap:break-word}}h1 b{{color:#e2c286;font-weight:700}}
 p{{font:500 38px/1.34 IN}}.src{{font:600 25px/1.35 IN;color:#d9bd8b}}
 .btn{{background:#e2c286;color:#101010;font:700 48px SG;padding:32px 38px;display:flex;justify-content:space-between;border-radius:8px;white-space:nowrap}}
-.lt{{background:#f3eee5;color:#101010}}.lt .ft{{color:#4d4a45}}.lt .ft small{{color:#6b675f}}.lt .n,.lt .src{{color:#7a5f31}}.lt h1 b{{color:#94703a}}
+.lt{{background:#f3eee5;color:#101010}}.lt .ft{{color:#4d4a45}}.lt .ft small{{color:#6b675f}}.lt .n,.lt .src{{color:#7a5f31}}.lt .ft .sub{{color:#101010}}.lt h1 b{{color:#94703a}}
 .gold{{background:#d3b27a;color:#101010}}.gold .ft,.gold .n,.gold .ft small,.gold .ft .sub{{color:#26211a}}.gold h1 b{{color:#fff}}
 .box{{position:absolute;left:64px;right:64px;top:190px;bottom:150px;display:flex;flex-direction:column;gap:34px}}
 .box h1{{font-size:108px}}.row{{border-top:2px solid #55504a;padding:26px 0;display:flex;justify-content:space-between;align-items:center;gap:30px}}
@@ -226,8 +226,9 @@ def inside(s, n, total, cls, me=False, fine="", pic="", credit="") -> str:
     return _page(pic + glow + (ME if me else "") + f'<div class="box"{pad}{" data-max=1.12" if me else ""}>{b}</div>', cls, n, total, " ".join(x for x in (fine, credit) if x))
 
 
-def pages(slides, me=False, seed=0, agent=False) -> list[str]:
-    fine, total = (AGENT_FINE if agent else FINE), len(slides)
+def pages(slides, me=False, seed=0, agent=False, fine=None) -> list[str]:
+    # an item can set its own last-slide disclaimer with `fine:` (e.g. a lending topic needs "Not a commitment to lend.")
+    fine, total = (fine or (AGENT_FINE if agent else FINE)), len(slides)
     if total == 1:
         return [cover(slides, 1, me, seed, fine)]
     out = [cover(slides, total, me, seed)]
@@ -281,7 +282,7 @@ def _seed(item) -> int:
 def draw(item, suffix: str, me: bool) -> list[str]:
     slides = item.d["prestige_slides"]
     rels = [f"queue/{item.day}/media/{item.id}-{suffix}-{n}.jpg" for n in range(1, len(slides) + 1)]
-    shoot(pages(slides, me, _seed(item), item.track == "agent_attraction"), [ROOT / r for r in rels])
+    shoot(pages(slides, me, _seed(item), item.track == "agent_attraction", item.d.get("fine")), [ROOT / r for r in rels])
     return rels
 
 
