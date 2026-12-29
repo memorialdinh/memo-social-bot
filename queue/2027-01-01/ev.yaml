@@ -61,3 +61,22 @@ schedule:
   facebook: 2027-01-01T14:05-08:00
   instagram: 2027-01-01T14:05-08:00
   linkedin: 2027-01-01T14:05-08:00
+rendered:
+  instagram:
+    theme: ivory
+    deco: beam
+    side: right
+    center: false
+    template: tip
+  facebook:
+    theme: slate
+    deco: arcs
+    side: left
+    center: false
+    template: tip
+  linkedin:
+    theme: goldrush
+    deco: glow
+    side: right
+    center: false
+    template: tip
