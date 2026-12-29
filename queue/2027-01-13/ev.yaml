@@ -1,0 +1,58 @@
+id: ev
+kind: post
+track: agent_attraction
+topic: 'Jan 27 event (6/10): Memo story: they said six months, I did it in three'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+aff_tag: '06'
+design:
+  headline: 'Memo story: they said six months, I did it in three'
+  template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
+captions:
+  default: '"They said six months. I did it in three." 💪
+
+
+    When I started in 2019, people told me not to expect a deal for six months. I closed a few in my first three. Same lesson for 2027: show up.
+
+
+    Come see what that looks like at Epique, Jan 27: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  facebook: 'When I started, I was told no deals for six months to a year. I closed a few in three months.
+
+
+    Not because I was special. Because I kept showing up. Come chase your 2027 vision with us on Jan 27, free lunch in Redondo Beach.
+
+
+    https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  linkedin: 'I was told not to expect a closing for six months. I had a few in three.
+
+
+    The lesson I''m bringing to our January 27 event: results come from showing up, especially on the days you don''t want to. We''ll talk vision, the Epique model and what 2027 can look like.
+
+
+    What were you told when you started?
+
+
+    #RealEstate #RealEstateAgents #Brokerage #EpiqueRealty #LosAngeles'
+linkedin_comment: Save your seat (free) → https://www.eventbrite.com/e/2005488768894?aff=li06
+status: {}
+media:
+  instagram: queue/2027-01-13/media/ev-me.jpg
+  facebook: queue/2027-01-13/media/ev-me.jpg
+  linkedin: queue/2027-01-13/media/ev-me.jpg
+  prestige: queue/2027-01-13/media/ev-pr.jpg

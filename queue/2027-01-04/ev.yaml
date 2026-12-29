@@ -1,0 +1,58 @@
+id: ev
+kind: post
+track: agent_attraction
+topic: 'Jan 27 event (3/10): Meet your host: Jay Ngo'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+aff_tag: '03'
+design:
+  headline: 'Meet your host: Jay Ngo'
+  template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
+captions:
+  default: 'Meet your host: Jay Ngo. 🎤
+
+
+    Jay sits on Epique''s Executive Advisory Board and will take your questions live on Jan 27. Bring the hard ones.
+
+
+    Free lunch in Redondo Beach. Save your seat: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  facebook: 'Got questions about how Epique really works? Ask someone who helps shape it.
+
+
+    Jay Ngo, Epique Executive Advisory Board, joins us live on Jan 27 in Redondo Beach. Free, lunch included.
+
+
+    https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  linkedin: 'Straight answers from the people shaping the company.
+
+
+    Jay Ngo of Epique''s Executive Advisory Board joins our January 27 lunch-and-learn in Redondo Beach for a live Q&A on the business model.
+
+
+    What would you ask him?
+
+
+    #RealEstate #RealEstateAgents #Brokerage #EpiqueRealty #LosAngeles'
+linkedin_comment: Save your seat (free) → https://www.eventbrite.com/e/2005488768894?aff=li03
+status: {}
+media:
+  instagram: queue/2027-01-04/media/ev-me.jpg
+  facebook: queue/2027-01-04/media/ev-me.jpg
+  linkedin: queue/2027-01-04/media/ev-me.jpg
+  prestige: queue/2027-01-04/media/ev-pr.jpg

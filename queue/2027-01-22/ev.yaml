@@ -1,0 +1,58 @@
+id: ev
+kind: post
+track: agent_attraction
+topic: 'Jan 27 event (9/10): Countdown: 5 days'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+aff_tag: 09
+design:
+  headline: 'Countdown: 5 days'
+  template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
+captions:
+  default: '5 days. ⏳
+
+
+    Free lunch. Real numbers. Three Epique leaders. Wed, Jan 27 in Redondo Beach.
+
+
+    Grab your seat before they''re gone: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  facebook: 'Five days until our agent lunch-and-learn. 🗓️
+
+
+    Wed, Jan 27 · 11 AM to 3 PM · Hilton Garden Inn, Redondo Beach. Free.
+
+
+    Still time to grab a seat: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  linkedin: 'Five days out.
+
+
+    If 2027 is the year you look hard at your brokerage model, join us January 27 in Redondo Beach. Free lunch, real numbers, and time with Epique leadership.
+
+
+    See you there?
+
+
+    #RealEstate #RealEstateAgents #Brokerage #EpiqueRealty #LosAngeles'
+linkedin_comment: Save your seat (free) → https://www.eventbrite.com/e/2005488768894?aff=li09
+status: {}
+media:
+  instagram: queue/2027-01-22/media/ev-me.jpg
+  facebook: queue/2027-01-22/media/ev-me.jpg
+  linkedin: queue/2027-01-22/media/ev-me.jpg
+  prestige: queue/2027-01-22/media/ev-pr.jpg

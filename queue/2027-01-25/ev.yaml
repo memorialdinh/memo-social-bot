@@ -1,0 +1,58 @@
+id: ev
+kind: post
+track: agent_attraction
+topic: 'Jan 27 event (10/10): Final call: this Wednesday'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+aff_tag: '10'
+design:
+  headline: 'Final call: this Wednesday'
+  template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
+captions:
+  default: 'This Wednesday. 🔔
+
+
+    Final call for our free agent lunch-and-learn. Jan 27, 11 AM to 3 PM, Hilton Garden Inn, Redondo Beach.
+
+
+    Last seats: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  facebook: 'Final call: our agent lunch-and-learn is this Wednesday.
+
+
+    Free, lunch included, with Jay Ngo and Steve Cheng. Hilton Garden Inn, Redondo Beach, 11 to 3.
+
+
+    Register: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  linkedin: 'This Wednesday.
+
+
+    Our January 27 lunch-and-learn for agents, brokers and team leaders is two days away. Last call to join us in Redondo Beach.
+
+
+    See you Wednesday.
+
+
+    #RealEstate #RealEstateAgents #Brokerage #EpiqueRealty #LosAngeles'
+linkedin_comment: Save your seat (free) → https://www.eventbrite.com/e/2005488768894?aff=li10
+status: {}
+media:
+  instagram: queue/2027-01-25/media/ev-me.jpg
+  facebook: queue/2027-01-25/media/ev-me.jpg
+  linkedin: queue/2027-01-25/media/ev-me.jpg
+  prestige: queue/2027-01-25/media/ev-pr.jpg

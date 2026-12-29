@@ -1,0 +1,58 @@
+id: ev
+kind: post
+track: agent_attraction
+topic: 'Jan 27 event (4/10): Lunch is on us'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+aff_tag: '04'
+design:
+  headline: Lunch is on us
+  template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
+captions:
+  default: 'Lunch is on us. You bring your numbers. 🍽️
+
+
+    A side-by-side of what you''d keep in 2027, the full Epique model, and Q&A with three Epique leaders.
+
+
+    Wed, Jan 27 · Redondo Beach · Free: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  facebook: 'Free lunch for agents on Jan 27. Seriously.
+
+
+    We''ll show what you''d keep in 2027, walk through the split, declining cap and revenue share, and answer questions.
+
+
+    Hilton Garden Inn, Redondo Beach, 11 to 3. Register: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  linkedin: 'Lunch is on us on January 27.
+
+
+    What agents leave with: a side-by-side of what they''d keep in 2027, a clear look at Epique''s split, declining cap and revenue share, and time with three Epique leaders.
+
+
+    Free, Redondo Beach. Who are you bringing?
+
+
+    #RealEstate #RealEstateAgents #Brokerage #EpiqueRealty #LosAngeles'
+linkedin_comment: Save your seat (free) → https://www.eventbrite.com/e/2005488768894?aff=li04
+status: {}
+media:
+  instagram: queue/2027-01-07/media/ev-me.jpg
+  facebook: queue/2027-01-07/media/ev-me.jpg
+  linkedin: queue/2027-01-07/media/ev-me.jpg
+  prestige: queue/2027-01-07/media/ev-pr.jpg

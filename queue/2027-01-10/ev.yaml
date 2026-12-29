@@ -1,0 +1,58 @@
+id: ev
+kind: post
+track: agent_attraction
+topic: 'Jan 27 event (5/10): Meet your host: Steve Cheng'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+aff_tag: '05'
+design:
+  headline: 'Meet your host: Steve Cheng'
+  template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
+captions:
+  default: 'Meet your host: Steve Cheng. 🤝
+
+
+    Steve is our State & Managing Broker. He''ll show how support works in California, from the person who runs it.
+
+
+    Jan 27 · Redondo Beach · Free lunch: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  facebook: 'Who do you call when a deal gets stuck? On Jan 27, meet him.
+
+
+    Steve Cheng, State & Managing Broker, covers broker support in California at our free lunch-and-learn in Redondo Beach.
+
+
+    https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  linkedin: 'Support is only as good as the broker behind it.
+
+
+    Steve Cheng, Epique''s State & Managing Broker, joins our January 27 lunch-and-learn to cover compliance, transaction review and how agents get help when a deal gets stuck.
+
+
+    What matters most to you in broker support?
+
+
+    #RealEstate #RealEstateAgents #Brokerage #EpiqueRealty #LosAngeles'
+linkedin_comment: Save your seat (free) → https://www.eventbrite.com/e/2005488768894?aff=li05
+status: {}
+media:
+  instagram: queue/2027-01-10/media/ev-me.jpg
+  facebook: queue/2027-01-10/media/ev-me.jpg
+  linkedin: queue/2027-01-10/media/ev-me.jpg
+  prestige: queue/2027-01-10/media/ev-pr.jpg

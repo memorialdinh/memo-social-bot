@@ -1,0 +1,58 @@
+id: ev
+kind: post
+track: agent_attraction
+topic: 'Jan 27 event (2/10): Declining cap, $15K down to $10K'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+aff_tag: '02'
+design:
+  headline: Declining cap, $15K down to $10K
+  template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
+captions:
+  default: 'Most caps stay the same forever. This one goes down. ⬇️
+
+
+    Epique''s cap starts at $15K and steps down every year you stay, to $10K. We''ll run the full math live on Jan 27.
+
+
+    Free lunch, Redondo Beach. Seat here: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  facebook: 'Quick question for agents: does your cap ever go down?
+
+
+    At Epique it starts at $15K and drops $1K a year to $10K. Come see the numbers side by side on Jan 27. Lunch is on us.
+
+
+    https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  linkedin: 'A brokerage cap that rewards you for staying.
+
+
+    Epique''s cap starts at $15K and steps down each anniversary to a $10K floor, per its current plan. On January 27 we''ll walk through what that means at real volume levels.
+
+
+    What''s your cap today?
+
+
+    #RealEstate #RealEstateAgents #Brokerage #EpiqueRealty #LosAngeles'
+linkedin_comment: Save your seat (free) → https://www.eventbrite.com/e/2005488768894?aff=li02
+status: {}
+media:
+  instagram: queue/2027-01-01/media/ev-me.jpg
+  facebook: queue/2027-01-01/media/ev-me.jpg
+  linkedin: queue/2027-01-01/media/ev-me.jpg
+  prestige: queue/2027-01-01/media/ev-pr.jpg

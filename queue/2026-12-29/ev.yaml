@@ -1,0 +1,67 @@
+id: ev
+kind: post
+track: agent_attraction
+topic: 'Jan 27 event (1/10): Grow your business in 2027 (event announcement)'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+aff_tag: '01'
+design:
+  headline: Grow your business in 2027 (event announcement)
+  template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
+captions:
+  default: 'Grow your business in 2027. 📈
+
+
+    Free lunch-and-learn for agents, brokers and team leaders. Wed, Jan 27, 11 AM to 3 PM at the Hilton Garden Inn, Redondo Beach.
+
+
+    Hosted by me, Jay Ngo (Epique Executive Advisory Board) and Steve Cheng (State & Managing Broker).
+
+
+    Save your seat (free): https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  facebook: 'Agents: planning 2027? Come plan it with us over lunch.
+
+
+    Wed, Jan 27 · 11 AM to 3 PM · Hilton Garden Inn, Redondo Beach. Free.
+
+
+    We''ll walk through the Epique model, how teams are set up, and what you''d actually keep.
+
+
+    Register: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  linkedin: '2027 planning starts with your numbers.
+
+
+    On January 27 I''m hosting a free lunch-and-learn in Redondo Beach for agents, brokers and team leaders, with Jay Ngo of Epique''s Executive Advisory Board and Steve Cheng, our State & Managing Broker.
+
+
+    We''ll cover the Epique business model, team structures and the tools to grow in 2027.
+
+
+    Who should I save a seat for?
+
+
+    #RealEstate #RealEstateAgents #Brokerage #EpiqueRealty #LosAngeles'
+linkedin_comment: Save your seat (free) → https://www.eventbrite.com/e/2005488768894?aff=li01
+status: {}
+media:
+  instagram: queue/2026-12-29/media/ev-me.jpg
+  facebook: queue/2026-12-29/media/ev-me.jpg
+  linkedin: queue/2026-12-29/media/ev-me.jpg
+  prestige: queue/2026-12-29/media/ev-pr.jpg

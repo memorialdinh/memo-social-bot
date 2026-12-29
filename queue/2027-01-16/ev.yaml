@@ -1,0 +1,58 @@
+id: ev
+kind: post
+track: agent_attraction
+topic: 'Jan 27 event (7/10): Who it''s for: agents, top producers, team leaders, brokers'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+aff_tag: '07'
+design:
+  headline: 'Who it''s for: agents, top producers, team leaders, brokers'
+  template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
+captions:
+  default: 'Who''s it for? You. 👇
+
+
+    Agents: see what you''d keep. Top producers: cap and revenue share math. Team leaders: how teams are set up. Brokers: a private 1:1.
+
+
+    Jan 27 · Redondo Beach · Free: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  facebook: 'New agent, top producer, team leader or broker? There''s a seat for you on Jan 27.
+
+
+    We''ll cover the numbers, team setups and the Epique model, plus private 1:1s after. Free, lunch included.
+
+
+    https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  linkedin: 'One event, four kinds of agents.
+
+
+    Agents: what you''d keep. Top producers: cap and revenue share math at real volume. Team leaders: how teams are structured. Brokers: a private, confidential 1:1.
+
+
+    January 27, Redondo Beach. Which one are you?
+
+
+    #RealEstate #RealEstateAgents #Brokerage #EpiqueRealty #LosAngeles'
+linkedin_comment: Save your seat (free) → https://www.eventbrite.com/e/2005488768894?aff=li07
+status: {}
+media:
+  instagram: queue/2027-01-16/media/ev-me.jpg
+  facebook: queue/2027-01-16/media/ev-me.jpg
+  linkedin: queue/2027-01-16/media/ev-me.jpg
+  prestige: queue/2027-01-16/media/ev-pr.jpg

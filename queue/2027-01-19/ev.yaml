@@ -1,0 +1,58 @@
+id: ev
+kind: post
+track: agent_attraction
+topic: 'Jan 27 event (8/10): Bring a colleague (free guest ticket)'
+time: '14:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+aff_tag: 08
+design:
+  headline: Bring a colleague (free guest ticket)
+  template_note: Jan 27 event series, drawn Dec 28 2026 in the website look (v3/events.py). Memo asked for it every 3 days, always a different design. Do not re-render.
+captions:
+  default: 'Bring a colleague. 👯
+
+
+    There''s a free guest ticket on the same page. Two seats, one RSVP. Planning 2027 is better with your work bestie.
+
+
+    Jan 27 · Redondo Beach: https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  facebook: 'Tag the agent you''d bring to lunch. 👇
+
+
+    Free guest ticket on the registration page. Jan 27, 11 to 3, Hilton Garden Inn Redondo Beach.
+
+
+    https://www.eventbrite.com/e/2005488768894?aff={aff}
+
+
+    Preview the model: joinmemo.netlify.app
+
+
+    #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer #RedondoBeach'
+  linkedin: 'The best business conversations happen in pairs.
+
+
+    Our January 27 lunch-and-learn has a free guest ticket, so bring the colleague you''d want to plan 2027 with.
+
+
+    Who comes to mind?
+
+
+    #RealEstate #RealEstateAgents #Brokerage #EpiqueRealty #LosAngeles'
+linkedin_comment: Save your seat (free) → https://www.eventbrite.com/e/2005488768894?aff=li08
+status: {}
+media:
+  instagram: queue/2027-01-19/media/ev-me.jpg
+  facebook: queue/2027-01-19/media/ev-me.jpg
+  linkedin: queue/2027-01-19/media/ev-me.jpg
+  prestige: queue/2027-01-19/media/ev-pr.jpg

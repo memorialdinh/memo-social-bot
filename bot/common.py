@@ -142,6 +142,11 @@ class Item:
     def caption(self, platform: str) -> str:
         caps = self.d.get("captions") or {}
         text = (caps.get(platform) or caps.get("default") or "").strip()
+        if "{aff}" in text:
+            # Dec 28 2026 (Memo: "make sure it's traceable and trackable"): one Eventbrite tracking
+            # code per post and page, e.g. ig03 / pf03, so the event report shows which post sold the seat.
+            code = getattr(self, "link_codes", {}).get(platform) or self.SHORT.get(platform, "x")
+            text = text.replace("{aff}", f"{code}{self.d.get('aff_tag', '')}")
         if text:
             text = self._with_site(text, platform)
             text = cap_hashtags(text, HASHTAG_CAP.get(platform))
