@@ -152,6 +152,10 @@ class Item:
             text = cap_hashtags(text, HASHTAG_CAP.get(platform))
         footer_key = "agent_compliance_footer" if self.track == "agent_attraction" else "compliance_footer"
         footer = CFG["brand"][footer_key]
+        # Dec 28 2026 (Memo, Jan 27 event series: remove the footer, "everything but the disclaimer"):
+        # an item can carry its own shorter footer. It must still hold the disclaimer.
+        if self.d.get("caption_footer"):
+            footer = str(self.d["caption_footer"]).strip()
         # Memo, Nov 27 2026: "always add disclaimer to protect me" - every caption gets the
         # full footer, even if the writer already mentioned the DRE number.
         if text and footer not in text:

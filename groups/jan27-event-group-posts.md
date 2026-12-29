@@ -10,7 +10,7 @@ See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_g
 
 #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
 
-Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
+Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
 ## 2027-01-01 (2/10): Declining cap, $15K down to $10K
 Picture: queue/2027-01-01/media/ev-pr.jpg
@@ -21,7 +21,7 @@ See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_g
 
 #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
 
-Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
+Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
 ## 2027-01-04 (3/10): The split: 85/15, $149 tech fee, declining cap
 Picture: queue/2027-01-04/media/ev-pr.jpg
@@ -32,7 +32,7 @@ See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_g
 
 #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
 
-Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
+Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
 ## 2027-01-07 (4/10): Lunch is on us
 Picture: queue/2027-01-07/media/ev-pr.jpg
@@ -43,7 +43,7 @@ See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_g
 
 #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
 
-Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
+Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
 ## 2027-01-10 (5/10): What you'll walk out with: a 2027 plan
 Picture: queue/2027-01-10/media/ev-pr.jpg
@@ -54,7 +54,7 @@ See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_g
 
 #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
 
-Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
+Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
 ## 2027-01-13 (6/10): Memo story: they said six months, I did it in three
 Picture: queue/2027-01-13/media/ev-pr.jpg
@@ -65,7 +65,7 @@ See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_g
 
 #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
 
-Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
+Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
 ## 2027-01-16 (7/10): Who it's for: agents, top producers, team leaders, brokers
 Picture: queue/2027-01-16/media/ev-pr.jpg
@@ -76,7 +76,7 @@ See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_g
 
 #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
 
-Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
+Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
 ## 2027-01-19 (8/10): Bring a colleague (free guest ticket)
 Picture: queue/2027-01-19/media/ev-pr.jpg
@@ -87,7 +87,7 @@ See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_g
 
 #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
 
-Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
+Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
 ## 2027-01-22 (9/10): Countdown: 5 days
 Picture: queue/2027-01-22/media/ev-pr.jpg
@@ -98,7 +98,7 @@ See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_g
 
 #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
 
-Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
+Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
 
 ## 2027-01-25 (10/10): Final call: this Wednesday
 Picture: queue/2027-01-25/media/ev-pr.jpg
@@ -109,4 +109,4 @@ See the numbers first: https://joinmemo.netlify.app/numbers.html?utm_source=fb_g
 
 #RealEstateAgents #Realtor #EpiqueRealty #SouthBayRealEstate #LosAngelesRealEstate #RealEstateCareer
 
-Memorial Dinh | CA DRE #02066757 | The Prestige Luxury Group | Epique Realty. Revenue share and stock awards not guaranteed.
+Revenue share and stock awards not guaranteed. Benefits vary by area and may change.
