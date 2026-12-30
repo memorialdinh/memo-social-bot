@@ -21,7 +21,23 @@ design:
 sources:
 - https://www.govinfo.gov/content/pkg/USCODE-2024-title12/html/USCODE-2024-title12-chap13-sec1701j-3.htm
 - https://www.govinfo.gov/content/pkg/CFR-2023-title12-vol1/pdf/CFR-2023-title12-vol1-part191.pdf
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18227212279354192'
+    at: '2026-12-30T07:16:31-08:00'
+  facebook:
+    state: posted
+    id: '2257505471777448'
+    at: '2026-12-30T07:16:36-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18121964489604605'
+    at: '2026-12-30T07:17:05-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1988027488841258'
+    at: '2026-12-30T07:17:11-08:00'
 media:
   instagram: queue/2026-12-30/media/s1-instagram.jpg
   facebook: queue/2026-12-30/media/s1-facebook.jpg
