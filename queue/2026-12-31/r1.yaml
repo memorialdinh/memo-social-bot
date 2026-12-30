@@ -1,0 +1,110 @@
+id: r1
+kind: reel
+track: buyer_education
+topic: 'Process reel on how taking over a seller''s existing loan actually runs, step by step: the loan type decides whether it is possible at all because government-backed loans carry their own assumption
+  rules in the loan documents, the approval comes from the party that already holds and services that loan rather than from a new lender the buyer picks, the person taking it over is still underwritten
+  (24 CFR 203.512(b) requires the mortgagee to find at least one person acquiring ownership creditworthy before approving a transfer where the mortgage requires approval), and what is left on the loan and
+  what the home sells for are two different numbers. Mentor''s planned Thu Dec 31 r1 row, the day''s process requirement from Memo''s Oct 28 ask, and the day''s client-facing row, so it carries the weekly
+  15-minute-call offer as cta_sub per brief and playbook rule 7 (Thursday). Two official sources read search-first tonight, no host typed: 24 CFR 203.512 (Free assumability; exceptions) on govinfo.gov for
+  the mortgagee approval and the creditworthiness determination, and 38 CFR 36.4309 on ecfr.gov for the required loan-document statement that a VA loan is not assumable without the approval of the Department
+  of Veterans Affairs or its authorized agent. Per the week-plan row: no rate, no payment comparison, no figure, no private lender or servicer named, no claim that any buyer or any property will qualify,
+  and nothing suggesting an assumption is cheaper than a new loan, which would be a rate claim. Checked all four ways tonight per playbook rule 1: bot.seen clean on the sentence (nearest 29 percent the
+  Nov 25 two-Loan-Estimates post, 27 percent the Dec 15 seller-concession caps post and 26 percent the Dec 22 repair-money post, all read in full and all a different mechanic); --terms zero on ''assumable|assume
+  the loan|loan assumption|assumption'' across all 612 captions; --terms ''servicer'' found only Dec 19 (the CFPB Regulation X loss-mitigation rule), read in full and a different mechanic; and the queue
+  grep on the same terms returned eleven files, all read in full, the nearest being Dec 13 s1 (a successor in interest keeping up payments after inheriting, without assuming) and Dec 30 s1 (the due-on-sale
+  clause, which teaches that a deed does not move the note). Dec 30 s1 is complementary rather than a repeat and this row deliberately stays off it: no due-on-sale wording, no entity or LLC framing, and
+  no re-teaching that the deed and the note are two documents. Read Dec 31 c1 and c2 in full before writing: c1 is the cash-offer contract assignment offer carousel and c2 is AB 1842 disaster forbearance.
+  c2 shares only the word servicer, not the mechanic, and this row names no forbearance and no disaster'
+time: auto
+approved: false
+design:
+  template: process
+  kicker: BUYER 101
+  headline: Taking over their loan? *Not a new lender.*
+  subhead: General information, not lending advice. Ask your lender.
+  steps:
+  - when: Step 1
+    title: Check the loan type
+    detail: Government-backed loans carry their own assumption rules.
+  - when: Step 2
+    title: Ask who holds it
+    detail: Approval comes from the current holder, not a new lender.
+  - when: Step 3
+    title: You still get underwritten
+    detail: One buyer must be found creditworthy. 24 CFR 203.512.
+  - when: Step 4
+    title: Mind the gap
+    detail: The balance left and the sale price are two different numbers.
+  cta: DM 'BUYER' for the questions to ask
+  cta_sub: tidycal.com/memorialdinh/15-minute-call
+captions:
+  default: 'Taking over their loan? Not a new lender.
+
+
+    If a seller''s existing loan can be taken over at all, the paperwork does not start at a bank you pick. It starts with whoever already holds and services that loan.
+
+
+    Here is the order it runs in.
+
+
+    First, the loan type. Government-backed loans carry their own assumption rules inside the loan documents. That is where the question gets answered.
+
+
+    Second, the approval. On a VA loan, the loan documents have to say it is "not assumable without the approval of the Department of Veterans Affairs or its authorized agent" (38 CFR 36.4309).
+
+
+    Third, you still get underwritten. For an FHA-insured loan, 24 CFR 203.512 says at least one person acquiring ownership has to be found creditworthy before that approval is given.
+
+
+    Fourth, the gap. What is left on the loan and what the home sells for are two different numbers, and the difference has to come from somewhere.
+
+
+    None of this says an assumption is the right move, or that any buyer or any property qualifies. It says where the questions get asked, and in what order.
+
+
+    Send this to whoever is shopping for a loan right now.
+
+
+    DM ''BUYER'' for the questions to ask.
+
+
+    Source: 24 CFR 203.512 (govinfo.gov); 38 CFR 36.4309 (eCFR), as of Dec 29, 2026
+
+
+    #LakewoodCA #LongBeachRealEstate #SouthBayHomes #FirstTimeHomeBuyer #VALoan'
+  linkedin: '"Can the buyer just take over the seller''s loan?" The answer starts with the loan documents, not with a rate sheet.
+
+
+    The order it actually runs in:
+
+
+    The loan type first. Government-backed loans carry their own assumption rules inside the loan documents. On a VA loan, 38 CFR 36.4309 requires the documents to state that the loan is not assumable without
+    the approval of the Department of Veterans Affairs or its authorized agent.
+
+
+    Then the approval, which comes from the party already holding and servicing the loan rather than from a new lender the buyer chooses.
+
+
+    Then underwriting, which does not go away. For an FHA-insured loan, 24 CFR 203.512 requires that at least one person acquiring ownership be found creditworthy before a transfer is approved.
+
+
+    Then the gap between the remaining balance and the sale price, which has to be covered from somewhere.
+
+
+    Takeaway: this is a document question before it is a math question, and the document is the one place worth reading first. General information, not lending advice.
+
+
+    Agents: how early in a buyer consult does this question come up for you?
+
+
+    Source: 24 CFR 203.512 (govinfo.gov); 38 CFR 36.4309 (eCFR), as of Dec 29, 2026
+
+
+    #RealEstate #Mortgage #HomeBuying'
+  tiktok: 'taking over the seller''s loan? you apply to whoever already services it, not a new lender. #firsttimehomebuyer #realestatetips #homebuying #valoan #fhaloan'
+sources:
+- https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol2/pdf/CFR-2024-title24-vol2-sec203-512.pdf
+- https://www.ecfr.gov/current/title-38/chapter-I/part-36/subpart-B/section-36.4309
+status: {}
+media: {}
+schedule: {}
