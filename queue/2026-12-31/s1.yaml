@@ -1,17 +1,9 @@
 id: s1
 kind: story
 track: community
-topic: 'Explainer story on what a certificate of trust is: the short document a trustee signs and hands over in place of the entire trust, which shows that the trust exists and who has authority to act
-  for it while keeping the trust''s own terms, its assets and its beneficiaries private. Mentor''s planned Thu Dec 31 s1 row and the week''s inheritor and trustee row, which the plan says must not be cut.
-  Gentle and procedural per playbook section 3, not a pitch. A no-fetch row by design: it states no figure, no fee, no form number, no timeline, no code section and no claim about what any escrow, title
-  or lending company will accept, so it carries no fact that needs a source, and r1 is the day''s one source-dependent item per playbook rule 9. California Probate Code 18100.5 was searched for search-first
-  tonight and leginfo.legislature.ca.gov again did not surface, the fifth consecutive night, so no statute is cited and the row ran as the plan designed it. Checked all four ways tonight per playbook rule
-  1: bot.seen returned ALREADY COVERED at 50 percent on three captions, all read in full and all dismissed as word matches on trust and trusting (Nov 26 was the Thanksgiving gratitude post, Nov 10 r1 and
-  Oct 23 were inherited-house call-order checklists, neither teaching any document); --terms on ''certificat.* of trust|certification of trust|trustee'' found only Nov 25 (the reconveyance post, where trustee
-  is the deed-of-trust trustee who clears the lien, a different meaning entirely) and zero on ''escrow.*trustee|authority to sign''; and the queue grep returned eight files, all read in full. The two nearest
-  are Nov 13 p1 (what a successor trustee or executor can sign before a court signs off) and Dec 20 s1 (what a successor trustee is, the role and its duties). Neither teaches this document: Dec 20 defined
-  the person, this row defines the paper. Per the week-plan steer it stays off probate, off courts, and says nothing about vesting, joint tenancy or survivorship, and it does not touch Dec 27 s1 (the revocable
-  transfer on death deed). Read Dec 31 c1 and c2 in full first: neither touches trusts, trustees or estates'
+topic: 'Explainer story on what a certificate of trust is: the short document a trustee signs and hands over in place of the entire trust, which shows that the trust exists and who has authority to act for it while keeping the trust''s own terms, its assets and its beneficiaries private. Mentor''s planned Thu Dec 31 s1 row and the week''s inheritor and trustee row, which the plan says must not be cut. Gentle and procedural per playbook section 3, not a pitch. A no-fetch row by design: it states no figure, no fee, no form number, no timeline, no code section and no claim about what any escrow, title or lending company will accept, so it carries no fact that needs a source, and r1 is the day''s one source-dependent item per playbook rule 9. California Probate Code 18100.5 was searched for search-first tonight and leginfo.legislature.ca.gov again did not surface, the fifth consecutive night, so no statute is cited and the row ran as the plan designed it. Checked all four ways tonight per playbook
+  rule 1: bot.seen returned ALREADY COVERED at 50 percent on three captions, all read in full and all dismissed as word matches on trust and trusting (Nov 26 was the Thanksgiving gratitude post, Nov 10 r1 and Oct 23 were inherited-house call-order checklists, neither teaching any document); --terms on ''certificat.* of trust|certification of trust|trustee'' found only Nov 25 (the reconveyance post, where trustee is the deed-of-trust trustee who clears the lien, a different meaning entirely) and zero on ''escrow.*trustee|authority to sign''; and the queue grep returned eight files, all read in full. The two nearest are Nov 13 p1 (what a successor trustee or executor can sign before a court signs off) and Dec 20 s1 (what a successor trustee is, the role and its duties). Neither teaches this document: Dec 20 defined the person, this row defines the paper. Per the week-plan steer it stays off probate, off courts, and says nothing about vesting, joint tenancy or survivorship, and it does not
+  touch Dec 27 s1 (the revocable transfer on death deed). Read Dec 31 c1 and c2 in full first: neither touches trusts, trustees or estates'
 time: auto
 approved: true
 design:
@@ -26,3 +18,30 @@ design:
   example: The trust's own terms, its assets and its beneficiaries stay out of it.
   cta: DM 'SELLER' with your questions
 sources: []
+status: {}
+media:
+  instagram: queue/2026-12-31/media/s1-instagram.jpg
+  facebook: queue/2026-12-31/media/s1-facebook.jpg
+  prestige: queue/2026-12-31/media/s1-prestige.jpg
+schedule:
+  facebook: 2026-12-31T07:03-08:00
+  instagram: 2026-12-31T07:10-08:00
+rendered:
+  instagram:
+    theme: ivory
+    deco: corners
+    side: right
+    center: false
+    template: explainer
+  facebook:
+    theme: graphite
+    deco: frame
+    side: left
+    center: false
+    template: explainer
+  prestige:
+    theme: porcelain
+    deco: monogram
+    side: right
+    center: false
+    template: explainer
