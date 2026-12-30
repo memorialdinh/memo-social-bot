@@ -126,7 +126,10 @@ prestige_slides:
     - Your attorney or CPA.
   button: theprestige.luxe/laws
   note: Info as of Dec 2026. DM BUYER.
-schedule: {}
+schedule:
+  facebook: 2027-01-01T12:05-08:00
+  instagram: 2027-01-01T12:05-08:00
+  linkedin: 2027-01-01T12:05-08:00
 rendered:
   instagram:
     template: bold
