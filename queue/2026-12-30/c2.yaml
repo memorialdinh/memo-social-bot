@@ -45,7 +45,27 @@ captions:
 
 
     #RealEstate #HomeSellers #HomeValue'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18146622070714481'
+    at: '2026-12-30T12:16:29-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1225462470481184'
+    at: '2026-12-30T12:16:36-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7544134376620748801
+    at: '2026-12-30T12:16:39-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18117701507627925'
+    at: '2026-12-30T12:17:34-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1614375995082645_122109248937586667'
+    at: '2026-12-30T12:17:41-08:00'
 media:
   instagram:
   - queue/2026-12-30/media/c2-me-1.jpg
