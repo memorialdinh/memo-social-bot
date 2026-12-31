@@ -124,7 +124,10 @@ prestige_slides:
     - Your attorney, about your situation.
   button: theprestige.luxe/laws
   note: Info as of Dec 2026. Comment VALUE.
-schedule: {}
+schedule:
+  facebook: 2027-01-02T12:05-08:00
+  instagram: 2027-01-02T12:05-08:00
+  linkedin: 2027-01-02T12:05-08:00
 rendered:
   instagram:
     template: bold

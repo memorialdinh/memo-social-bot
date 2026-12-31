@@ -112,7 +112,10 @@ prestige_slides:
   motif: palm
   button: theprestige.luxe
   note: Send this to a friend house hunting near Long Beach. DM BUYER.
-schedule: {}
+schedule:
+  facebook: 2027-01-02T07:05-08:00
+  instagram: 2027-01-02T07:05-08:00
+  linkedin: 2027-01-02T07:05-08:00
 rendered:
   instagram:
     template: bold
