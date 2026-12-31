@@ -1,0 +1,138 @@
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva-slot carousel drawn in the bold look (kind A state law): AB 2050 (Caloza), Ch. 796, Common Interest Developments: Reserve Accounts, effective Jan 1 2027 (repeals and re-adds Civ. Code 5550, adds 5552): starting in 2032 HOA reserve studies must include the minimum reserve contribution level to keep the projected reserve balance above zero over 30 years and the HOA must fund at least that each year; if projected below zero, transfer 15 percent of gross annual budget to reserves each year; if the budget cannot meet the minimum, a reserve funding special assessment'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: HOA reserves running low? New law sets a floor.
+  template_note: Bold look on all pages (bot.bold --slot picked c2 for 2027-01-02). Bot draws it from prestige_slides. No Canva design.
+sources:
+- https://courts.ca.gov/system/files/file/2026-summary-court-related-legislation.pdf
+- https://sjud.senate.ca.gov/media/2310
+captions:
+  default: 'HOA reserves running low? A new California law sets a floor.
+
+
+    AB 2050 (Chapter 796) takes effect Jan 1, 2027. The funding rules start in 2032.
+
+
+    From 2032, your HOA''s reserve study must show the minimum contribution needed to keep the projected reserve balance above zero over 30 years. The HOA must fund at least that much each year.
+
+
+    Also from 2032, if reserves are projected to fall below zero, the HOA must move 15% of its gross annual budget into reserves each year. If the budget can''t cover the minimum, the HOA must levy a special assessment.
+
+
+    Own a condo or townhome, or buying one? Ask for the latest reserve study and ask the board how it plans for 2032. Talk to your attorney about your own situation.
+
+
+    Send this to the friend who just bought a condo.
+
+
+    Source: California Judicial Council, 2026 Summary of Court-Related Legislation (AB 2050)
+
+
+    Want to know what your condo is worth today? Comment VALUE.
+
+
+    #LongBeachRealEstate #OCRealEstate #CondoLife #HOA #CaliforniaNewLaw'
+  linkedin: 'California just put a floor under HOA reserve funding.
+
+
+    AB 2050 (Caloza), Chapter 796, takes effect January 1, 2027, with the funding requirements starting in 2032. From then, an association''s reserve study must include the minimum reserve contribution level needed to keep the projected reserve balance above zero over 30 years, and the association must fund at least that level each year. If the balance is projected to fall below zero, the association must transfer 15 percent of its gross annual budget to reserves each year. If it can''t meet the minimum through its budget, it must levy a special assessment.
+
+
+    Takeaway: for condo and townhome buyers, the reserve study becomes an even more important document to read before removing contingencies. For owners and boards, 2032 budgets are worth planning now. General information, not legal advice.
+
+
+    How are the HOAs you work with preparing for this?
+
+
+    Source: California Judicial Council, 2026 Summary of Court-Related Legislation (AB 2050)
+
+
+    #RealEstate #HOA #CaliforniaLaw'
+status: {}
+media:
+  prestige:
+  - queue/2027-01-02/media/c2-prestige-1.jpg
+  - queue/2027-01-02/media/c2-prestige-2.jpg
+  - queue/2027-01-02/media/c2-prestige-3.jpg
+  - queue/2027-01-02/media/c2-prestige-4.jpg
+  instagram:
+  - queue/2027-01-02/media/c2-bold-1.jpg
+  - queue/2027-01-02/media/c2-bold-2.jpg
+  - queue/2027-01-02/media/c2-bold-3.jpg
+  - queue/2027-01-02/media/c2-bold-4.jpg
+  facebook:
+  - queue/2027-01-02/media/c2-bold-1.jpg
+  - queue/2027-01-02/media/c2-bold-2.jpg
+  - queue/2027-01-02/media/c2-bold-3.jpg
+  - queue/2027-01-02/media/c2-bold-4.jpg
+  linkedin:
+  - queue/2027-01-02/media/c2-bold-1.jpg
+  - queue/2027-01-02/media/c2-bold-2.jpg
+  - queue/2027-01-02/media/c2-bold-3.jpg
+  - queue/2027-01-02/media/c2-bold-4.jpg
+own_look: bold
+offer:
+  text: 'Free: plain-English guides, with sources'
+  page: /laws
+fine: General info only, not legal, tax or lending advice. Info as of Dec 2026. Verify with the official source. Equal Housing Opportunity.
+prestige_slides:
+- headline: HOA reserves running low? *New law sets a floor.*
+  body: AB 2050 takes effect Jan 1, 2027. Its funding rules start in 2032.
+  source: CA Judicial Council, Dec 2026
+  motif: building
+  paper:
+    title: Reserve study
+    label: 'New line:'
+    value: Minimum contribution
+- headline: The floor starts *in 2032*
+  body: Law takes effect Jan 1, 2027. From 2032 the reserve study must show the minimum contribution to stay above zero over 30 years.
+  source: CA Judicial Council, AB 2050 (Ch. 796)
+  motif: paper
+  steps:
+  - Reserve study shows the minimum.
+  - HOA funds at least that each year.
+  - Projection looks 30 years ahead.
+- headline: From 2032, projected short? *15% a year.*
+  body: 'From 2032: reserves projected below zero? The HOA must move 15% of its gross annual budget to reserves each year.'
+  source: CA Judicial Council, AB 2050 (Ch. 796)
+  motif: money
+  compare:
+    left:
+    - Projected below zero
+    - 15% to reserves
+    right:
+    - Budget can't cover it
+    - Special assessment
+- headline: Own or buying *a condo?*
+  source: CA Judicial Council, AB 2050 (Ch. 796)
+  motif: key
+  checks:
+  - - Get the reserve study.
+    - Read the latest one.
+  - - Ask about 2032.
+    - How will the board fund it?
+  - - Talk to a pro.
+    - Your attorney, about your situation.
+  button: theprestige.luxe/laws
+  note: Info as of Dec 2026. Comment VALUE.
+schedule: {}
+rendered:
+  instagram:
+    template: bold
+    theme: noir
+  facebook:
+    template: bold
+    theme: noir
+  linkedin:
+    template: bold
+    theme: noir
+own_drawn: true

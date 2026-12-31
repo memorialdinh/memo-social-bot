@@ -1,0 +1,126 @@
+id: c1
+kind: post
+carousel: true
+track: local_spotlight
+topic: 'Origin story, Paramount (LA County): Hynes and Clearwater, ''The Milk Shed of Los Angeles'' and ''The World''s Largest Hay Market'', more cows per square mile than anywhere west of Chicago (25,000 at peak); the Hay Tree where the hay price was set each morning, California Registered Historical Landmark No. 1038 (2004), still stands; towns unified as Paramount in 1948, name from a boulevard changed from Ocean Ave. in 1931; incorporated 1957 (City of Paramount City Profile/History page). Drawn in the bold look because Canva image generation failed and the generated design showed men who are not Memo'
+time: 07:05
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Paramount once set the world's hay price
+  template_note: 'Bold look on all pages (own_look: bold): Canva design DAHfUWzSTLo failed checks (people who are not Memo, wrong nickname text, beach/pier scenes) and Canva image generation returned errors Dec 31 2026. Bot draws it from prestige_slides.'
+sources:
+- https://www.paramountcity.gov/?p=8507
+captions:
+  default: 'Paramount once set the world''s hay price.
+
+
+    Before it was Paramount, it was two farm towns: Hynes and Clearwater. Their nicknames were "The Milk Shed of Los Angeles" and "The World''s Largest Hay Market."
+
+
+    At its peak, Hynes-Clearwater had 25,000 cows, more per square mile than anywhere west of Chicago. The hay price was set each morning at the Hay Tree. It still stands and became California Registered Historical Landmark No. 1038 in 2004.
+
+
+    The two towns unified under the name Paramount in 1948, and the city incorporated in 1957.
+
+
+    Did you know this one?
+
+
+    Send this to a friend house hunting near Long Beach.
+
+
+    Source: City of Paramount, City Profile/History
+
+
+    Looking at homes in Paramount or nearby? DM me ''BUYER''.
+
+
+    #ParamountCA #LACountyHomes #LongBeachRealEstate #SoCalHistory #SouthBayHomes'
+  linkedin: 'Paramount, in southeast LA County, once set the world''s hay price.
+
+
+    According to the City of Paramount, the area began as two towns, Hynes and Clearwater, known in the first half of the 20th century as "The Milk Shed of Los Angeles" and "The World''s Largest Hay Market." At its peak the area had 25,000 cows, more per square mile than anywhere west of Chicago. The Hay Tree, where the price of hay was set each morning, still stands and became California Registered Historical Landmark No. 1038 in 2004. The towns unified as Paramount in 1948 and incorporated in 1957.
+
+
+    Takeaway: a city''s history explains a lot about its street grid, its lot sizes and its zoning today. It''s worth knowing before you advise anyone on a neighborhood.
+
+
+    What''s the most surprising local history fact you know about a city you work in?
+
+
+    Source: City of Paramount, City Profile/History
+
+
+    #RealEstate #LosAngelesCounty #LocalHistory'
+status: {}
+media:
+  prestige:
+  - queue/2027-01-02/media/c1-prestige-1.jpg
+  - queue/2027-01-02/media/c1-prestige-2.jpg
+  - queue/2027-01-02/media/c1-prestige-3.jpg
+  - queue/2027-01-02/media/c1-prestige-4.jpg
+  instagram:
+  - queue/2027-01-02/media/c1-bold-1.jpg
+  - queue/2027-01-02/media/c1-bold-2.jpg
+  - queue/2027-01-02/media/c1-bold-3.jpg
+  - queue/2027-01-02/media/c1-bold-4.jpg
+  facebook:
+  - queue/2027-01-02/media/c1-bold-1.jpg
+  - queue/2027-01-02/media/c1-bold-2.jpg
+  - queue/2027-01-02/media/c1-bold-3.jpg
+  - queue/2027-01-02/media/c1-bold-4.jpg
+  linkedin:
+  - queue/2027-01-02/media/c1-bold-1.jpg
+  - queue/2027-01-02/media/c1-bold-2.jpg
+  - queue/2027-01-02/media/c1-bold-3.jpg
+  - queue/2027-01-02/media/c1-bold-4.jpg
+own_look: bold
+fine: General info only, not legal, tax or lending advice. Info as of Dec 2026. Verify with the official source. Equal Housing Opportunity.
+prestige_slides:
+- headline: Paramount once set *the world's hay price*
+  body: It started as two farm towns in LA County.
+  source: City of Paramount
+  motif: palm
+  paper:
+    title: Today's hay price
+    label: 'Set each morning at:'
+    value: The Hay Tree
+- headline: Two towns, *one name*
+  body: Hynes and Clearwater became Paramount. The name came from a boulevard.
+  source: City of Paramount
+  motif: paper
+  steps:
+  - '1931: the boulevard''s name is changed from Ocean Ave.'
+  - '1948: Hynes and Clearwater unify as Paramount.'
+  - '1957: Paramount incorporates as a city.'
+- headline: 25,000 cows *at its peak*
+  body: More cows per square mile than anywhere west of Chicago.
+  source: City of Paramount
+  motif: house
+  rows:
+  - - Nickname
+    - The Milk Shed of Los Angeles
+  - - Nickname
+    - The World's Largest Hay Market
+- headline: The Hay Tree *still stands*
+  body: Hay prices were set there each morning. It became California Registered Historical Landmark No. 1038 in 2004.
+  source: City of Paramount
+  motif: palm
+  button: theprestige.luxe
+  note: Send this to a friend house hunting near Long Beach. DM BUYER.
+schedule: {}
+rendered:
+  instagram:
+    template: bold
+    theme: noir
+  facebook:
+    template: bold
+    theme: noir
+  linkedin:
+    template: bold
+    theme: noir
+own_drawn: true

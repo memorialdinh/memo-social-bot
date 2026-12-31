@@ -4,7 +4,7 @@ carousel: true
 track: laws_and_updates
 topic: 'Canva-slot carousel drawn in the bold look (kind C city rules): Fullerton (Orange County) short-term rentals: fewer than 30 consecutive days; City Short-term Rental Permit + business registration before renting or advertising (Ord. No. 3290, adopted Nov 2 2020); City says approved STR permits are non-transferable and void on ownership transfer; TOT 10% of rent; buyers should ask the City whether new permits are being issued'
 time: '12:05'
-approved: false
+approved: true
 platforms:
 - instagram
 - facebook
@@ -24,7 +24,7 @@ captions:
     In Fullerton, renting a home for fewer than 30 consecutive days is a short-term rental. Ordinance No. 3290 (adopted Nov 2020) requires a City Short-term Rental Permit and business registration before you rent or advertise one.
 
 
-    The City says approved Short-Term Rental Permits are non-transferable and void when ownership transfers. The City adopted a moratorium on new approvals. A new permit is not guaranteed.
+    The City says approved Short-Term Rental Permits are non-transferable and void when ownership transfers. The City adopted a moratorium on new approvals. Approval of a new permit is not certain.
 
 
     Short-term rentals also owe Fullerton''s transient occupancy tax: 10% of the rent.
@@ -152,4 +152,3 @@ rendered:
     template: bold
     theme: noir
 own_drawn: true
-blocked_reason: 'compliance: blocked wording matches ''\bguarantee(d|s)?\b'''
