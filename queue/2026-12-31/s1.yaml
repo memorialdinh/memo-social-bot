@@ -28,10 +28,11 @@ status:
     id: '1862815651508379'
     at: '2026-12-31T07:16:31-08:00'
   instagram_prestige:
-    state: retry
+    state: posted
     tries: 1
     error: 'ApiError: POST https://graph.facebook.com/v25.0/17841473021391012/media_publish failed: 400 {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":2207006,"is_transient":false,"error_user_msg":"The media with 17,934,494,352,434,047 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AJgx6V8inKDVj_NbyNzt_10"}}'
-    at: '2026-12-31T07:17:36-08:00'
+    at: '2026-12-31T08:15:47-08:00'
+    id: '17940272433147139'
   facebook_prestige:
     state: posted
     id: '2279455772634335'
