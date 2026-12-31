@@ -93,7 +93,28 @@ captions:
 sources:
 - https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol2/pdf/CFR-2024-title24-vol2-sec203-512.pdf
 - https://www.ecfr.gov/current/title-38/chapter-I/part-36/subpart-B/section-36.4309
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18005582559103883'
+    at: '2026-12-31T09:16:05-08:00'
+  facebook:
+    state: posted
+    id: '984981814546750'
+    at: '2026-12-31T09:16:13-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7544451387863085056
+    at: '2026-12-31T09:16:20-08:00'
+  instagram_prestige:
+    state: retry
+    tries: 1
+    error: 'ApiError: POST https://rupload.facebook.com/ig-api-upload/v27.0/17934519729434047 failed: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+    at: '2026-12-31T09:16:53-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1561601902460863'
+    at: '2026-12-31T09:17:01-08:00'
 media:
   instagram: queue/2026-12-31/media/r1-instagram.mp4
   facebook: queue/2026-12-31/media/r1-facebook.mp4
