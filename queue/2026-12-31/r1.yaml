@@ -108,9 +108,9 @@ status:
     at: '2026-12-31T09:16:20-08:00'
   instagram_prestige:
     state: retry
-    tries: 1
-    error: 'ApiError: POST https://rupload.facebook.com/ig-api-upload/v27.0/17934519729434047 failed: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
-    at: '2026-12-31T09:16:53-08:00'
+    tries: 2
+    error: 'ApiError: POST https://rupload.facebook.com/ig-api-upload/v27.0/17934529296434047 failed: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+    at: '2026-12-31T10:16:48-08:00'
   facebook_prestige:
     state: posted
     id: '1561601902460863'
