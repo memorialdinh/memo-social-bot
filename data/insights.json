@@ -1,44 +1,9 @@
 {
-  "updated": "2026-12-30T12:27-08:00",
+  "updated": "2026-12-31T00:34-08:00",
   "scores": {
     "track:seller_education": {
-      "posts": 99,
+      "posts": 97,
       "avg_rate": 0.0043,
-      "avg_eng": 0.2,
-      "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0
-    },
-    "kind:post": {
-      "posts": 385,
-      "avg_rate": 0.0132,
-      "avg_eng": 1.3,
-      "avg_save_rate": 0.0003,
-      "avg_share_rate": 0.0027
-    },
-    "platform:instagram": {
-      "posts": 490,
-      "avg_rate": 0.0198,
-      "avg_eng": 1.8,
-      "avg_save_rate": 0.0003,
-      "avg_share_rate": 0.0004
-    },
-    "template:checklist": {
-      "posts": 27,
-      "avg_rate": 0.0,
-      "avg_eng": 0.0,
-      "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0
-    },
-    "theme:noir": {
-      "posts": 39,
-      "avg_rate": 0.0061,
-      "avg_eng": 0.2,
-      "avg_save_rate": 0.0004,
-      "avg_share_rate": 0.0
-    },
-    "track:buyer_education": {
-      "posts": 121,
-      "avg_rate": 0.0049,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -50,72 +15,44 @@
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0005
     },
-    "template:quiz": {
-      "posts": 71,
-      "avg_rate": 0.0034,
-      "avg_eng": 0.1,
-      "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0
-    },
-    "theme:porcelain": {
-      "posts": 43,
-      "avg_rate": 0.0032,
-      "avg_eng": 0.1,
-      "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0
-    },
-    "platform:facebook": {
-      "posts": 217,
-      "avg_rate": 0.0054,
-      "avg_eng": 0.0,
-      "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0046
-    },
-    "theme:carbon": {
-      "posts": 31,
-      "avg_rate": 0.0056,
-      "avg_eng": 0.2,
-      "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0
-    },
-    "track:agent_attraction": {
-      "posts": 27,
-      "avg_rate": 0.0048,
-      "avg_eng": 0.2,
-      "avg_save_rate": 0.0007,
-      "avg_share_rate": 0.0
-    },
-    "template:spotlight": {
-      "posts": 21,
-      "avg_rate": 0.0024,
-      "avg_eng": 0.1,
-      "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0
-    },
-    "theme:silver": {
-      "posts": 35,
-      "avg_rate": 0.0044,
-      "avg_eng": 0.2,
-      "avg_save_rate": 0.0,
-      "avg_share_rate": 0.0
+    "platform:instagram": {
+      "posts": 489,
+      "avg_rate": 0.0198,
+      "avg_eng": 1.8,
+      "avg_save_rate": 0.0003,
+      "avg_share_rate": 0.0004
     },
     "template:tip": {
       "posts": 27,
-      "avg_rate": 0.0084,
+      "avg_rate": 0.0083,
       "avg_eng": 0.2,
-      "avg_save_rate": 0.0007,
+      "avg_save_rate": 0.0006,
       "avg_share_rate": 0.0
     },
     "theme:slate": {
       "posts": 34,
-      "avg_rate": 0.0031,
+      "avg_rate": 0.003,
       "avg_eng": 0.1,
       "avg_save_rate": 0.0005,
       "avg_share_rate": 0.0
     },
+    "track:buyer_education": {
+      "posts": 120,
+      "avg_rate": 0.0048,
+      "avg_eng": 0.2,
+      "avg_save_rate": 0.0,
+      "avg_share_rate": 0.0
+    },
+    "template:quiz": {
+      "posts": 70,
+      "avg_rate": 0.0035,
+      "avg_eng": 0.1,
+      "avg_save_rate": 0.0,
+      "avg_share_rate": 0.0
+    },
     "theme:ivory": {
-      "posts": 39,
-      "avg_rate": 0.0049,
+      "posts": 41,
+      "avg_rate": 0.0047,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -142,11 +79,25 @@
       "avg_share_rate": 0.0
     },
     "track:untagged": {
-      "posts": 213,
-      "avg_rate": 0.0329,
+      "posts": 214,
+      "avg_rate": 0.0327,
       "avg_eng": 3.6,
       "avg_save_rate": 0.0002,
       "avg_share_rate": 0.0008
+    },
+    "kind:post": {
+      "posts": 383,
+      "avg_rate": 0.0132,
+      "avg_eng": 1.3,
+      "avg_save_rate": 0.0003,
+      "avg_share_rate": 0.0027
+    },
+    "platform:facebook": {
+      "posts": 216,
+      "avg_rate": 0.0054,
+      "avg_eng": 0.0,
+      "avg_save_rate": 0.0,
+      "avg_share_rate": 0.0046
     },
     "template:myth": {
       "posts": 5,
@@ -155,11 +106,25 @@
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
+    "theme:silver": {
+      "posts": 34,
+      "avg_rate": 0.0045,
+      "avg_eng": 0.2,
+      "avg_save_rate": 0.0,
+      "avg_share_rate": 0.0
+    },
     "track:investment": {
       "posts": 46,
       "avg_rate": 0.0071,
       "avg_eng": 0.3,
-      "avg_save_rate": 0.0007,
+      "avg_save_rate": 0.0006,
+      "avg_share_rate": 0.0
+    },
+    "template:checklist": {
+      "posts": 25,
+      "avg_rate": 0.0,
+      "avg_eng": 0.0,
+      "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "theme:aurum": {
@@ -178,10 +143,24 @@
     },
     "template:stat": {
       "posts": 36,
-      "avg_rate": 0.0333,
+      "avg_rate": 0.0332,
       "avg_eng": 0.3,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0278
+    },
+    "theme:porcelain": {
+      "posts": 41,
+      "avg_rate": 0.0034,
+      "avg_eng": 0.1,
+      "avg_save_rate": 0.0,
+      "avg_share_rate": 0.0
+    },
+    "theme:noir": {
+      "posts": 38,
+      "avg_rate": 0.0062,
+      "avg_eng": 0.2,
+      "avg_save_rate": 0.0004,
+      "avg_share_rate": 0.0
     },
     "template:process": {
       "posts": 35,
@@ -211,18 +190,39 @@
       "avg_save_rate": 0.0012,
       "avg_share_rate": 0.0012
     },
+    "track:agent_attraction": {
+      "posts": 25,
+      "avg_rate": 0.0051,
+      "avg_eng": 0.2,
+      "avg_save_rate": 0.0007,
+      "avg_share_rate": 0.0
+    },
+    "theme:carbon": {
+      "posts": 30,
+      "avg_rate": 0.0057,
+      "avg_eng": 0.2,
+      "avg_save_rate": 0.0,
+      "avg_share_rate": 0.0
+    },
     "track:humor": {
-      "posts": 31,
-      "avg_rate": 0.0037,
+      "posts": 33,
+      "avg_rate": 0.0035,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0005,
       "avg_share_rate": 0.0
     },
     "template:meme": {
-      "posts": 31,
-      "avg_rate": 0.0037,
+      "posts": 33,
+      "avg_rate": 0.0035,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0005,
+      "avg_share_rate": 0.0
+    },
+    "template:spotlight": {
+      "posts": 19,
+      "avg_rate": 0.0027,
+      "avg_eng": 0.1,
+      "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "track:motivation": {
@@ -255,7 +255,7 @@
     },
     "template:carousel": {
       "posts": 154,
-      "avg_rate": 0.0099,
+      "avg_rate": 0.0098,
       "avg_eng": 0.5,
       "avg_save_rate": 0.0005,
       "avg_share_rate": 0.0001
@@ -269,7 +269,7 @@
     },
     "track:laws_and_updates": {
       "posts": 47,
-      "avg_rate": 0.0118,
+      "avg_rate": 0.0117,
       "avg_eng": 0.4,
       "avg_save_rate": 0.0003,
       "avg_share_rate": 0.0
@@ -297,21 +297,21 @@
     },
     "template:offer": {
       "posts": 13,
-      "avg_rate": 0.0068,
+      "avg_rate": 0.0057,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "theme:site": {
       "posts": 9,
-      "avg_rate": 0.0068,
+      "avg_rate": 0.0052,
       "avg_eng": 0.2,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
     },
     "template:bold_headshot": {
       "posts": 2,
-      "avg_rate": 0.0126,
+      "avg_rate": 0.012,
       "avg_eng": 1.0,
       "avg_save_rate": 0.0,
       "avg_share_rate": 0.0
@@ -325,7 +325,7 @@
     }
   },
   "directives": [
-    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 3.3% vs 0.0% over the last 60 days (213 vs 18 posts).",
+    "Write an extra Untagged piece and one fewer Birthday Club piece. Untagged earns 3.3% vs 0.0% over the last 60 days (214 vs 18 posts).",
     "Local Spotlight gets saved the most (0.12% of reach). Saves and shares are what push a post to new people \u2014 write at least one piece built to be saved: a checklist, a number worth keeping, or a comparison.",
     "The 'stat' template gets shared most. Use it at least once today.",
     "Stop using the 'cta' template for now \u2014 it runs at 0.0% against 'stat' at 3.3%."
@@ -337,13 +337,13 @@
   "followers": {
     "instagram": {
       "first": 817,
-      "latest": 827,
-      "change": 10
+      "latest": 828,
+      "change": 11
     },
     "facebook": {
       "first": 217,
-      "latest": 318,
-      "change": 101
+      "latest": 319,
+      "change": 102
     }
   },
   "note": "directives are mandatory for the content writer; tips are advisory",
@@ -371,7 +371,7 @@
       "caption": "Winchester \ud83c\udfe1 $644,500  30720 Expedition Dr, Winchester, CA 92596 5 beds | 3 baths | 2,540 sq ft | Built 2022  Why you\u2019ll love it: \u2600\ufe0f Owned s",
       "saves": 0,
       "shares": 14,
-      "rate": 0.1,
+      "rate": 0.0994,
       "permalink": "https://www.instagram.com/reel/DhQpIphTm-s/"
     },
     {
@@ -389,19 +389,6 @@
     },
     {
       "platform": "instagram",
-      "posted_at": "2026-12-17T07:15-08:00",
-      "kind": "post",
-      "track": "investment",
-      "template": "carousel",
-      "theme": "canva",
-      "caption": "Repair or improvement? On a rental, the IRS may treat them very differently.  It's an improvement if you pay for a betterment, a restoration",
-      "saves": 1,
-      "shares": 0,
-      "rate": 0.0303,
-      "permalink": "https://www.instagram.com/p/DhDekGfDAyd/"
-    },
-    {
-      "platform": "instagram",
       "posted_at": "2026-12-18T10:21-08:00",
       "kind": "story",
       "track": "",
@@ -412,6 +399,19 @@
       "shares": "1",
       "rate": "0.0909",
       "permalink": "https://www.instagram.com/stories/memotherealtor/4055036928566523889"
+    },
+    {
+      "platform": "instagram",
+      "posted_at": "2026-12-17T07:15-08:00",
+      "kind": "post",
+      "track": "investment",
+      "template": "carousel",
+      "theme": "canva",
+      "caption": "Repair or improvement? On a rental, the IRS may treat them very differently.  It's an improvement if you pay for a betterment, a restoration",
+      "saves": 1,
+      "shares": 0,
+      "rate": 0.0294,
+      "permalink": "https://www.instagram.com/p/DhDekGfDAyd/"
     }
   ],
   "errors": []
