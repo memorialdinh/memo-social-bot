@@ -46,7 +46,27 @@ captions:
 
 
     #RealEstate #RealEstateHumor #HomeBuying'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18166943890441965'
+    at: '2026-12-30T18:15:36-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1225687943791970'
+    at: '2026-12-30T18:15:40-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:share:7544224732230012928
+    at: '2026-12-30T18:15:41-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18611816698069149'
+    at: '2026-12-30T18:15:52-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1614375995082645_122109307197586667'
+    at: '2026-12-30T18:15:54-08:00'
 media:
   instagram: queue/2026-12-30/media/m1.jpg
   facebook: queue/2026-12-30/media/m1.jpg
