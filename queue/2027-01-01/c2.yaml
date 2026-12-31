@@ -13,6 +13,7 @@ design:
   headline: Buying a Fullerton Airbnb? The permit stays behind.
   template_note: 'Bold look on all pages (own_look: bold) because Canva design generation was on a credit cooldown Dec 30 2026 (first generation also came back broken). Bot draws it from prestige_slides.'
 sources:
+- https://www.cityoffullerton.com/home/showpublisheddocument/9894/638862704513900000
 - https://cityoffullerton.com/home/showpublisheddocument/3672/637470377653930000
 - https://www.cityoffullerton.com/government/departments/community-and-economic-development/code-enforcement/short-term-vacation-rentals
 - https://www.cityoffullerton.com/government/departments/administrative-services-finance/business-registration/transient-occupancy-tax
@@ -23,7 +24,7 @@ captions:
     In Fullerton, renting a home for fewer than 30 consecutive days is a short-term rental. Ordinance No. 3290 (adopted Nov 2020) requires a City Short-term Rental Permit and business registration before you rent or advertise one.
 
 
-    The City says approved Short-Term Rental Permits are non-transferable and void when ownership transfers. The new owner has to apply for their own.
+    The City says approved Short-Term Rental Permits are non-transferable and void when ownership transfers. The City adopted a moratorium on new approvals. A new permit is not guaranteed.
 
 
     Short-term rentals also owe Fullerton''s transient occupancy tax: 10% of the rent.
@@ -35,17 +36,18 @@ captions:
     Send this to a friend shopping for an investment home in North OC.
 
 
-    Source: City of Fullerton, Short-Term Vacation Rentals page and Ordinance No. 3290
+    Source: City of Fullerton, Short-Term Vacation Rentals page, STR Moratorium Report and Ordinance No. 3290
 
 
     Buying in Fullerton? DM me ''BUYER''.
 
 
     #Fullerton #FullertonCA #OrangeCountyRealEstate #OCHomes #ShortTermRental'
+  facebook: "A Fullerton seller can show you last year’s rental income. They can’t transfer their short-term rental permit to you.\n\nFullerton adopted a pause on new approvals. Before relying on nightly rental income, ask the City whether it can approve a permit for that address. Check the business registration and transient occupancy tax requirements too.\n\nSource: City of Fullerton, Short-Term Vacation Rentals, STR Moratorium Report and Ordinance 3290.\n\n#FullertonCA #OrangeCountyRealEstate #ShortTermRentals"
   linkedin: 'Fullerton short-term rental permits do not transfer with the house.
 
 
-    Under Ordinance No. 3290 (adopted November 2020), renting a Fullerton dwelling for fewer than 30 consecutive days requires a City Short-term Rental Permit and business registration before renting or advertising. The City''s Short-Term Vacation Rentals page states that approved permits are non-transferable and become null and void upon property ownership transfer, so a buyer would need to apply for a new permit. Short-term rentals also owe the City''s 10% transient occupancy tax.
+    Under Ordinance No. 3290 (adopted November 2020), renting a Fullerton dwelling for fewer than 30 consecutive days requires a City Short-term Rental Permit and business registration before renting or advertising. The City''s Short-Term Vacation Rentals page states that approved permits are non-transferable and become null and void upon property ownership transfer. Fullerton adopted a moratorium on new approvals. Verify current availability for that address with the City. Short-term rentals also owe the City''s 10% transient occupancy tax.
 
 
     Takeaway for buyers and investors: a listing''s short-term rental income belongs to the seller''s permit, not the property. Confirm with the City whether new permits are being issued before underwriting that income. General information, not legal or tax advice.
@@ -54,7 +56,7 @@ captions:
     How do you treat short-term rental income when you underwrite a purchase?
 
 
-    Source: City of Fullerton, Short-Term Vacation Rentals page and Ordinance No. 3290
+    Source: City of Fullerton, Short-Term Vacation Rentals page, STR Moratorium Report and Ordinance No. 3290
 
 
     #RealEstate #OrangeCounty #RealEstateInvesting'
@@ -95,16 +97,16 @@ prestige_slides:
     label: 'New owner:'
     value: Not transferable
   stamp: VOID
-- headline: Under 30 days? *Permit first.*
+- headline: Under 30 days? *Check first.*
   body: Fewer than 30 consecutive days is a short-term rental. Permit and business registration come before you rent or advertise.
-  source: City of Fullerton, Ord. No. 3290
+  source: Fullerton, Ord. 3290 and STR Moratorium Report
   motif: paper
   steps:
-  - Get a City Short-term Rental Permit.
-  - Register the business.
-  - Then rent or advertise.
-- headline: New owner? *New permit needed.*
-  body: The City says approved permits are non-transferable and void when ownership transfers.
+  - Check if permits are available.
+  - Verify eligibility for this address.
+  - Do not assume approval.
+- headline: New owner? *No transfer.*
+  body: Fullerton adopted a pause on new approvals. Check with the City before counting rental income.
   source: City of Fullerton, accessed Dec 2026
   motif: key
   compare:
@@ -113,7 +115,7 @@ prestige_slides:
     - Void at transfer
     right:
     - Buyer
-    - Must apply
+    - Verify first
 - headline: Before you *count the income*
   source: City of Fullerton, accessed Dec 2026
   motif: money

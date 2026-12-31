@@ -14,6 +14,8 @@ design:
   template_note: Canva carousel, 4 slides
   canva_link: https://canva.link/cm7aazf0005azsi
 sources:
+- https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1842
+- https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1847
 - https://courts.ca.gov/system/files/file/2026-summary-court-related-legislation.pdf
 - https://dre.ca.gov/Newsroom/DRE_Updates/2026_11_03_Real_Estate_Related_Bill_Summaries_of_Chaptered_Legislation_2026.html
 - https://sjud.senate.ca.gov/media/2320
@@ -33,29 +35,33 @@ captions:
     If it happens: call your servicer, ask for disaster forbearance and affirm the home is uninhabitable. Ask how repayment works when it ends. Talk to your attorney about your own situation.
 
 
-    Send this to a friend who is still rebuilding.
+    The initial request must reach your servicer within six months of the federal declaration. Request extensions before the initial period ends. Forbearance postpones payments. It does not erase them. Loan rules and eligibility apply.
 
 
-    Source: CA Judicial Council, 2026 Summary of Court-Related Legislation; CA DRE
+    For the January 2025 Eaton and Palisades fires, ask your servicer about the separate rules under AB 1847.
 
 
-    Questions about your loan? DM me ''RATES''.
+    Sources: California Legislature, AB 1842 (§3273.34) and AB 1847.
+
+
+    Save the date of the declaration and your servicer’s response.
 
 
     #LosAngelesHomeowners #LongBeachRealEstate #OCRealEstate #CaliforniaNewLaw #NewLaw2027'
+  facebook: "If a federally declared disaster leaves your home uninhabitable, the date of the declaration matters. Under California AB 1842, effective Jan. 1, 2027, eligible borrowers have six months from that declaration to request mortgage forbearance. Tell your servicer the disaster made the home uninhabitable and ask how repayment works. Loan rules apply.\n\nFor the January 2025 Eaton and Palisades fires, ask about AB 1847 instead. It has separate requirements and deadlines.\n\nSources: California Legislature, AB 1842 and AB 1847.\n\n#CaliforniaHomeowners #MortgageRelief #LosAngeles"
   linkedin: 'A new California disaster mortgage rule starts Jan 1, 2027.
 
 
     AB 1842 (Harabedian), Chapter 241, the California Mortgage Relief Act, adds Civil Code section 3273.31. When a home is made uninhabitable by a disaster covered by a federal disaster declaration, an eligible borrower can request forbearance and affirm the home is uninhabitable. The servicer must offer an initial forbearance of up to 180 days, extendable in 90-day increments to a 12-month maximum. The servicer may not charge late fees or default interest during forbearance, and disaster forbearance accounts are reported as current. The Attorney General, a district attorney or county counsel can bring a civil action to enforce it.
 
 
-    Takeaway: after the next federally declared disaster, the first call is to the servicer, and the conversation should cover how repayment works once forbearance ends. General information, not legal or lending advice.
+    The initial request deadline runs six months from the federal disaster declaration. Ask for an extension before the initial period ends. Eligibility and loan rules apply. The January 2025 Eaton and Palisades fires have separate relief rules under AB 1847. Ask the servicer about repayment. General information, not legal or lending advice.
 
 
     How do you help clients through the months after a disaster?
 
 
-    Source: CA Judicial Council, 2026 Summary of Court-Related Legislation; CA DRE
+    Sources: California Legislature, AB 1842 (§3273.34) and AB 1847.
 
 
     #RealEstate #Mortgage #CaliforniaLaw'
@@ -105,18 +111,18 @@ prestige_slides:
   body: No late fees or default interest. A disaster forbearance account is reported as current.
   source: CA Judicial Council, 2026
   motif: key
-- headline: If it *happens*
-  source: CA Judicial Council, 2026
+- headline: The *six-month clock*
+  source: California Legislature, AB 1842 and AB 1847
   motif: chat
   checks:
-  - - Call your servicer.
-    - Ask for disaster forbearance.
-  - - Affirm the home is uninhabitable.
-    - In writing if you can.
-  - - Ask about repayment.
-    - How it works when it ends.
+  - - Contact your servicer.
+    - Request relief within six months of the federal declaration.
+  - - Confirm the damage.
+    - Affirm that the disaster made your home uninhabitable.
+  - - January 2025 LA fires?
+    - Ask about separate AB 1847 rules.
   button: theprestige.luxe/laws
-  note: 'Free: 2027 law updates. DM RATES.'
+  note: Eligibility and loan rules apply.
 schedule:
   facebook: 2026-12-31T12:05-08:00
   instagram: 2026-12-31T12:05-08:00
