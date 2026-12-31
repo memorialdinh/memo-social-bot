@@ -48,7 +48,16 @@ captions:
 
 
     #LosAngelesHomeowners #LongBeachRealEstate #OCRealEstate #CaliforniaNewLaw #NewLaw2027'
-  facebook: "If a federally declared disaster leaves your home uninhabitable, the date of the declaration matters. Under California AB 1842, effective Jan. 1, 2027, eligible borrowers have six months from that declaration to request mortgage forbearance. Tell your servicer the disaster made the home uninhabitable and ask how repayment works. Loan rules apply.\n\nFor the January 2025 Eaton and Palisades fires, ask about AB 1847 instead. It has separate requirements and deadlines.\n\nSources: California Legislature, AB 1842 and AB 1847.\n\n#CaliforniaHomeowners #MortgageRelief #LosAngeles"
+  facebook: 'If a federally declared disaster leaves your home uninhabitable, the date of the declaration matters. Under California AB 1842, effective Jan. 1, 2027, eligible borrowers have six months from that declaration to request mortgage forbearance. Tell your servicer the disaster made the home uninhabitable and ask how repayment works. Loan rules apply.
+
+
+    For the January 2025 Eaton and Palisades fires, ask about AB 1847 instead. It has separate requirements and deadlines.
+
+
+    Sources: California Legislature, AB 1842 and AB 1847.
+
+
+    #CaliforniaHomeowners #MortgageRelief #LosAngeles'
   linkedin: 'A new California disaster mortgage rule starts Jan 1, 2027.
 
 
@@ -65,7 +74,27 @@ captions:
 
 
     #RealEstate #Mortgage #CaliforniaLaw'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18403199254201590'
+    at: '2026-12-31T12:16:29-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1226627650364666'
+    at: '2026-12-31T12:16:38-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7544496778113597440
+    at: '2026-12-31T12:16:42-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18238000882328541'
+    at: '2026-12-31T12:17:31-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1614375995082645_122109564519586667'
+    at: '2026-12-31T12:17:44-08:00'
 media:
   instagram: &id001
   - queue/2026-12-31/media/c2-1.jpg
