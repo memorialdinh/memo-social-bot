@@ -46,7 +46,7 @@ captions:
 
 
     #RealEstateAgent #Realtors #RealEstateBusiness'
-linkedin_comment: 'Run your own take-home numbers first → https://joinmemo.netlify.app/li/keep'
+linkedin_comment: Run your own take-home numbers first → https://joinmemo.netlify.app/li/keep
 status: {}
 media:
   instagram: queue/2027-01-04/media/ev-me.jpg
@@ -58,3 +58,7 @@ ig_collaborators:
 - mr.jayngo
 - steve_realtor_nyc
 - epiquerealty
+schedule:
+  facebook: 2027-01-04T14:05-08:00
+  instagram: 2027-01-04T14:05-08:00
+  linkedin: 2027-01-04T14:05-08:00
