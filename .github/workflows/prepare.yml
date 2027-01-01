@@ -28,8 +28,7 @@ jobs:
         run: python -m bot.validate
       - name: Render posts, stories and reels
         run: python -m bot.render
-      - name: Pick posting times
-        run: python -m bot.plan
+      # Do not assign legacy posting times while publishing is paused.
       - name: Refresh dashboard
         run: python -m bot.dashboard
       - name: Save
