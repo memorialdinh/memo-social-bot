@@ -1,0 +1,112 @@
+# Canva carousel, 3 a day (Memo, Nov 25/27 2026). Replaces p1/p2/r3 (see CONTENT_BRIEF).
+id: c2
+kind: post
+carousel: true
+track: laws_and_updates
+topic: 'Canva-slot carousel drawn in the bold look (kind C city rules): Garden Grove (Orange County) short-term vacation rentals: rentals of less than 30 consecutive days are treated as hotel/motel use, prohibited in residential zones, allowed only in commercial zones with a conditional use permit; misdemeanor, fines up to $1,000 per day per violation, six months in jail, or both, each day a separate offense (GGMC 9.32.020(E)(1)); no 2027 change listed on the City page'
+time: '12:05'
+approved: true
+platforms:
+- instagram
+- facebook
+- linkedin
+design:
+  headline: Nightly rental in Garden Grove? Not in a home zone.
+  template_note: 'Bold look on all pages (own_look: bold) because two Canva generations on Jan 1 2027 came back broken (blank page, 5th page, generated logo, unreadable text). Bot draws it from prestige_slides.'
+  canva_link: none (Canva attempts DAHfaWgsqeU and DAHfaSaUSho rejected)
+sources:
+- https://ggcity.org/code-enforcement/short-term-vacation-rental-detailed-terms
+captions:
+  default: 'Nightly rental in Garden Grove? Not in a home zone.
+
+
+    Garden Grove treats rentals of less than 30 consecutive days like hotels or motels. Those are allowed only in commercial zones, with a conditional use permit.
+
+
+    In a residential zone, renting a home for less than 30 days can be a misdemeanor: fines up to $1,000 per day per violation, six months in jail, or both. Each day counts as a separate offense.
+
+
+    Buying in Garden Grove with rental income in mind? Confirm the zone with the City first. Talk to your attorney about your own property.
+
+
+    Source: City of Garden Grove, Short Term Vacation Rental page (GGMC 9.32.020(E)(1))
+
+
+    Did you know this one?
+
+
+    Send this to the friend buying a rental in Garden Grove.
+
+
+    DM me ''INVEST'' and I''ll walk you through the numbers.
+
+
+    #GardenGrove #GardenGroveRealEstate #OCRealEstate #OrangeCountyHomes #RealEstateInvesting'
+  linkedin: 'Garden Grove''s short-term rental rule is simple, and strict.
+
+
+    The City treats rentals of less than 30 consecutive days as hotel or motel use. That use is allowed only in commercial zones with a conditional use permit, so it is prohibited in residential zones. Renting a residence in a residential zone for less than 30 days can be charged as a misdemeanor, with fines up to $1,000 per day per violation, six months in jail, or both, and each day is a separate offense (GGMC 9.32.020(E)(1)). The City page lists no change for 2027.
+
+
+    Takeaway: for investors looking at Orange County, confirm zoning and the local short-term rental rules before underwriting a property on nightly income. General information, not legal advice.
+
+
+    How do you vet local rental rules before an investor client writes an offer?
+
+
+    Source: City of Garden Grove, Short Term Vacation Rental page
+
+
+    #RealEstate #RealEstateInvesting #OrangeCounty'
+status: {}
+media: {}
+own_look: bold
+offer:
+  text: 'Free: plain-English guides, with sources'
+  page: /laws
+fine: General info only, not legal, tax or lending advice. Info as of Jan 2027. Verify with the official source. Talk to your attorney about your property. Equal Housing Opportunity.
+prestige_slides:
+- headline: Nightly rental in Garden Grove? *Not in a home zone.*
+  body: The City's short-term rental rule, in plain English.
+  source: City of Garden Grove, 2026
+  motif: house
+  paper:
+    title: Nightly rental
+    label: 'Zone:'
+    value: Residential
+  stamp: PROHIBITED
+- headline: Under 30 days *= hotel use*
+  body: 'Rentals of less than 30 consecutive days are treated like hotels or motels: commercial zones only, with a conditional use permit.'
+  source: City of Garden Grove, 2026
+  motif: building
+  compare:
+    left:
+    - Residential zone
+    - Prohibited
+    right:
+    - Commercial zone
+    - Only with a CUP
+- headline: Up to $1,000 *per day*
+  body: In a residential zone, a rental under 30 days can be a misdemeanor.
+  source: City of Garden Grove, 2026
+  motif: money
+  rows:
+  - - Fine
+    - Up to $1,000/day
+  - - Jail
+    - Six months
+  callout:
+  - Each day counts
+  - as a separate offense.
+- headline: Buying to rent it out? *Check first.*
+  source: City of Garden Grove, 2026
+  motif: key
+  checks:
+  - - Confirm the zone.
+    - Ask the City before you plan a rental.
+  - - Know the code.
+    - GGMC 9.32.020(E)(1).
+  - - Send this
+    - to a friend buying a rental.
+  button: theprestige.luxe/laws
+  note: No 2027 change listed as of Jan 1, 2027.
