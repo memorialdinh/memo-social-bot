@@ -69,7 +69,27 @@ captions:
 
 
     #RealEstate #OrangeCounty #RealEstateInvesting'
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18207729841384073'
+    at: '2027-01-01T12:16:44-08:00'
+  facebook:
+    state: posted
+    id: '883745438682123_1227801303580634'
+    at: '2027-01-01T12:16:53-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7544859227652153344
+    at: '2027-01-01T12:16:57-08:00'
+  instagram_prestige:
+    state: posted
+    id: '17974987176213764'
+    at: '2027-01-01T12:17:54-08:00'
+  facebook_prestige:
+    state: posted
+    id: '1614375995082645_122109855567586667'
+    at: '2027-01-01T12:18:03-08:00'
 media:
   prestige:
   - queue/2027-01-01/media/c2-prestige-1.jpg
