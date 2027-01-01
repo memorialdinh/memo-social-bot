@@ -247,7 +247,14 @@ def crosspost_linkedin_page(buf: Buffer, t) -> int:
     return n
 
 
+# Hold legacy slots and crossposts until the queue and new checks are reviewed.
+PUBLISHING_PAUSED = True
+
+
 def main():
+    if PUBLISHING_PAUSED:
+        print("Publishing paused; no posts or crossposts attempted. Queue unchanged.")
+        return
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
