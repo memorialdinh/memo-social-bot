@@ -13,7 +13,23 @@ design:
   subhead: That's where most of owning a home actually happens.
   cta: DM 'VALUE' for your home's number
 sources: []
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '18126782176955657'
+    at: '2027-01-01T07:16:23-08:00'
+  facebook:
+    state: posted
+    id: '3853769971440460'
+    at: '2027-01-01T07:16:27-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18084058592751988'
+    at: '2027-01-01T07:17:50-08:00'
+  facebook_prestige:
+    state: posted
+    id: '2248153256115457'
+    at: '2027-01-01T07:17:54-08:00'
 media:
   instagram: queue/2027-01-01/media/s1-instagram.jpg
   facebook: queue/2027-01-01/media/s1-facebook.jpg
