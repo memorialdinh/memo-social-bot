@@ -69,7 +69,27 @@ captions:
   tiktok: 'your homeowners policy isn''t based on what you paid. it''s based on what it costs to rebuild. go read your dwelling limit. #homeowner #realestatetips #homeinsurance #firsttimehomebuyer'
 sources:
 - https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/res-ins-guide.cfm
-status: {}
+status:
+  instagram:
+    state: posted
+    id: '17878517328640847'
+    at: '2027-01-01T09:15:50-08:00'
+  facebook:
+    state: posted
+    id: '1675227190240876'
+    at: '2027-01-01T09:15:57-08:00'
+  linkedin:
+    state: posted
+    id: urn:li:ugcPost:7544813706715713536
+    at: '2027-01-01T09:16:04-08:00'
+  instagram_prestige:
+    state: posted
+    id: '18487508236186070'
+    at: '2027-01-01T09:16:38-08:00'
+  facebook_prestige:
+    state: posted
+    id: '4342487852715290'
+    at: '2027-01-01T09:16:45-08:00'
 media:
   instagram: queue/2027-01-01/media/r1-instagram.mp4
   facebook: queue/2027-01-01/media/r1-facebook.mp4
