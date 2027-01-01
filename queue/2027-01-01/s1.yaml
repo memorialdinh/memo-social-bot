@@ -1,7 +1,9 @@
 id: s1
 kind: story
 track: motivation
-topic: 'Quote story for Fri Jan 1, the week''s one quote per playbook rule 5, in the undramatic-middle-of-ownership register: nobody photographs year four, and that is where most of owning a home actually happens. Mentor''s planned Fri Jan 1 s1 row by slot, but NOT the planned line. WRITTEN AS A GAP-FILL alongside r1: the Dec 30 night run designed both Jan 1 rows and wrote its market note to memo-social-brain, but its memo-social-bot queue files never landed (no "Queue Fri Jan 1" commit, nothing in git history for queue/2027-01-01/r1.yaml or s1.yaml, no 2027-01-01 r1/s1 rows in topic-log), so tomorrow had no story at all. THE PLANNED LINE IS A REPEAT AND WAS SWAPPED, which the Dec 30 note also found and which is now confirmed independently: the plan asked for "The question you''re embarrassed to ask is usually the cheapest one," described as a register none of the twelve prior quotes used, but queue/2026-11-10/p2.yaml published "The question you think is too basic is the one that saves you money" on Instagram and Facebook and queue/2026-11-10/s2.yaml published "Nobody is born knowing how escrow works" - and queue/2026-12-17/s2.yaml already records in its own topic field that this same angle was swapped once before for the same reason. Mentor should mark it burned in the plan and the bench so a third run does not find it again. Freshness checked by the method the Dec 30 note prescribed for quote rows, which does not depend on word overlap: every template: quote item in the queue was listed and its line read - all twelve. Registers already spent: readiness and the real number (Oct 26, Nov 3 p1, Nov 3 s1, Dec 3, Dec 13), waiting on purpose (Oct 27), the basic question (Nov 10 p2, Nov 10 s2), gratitude (Nov 26), controlling what you know (Dec 10), a decision you can explain (Dec 17) and closing day being the shortest day (Dec 24). None is about the long quiet stretch after the transaction, which is this line, and it speaks to the sphere and past clients on a day the brief gives to them. Per the week-plan row and playbook section 2 it carries NO resolution and NO new-year framing: the line names no year, no season and no fresh start. No figure, no urgency, no promise about anyone''s outcome and no claim, so the row needs no source and r1 stays the day''s one source-dependent item per playbook rule 9. Kicker set explicitly because the motivation track label prints MONDAY and Jan 1 2027 is a Friday. CTA VALUE matches r1 deliberately: both rows speak to people who already own, where BUYER or SELLER would read as a pitch on a reflective quote, and Jan 1 c2 already carries BUYER - named here, as the Dec 30 note named it, in case Mentor wants the two split. Read Jan 1 c1, c2 and ev in full before writing; none is reflective or motivational'
+topic: 'Quote story for Fri Jan 1, the week''s one quote per playbook rule 5, in the undramatic-middle-of-ownership register: nobody photographs year four, and that is where most of owning a home actually happens. Mentor''s planned Fri Jan 1 s1 row by slot, but NOT the planned line. WRITTEN AS A GAP-FILL alongside r1: the Dec 30 night run designed both Jan 1 rows and wrote its market note to memo-social-brain, but its memo-social-bot queue files never landed (no "Queue Fri Jan 1" commit, nothing in git history for queue/2027-01-01/r1.yaml or s1.yaml, no 2027-01-01 r1/s1 rows in topic-log), so tomorrow had no story at all. THE PLANNED LINE IS A REPEAT AND WAS SWAPPED, which the Dec 30 note also found and which is now confirmed independently: the plan asked for "The question you''re embarrassed to ask is usually the cheapest one," described as a register none of the twelve prior quotes used, but queue/2026-11-10/p2.yaml published "The question you think is too basic is the one that saves you
+  money" on Instagram and Facebook and queue/2026-11-10/s2.yaml published "Nobody is born knowing how escrow works" - and queue/2026-12-17/s2.yaml already records in its own topic field that this same angle was swapped once before for the same reason. Mentor should mark it burned in the plan and the bench so a third run does not find it again. Freshness checked by the method the Dec 30 note prescribed for quote rows, which does not depend on word overlap: every template: quote item in the queue was listed and its line read - all twelve. Registers already spent: readiness and the real number (Oct 26, Nov 3 p1, Nov 3 s1, Dec 3, Dec 13), waiting on purpose (Oct 27), the basic question (Nov 10 p2, Nov 10 s2), gratitude (Nov 26), controlling what you know (Dec 10), a decision you can explain (Dec 17) and closing day being the shortest day (Dec 24). None is about the long quiet stretch after the transaction, which is this line, and it speaks to the sphere and past clients on a day the brief gives
+  to them. Per the week-plan row and playbook section 2 it carries NO resolution and NO new-year framing: the line names no year, no season and no fresh start. No figure, no urgency, no promise about anyone''s outcome and no claim, so the row needs no source and r1 stays the day''s one source-dependent item per playbook rule 9. Kicker set explicitly because the motivation track label prints MONDAY and Jan 1 2027 is a Friday. CTA VALUE matches r1 deliberately: both rows speak to people who already own, where BUYER or SELLER would read as a pitch on a reflective quote, and Jan 1 c2 already carries BUYER - named here, as the Dec 30 note named it, in case Mentor wants the two split. Read Jan 1 c1, c2 and ev in full before writing; none is reflective or motivational'
 time: auto
 approved: true
 design:
@@ -11,3 +13,30 @@ design:
   subhead: That's where most of owning a home actually happens.
   cta: DM 'VALUE' for your home's number
 sources: []
+status: {}
+media:
+  instagram: queue/2027-01-01/media/s1-instagram.jpg
+  facebook: queue/2027-01-01/media/s1-facebook.jpg
+  prestige: queue/2027-01-01/media/s1-prestige.jpg
+schedule:
+  facebook: 2027-01-01T07:10-08:00
+  instagram: 2027-01-01T07:02-08:00
+rendered:
+  instagram:
+    theme: noir
+    deco: split
+    side: left
+    center: false
+    template: quote
+  facebook:
+    theme: porcelain
+    deco: corners
+    side: left
+    center: true
+    template: quote
+  prestige:
+    theme: slate
+    deco: grid
+    side: left
+    center: true
+    template: quote

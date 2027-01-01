@@ -1,7 +1,10 @@
 id: r1
 kind: reel
 track: seller_education
-topic: 'Myth reel that a homeowners policy dwelling limit is built around what it would cost in labor and materials to rebuild the house, not what the owner paid for it or what the house would sell for today. Mentor''s planned Fri Jan 1 r1 row, the sphere and past-client row placed in January because renewal declarations arrive then. WRITTEN AS A GAP-FILL: the Dec 30 night run designed this row and wrote its market note to memo-social-brain, but its memo-social-bot queue files never landed - there is no "Queue Fri Jan 1" commit in the public repo, no queue/2027-01-01/r1.yaml or s1.yaml in git history, and no 2027-01-01 r1/s1 rows in knowledge/topic-log.csv, so tomorrow was about to run with no reel and no story. Track swapped from the plan''s `community` to `seller_education`, keeping the Dec 30 decision: `community` IS the BIRTHDAY CLUB track (weight 0, reserved for the engagement brain) and insights.json''s first directive asks for one fewer Birthday Club piece, while repo precedent for insurance rows is an education track (Dec 18 c1 earthquake, Dec 14 c3 flood, both buyer_education); kicker set explicitly so the graphic does not print the SELLER TIP track label. Per the week-plan steer this row names NO peril, says nothing about what a policy excludes (Dec 18 earthquake/CEA and Dec 14 flood territory) and says nothing about where paperwork lives (Nov 26 r2) - it is about one number on the declarations page. No figure, no percentage, no insurer named, no claim about anyone''s policy or what any insurer will pay. The only mention of market value is the regulator''s own clause saying the limit is not tied to it, which also keeps the row clear of the same day''s c1 (Long Beach appreciation offer carousel). Checked all four ways tonight per playbook rule 1: bot.seen clean with nothing over 50 percent (nearest 25 percent Dec 18 earthquake, 25 percent Dec 14 flood zone and 25 percent Nov 3 the what-sets-your-home''s-value quiz, all read in full - the first two are about what a policy excludes and the third is about market value and comps, none teaches the dwelling limit); --terms zero across all 624 captions on ''replacement cost|rebuild cost|dwelling coverage|dwelling limit'', zero on ''declarations page|renewal declaration'' and zero on ''coverage A''; and the queue grep returned only two files, both read in full and both false positives - Dec 16 s1 (an HOA reserve study weighing a set-aside against the replacement cost of shared components) and Dec 18 c1 (dwelling coverage appearing only inside a CEA deductible tier). Read Jan 1 c1, c2 and ev in full before writing: c1 is the appreciation website offer, c2 is Fullerton short-term rental permits and ev is the Jan 27 event, and none touches insurance. Source is the California Department of Insurance Residential Insurance Guide, Form 401 (Revised January 2026), surfaced search-first on insurance.ca.gov; DISCLOSURE: the read came back as a stored copy retrieved 2026-10-25 06:14 UTC rather than a live read tonight, which is the same disclosure the Dec 30 note carried - the row cites the regulator and the form for wording that is not date-sensitive and quotes no figure, so the claim stands'
+topic: 'Myth reel that a homeowners policy dwelling limit is built around what it would cost in labor and materials to rebuild the house, not what the owner paid for it or what the house would sell for today. Mentor''s planned Fri Jan 1 r1 row, the sphere and past-client row placed in January because renewal declarations arrive then. WRITTEN AS A GAP-FILL: the Dec 30 night run designed this row and wrote its market note to memo-social-brain, but its memo-social-bot queue files never landed - there is no "Queue Fri Jan 1" commit in the public repo, no queue/2027-01-01/r1.yaml or s1.yaml in git history, and no 2027-01-01 r1/s1 rows in knowledge/topic-log.csv, so tomorrow was about to run with no reel and no story. Track swapped from the plan''s `community` to `seller_education`, keeping the Dec 30 decision: `community` IS the BIRTHDAY CLUB track (weight 0, reserved for the engagement brain) and insights.json''s first directive asks for one fewer Birthday Club piece, while repo precedent for
+  insurance rows is an education track (Dec 18 c1 earthquake, Dec 14 c3 flood, both buyer_education); kicker set explicitly so the graphic does not print the SELLER TIP track label. Per the week-plan steer this row names NO peril, says nothing about what a policy excludes (Dec 18 earthquake/CEA and Dec 14 flood territory) and says nothing about where paperwork lives (Nov 26 r2) - it is about one number on the declarations page. No figure, no percentage, no insurer named, no claim about anyone''s policy or what any insurer will pay. The only mention of market value is the regulator''s own clause saying the limit is not tied to it, which also keeps the row clear of the same day''s c1 (Long Beach appreciation offer carousel). Checked all four ways tonight per playbook rule 1: bot.seen clean with nothing over 50 percent (nearest 25 percent Dec 18 earthquake, 25 percent Dec 14 flood zone and 25 percent Nov 3 the what-sets-your-home''s-value quiz, all read in full - the first two are about what
+  a policy excludes and the third is about market value and comps, none teaches the dwelling limit); --terms zero across all 624 captions on ''replacement cost|rebuild cost|dwelling coverage|dwelling limit'', zero on ''declarations page|renewal declaration'' and zero on ''coverage A''; and the queue grep returned only two files, both read in full and both false positives - Dec 16 s1 (an HOA reserve study weighing a set-aside against the replacement cost of shared components) and Dec 18 c1 (dwelling coverage appearing only inside a CEA deductible tier). Read Jan 1 c1, c2 and ev in full before writing: c1 is the appreciation website offer, c2 is Fullerton short-term rental permits and ev is the Jan 27 event, and none touches insurance. Source is the California Department of Insurance Residential Insurance Guide, Form 401 (Revised January 2026), surfaced search-first on insurance.ca.gov; DISCLOSURE: the read came back as a stored copy retrieved 2026-10-25 06:14 UTC rather than a live read tonight,
+  which is the same disclosure the Dec 30 note carried - the row cites the regulator and the form for wording that is not date-sensitive and quotes no figure, so the claim stands'
 time: auto
 approved: true
 design:
@@ -13,42 +16,99 @@ design:
   fact: The dwelling limit is built on what it costs to rebuild it.
   cta: DM 'VALUE' for your home's market number
 captions:
-  default: |-
-    Your policy doesn't cover what you paid.
+  default: 'Your policy doesn''t cover what you paid.
+
 
     Those are two different numbers, and they move independently.
 
-    California's own insurance regulator puts it plainly. Your dwelling limit "should be the amount it would cost to replace your home," and that figure "may have nothing to do with the purchase price or the current market value of your home."
+
+    California''s own insurance regulator puts it plainly. Your dwelling limit "should be the amount it would cost to replace your home," and that figure "may have nothing to do with the purchase price or the current market value of your home."
+
 
     What it IS built on: the cost of labor and materials to rebuild the house. Not what you wrote on the offer. Not what the land is worth. Not an online estimate.
 
+
     Which is why the Department of Insurance tells homeowners to "review your dwelling limit initially and upon renewal". January is when a lot of those renewal declarations land in the mail.
+
 
     So when yours shows up, find the dwelling limit and ask your own insurance agent one question: is that still what it would cost to rebuild this house today?
 
-    I can't answer that one. I can tell you the other number.
+
+    I can''t answer that one. I can tell you the other number.
+
 
     Send this to whoever just got their renewal in the mail.
 
-    DM me 'VALUE' and I'll send you your home's market number — the one your policy is not based on.
+
+    DM me ''VALUE'' and I''ll send you your home''s market number — the one your policy is not based on.
+
 
     Source: California Department of Insurance, Residential Insurance Guide (Form 401, rev. January 2026), read Dec 2026.
 
-    #LongBeachRealEstate #SouthBayHomes #LakewoodCA #Homeowners
-  linkedin: |-
-    Your homeowners policy doesn't cover what you paid for the house.
+
+    #LongBeachRealEstate #SouthBayHomes #LakewoodCA #Homeowners'
+  linkedin: 'Your homeowners policy doesn''t cover what you paid for the house.
+
 
     Two numbers, two purposes. The purchase price includes the land and whatever the market was doing the month you signed. The dwelling limit is an estimate of labor and materials to rebuild the structure. They are not the same figure and they do not move together.
 
+
     The California Department of Insurance says the dwelling limit "should be the amount it would cost to replace your home," and that this "may have nothing to do with the purchase price or the current market value of your home." Its guidance also tells owners to review that limit at renewal — which is a January item for a lot of policies.
+
 
     Takeaway: a policy written years ago carries a rebuild estimate from years ago. Reading the declarations page is a ten-minute job and the conversation that follows belongs with a licensed insurance agent, not with an agent like me.
 
+
     For the homeowners here: when did you last read your own dwelling limit?
+
 
     Source: California Department of Insurance, Residential Insurance Guide (Form 401, rev. January 2026), read Dec 2026.
 
-    #RealEstate #HousingMarket #Homeownership
+
+    #RealEstate #HousingMarket #Homeownership'
   tiktok: 'your homeowners policy isn''t based on what you paid. it''s based on what it costs to rebuild. go read your dwelling limit. #homeowner #realestatetips #homeinsurance #firsttimehomebuyer'
 sources:
 - https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/res-ins-guide.cfm
+status: {}
+media:
+  instagram: queue/2027-01-01/media/r1-instagram.mp4
+  facebook: queue/2027-01-01/media/r1-facebook.mp4
+  linkedin: queue/2027-01-01/media/r1-linkedin.mp4
+  tiktok: queue/2027-01-01/media/r1-tiktok.mp4
+  prestige: queue/2027-01-01/media/r1-prestige.mp4
+schedule:
+  facebook: 2027-01-01T09:05-08:00
+  instagram: 2027-01-01T09:06-08:00
+  linkedin: 2027-01-01T09:06-08:00
+  tiktok: 2027-01-01T09:06-08:00
+rendered:
+  instagram:
+    theme: porcelain
+    deco: dots
+    side: left
+    center: false
+    template: myth
+  facebook:
+    theme: ivory
+    deco: corners
+    side: left
+    center: false
+    template: myth
+  linkedin:
+    theme: carbon
+    deco: corners
+    side: left
+    center: false
+    template: myth
+  tiktok:
+    theme: slate
+    deco: split
+    side: left
+    center: false
+    template: myth
+  prestige:
+    theme: silver
+    deco: dots
+    side: left
+    center: false
+    template: myth
