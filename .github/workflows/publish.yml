@@ -1,12 +1,6 @@
-# Posts everything that's due.
-# We ask for every 15 minutes, but GitHub throttles scheduled workflows on free
-# runners and actually delivers one every 30-45 minutes. That is not a fault and
-# cannot be fixed from here, so bot/plan.py places posts at :02-:11 of their hour:
-# even a 45-minute delay then lands inside the hour analytics chose.
+# Legacy schedule paused. The publisher also holds queued runs on main.
 name: Publish
 on:
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       dry_run: { description: "Dry run (don't actually post)", type: boolean, default: false }
